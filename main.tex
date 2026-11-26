@@ -1,0 +1,518 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=0.82in,vmargin=0.56in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{amsthm,needspace}
+\usepackage{booktabs,tabularx,array}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{enumitem}
+\setlength{\parskip}{0.17em}
+\setlength{\parindent}{1em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newtheorem{proposition}{Proposition}
+\newcommand{\A}{\mathcal A}
+\newcommand{\doop}{\operatorname{do}}
+\newcommand{\eos}{\mathtt{EOS}}
+\hypersetup{
+  pdftitle={From Words to Worlds},
+  pdfauthor={Omar Ramadan},
+  pdfsubject={Recursive Semantic Expansion for Latent Learning in Language Models}
+}
+\title{From Words to Worlds: Recursive Semantic Expansion for Latent Learning in Language Models}
+\author{Omar Ramadan}
+\date{November 2026\\[0.25em]\small Reference algorithm and experimental protocol --- pre-experimental manuscript}
+\begin{document}
+\maketitle
+\begin{abstract}
+A sentence can describe an event while leaving its underlying concepts and mechanisms implicit. We ask whether making some of those relationships explicit during pretraining helps a model acquire knowledge it can later use for an unfamiliar objective. Recursive Semantic Expansion (RSE) is a bounded data transformation: resolve contextual word senses, recursively select linked definition records, and append them in a specified order. It uses standard next-token prediction, with no additional neural layers or inference-time expansion. Three planned comparisons separate semantic enrichment, recursive selection, and presentation. The first compares RSE with format- and length-matched restatements. The second compares recursive selection with direct retrieval from the same definition bank at a matched auxiliary budget and common serialization. The third holds the definition records, links, and token budgets fixed and changes only their order. All three comparisons run in two environments. A synthetic causal world supplies ground truth for interventions on internal activations. An ordinary-language study asks whether any advantage carries over to unfamiliar combinations of real concepts and physical mechanisms. In both studies the model is frozen before it is given examples of a new diagnosis task. The primary outcome is diagnosis accuracy at a fixed low label budget; a prespecified secondary endpoint measures labels needed to reach a target accuracy. A staged synthetic pilot first tests the information-matched order contrast and checks whether the controls are sensitive to useful knowledge. Information equivalence and bounded-history examples motivate the experiments and show why either ordering can win. This blueprint specifies experiments and reports no training results.
+\end{abstract}
+\section{Introduction}
+Consider the sentence:
+\begin{quote}\textbf{The dog walks.}\end{quote}
+For a human observer, these three words can evoke a complex representation of reality. A dog possesses a biological structure consisting of muscles, bones, joints, organs, sensory systems, and limbs. Walking involves coordinated movement, muscular contraction, balance, friction, gravity, and displacement through physical space. However, none of these relationships is explicitly stated in the original sentence.
+
+A human can associate the sentence with this richer representation because of accumulated perceptual, linguistic, and embodied experience. The sentence functions as a compressed reference to knowledge that the observer has previously acquired.
+
+A language model encounters the same linguistic expression under different informational conditions. Its training signal consists of relationships between tokens, from which it must infer the concepts, properties, and mechanisms associated with those tokens. Although sufficiently extensive language modeling can produce representations that capture underlying environmental structure, it remains unclear how much training expenditure is attributable to reconstructing information that ordinary linguistic communication leaves implicit.
+\emph{Can the way we organize a learner's experience change what it can later do with that experience?} Recursive Semantic Expansion makes some of the structure latent in ordinary text explicit. It gives us a way to vary the availability of facts, the process by which they are selected, and the arrangement of the same facts. We measure what models can do with the resulting representations when a new objective is introduced after pretraining.
+RSE treats each word as a potential entry point into a network of knowledge. Given an observation $s$, a frozen sense-annotated definition bank $K$, a maximum depth $N$ and auxiliary token budget $b$, its reference operation is
+\begin{equation}
+\boxed{\operatorname{RSE}_{N,b,\sigma}(s;K)
+=\operatorname{tok}(s)\,\Vert\,S_\sigma(\operatorname{Select}_{N,b}(s;K))\,\Vert\,\eos.}
+\label{eq:rse-operator}
+\end{equation}
+The resolver, tokenizer and encoding are fixed implicit arguments. The transformation is deterministic given these inputs; a particular production bank and resolver are chosen and locked before the pilot, not claimed to have been built here. The transformation appends related knowledge to an unchanged observation; at $N=0$ it appends nothing except the ordinary document terminator. The default is $N=2$ and subtree order $\sigma=\mathrm{tree}$; the token cap is a development-selected hyperparameter (512 auxiliary tokens is a starting configuration). No change to architecture, loss, or inference is required.
+
+For example, at $N=2$ the sentence ``The dog walks'' reaches the definition of \texttt{dog} (\texttt{mammal with muscle}) and then \texttt{muscle} (\texttt{tissue generates force}). The word \texttt{force} is visible in the second-hop record, but its own definition is not emitted. Section~\ref{sec:rse-example} gives the literal sequence and a runnable fixture; Section~\ref{sec:natural} shows what a later task could require the learner to infer.
+
+\section{The Perceptual--Linguistic Information Asymmetry}
+\subsection{Images as semantically rich observations}
+An image of a dog may simultaneously convey information concerning the relative positions and proportions of its limbs; physical morphology and anatomical characteristics; posture, orientation, and spatial relationships; interaction with its surroundings; and visible properties such as texture, shape, and color. A video sequence additionally exposes movement, temporal relationships, and physical interactions. The corresponding textual description, ``The dog walks,'' explicitly communicates considerably fewer of these properties.
+
+This distinction does not imply that images universally contain more information than text. Information is dependent on the representation, the observer, and the variables of interest. Text can communicate abstract and causal relationships that are not directly visible in an image. Nevertheless, perceptual observations often make multiple relevant properties simultaneously available, whereas ordinary linguistic expressions leave many of those properties unstated.
+\subsection{Language as semantic compression}
+We propose treating natural-language expressions as compressed references to larger conceptual structures. The word \emph{dog} does not explicitly encode its complete biological definition within its spelling. Instead, it refers to a concept whose meaning is distributed across an extensive network of related knowledge. Similarly, \emph{walking} refers to a process involving biomechanics, physical constraints, temporal progression, and environmental interaction.
+
+For an experienced observer, linguistic compression is efficient because the omitted information can be reconstructed from prior knowledge. For a learning system, however, this compression can introduce an additional inference burden. The network must discover relationships that are already understood by the humans producing its training corpus. Recursive Semantic Expansion attempts to reduce this burden by making portions of that underlying knowledge explicitly available during learning.
+\subsection{Information about a question}
+Let \(B\) be a linguistic observation and \(Q\) the answer to a specified question about the world that produced it. A complementary observation \(O\), such as a video, reduces the uncertainty remaining after the sentence by
+\[
+H(Q\mid B)-H(Q\mid B,O)=I(Q;O\mid B).
+\]
+For \emph{The dog walks}, \(Q\) might concern the order of footfalls or which limbs are supporting the body at a given moment. The amount of additional information depends on the question and on what each observation reveals.
+
+The same formulation applies to expansion records \(M_N\). When they expose facts from an auxiliary source, \(I(Q;M_N\mid B)\) measures the information they supply for \(Q\). If the expansion is deterministic given \(B\) and a known definition bank \(K\), then \(I(Q;M_N\mid B,K)=0\). This does not imply zero information for a learner that has not observed the bank. The explicit definitions can still change what a finite learner can recover efficiently. The study therefore asks what evidence expansion makes available and how the representation of that evidence affects learning. Two invertible serializations preserve the conditional information in the records about any question. A restricted predictor can nevertheless incur different losses because the orders put different dependencies within reach. Appendix~\ref{app:information} makes both statements precise. The empirical question is whether access during pretraining changes later transfer in a finite network. An expanded description is not a surrogate measurement of the particular scene: generic definitions cannot recover unobserved instance-specific footfalls without additional evidence. The perceptual analogy motivates the intervention; this study does not establish equivalence to visual training.
+\section{Recursive Semantic Expansion}
+\subsection{Core methodology: a single data transformation}
+The boxed operator in Equation~\ref{eq:rse-operator} is the entire pretraining intervention. This section specifies its deterministic selection and serialization policies.
+\subsection{Formal definition and reference algorithm}
+A bank record $K[w]=(d_w,L_w)$ contains a stable sense identifier $w$, natural-language definition text $d_w$ (one or more descriptions in a fixed order), and an ordered list $L_w$ of linked sense IDs, obtained by resolving eligible lexical spans in the definitions in reading order. Sense IDs distinguish contextual meanings, not subword pieces. A frozen resolver $R(s)$ returns source senses in left-to-right order; skip unresolved spans, with no fallback generation. For intuition, an unbounded-by-tokens depth expansion is
+\begin{equation}
+E_0(w)=\varnothing,\qquad E_n(w)=(K[w],(E_{n-1}(u))_{u\in L_w}),\quad n\ge1.
+\end{equation}
+The executable policy below additionally deduplicates and enforces the token cap. Selection is breadth first for \emph{every} serialization. The first accepted parent fixes a shared record's placement; its other intrinsic links are retained. Skipped records do not generate children. Links to unselected records are retained as IDs, not expanded text; cycles terminate through deduplication and depth. Missing bank IDs are skipped. Encode each record independently as the reserved-field sequence
+\begin{center}\small\verb|<R> ID <D> definition <L> ID <I> ID ... </R>|\end{center}
+using separately tokenized fields, atomic reserved delimiters, and an atomic separator \texttt{<I>} between link IDs (none for zero or one link). Encode fields without automatic BOS/EOS insertion; the reserved tokens are shared by every arm. Escape reserved strings in text fields. Charge every emitted field and delimiter against $b$; EOS is reserved separately. Set $b\leftarrow\min(b,L_{\max}-|\operatorname{tok}(s)|-1)$, rejecting overlong source prefixes under a common rule. Never truncate a record or reorder the selection queue to fill a budget.
+
+\noindent\begin{minipage}{\linewidth}\hrule\vspace{0.35em}
+\small\textbf{Algorithm 1: RSE (reference pseudocode)}\\[-0.3em]
+\begin{verbatim}
+Q = deque((w, 1, ROOT) for w in resolve(s))
+M, parent = {}, {}                # insertion ordered
+while Q:
+    w, n, p = Q.popleft()
+    if n > N or w in M or w not in K: continue
+    r = encode(K[w])              # complete record block
+    if len(r) > b: continue
+    M[w], parent[w] = r, p
+    b -= len(r)
+    if n < N:
+        Q.extend((u, n+1, w) for u in K[w].links)
+order = (preorder(parent) if sigma == "tree"
+         else sorted(M) if sigma == "canonical"
+         else list(M))
+return tok(s) + concat(M[w] for w in order) + [EOS]
+\end{verbatim}
+\vspace{-0.5em}\textit{Traversal:} visit accepted roots and children in acceptance order for preorder; insertion order gives level order. Canonical order sorts accepted IDs lexicographically. Parent pointers are construction metadata, not extra tokens.
+\vspace{0.35em}\hrule\end{minipage}
+
+\subsection{A literal input-to-output example}
+\label{sec:rse-example}
+\textbf{Input:} The dog walks. For a hand-checkable example only, use a whitespace tokenizer (each printed field token is one token, including each ID and delimiter), $N=2$, $b=46$, and a source resolver returning \texttt{the, dog, walk}. The frozen toy bank below contains all eligible senses; its ordered links are explicitly annotated. The full study uses richer sense-resolved definitions and the same fixed subword tokenizer in all arms.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}lYlr@{}}
+\toprule ID & Definition & Links & Cost \\\midrule
+\texttt{the} & definite article & -- & 7\\
+\texttt{dog} & mammal with muscle & mammal, muscle & 11\\
+\texttt{walk} & movement using muscle & movement, muscle & 11\\
+\texttt{mammal} & warm blooded vertebrate & -- & 8\\
+\texttt{muscle} & tissue generates force & force & 9\\
+\texttt{movement} & change of position & -- & 8\\
+\texttt{force} & push or pull & -- & 8\\\bottomrule
+\end{tabularx}
+\end{center}
+The breadth-first queue starts with \texttt{the, dog, walk} at depth one. Accepting them spends 29 tokens and queues \texttt{mammal, muscle, movement, muscle} at depth two. Accept mammal and muscle (17 more tokens), skip movement (no budget) and the repeated muscle (deduplication). The muscle record introduces force, but depth three is not expanded. Its link remains visible. The resulting subtree-order training sequence is below; line breaks are for display only, and no extra newline tokens are inserted.
+\begin{quote}\small\begin{verbatim}
+The dog walks.
+<R> the <D> definite article <L> </R>
+<R> dog <D> mammal with muscle <L> mammal <I> muscle </R>
+<R> mammal <D> warm blooded vertebrate <L> </R>
+<R> muscle <D> tissue generates force <L> force </R>
+<R> walk <D> movement using muscle <L> movement <I> muscle </R>
+<EOS>
+\end{verbatim}\end{quote}
+Level order instead emits \texttt{the, dog, walk, mammal, muscle}; the record blocks are identical. Both sequences have 46 auxiliary tokens, three source tokens and one EOS. The example illustrates structure, not an exhaustive biological account: richer definitions can include joints, limb movement, balance, gravity and other mechanisms, with multiple branches converging on the same sense. Figure~\ref{fig:rse} depicts that wider semantic network.
+\paragraph{Executable fixture (v1).} The accompanying fixture archive contains the Python reference, configuration, and expected outputs. Run \texttt{python3 reference.py} to verify exact output IDs for tree, level, and canonical order. The configuration fixes a closed vocabulary (IDs are zero-based list positions), a case-sensitive surface-form resolver, a whitespace tokenizer, a bank snapshot, and a 128-token context limit. It is a runnable conformance configuration, not the production subword model. The same reference algorithm applies with a frozen production tokenizer and resolver. For the dog example, the tree-order token IDs are:
+\begin{quote}\small\begin{verbatim}
+6 25 58 1 51 2 24 11 3 5 1 25 2 31 61 35 3 31 4 35 5
+1 31 2 59 15 56 3 5 1 35 2 52 28 27 3 27 5
+1 57 2 34 54 35 3 34 4 35 5 0
+\end{verbatim}\end{quote}
+The separate budget stress test uses ``The ramp axle.'' with $N=2$, $b=14$. The source senses are \texttt{the, ramp, axle}. The article costs 7 tokens; the ramp record costs 13 (skipped with 7 remaining); the axle record costs 7 (accepted). No skipped record is partially emitted. The full output is 18 tokens, with IDs
+\begin{quote}\small\begin{verbatim}
+6 43 14 1 51 2 24 11 3 5 1 13 2 60 48 3 5 0
+\end{verbatim}\end{quote}
+The fixture also checks depth zero and a two-hop cart example. Its test outputs verify a frozen miniature configuration, not model accuracy or corpus-scale throughput.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=0.85cm, >=Latex, every node/.style={font=\small}, box/.style={draw,rounded corners=2pt,align=center,inner sep=4pt}, link/.style={->,thin,gray}]
+\node[box,fill=black!5] (s) at (0,0) {The dog walks.};
+\node[box] (the) at (-4.85,-1.1) {The};
+\node[box] (dog) at (-1.4,-1.1) {Dog};
+\node[box] (walk) at (3,-1.1) {Walks};
+\foreach \n in {the,dog,walk}{\draw[link] (s) -- (\n);}
+\node[box] (art) at (-4.85,-2.3) {Article};
+\node[box] (mam) at (-2.7,-2.3) {Mammal};
+\node[box] (mus) at (-.8,-2.3) {Muscles};
+\node[box] (mov) at (1.5,-2.3) {Movement};
+\node[box] (bal) at (3.6,-2.3) {Balance};
+\draw[link] (the)--(art);\draw[link] (dog)--(mam);\draw[link] (dog)--(mus);\draw[link] (walk)--(mov);\draw[link] (walk)--(bal);
+\draw[link,dashed] (mov)--(mus);
+\node[box] (vert) at (-3.55,-3.5) {Vertebrate};
+\node[box] (hair) at (-1.7,-3.5) {Hair};
+\node[box] (con) at (-.1,-3.5) {Contraction};
+\node[box] (force) at (1.7,-3.5) {Force};
+\node[box] (grav) at (3.5,-3.5) {Gravity};
+\draw[link] (mam)--(vert);\draw[link] (mam)--(hair);\draw[link] (mus)--(con);\draw[link] (mov)--(force);\draw[link] (bal)--(grav);
+\draw[link,dashed] (con)--(force);
+\node[anchor=east,font=\scriptsize] at (-5.75,-.05) {$N=0$};
+\node[anchor=east,font=\scriptsize] at (-5.75,-2.3) {$N=1$};
+\node[anchor=east,font=\scriptsize] at (-5.75,-3.5) {$N=2$};
+\node[box,fill=black!5,text width=6cm] (train) at (0,-5) {Self-supervised pretraining\\Standard next-token prediction};
+\foreach \n in {vert,hair,con,force,grav}{\draw[link] (\n.south) -- (train.north);}
+\node[box,fill=black!5,text width=6cm] (latent) at (0,-6.2) {Latent semantic representations\\Test causal understanding and transfer};
+\draw[link] (art.south) |- (train.west);
+\draw[link] (train)--(latent);
+\end{tikzpicture}
+\caption{Illustrative recursive expansion from a linguistic observation into interconnected conceptual knowledge. Solid edges represent selected expansion paths and dashed edges illustrate possible semantic cross-links. This is a conceptual diagram, not an empirical result.}
+\label{fig:rse}
+\end{figure}
+\subsection{Semantic depth as an independent variable}
+A distinguishing property of the proposed framework is that semantic recursion becomes experimentally controllable. Models may be trained at depths $N\in\{0,1,2,3,4\}$, from conventional language modeling to progressively extended conceptual expansion. Increasing $N$ does not necessarily increase useful information indefinitely. Excessive expansion may introduce redundancy, irrelevant relationships, ambiguity, or disproportionately large training documents. The relationship between semantic depth and learning effectiveness is therefore an empirical question rather than an assumed monotonic improvement.
+\subsection{Separating the records from their order}
+Let \(M_N(s)\) denote the linked set selected by Algorithm 1 at the fixed budget $b$. Its intrinsic links may reference unselected IDs; the induced graph on emitted records is recoverable from either order. Given the fixed resolver and source, the accepted placement forest can also be replayed on these records. For the exact order comparison, use the same selected records and independently tokenized blocks, varying only their serialization.
+
+For a traversal \(\sigma\), let \(S_\sigma(M_N)\) be its serialized record suffix. A training document takes the form
+\begin{equation}
+T_{N,\sigma} = B \mathbin{\Vert} S_\sigma(M_N) \mathbin{\Vert} \eos ,
+\label{eq:document}
+\end{equation}
+where \(B\) is the original observation, including the factual answer in the controlled world. At depth zero the suffix is empty. Subtree order keeps branches contiguous. Level order groups records by distance from the source. Stable identifiers and links allow either serialization to recover the same graph. They also preserve the distinction between lexical links, which say where a definition introduced a term, and causal dependencies, which state how one variable affects another under specified conditions.
+\section{From Semantic Associations to Causal Understanding}
+A conventional language model might learn that dogs frequently appear alongside verbs such as \emph{walk}, \emph{run}, and \emph{bark}. However, the statistical relationship between \emph{dog} and \emph{walks} is distinct from the physical mechanisms that enable a dog to walk. Muscular contraction generates force; force transmitted through joints produces limb movement; coordinated limb movement, together with appropriate environmental support, enables locomotion. These relationships concern the processes underlying the linguistic observation rather than merely its textual occurrence.
+
+Recursive expansion can expose such mechanisms by following definitional relationships beyond the original words. However, semantic relationships are not inherently causal. Taxonomic membership, descriptive properties, part--whole relationships, and causal mechanisms must be distinguished. We therefore propose comparing ordinary definitional expansion with a mechanism-enriched variant that explicitly includes functional dependencies, physical constraints, and cause-and-effect descriptions.
+
+The distinction becomes measurable when the model encounters unfamiliar conditions. Suppose the model has learned about muscles, joints, force, and locomotion but has never encountered a specific question about a newly described animal with impaired muscular function. Can it infer the consequences for that animal's mobility? Successful performance on carefully controlled, previously unseen interventions would provide stronger evidence of reusable mechanistic knowledge than accurate reproduction of memorized definitions alone.
+
+The objective is not to eliminate statistical learning. Rather, it is to investigate whether a statistical learner can acquire representations that capture causal structure more efficiently when that structure is made more accessible in its training environment.
+\section{Recursive Expansion as Latent Learning}
+The cognitive-science concept of latent learning distinguishes knowledge acquisition from the behavioral expression of acquired knowledge. Tolman's work on cognitive maps investigated how experience can produce internal environmental representations before those representations become necessary for obtaining a reward \cite{tolman1948}.
+
+Recursive Semantic Expansion proposes a linguistic analogue. During pretraining, a language model encounters semantically enriched descriptions without receiving an explicit reward for solving any particular downstream reasoning task. The network may nevertheless acquire knowledge concerning the relationships between objects, properties, mechanisms, and events. Only after pretraining is an unfamiliar objective introduced. If the enriched model adapts more rapidly or performs more accurately than a conventional model, this may indicate that the earlier semantic exposure produced transferable latent knowledge.
+The proposed learning process can be decomposed into three stages:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Semantic acquisition:} Exposure to recursively interconnected linguistic descriptions.
+\item \textbf{Latent consolidation:} Formation of internal representations through self-supervised next-token prediction.
+\item \textbf{Objective-conditioned expression:} Application of previously acquired representations to unfamiliar downstream tasks.
+\end{enumerate}
+The final stage is essential. Without withholding downstream objectives during acquisition, improved performance could simply reflect direct supervision or memorization. Next-token prediction itself is a training signal; ``reward-free'' here refers to the absence of downstream task-specific reward, not an absence of optimization.
+\subsection{The analogy as an experimental design}
+The experiment asks what is acquired before an objective is supplied, how that knowledge is represented, and how much later instruction is needed to put it to use. The analogy determines when the objective enters the experiment.
+\begin{table}[!htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}YY@{}}
+\toprule
+Latent learning in a maze & Latent learning from text \\
+\midrule
+Exploration of a physical environment & Next-token pretraining on ordinary or recursively enriched descriptions \\
+A representation of the maze & Internal representations of concepts, dependencies, and mechanisms \\
+Food introduced after exploration & A new task and a fixed budget of labeled examples introduced after pretraining \\
+Navigation once food is available & Adaptation and generalization on the new task with a frozen backbone \\
+\bottomrule
+\end{tabularx}
+\caption{The analogy concerns the separation in time between acquiring knowledge and being given a purpose for it.}
+\end{table}
+\section{Experimental Framework}
+\subsection{Model architecture}
+To isolate the effect of semantic expansion, the primary experiments retain a conventional decoder-only Transformer architecture and standard autoregressive next-token prediction. Models are initialized from scratch using a shared tokenizer and matched architectural configurations. Suggested initial parameter scales are 25 million, 100 million, and 300 million parameters, subject to computational profiling. No external dictionary retrieval or recursive expansion is provided at inference time during the primary evaluation.
+The standard language modeling objective is retained for every training condition, with $x=\operatorname{RSE}_{N,b,\sigma}(s;K)$ for RSE documents (Equation~\ref{eq:rse-operator}):
+\begin{equation}
+\mathcal{L}_{\mathrm{LM}}(\theta)=-\frac{1}{L-1}\sum_{t=2}^{L}\log p_\theta(x_t\mid x_{<t}).
+\end{equation}
+\subsection{Training conditions and the three planned comparisons}
+Use the same core conditions in both environments. Build the ordinary source prefix and the definition graph once for each observation. For the main comparisons, the RSE arm uses two definition passes.
+\begin{table}[!htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{.29\linewidth}Y@{}}
+\toprule
+Condition & What the model sees \\
+\midrule
+Ordinary text & The original observation. \\
+Format-matched restatement & The observation and linked restatement records containing only propositions already expressed in the prefix, with matched layout and auxiliary length. \\
+Subtree-order RSE & The observation and linked definitions, serialized with each branch's records adjacent where the graph permits. \\
+Level-order RSE & The same observation, definitions, and links, grouped by distance from the observation. \\
+Canonical RSE & Recursively selected records, in a fixed canonical order independent of traversal. \\
+Canonical direct & Records retrieved in one pass from the original source terms, with the same canonical serialization and auxiliary budget. \\
+\bottomrule
+\end{tabularx}
+\caption{Core conditions in both environments. The primary contrasts test enrichment (subtree versus restatement), selection (canonical RSE versus canonical direct), and order (subtree versus level).}
+\label{tab:conditions}
+\end{table}
+The enrichment contrast asks whether expanding beyond the original propositions helps. The order contrast asks whether organizing the same material into contiguous recursive branches affects learning. Both orders use the records selected by the same recursion. The selection contrast asks whether following definitional links retrieves more useful knowledge than direct access from the source terms, independently of presentation.
+
+\paragraph{Matched selection protocol.}
+Fix a sense-annotated definition bank and record schema before training. Starting from the contextual senses of the source words, the recursive policy traverses definition links up to depth two; the direct policy ranks records across the same bank using only the original source words and context, without feeding retrieved terms back into its query. Choose the direct ranker and tie-breaking on development data (including a strong lexical or semantic retrieval baseline). Neither policy may access task labels, held-out configurations, or their diagnoses. Apply the same deterministic budget rule, deduplication, delimiters, record-length accounting, and canonical sort by stable sense identifier in both arms. Preserve record-internal text and any intrinsic links identically when a record occurs in both arms; do not serialize traversal-specific metadata for this contrast. Pair documents and match auxiliary token counts, using prespecified packing or eligibility rules and reporting dropped records, unmatched lengths, and source retention. Record overlap, newly reached relationships, relevance coverage, and retrieval cost. The selection contrast estimates the effect of these two selection policies, not a universal advantage of recursion over all retrieval methods. A depth sweep from zero to four and a mechanism-enriched variant address the amount and type of information exposed. A shuffled or independently presented fact-matched corpus is a secondary control for local attachment beyond the subtree--level comparison.
+
+For the exact order comparison, pair source documents, link identifiers, independently tokenized records, boundaries, initialization, batch order, and the learning schedule. Verify per-document token multisets and lengths. Match padded batch shapes and training steps. Report the fraction of documents and tokens whose order changes and the distribution of parent--child distances. Use a development pilot to ensure that both orders are meaningfully different at depth two. For the restatement arm, match the record format as well as its length, as specified below. Report retention after matching. Keep any general-language background shared within an environment, apply the same leakage checks to it, and report compute and source exposure. A complementary analysis matches source exposure and reports the added tokens.
+
+\paragraph{Format-matched enrichment control.}
+Construct restatement records from propositions entailed by the source prefix alone, not from the definition bank. Use the same record schema, delimiters, field layout, comparable source-term anchors, identifier conventions, record count, and auxiliary token budget as the subtree arm wherever feasible. For example, a prefix stating that a dog walks can support the restatement that the dog is walking, but does not by itself support a claim about the dog's muscle anatomy. Check that neither the metadata nor the links introduce new semantic facts; do not copy definition-only anchors or dependency links into the control. Where identical graph topology would itself convey additional knowledge, match neutral structural features (record lengths, depth and degree distributions where feasible) rather than semantic edges, and document residual differences. Construct and verify the matched documents before assigning arms; apply any eligibility exclusions to all arms in the contrast. Audit proposition preservation with the simulator or independent annotators, including a sample of identifiers and links. Report the match rate, record counts, anchor coverage, token counts and residual format differences. The enrichment contrast estimates the complete content policy under these controls; it does not guarantee isolation of a purely semantic effect if packaging differs.
+
+\paragraph{Optional crossed format diagnostic.}
+If suitable records can be matched, cross restatement versus expanded content with flat versus hierarchical presentation. Preserve each content set across its two presentations, use neutral record markers in the flat versions, and report any lost explicit links separately. Treat the resulting content-by-presentation interaction as a secondary diagnostic, not a replacement for the exact subtree--level comparison or the direct-retrieval selection contrast. If flattening changes the information encoded by links, do not describe the interaction as a pure order effect.
+
+The answer in a factual prefix is predicted before a causal decoder sees the suffix. At the same weights, the expected prefix loss and its gradients are identical across the order arms. Reordering changes the loss on the suffix and the parameter updates it produces. Appendix~\ref{app:information} gives the information-equivalence argument and two examples in which the preferred order reverses. The examples motivate checking which dependencies each order makes locally predictable.
+\subsection{Experiment 1. Synthetic causal world}
+\label{sec:synthetic}
+The synthetic experiment uses named devices with known mechanisms. A device is an ordered rooted binary tree. Each leaf has an exogenous value \(\xi_u\). Each internal node carries one of eight rule labels \(g(u)\). A library assigns \(f_j:\A^2\to\A\) to each label, where \(|\A|=5\). The state and observation are
+\begin{equation}
+z_u(x)=
+\begin{cases}
+\xi_u, & u\text{ a leaf},\\
+f_{g(u)}(z_{u_L}(x),z_{u_R}(x)), & u\text{ internal},
+\end{cases}
+\qquad
+B=o(x,v)\mathbin{\Vert}z_v(x),
+\label{eq:world}
+\end{equation}
+where \(o(x,v)\) states the wiring, rule labels, leaf assignments, and queried role \(v\). Draw each rule by independently permuting the two inputs and the output of addition modulo five. Reject duplicate tables and hold the library fixed within a training block. With either argument held fixed, the map is bijective in the other. This makes the effect of a change at one fixed site identifiable at the output.
+
+Render the same world in natural-language descriptions for every arm. Definitions should expose useful roles and relationships, such as what an ordered input is, which output a stage feeds, and what it means for a stage to be reversible in one input with the other held fixed. Mechanism-enriched records can additionally state realized local values and input--output relations. Provide all arms a common set of ordinary observations covering every input pair of each isolated primitive. Exclude selected triples of distinct rule labels at a gate and its two input gates from pretraining. Use disjoint motifs for development and test. Audit primitive and ordered-pair coverage. Include paired rewiring examples with the same input and label multisets.
+\paragraph{Checking the definitions.}
+Before constructing evaluation prompts, map each definition record to the relationship it states and its source. Use development cases to check whether a two-hop definition path connects a source term to a role or dependency needed for diagnosis. Reject records that merely rename arbitrary symbols or reveal a held-out motif, candidate comparison, or correct diagnosis. Verify claims against the simulator and distinguish conceptual definitions from realized state records. Freeze the construction rules, then audit coverage on the held-out cases without using it to tune the corpus. Report directly exposed and indirectly reached relationships separately, including for null results. For each audited development case, record (i) facts and wiring explicitly stated in the prefix, (ii) distinct facts added by the lexical expansion, (iii) facts supplied by shared primitive observations, and (iv) the remaining inference or composition required to identify the changed component. For example, a prefix may name two ordered input sites and a queried output; a definition may explain that holding one input fixed makes a gate reversible, but does not specify the other gate's local table or the realized intermediate value. The diagnosis still requires composing the relevant rules across the supplied wiring. Record whether expansion paths actually reach dependencies needed for that composition, rather than counting generic definitions as useful evidence. Freeze the audit rubric and corpus policy before test generation or scoring.
+
+\paragraph{Mechanism-enriched positive control.}
+In an additional synthetic arm, append verified local input--output tuples, realized intermediate values, and functional dependencies for training configurations only. Match the lexical RSE token budget and format where possible; use the same source examples, architecture, and later readout protocol. Withhold diagnosis instructions, test motifs, candidate comparisons and test outcomes as in every other arm. This control deliberately supplies more directly useful evidence and tests whether the evaluation can register a benefit from such evidence. It is a hypothesized positive control, not a guaranteed positive result. If it fails, examine primitive coverage, factual accuracy, the frozen readout's ability to exploit the mechanisms, and shortcut diagnostics before interpreting a lexical RSE null. Distinguish a failure of the evaluation to detect a useful intervention from evidence that the lexical policy adds little.
+\subsection{Experiment 2. Ordinary-language world}
+\label{sec:natural}
+The natural-language experiment tests the same three contrasts on observations about real objects and mechanisms. Start with English instructional passages and independently written observations of simple physical systems such as carts, ramps, surfaces, and springs. Use varied source wording and a fixed, sense-annotated definition bank vetted for the chosen domain. Apply lexical expansion to the language of those passages. For example, a definition of a cart's wheel can introduce its contact with a supporting surface. A definition of that contact can introduce forces that affect the cart's motion. The relevance audit checks whether such links apply to held-out arrangements of familiar parts. Verify claims against sources and use independent adjudication for ambiguous definitions.
+\paragraph{Worked transfer example.} In fixture v1, the source ``The cart wheel rolls.'' resolves to \texttt{the, cart, wheel, roll}. At $N=2$, $b=80$, the first-hop wheel record and second-hop contact record are exactly:
+\begin{quote}\small\begin{verbatim}
+<R> wheel <D> rolling component that contacts a surface
+<L> contact </R>
+<R> contact <D> surface contact can exert a force opposing motion
+<L> force </R>
+\end{verbatim}\end{quote}
+Here line wrapping adds no tokens. The wheel record introduces contact; the contact record introduces a possible opposing force. The \texttt{force} link remains visible but is not itself expanded. This is generic knowledge, not the state of a particular cart. The accepted records cost 60 auxiliary tokens (65 total); the configuration and exact IDs are in the fixture.
+
+For an illustrative withheld configuration, suppose independent background observations teach the work--energy relation for a constant net opposing force $F$ on a horizontal surface, neglecting wheel rotational inertia. A cart of mass $m=1\,\mathrm{kg}$ starts at $v_0=2\,\mathrm{m/s}$, with $F=0.5\,\mathrm{N}$, and stops after $d=mv_0^2/(2F)=4\,\mathrm{m}$. A later outcome reports $d=2\,\mathrm{m}$. Three candidate changes are doubling $F$ (2 m), doubling $m$ (8 m), or increasing $v_0$ to 3 m/s (9 m), with other variables fixed. Only the first matches. The expansion supplies the contact--opposing-force link, not the equation, parameter values, candidate outcomes, or diagnosis. The learner must combine that link with independently learned dynamics and the new configuration. In the real evaluation, hold out the configuration, candidate comparisons, and answers; include matched cases with different correct causes and use independently checked outcomes. This is a design illustration, not evidence that the model has learned the mechanism.
+
+
+Split by source and by families of component configurations before corpus construction. Keep descriptions of the same apparatus, paraphrases of the same scenario, and near-duplicate passages in the same split. Reserve novel combinations of familiar components. Keep the eventual diagnosis prompts and outcomes out of pretraining and the definition bank. Use independently collected tabletop measurements or independently checkable reference outcomes for the test set. For example, an observation can report a cart's speed at the end of a ramp and its stopping distance. Candidate changes must produce distinguishable outcome profiles under predeclared tolerances. Remove ambiguous cases before scoring and report their frequency. Require that training cover the relevant relationships while withholding the tested configuration and diagnosis task.
+
+Both environments use the same frozen-model evaluation and all three primary contrasts. The natural-language study evaluates behavioral transfer on real concepts and is required for claims about ordinary-language learning; synthetic results alone do not establish those claims. The synthetic study additionally supplies an exact reference for interventions on individual latent variables.
+\section{Measuring Semantic Density and Understanding}
+\subsection{Semantic information density}
+We operationalize semantic information density as the number of distinct, verifiable conceptual propositions and relationships presented per unit of training data. A proposition-based density measure can be defined as:
+\begin{equation}
+\rho(C)=\frac{|\mathcal{P}_{\mathrm{verified}}(C)|}{\operatorname{Tokens}(C)},
+\end{equation}
+where $\mathcal{P}_{\mathrm{verified}}(C)$ is a deduplicated set of verified propositions in corpus $C$. This is a task-dependent proxy rather than a universal information-theoretic measure. Repeated descriptions of the same fact should not be counted as additional unique propositions. We additionally measure relational diversity, concept coverage, graph connectivity, and the distribution of semantic relationships across expansion depths. Report corpus-level unique facts and mean document-level unique facts per token separately, since corpus-wide deduplication depends on corpus size.
+
+\paragraph{Accessibility and coverage.} Density is distinct from accessibility. For the serialized record graph with directed edges $E$ and record start positions $p(r)$, report the distribution of $|p(u)-p(v)|$ over $(u,v)\in E$, including its median, upper quantiles, and fraction within each prespecified token window. Report lexical and causal edges separately, source-to-relevant-record distances, and branch overlap (e.g., Jaccard overlap of deduplicated sense identifiers). For a development case with a reference set $R$ of relevant relations and exposed propositions $P$, compute $|R\cap P|/|R|$; distinguish directly stated relations from relations reachable by a prespecified composition of exposed facts. Freeze the relevance rubric before the held-out audit. Report these metrics alongside matched-budget accuracy and measured training compute to test associations with transfer; they are descriptive and do not independently identify mediation.
+\subsection{Operational measures of understanding}
+\begin{table}[htbp]
+\centering\small
+\caption{Behavioral and representational evaluation dimensions.}
+\begin{tabularx}{\linewidth}{@{}p{.28\linewidth}Y@{}}
+\toprule Dimension & Evaluation\\\midrule
+Factual acquisition & Recall of explicitly observed knowledge.\\
+Compositional generalization & Reasoning over previously unseen combinations of known concepts.\\
+Mechanistic reasoning & Predicting outcomes from underlying functional relationships.\\
+Intervention reasoning & Predicting outcomes when a causal variable is deliberately changed.\\
+Counterfactual reasoning & Inferring alternative outcomes under modified conditions.\\
+Latent representation quality & Probing internal activations for relevant environmental variables.\\
+Causal utilization & Testing whether interventions on internal representations systematically alter predictions.\\
+Delayed objective transfer & Applying acquired knowledge to tasks withheld during pretraining.\\\bottomrule
+\end{tabularx}
+\end{table}
+The combination of these measurements is intended to distinguish factual memorization from more flexible utilization of acquired knowledge. A representation being decodable from a neural activation does not, by itself, establish that the model uses that representation during reasoning. Activation interventions and appropriately matched controls are consequently necessary. For counterfactual evaluation, the microworld should hold the relevant exogenous state fixed across factual and counterfactual scenarios, rather than treating every intervention as a counterfactual.
+\subsection{Introducing a new objective after pretraining}
+\label{sec:delayed-objective}
+Expose each model to ordinary or expanded observations during pretraining. Freeze the model before introducing the diagnosis objective. Give it an original setting, a changed outcome, and three candidate changes. Each candidate names one component or condition and a replacement setting. In the synthetic world, recompute each candidate outcome while holding the exogenous inputs fixed. In the natural-language world, use independently checked outcomes and measurement tolerances. Keep cases whose three candidate outcomes are distinguishable from one another and from the factual outcome. Sample the true candidate uniformly before shuffling the alternatives. Withhold the task instructions, candidate comparisons, answer formats, and diagnostic examples throughout pretraining.
+\paragraph{Scoring and shortcut checks.}
+To remove access to list position, evaluate each candidate in its own forward pass. Use the same factual context and altered outcome, one candidate description without an option label, and one common prompt marker. Let \(h_i\) be its activation for candidate \(i\). Fit only a shared linear readout \(w\) by log loss on the softmax of the three scores \(w^\top h_i\). Permuting candidates permutes the score vector. Use the same labeled examples and search budget across arms, and award fractional credit across tied highest scores. Report performance on held-out cases without expansions. Check all six presentation permutations on a development audit set and verify that scores follow candidate identities. Count each diagnostic case once.
+
+Compare against the same readout on an untrained backbone and against simple input-feature, candidate-only, and wiring-ablated controls. Audit whether length, wording, intervention site, or outcome marginals predict the label. Include matched configurations whose candidate lists and outcome summaries are identical but whose configuration and correct diagnosis differ. Report joint correctness on these pairs. On synthetic held-out motifs, require at least two candidate paths through the reserved composition. These checks test whether the model needs the configuration-specific relationships.
+\subsection{Testing causal reuse of an intermediate value}
+\label{sec:reuse}
+Direct factual prediction on unseen compositions tests behavior with trace-free prompts. A query for a named intermediate tests whether the model can report it. To test reuse, transplant part of a donor activation and compare the effect with the simulator. For a base device \(x\) and a fixed internal role \(w\), define
+\[
+F_x(a)=z_v^{\,\doop(Z_w=a)}(x).
+\]
+This structural intervention replaces the equation at \(w\), holds the base exogenous inputs fixed, and recomputes the output \cite{pearl2009}. The unique path to the root and the local bijections make \(F_x\) invertible.
+
+At a prompt marker for \(w\) after the wiring and inputs, let \(u(x)\) be the residual activation after a selected layer. Learn a low-rank orthogonal projection \(P\) on development swaps, and replace \(u(x)\) by
+\[
+(I-P)u(x)+h_w(d),\qquad h_w(d)=Pu(d),
+\]
+where \(d\) is the donor. Write \(G_x(h)\) for the highest-scoring token in \(\A\) when the base receives projected component \(h\), using a fixed tie rule. The target is \(F_x(z_w(d))\). This is an interchange intervention in the sense of causal abstraction \cite{geiger2021,geiger2025,ye2025}. Freeze the projection before evaluation and give all models the same alignment budget. Use rank-matched random projections, same-value swaps, unpatched outputs, and shuffled donor assignments. Restrict $w$ to a node strictly upstream of the queried output $v$ on its unique dependency path; for the primary panel set $v$ to the root and $w$ to its designated child. Cross a common balanced donor pool with the base panel without pair-dependent exclusions. For the unrestricted product panel, a donor-independent predictor has agreement $1/5$ when donor states are uniform, and a base-independent predictor has agreement $1/5$ when the other root input is balanced within each root primitive. Verify these balance conditions rather than assuming them.
+
+Report a separate challenge panel restricted to swaps whose target differs from both factual answers. This restriction can induce base--donor dependence and change target marginals. Do not apply the product-panel chance claims or the approximate bound of Proposition~\ref{prop:shared} to this filtered panel. For each panel, report the empirical constant, base-only, and donor-only oracle accuracies, respectively $\max_a\widehat p(Y=a)$, $\sum_x\widehat p(x)\max_a\widehat p(Y=a\mid x)$, and $\sum_d\widehat p(d)\max_a\widehat p(Y=a\mid d)$, where $Y=F_X(z_w(D))$ and the probabilities are computed with the declared panel weights. These are diagnostic upper bounds for deterministic predictors with the stated information restrictions on the finite panel, not trained baselines. Also report actual unpatched and donor-copy accuracies. Use the unfiltered crossed panel for the proposition and the primary interchange score; report challenge-panel results separately.
+
+For example, suppose the root adds \(Z_w\) and a second input modulo five. A base with inputs \((1,1)\) outputs \(2\), and a donor with inputs \((3,2)\) outputs \(0\). A correct swap outputs \(4\) by combining the donor's \(3\) with the base's second input \(1\).
+
+Proposition~\ref{prop:shared} formalizes what successful swaps establish. Across the tested contexts, applying \(F_x^{-1}\) to the patched output recovers a common donor value. The result concerns a designated state and one family of interventions. The delayed diagnostic task tests how a new learning signal can put the frozen model's representations to use.
+\subsection{Learning efficiency and co-primary outcomes}
+\label{sec:metrics}
+For environment \(e\), let \(A_{e,c}(m,k)\) denote held-out diagnosis accuracy in condition \(c\) after \(m\) pretraining tokens with \(k\) labeled downstream examples. At a common pretraining checkpoint and low label budget \((m_e^\star,k_e^\star)\) within each environment, estimate three paired effects:
+\begin{align}
+\Delta_e^{\mathrm{content}} &=
+\mathbb E\!\left[A_{e,\mathrm{tree}}(m_e^\star,k_e^\star)-A_{e,\mathrm{restatement}}(m_e^\star,k_e^\star)\right],\\
+\Delta_e^{\mathrm{selection}} &=
+\mathbb E\!\left[A_{e,\mathrm{canonical\text{-}RSE}}(m_e^\star,k_e^\star)-A_{e,\mathrm{canonical\text{-}direct}}(m_e^\star,k_e^\star)\right],\\
+\Delta_e^{\mathrm{order}} &=
+\mathbb E\!\left[A_{e,\mathrm{tree}}(m_e^\star,k_e^\star)-A_{e,\mathrm{level}}(m_e^\star,k_e^\star)\right].
+\end{align}
+The expectations average over paired training blocks and readout samples. All three contrasts are primary in both environments. Fix budgets, stopping rules, checkpoints, and test eligibility criteria before unblinding test scores. Use pilot variation to plan the number of independent training blocks for a prespecified effect size. Report all six estimates and two-sided intervals at level $1-0.05/6$ (approximately $99.17\%$) over independent paired blocks for at least $95\%$ simultaneous coverage under the interval procedure's assumptions. Either order or selection policy can be favored. Treat each independently initialized training block, not each diagnostic item or donor swap, as the unit of replication; average repeated readout draws within block. Prespecify the paired interval procedure, minimum meaningful effect and primary model size from development data; report the achieved precision if compute limits the number of blocks. Report full learning curves and factual and held-out composition accuracy. The fixed-budget accuracy contrasts are the confirmatory primary endpoints; the label-savings endpoint below is secondary and should not be substituted for them after viewing the results.
+
+\paragraph{Secondary endpoint: downstream label savings.}
+At each prespecified pretraining checkpoint $m$, freeze the backbone and evaluate a common ordered grid $\mathcal K$ of downstream label budgets, for example $\{8,16,32,64,128,256,512\}$, subject to development profiling. Use nested, identically sampled labeled sets across paired arms and the same readout and validation procedure. For each training block and readout draw, define
+\begin{equation}
+K_{e,c}(m;a)=\inf\{k\in\mathcal K:A_{e,c}(m,k)\ge a\},
+\qquad \inf\varnothing=+\infty,
+\end{equation}
+where $a$ is a fixed, development-selected target accuracy above the relevant shortcut baselines. Define the capped label-savings contrast for a comparator $b$ and RSE condition $r$ at the primary checkpoint by
+\begin{equation}
+L_e(b,r)=\mathbb E\left[\min\{K_{e,b}(m_e^\star;a),K_{\max}\}-\min\{K_{e,r}(m_e^\star;a),K_{\max}\}\right].
+\end{equation}
+Positive values indicate fewer labels within the measured budget for condition $r$. Use $K_{\max}=\max\mathcal K$ and report target attainment separately, including the fraction of runs censored at the cap and the observed accuracy at that budget. Report uncertainty over paired independent training blocks, averaging repeated readout draws within each block; do not impute an uncapped label requirement for failures. Define first crossing on the fixed grid rather than interpolating or choosing a threshold after seeing test curves. Report the same planned comparators as for the primary accuracy contrasts, with secondary multiplicity control if making confirmatory claims. This endpoint measures grid-restricted label efficiency of a particular frozen readout, not the absolute number of labels needed by any learner.
+
+\paragraph{Developmental trajectories.}
+Cross a fixed grid of pretraining checkpoints (including initialization) with the label-budget grid above. At each checkpoint refit only the readout using the same downstream samples and protocol; never feed these gradients or labels back into pretraining. Use development cases to select checkpoints and target thresholds, and evaluate all locked checkpoints on untouched test cases only after the protocol is fixed. Report $A_{e,c}(m,k)$ as a surface or family of learning curves, alongside paired differences and target attainment. This separates experience required to acquire transferable information from supervision required to extract it. A higher final accuracy at one label budget is not, by itself, evidence of label savings or earlier emergence.
+\paragraph{Secondary mechanistic outcome.}
+In the synthetic environment let \(D_\sigma(m)\) be factual accuracy and \(J_\sigma(m)\) the joint probability of a correct factual answer and a correct interchange target on the fixed crossed panel. Let \(J_\sigma^{\mathrm{ctrl}}(m)\) be the corresponding joint score with random projections. The secondary token milestone requires factual accuracy, joint success, and a selective gain over the controls:
+\begin{equation}
+\begin{split}
+\tau_\sigma=\inf\bigl\{m\in\mathcal T:\;&D_\sigma(m)\ge a_\star,\quad
+J_\sigma(m)\ge j_\star,\\[-0.2ex]
+&J_\sigma(m)-J_\sigma^{\mathrm{ctrl}}(m)\ge\delta_\star\bigr\}.
+\end{split}
+\label{eq:milestone}
+\end{equation}
+On a fixed checkpoint grid \(\mathcal T\), report attainment and
+\(\mathbb E[\min(\tau_{\mathrm{level}},M_{\max})-\min(\tau_{\mathrm{tree}},M_{\max})]\)
+at the maximum budget \(M_{\max}\). Report each component separately. This diagnostic tests reusable intermediate computation independently of the supervised readout used for delayed diagnosis.
+\paragraph{Interpreting the joint pattern.}
+An enrichment effect measures the value of providing the expanded content under the tested policy. A selection effect measures the value of the recursive retrieval policy relative to direct retrieval under a common presentation and matched budget. An order effect measures a change in transfer at fixed record content. An order effect in both environments, accompanied by greater selective interchange in the synthetic world, would connect the organization of training experience to both later adaptation and causal reuse. The interchange test measures a particular computation in the synthetic world. Establishing a causal pathway from that computation to the delayed-task advantage would require a direct intervention on the delayed task.
+\Needspace{11\baselineskip}
+\section{Staged execution and decision criteria}
+The research question remains whether recursive lexical enrichment, selection and organization affect latent learning; a synthetic order pilot is the cleanest first test, not a replacement for that broader question.
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Preflight.} Freeze a versioned configuration containing the bank snapshot and its hash, resolver and tokenizer versions and hashes, lexical eligibility and sense-link policy, record schema, depth, auxiliary and context budgets, serialization rules, corpus split and random seeds. Publish the manifest, source-to-sense mappings, record blocks and a golden input/output test (Section~\ref{sec:rse-example}) with the reference implementation. The miniature v1 fixture is supplied; repeat its conformance checks for the locked production configuration. Generate the paired synthetic corpora and reserved motifs. Audit coverage, source retention, record equality, changes in ordering and dependency distances. Run the candidate-only, wiring-ablated and simple input-feature baselines on development cases. Verify that a simulator-based solver can identify the correct diagnosis and that candidate ordering cannot change the shared readout's scores. Audit the usefulness of the lexical definitions before training.
+\item \textbf{Synthetic pilot.} Select one model size using compute profiling (the 25-million-parameter configuration is a reasonable starting candidate, not a fixed requirement). Train subtree, level-order and format-matched restatement arms using paired seeds and checkpoints. Include the mechanism-enriched sensitivity control before interpreting a null. Use the same frozen diagnosis protocol at multiple label budgets. Interchange is secondary; run it after verifying factual competence and the alignment controls. A single paired run is for debugging, not inference; repeat with independent paired blocks and estimate variation before the full study. Do not use the final test panel to choose the protocol.
+\item \textbf{Full study.} Lock the six fixed-budget primary contrasts and the secondary label-efficiency estimands before test scoring. Include canonical recursive selection versus direct retrieval and the ordinary-text reference; keep the real-concept study central. If the pilot suggests a repeatable order effect, prioritize checking it on unfamiliar combinations of real physical mechanisms over additional synthetic model sizes or depth sweeps. If the order effect is absent, retain the enrichment and selection questions and report the null; use development audits and the positive control to diagnose sensitivity, rather than silently dropping arms or changing the hypotheses. If the natural-language experiment cannot be completed, restrict claims to the synthetic environment.
+\end{enumerate}
+No result from the pilot alone establishes a perceptual equivalence, a benefit of recursive selection, or a causal mechanism for the diagnosis gain. A mechanistic mediation claim would require an intervention on the diagnosis computation itself, with matched controls and an independently held-out test panel.
+
+\section{Research Hypotheses}
+\begin{description}[leftmargin=1.25em,style=nextline]
+\item[H1 --- Enrichment.] At an equal pretraining budget, lexical RSE improves diagnosis accuracy at a fixed low label budget relative to format- and length-matched restatements. Reduced supervision to reach the target is a separately measured secondary prediction. Ordinary text supplies a second reference.
+\item[H2a --- Selection.] At a matched auxiliary budget and common canonical order, recursive selection improves delayed transfer over direct retrieval from the same bank. This is a directional hypothesis about the specified policies.
+
+\item[H2b --- Presentation.] At an equal pretraining budget and with identical definition records, branch-contiguous presentation changes delayed transfer relative to level-order presentation. The sign is an empirical question.
+\item[H3 --- Causal transfer.] Mechanism-enriched recursive expansion improves intervention and counterfactual reasoning on previously unseen situations.
+\item[H4 --- Latent competence.] Semantically enriched models acquire transferable representations before encountering explicit downstream objectives.
+\item[H5 --- Diminishing returns.] An empirically identifiable recursion depth balances conceptual coverage against redundancy and computational cost.
+\end{description}
+A gain on H1 supports the enrichment policy at the tested budget. An effect on H2a implicates selection under the tested policy; an effect on H2b implicates presentation with content fixed. Interchange agreement provides separate evidence about reuse in the tested synthetic circuit. Depth sweeps and the mechanism-enriched condition test which material matters.
+\section{Relationship to Prior Research}
+Dictionary-based training already uses definitions to build representations. Hill et al.\ learn mappings from definitions to terms, Dict2vec uses dictionary-derived supervision, and the two DictBERT studies use dictionary descriptions in pretraining \cite{hill2016,tissier2017,dictbertACL,dictbertIJCAI}. Work on the structure of dictionaries makes the dependency graph itself an object of study \cite{blondin2008,vincent2016}. Here the graph supplies a reproducible way to vary both depth and presentation and to test transfer to a task introduced after pretraining.
+
+Controlled corpora have been used to study small language models and emergent world representations \cite{eldan2023,li2023}. Vinyals et al.\ compare depth-first and breadth-first encodings for parsing. He et al.\ use dependency graphs to reorder equivalent reasoning steps. Pengmei et al.\ study learning dynamics with intermediate reasoning before the answer, and Choi studies pre- and post-answer scratchpad placement in compositional tasks \cite{vinyals2016,he2025,pengmei2025,choi2026}. The order experiment here holds the observation and every post-observation record fixed and measures adaptation to a withheld objective in both environments.
+
+Causal representation learning and causal abstraction supply tools for testing the use of internal variables \cite{scholkopf2021,geiger2021,geiger2025}. Ye et al.\ use cross-query patching to test reuse in implicit reasoning \cite{ye2025}. Our interchange proposition states what successful swaps imply on the tested support. The information-equivalence argument follows from invertibility and conditional data processing. These results support the experimental design. Transfer and causal reuse after recursive enrichment are hypotheses to test. The novelty of the combination and the scope of prior recursive selection and corpus-ordering methods require a systematic literature audit before publication.
+\section{An application to public rulemaking}
+DOCKET links public comments to proposed policy provisions and examines agency responses \cite{spangher2026}. A request to change a compliance deadline can refer to an obligation, other affected parties, and dependencies among provisions that the comment leaves implicit. RSE could expand those references using the proposed rule and documents available at the time, with typed links between obligations, stakeholders, and provisions. Record the source and date for each relationship, and attribute stakeholder claims to their authors. The matched-order control would expose the same verified records and links in level order; a direct-retrieval arm would test whether recursion reaches useful dependencies that one-pass retrieval misses.
+
+A delayed task could ask a frozen model to predict whether a later agency response engages a given issue or whether a linked provision is revised in the final rule. Use final documents only to construct outcome labels for the delayed task. Hold out entire groups of related proceedings and split chronologically so future responses, final rules, and their restatements stay out of the available evidence. Report results separately for response and revision. These outcomes measure observed agency action. Estimating the causal effect of a comment would require a separate identification design. A further application is task-independent compression: construct a fixed-budget menu of comment claims and dependencies before downstream objectives are specified, then compare retention and frozen-model transfer for agency response, revision, and, where available, later legal outcomes. Treat these as predictive targets rather than proven causal effects; use only information available at the time of summarization.
+\section{Limitations and Philosophical Implications}
+Recursive definitions cannot necessarily reconstruct all aspects of perceptual experience. The symbol grounding problem, articulated by Harnad \cite{harnad1990}, identifies the difficulty of establishing meaning through symbols that are defined exclusively through other symbols. Related work distinguishes linguistic form from externally grounded meaning \cite{bender2020}. Recursive Semantic Expansion does not claim to resolve this problem. No visual or multimodal training arm is included in the primary protocol; any claim that expansion recovers the benefits of perceptual exposure requires a separate comparison using paired observations and task-relevant information controls. Rather, it investigates whether linguistic descriptions containing knowledge originating from grounded human experience can transfer portions of that knowledge more efficiently into artificial learning systems.
+
+A second limitation concerns the provenance of generated definitions. If a pretrained teacher model produces the semantic expansions, improvements may partly reflect knowledge distillation rather than recursion itself. Information-matched controls, independently verified definitions, and procedurally generated environments are required to distinguish these mechanisms.
+
+Further risks include semantic redundancy, circular definitions, word-sense ambiguity, reduced exposure to natural syntax, factual inaccuracies, and leakage of downstream evaluation content. Finally, improved causal prediction would not establish consciousness, subjective experience, or human-equivalent understanding. The proposed investigation concerns measurable functional understanding and the acquisition of reusable internal representations.
+\section{Conclusion}
+The sentence \emph{The dog walks} illustrates how much structure an ordinary description leaves implicit. Recursive expansion makes some of that structure available as related definitions and verified mechanisms. The experiments ask whether models learn more effectively when those relationships are explicit, whether recursion selects more useful relationships than direct retrieval, and whether keeping related records together affects learning even when their content is identical.
+
+The implementation goal is a compact, reproducible corpus transformation that can be inserted into an ordinary language-model pretraining pipeline. The two studies connect that question to latent learning. A synthetic world lets us test whether a model reuses a specific internal value in the way a known mechanism predicts. Ordinary-language observations let us test transfer across new combinations of meaningful concepts. In both, a new diagnosis objective arrives only after pretraining. The fixed-budget diagnosis outcome measures how readily a specified readout can exploit the learned representations; the secondary label-savings endpoint separately measures supervision required to reach a target within the observed budget.
+\Needspace{8\baselineskip}
+\begin{thebibliography}{99}
+\small
+\bibitem{tolman1948} E. C. Tolman. Cognitive maps in rats and men. \emph{Psychological Review}, 55(4):189--208, 1948. \url{https://doi.org/10.1037/h0061626}.
+\bibitem{hill2016} F. Hill, K. Cho, A. Korhonen, and Y. Bengio. Learning to understand phrases by embedding the dictionary. \emph{Transactions of the Association for Computational Linguistics}, 4:17--30, 2016. \url{https://aclanthology.org/Q16-1002/}.
+\bibitem{tissier2017} J. Tissier, C. Gravier, and A. Habrard. Dict2vec: Learning word embeddings using lexical dictionaries. In \emph{EMNLP}, 2017. \url{https://aclanthology.org/D17-1024/}.
+\bibitem{dictbertACL} W. Yu et al. Dict-BERT: Enhancing language model pre-training with dictionary. In \emph{Findings of ACL}, pp. 1907--1918, 2022. \href{https://aclanthology.org/2022.findings-acl.150/}{ACL Anthology}.
+\bibitem{dictbertIJCAI} Q. Chen et al. DictBERT: Dictionary description knowledge enhanced language model pre-training via contrastive learning. In \emph{IJCAI}, pp. 4086--4092, 2022. \href{https://ijcai.org/proceedings/2022/567}{Proceedings}.
+\bibitem{blondin2008} A. Blondin Mass\'e et al. How is meaning grounded in dictionary definitions? In \emph{TextGraphs}, 2008. \url{https://aclanthology.org/W08-2003/}.
+\bibitem{vincent2016} P. Vincent-Lamarre et al. The latent structure of dictionaries. \emph{Topics in Cognitive Science}, 8(3):625--659, 2016. \url{https://doi.org/10.1111/tops.12211}.
+\bibitem{eldan2023} R. Eldan and Y. Li. TinyStories: How small can language models be and still speak coherent English? 2023. \url{https://arxiv.org/abs/2305.07759}.
+\bibitem{li2023} K. Li et al. Emergent world representations: Exploring a sequence model trained on a synthetic task. In \emph{ICLR}, 2023. \url{https://arxiv.org/abs/2210.13382}.
+\bibitem{scholkopf2021} B. Sch\"olkopf et al. Toward causal representation learning. \emph{Proceedings of the IEEE}, 109(5):612--634, 2021. \href{https://proceedingsoftheieee.ieee.org/toward-causal-representation-learning/}{Proceedings of the IEEE}.
+\bibitem{harnad1990} S. Harnad. The symbol grounding problem. \emph{Physica D}, 42:335--346, 1990. \url{https://doi.org/10.1016/0167-2789(90)90087-6}.
+\bibitem{bender2020} E. M. Bender and A. Koller. Climbing towards NLU: On meaning, form, and understanding in the age of data. In \emph{ACL}, 2020. \url{https://aclanthology.org/2020.acl-main.463/}.
+\bibitem{pearl2009} J. Pearl. Causal inference in statistics: An overview. \emph{Statistics Surveys}, 3:96--146, 2009. \href{https://doi.org/10.1214/09-SS057}{DOI}.
+\bibitem{vinyals2016} O. Vinyals, S. Bengio, and M. Kudlur. Order matters: Sequence to sequence for sets. In \emph{ICLR}, 2016. \href{https://arxiv.org/abs/1511.06391}{arXiv:1511.06391}.
+\bibitem{he2025} Q. He et al. Order doesn't matter, but reasoning does: Training LLMs with order-centric augmentation. 2025. \href{https://arxiv.org/abs/2502.19907}{arXiv:2502.19907}.
+\bibitem{geiger2021} A. Geiger, H. Lu, T. Icard, and C. Potts. Causal abstractions of neural networks. In \emph{NeurIPS}, 2021. \href{https://papers.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html}{Proceedings}.
+\bibitem{geiger2025} A. Geiger et al. Causal abstraction: A theoretical foundation for mechanistic interpretability. \emph{Journal of Machine Learning Research}, 26(83):1--64, 2025. \href{https://www.jmlr.org/papers/v26/23-0058.html}{JMLR}.
+\bibitem{ye2025} J. Ye et al. How do Transformers learn implicit reasoning? In \emph{NeurIPS}, 2025. \href{https://arxiv.org/abs/2505.23653}{arXiv:2505.23653}.
+\bibitem{pengmei2025} Z. Pengmei et al. The kinetics of reasoning: How chain-of-thought shapes learning in transformers? 2025. \href{https://arxiv.org/abs/2510.25791}{arXiv:2510.25791}.
+\bibitem{choi2026} H. Choi. Learning compositional tasks via trigger compositions: Using scratchpads as pre-answer workspaces. In \emph{CompLearn Workshop at ICML}, 2026. \href{https://openreview.net/forum?id=FZsFCo7kGz}{OpenReview}.
+\bibitem{spangher2026} A. Spangher et al. DOCKET: A pluralistic benchmark for evaluating AI-assisted policy feedback in U.S. rulemaking. 2026. \href{https://arxiv.org/abs/2611.17914}{arXiv:2611.17914}.
+\end{thebibliography}
+\Needspace{5\baselineskip}
+\appendix
+\section{Information equivalence and bounded prediction}
+\label{app:information}
+\begin{proposition}[Information equivalence]
+\label{prop:equivalence}
+Given a source prefix \(B\), let \(M\) be the exposed linked records, and let \(S_{\mathrm{tree}}\) and \(S_{\mathrm{level}}\) be the two invertible serializations. For any discrete query \(Q\) with finite entropy,
+\[
+I(Q;S_{\mathrm{tree}}\mid B)
+=I(Q;S_{\mathrm{level}}\mid B)
+=I(Q;M\mid B).
+\]
+The minimum unrestricted expected summed suffix log loss is \(H(M\mid B)\) in either order. Both statements also hold conditional on the sampled depth.
+\end{proposition}
+\begin{proof}
+The stable records and either suffix determine one another given \(B\). Conditional data processing in both directions gives the information equality. An invertible encoding also preserves conditional entropy. Appending the reserved end token preserves this entropy, and the autoregressive chain rule decomposes it into the sum of the optimal next-token log losses. The same bijection applies document by document to a matched corpus that shares a library.
+\end{proof}
+\paragraph{Cost of discarding context.}
+For a fixed-length document \(T\), write \(C_t\) for the retained preceding tokens and \(D_t\) for the discarded history. At position \(t\), the exact excess Bayes log loss is
+\[
+H(T_t\mid C_t)-H(T_t\mid C_t,D_t)=I(T_t;D_t\mid C_t).
+\]
+For variable lengths, condition each term on \(L\ge t\), where \(L=|T|\), and weight it by \(\Pr(L\ge t)\). With an explicit terminal token this accounts for termination in the summed loss. Denote the restricted optimum by \(R_W(\sigma)\), where the predictor sees position \(t\) and at most the last \(W\) tokens. Equality of unrestricted loss leaves room for different restricted losses.
+\begin{proposition}[A two-record window can favor either order]
+\label{prop:gap}
+For every \(q\ge2\), there are binary-tree worlds with equal unrestricted loss in which \(R_W(\mathrm{level})-R_W(\mathrm{tree})\) takes the values \(+\log q\) and \(-\log q\).
+\end{proposition}
+\begin{proof}
+Use a complete tree with leaves \(a_1,a_2,b_1,b_2\), child values \(A,B'\), and root value \(V\). Let every record have a fixed header of length \(\ell-1\) followed by one value token and take \(W=3\ell-1\). From the third record onward a value prediction sees its header and the previous two records. The factual prefix and first two records are common between the two arms, and the headers and termination are deterministic given position.
+
+In the first world the leaves are independent uniform elements of \(\mathbb Z_q\) and all gates add modulo \(q\). In tree order, \(V,A,a_1,a_2,B',b_1,b_2\), the local history determines \(a_2=A-a_1\) and \(b_2=B'-b_1\). The other three remaining values are uniform given their windows. In level order, \(V,A,B',a_1,a_2,b_1,b_2\), the window determines \(B'=V-A\), and the remaining four values are uniform given their windows. Thus level order costs an extra \(\log q\).
+
+In the second world all leaves are zero and the two child rules have independent uniform additive offsets. The root still adds modulo \(q\). In level order the window recovers \(B'=V-A\) before the fixed leaf values appear. In tree order the two fixed leaves displace both preceding child/root clues before \(B'\), leaving \(B'\) uniform. Level order saves \(\log q\) under the document distribution over unknown child rules. Proposition~\ref{prop:equivalence} supplies the common unrestricted losses in both worlds.
+\end{proof}
+The constructions establish a difference in train-stream predictability under a stated history constraint. They compare upstream dependencies as serialized and include inverse predictions of inputs from outputs. The held-out direct task runs forward from inputs to output. Whether the former improves the latter is an empirical question. The main order experiment gives both models full document context. A secondary experiment can explicitly clip the suffix history while retaining the factual prefix for prediction.
+\section{What interchange agreement implies}
+\label{app:interchange}
+\begin{proposition}[A shared interpretation of donor activations]
+\label{prop:shared}
+Let \(X\) and \(D\) be independent draws from nonempty base and donor sets, and suppose each \(F_x\) is bijective. If \(G_x(h_w(d))=F_x(z_w(d))\) for every tested pair, there is a unique map \(\alpha\) on the tested donor activations such that
+\[
+\alpha(h_w(d))=z_w(d),
+\qquad
+G_x(h)=F_x(\alpha(h))
+\]
+for every tested \(x,d,h\). More generally, if the pairwise interchange error is \(\epsilon\), a common map exists on the donor support with
+\[
+\Pr[\alpha(h_w(D))\ne z_w(D)]\le\epsilon,\qquad
+\Pr[G_X(h_w(D))\ne F_X(\alpha(h_w(D)))]\le 2\epsilon.
+\]
+\end{proposition}
+\begin{proof}
+For each base \(x\), define \(a_x=F_x^{-1}\circ G_x\) on the donor activations. Exact agreement gives \(a_x(h_w(d))=z_w(d)\) for every base and donor. Choosing any one base gives \(\alpha\). Each tested donor constrains the value of \(\alpha\) at its activation, which gives uniqueness on the tested support.
+
+For the approximate statement, select a base \(x_0\) whose donor-averaged error under the common donor law is at most \(\epsilon\). Independence ensures that every base uses that donor law. Then \(\alpha=a_{x_0}\) has decoding error at most \(\epsilon\). If \(G_X(h_w(D))\ne F_X(\alpha(h_w(D)))\), at least one of \(a_X(h_w(D))\) and \(\alpha(h_w(D))\) differs from \(z_w(D)\). The union bound gives the second inequality.
+\end{proof}
+\end{document}
