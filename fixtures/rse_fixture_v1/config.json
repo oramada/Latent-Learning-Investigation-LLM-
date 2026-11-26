@@ -1,0 +1,155 @@
+{
+  "version": "rse-fixture-v1",
+  "tokenizer": "case-sensitive Python str.split; vocab list index is ID; unknown tokens error",
+  "resolver": {
+    "The": "the",
+    "dog": "dog",
+    "walks.": "walk",
+    "cart": "cart",
+    "wheel": "wheel",
+    "rolls.": "roll",
+    "ramp": "ramp",
+    "axle.": "axle"
+  },
+  "depth": 2,
+  "budget": 46,
+  "context": 128,
+  "vocab": [
+    "<EOS>",
+    "<R>",
+    "<D>",
+    "<L>",
+    "<I>",
+    "</R>",
+    "The",
+    "a",
+    "about",
+    "along",
+    "an",
+    "article",
+    "axis",
+    "axle",
+    "axle.",
+    "blooded",
+    "by",
+    "can",
+    "cart",
+    "change",
+    "changes",
+    "component",
+    "contact",
+    "contacts",
+    "definite",
+    "dog",
+    "exert",
+    "force",
+    "generates",
+    "height",
+    "inclined",
+    "mammal",
+    "motion",
+    "move",
+    "movement",
+    "muscle",
+    "of",
+    "opposing",
+    "or",
+    "path",
+    "position",
+    "pull",
+    "push",
+    "ramp",
+    "roll",
+    "rolling",
+    "rolls.",
+    "rotation",
+    "shaft",
+    "surface",
+    "that",
+    "the",
+    "tissue",
+    "turning",
+    "using",
+    "vehicle",
+    "vertebrate",
+    "walk",
+    "walks.",
+    "warm",
+    "wheel",
+    "with"
+  ],
+  "bank": {
+    "the": {
+      "definition": "definite article",
+      "links": []
+    },
+    "dog": {
+      "definition": "mammal with muscle",
+      "links": [
+        "mammal",
+        "muscle"
+      ]
+    },
+    "walk": {
+      "definition": "movement using muscle",
+      "links": [
+        "movement",
+        "muscle"
+      ]
+    },
+    "mammal": {
+      "definition": "warm blooded vertebrate",
+      "links": []
+    },
+    "muscle": {
+      "definition": "tissue generates force",
+      "links": [
+        "force"
+      ]
+    },
+    "movement": {
+      "definition": "change of position",
+      "links": []
+    },
+    "force": {
+      "definition": "push or pull",
+      "links": []
+    },
+    "cart": {
+      "definition": "vehicle with wheel",
+      "links": [
+        "wheel"
+      ]
+    },
+    "roll": {
+      "definition": "move by rotation",
+      "links": [
+        "rotation"
+      ]
+    },
+    "wheel": {
+      "definition": "rolling component that contacts a surface",
+      "links": [
+        "contact"
+      ]
+    },
+    "rotation": {
+      "definition": "turning about an axis",
+      "links": []
+    },
+    "contact": {
+      "definition": "surface contact can exert a force opposing motion",
+      "links": [
+        "force"
+      ]
+    },
+    "ramp": {
+      "definition": "inclined surface that changes height along a path",
+      "links": []
+    },
+    "axle": {
+      "definition": "wheel shaft",
+      "links": []
+    }
+  }
+}

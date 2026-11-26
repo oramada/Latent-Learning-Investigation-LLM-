@@ -1,7 +1,13 @@
 \documentclass[11pt]{article}
 \usepackage[hmargin=0.82in,vmargin=0.56in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
+% Compile with LuaLaTeX or XeLaTeX.
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{DejaVu Sans Mono}[Scale=MatchLowercase]
+\usepackage{fvextra}
+\usepackage{longtable,calc}
+\usepackage{xurl}
 \usepackage{microtype}
 \usepackage{amsmath,amssymb}
 \usepackage{amsthm,needspace}
@@ -15,6 +21,8 @@
 \setlength{\parindent}{1em}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newcommand{\RSERepository}{\href{https://github.com/oramada/rse-lean/tree/7b453888484b6e0803fcdcf253055a472b3daadf}{GitHub: oramada/rse-lean (pinned commit)}. The repository is currently private; access is required to reproduce the reported verification. A portable Git bundle of the same snapshot is reported to be available separately.}
 \newcommand{\A}{\mathcal A}
 \newcommand{\doop}{\operatorname{do}}
 \newcommand{\eos}{\mathtt{EOS}}
@@ -25,11 +33,11 @@
 }
 \title{From Words to Worlds: Recursive Semantic Expansion for Latent Learning in Language Models}
 \author{Omar Ramadan}
-\date{November 2026\\[0.25em]\small Reference algorithm and experimental protocol --- pre-experimental manuscript}
+\date{November 2026\\[0.25em]\small Formal results and experimental protocol --- pre-neural-experiment manuscript}
 \begin{document}
 \maketitle
 \begin{abstract}
-A sentence can describe an event while leaving its underlying concepts and mechanisms implicit. We ask whether making some of those relationships explicit during pretraining helps a model acquire knowledge it can later use for an unfamiliar objective. Recursive Semantic Expansion (RSE) is a bounded data transformation: resolve contextual word senses, recursively select linked definition records, and append them in a specified order. It uses standard next-token prediction, with no additional neural layers or inference-time expansion. Three planned comparisons separate semantic enrichment, recursive selection, and presentation. The first compares RSE with format- and length-matched restatements. The second compares recursive selection with direct retrieval from the same definition bank at a matched auxiliary budget and common serialization. The third holds the definition records, links, and token budgets fixed and changes only their order. All three comparisons run in two environments. A synthetic causal world supplies ground truth for interventions on internal activations. An ordinary-language study asks whether any advantage carries over to unfamiliar combinations of real concepts and physical mechanisms. In both studies the model is frozen before it is given examples of a new diagnosis task. The primary outcome is diagnosis accuracy at a fixed low label budget; a prespecified secondary endpoint measures labels needed to reach a target accuracy. A staged synthetic pilot first tests the information-matched order contrast and checks whether the controls are sensitive to useful knowledge. Information equivalence and bounded-history examples motivate the experiments and show why either ordering can win. This blueprint specifies experiments and reports no training results.
+A sentence can describe an event while leaving its underlying concepts and mechanisms implicit. We ask whether making some of those relationships explicit during pretraining helps a model acquire knowledge it can later use for an unfamiliar objective. Recursive Semantic Expansion (RSE) is a bounded data transformation: resolve contextual word senses, recursively select linked definition records, and append them in a specified order. It uses standard next-token prediction, with no additional neural layers or inference-time expansion. Three planned comparisons separate semantic enrichment, recursive selection, and presentation. The first compares RSE with format- and length-matched restatements. The second compares recursive selection with direct retrieval from the same definition bank at a matched auxiliary budget and common serialization. The third holds the definition records, links, and token budgets fixed and changes only their order. All three comparisons run in two environments. A synthetic causal world supplies ground truth for interventions on internal activations. An ordinary-language study asks whether any advantage carries over to unfamiliar combinations of real concepts and physical mechanisms. In both studies the model is frozen before it is given examples of a new diagnosis task. The primary outcome is diagnosis accuracy at a fixed low label budget; a prespecified secondary endpoint measures labels needed to reach a target accuracy. A staged synthetic pilot first tests the information-matched order contrast and checks whether the controls are sensitive to useful knowledge. Information equivalence and bounded-history examples motivate the experiments and show why either ordering can win. The accompanying Lean report records formal results for finite learners, including a scalable downstream-label separation, a full-stream one-pass memory lower bound, exact graph and rank laws, and a pretraining-free winner rule with certified layout optimization. We distinguish these restricted-model results from the held-out Transformer prediction and transfer tests, which remain prospective. No neural training results are reported.
 \end{abstract}
 \section{Introduction}
 Consider the sentence:
@@ -49,6 +57,8 @@ RSE treats each word as a potential entry point into a network of knowledge. Giv
 The resolver, tokenizer and encoding are fixed implicit arguments. The transformation is deterministic given these inputs; a particular production bank and resolver are chosen and locked before the pilot, not claimed to have been built here. The transformation appends related knowledge to an unchanged observation; at $N=0$ it appends nothing except the ordinary document terminator. The default is $N=2$ and subtree order $\sigma=\mathrm{tree}$; the token cap is a development-selected hyperparameter (512 auxiliary tokens is a starting configuration). No change to architecture, loss, or inference is required.
 
 For example, at $N=2$ the sentence ``The dog walks'' reaches the definition of \texttt{dog} (\texttt{mammal with muscle}) and then \texttt{muscle} (\texttt{tissue generates force}). The word \texttt{force} is visible in the second-hop record, but its own definition is not emitted. Section~\ref{sec:rse-example} gives the literal sequence and a runnable fixture; Section~\ref{sec:natural} shows what a later task could require the learner to infer.
+
+\paragraph{Contributions and scope.} This work combines a deterministic recursive corpus transformation, a formal account of the distinction between complete information and resource-constrained access, and a prospective empirical test of predictive organization. The reported finite-model results include separations in downstream labels and one-pass working memory, exact decision laws, and a certified optimizer for a declared accessibility score. Section~\ref{sec:formal-results} summarizes these results, Section~\ref{sec:predictive} specifies the predictive extension, and Appendix~\ref{app:formal-theory} states the theorems and their mathematical proofs. The proof report is not evidence of improved neural learning; the six original primary comparisons remain unchanged.
 
 \section{The Perceptual--Linguistic Information Asymmetry}
 \subsection{Images as semantically rich observations}
@@ -403,6 +413,124 @@ The research question remains whether recursive lexical enrichment, selection an
 \end{enumerate}
 No result from the pilot alone establishes a perceptual equivalence, a benefit of recursive selection, or a causal mechanism for the diagnosis gain. A mechanistic mediation claim would require an intervention on the diagnosis computation itself, with matched controls and an independently held-out test panel.
 
+\section{Formal results: information, access, and latent competence}
+\label{sec:formal-results}
+The formal contribution is a separation between the information encoded by an experience, the information accessible to a resource-constrained learner, and the information available for a task revealed later. We use finite probability spaces and explicit observation channels so that these quantities are not conflated. The accompanying Lean proof report records a clean build of Orders I--III under Lean 4.19.0 and 192 axiom checks (23, 97, and 72, respectively), listing only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The detailed theorem statements and supporting proof sketches are collected in Appendix~\ref{app:formal-theory}; complete flagship proofs and the commit-pinned repository reference are in Appendix~\ref{app:full-proofs}. The reported verification concerns the finite models and Lean algorithms, not a refinement proof for the Python implementation or a theorem about Transformer optimization.
+
+\subsection{An exact separation in downstream supervision}
+Consider a library of $d$ independent uniform hidden mechanisms in $\mathbb Z_q$, $q\ge2$. Each fresh observation contains two independently masked records for each coordinate, $X_i=U_i$ and $Y_i=U_i+\Theta_i$, with a fresh uniform mask $U_i$. Either complete serialization determines the library. A restricted learner, however, receives one independently sampled window from each fresh document, with no second view of the same masks. In a dispersed layout no window exposes both shares of any coordinate. Even arbitrarily many observations leave the posterior uniform. If the task later requests a uniformly sampled coordinate and a label reveals one chosen mechanism exactly before that query, the optimum is
+\begin{equation}
+\boxed{K^*_{\mathrm{disp}}(a)=\left\lceil\frac{d(a-1/q)}{1-1/q}\right\rceil,\quad 1/q<a<1.}
+\label{eq:formal-separation}
+\end{equation}
+In a local layout every pair has a positive hit probability. For any fixed $a<1$, finitely many independent fresh observations suffice to reach expected accuracy $a$ without labels. This produces an $\Omega(d)$ label gap at fixed $q$ and $a>1/q$ even though the complete documents encode identical knowledge. More than an abstract permutation example, the reported development realizes the separation using the actual RSE selector and its two traversals on an explicit depth-two record forest (Theorem~\ref{thm:physical-separation}). The finite experiment does not impose a comparable observation channel on a full-context neural network.
+
+\subsection{A separation when the whole stream is visible}
+The observation-channel restriction is not the only mechanism by which organization can matter. A separate one-pass finite-state construction exposes every record to the learner. For $g$ groups of $d$ independent bit pairs, the subtree reader computes the inner product for each group with $g$ parity bits and one current bit. After the stream, the requested group is revealed. For a level reader with at most $2^S$ states and accuracy $a>1/2$, the reported lower bound is
+\begin{equation}
+\boxed{(2a-1)^2 2^d\le 2^S,\qquad S\ge d+2\log_2(2a-1).}
+\label{eq:memory-separation}
+\end{equation}
+For fixed $g$ and fixed $a>1/2$, this gives constant working-state bits versus a linear lower bound in $d$ under the specified one-pass reader model (Theorem~\ref{thm:streaming}). It is not a bound on Transformer activations, parameters, or KV-cache size.
+
+\subsection{What is acquired before the objective?}
+The finite theory identifies several exact sufficient statistics of a pretraining transcript. For independent masked mechanisms, the statistic is the set of recovered coordinates. For a graph of observed differences between hidden vertex values, it is the connected-component partition and its relative values. For finite-field linear channels with fresh masks, it is the affine constraint fiber and its effective rank. In the graph model, if $C(T)$ is the number of components among $v$ vertices, $I(\Theta;T)=(v-\mathbb E C(T))\log q$; in the linear model, $I(\Theta;T)=\mathbb E[r(T)]\log q$. Under a uniform nonzero linear query and a complete exact linear label oracle, the best $k$ labels raise rank $r$ to $r'=\min(d,r+k)$ and yield
+\begin{equation}
+A^*(k)=\frac1q+\left(1-\frac1q\right)\frac{q^{r'}-1}{q^d-1}.
+\label{eq:rank-transfer-main}
+\end{equation}
+These are different precisely specified world models, not interchangeable definitions of semantic understanding. They turn the latent-learning question into a posterior and decision problem: which information survives acquisition, and how much supervision must later be supplied to use it? Appendix~\ref{app:formal-theory} states the weighted coordinate, graph, rank, leakage, and layout results with their individual assumptions.
+
+\subsection{Recursive acquisition, task timing, and causal composition}
+Three supporting results distinguish selection, acquisition timing, and compositional use of a representation. First, an explicit depth-two forest exhibits a recursive-selection advantage: with the same auxiliary cap and level serialization, a root-only selector reveals no information about independent uniform child values, while a depth-two selector recovers every value. Thus the corresponding zero-label accuracies are $1/q$ and $1$; the exact supervision corollaries appear in Appendix~\ref{app:full-recursion}. This is a matched-cap separation, not an equal-consumed-token comparison, and unrestricted retrieval can recover the same records.
+
+Second, in a finite acquisition problem with compatible common and task-specific oracles, the optimal shared acquisition policy chosen before task revelation cannot outperform task-specific acquisition. The exact gap is the minimum expected taskwise deficit,
+\begin{equation}
+ V_{\mathrm{specific}}-V_{\mathrm{shared}}=
+ \min_s\sum_u\nu(u)[V_u-A(s,u)].
+\end{equation}
+Equality holds precisely when one shared policy is optimal for every task of positive probability. With two independent fair bits and one coordinate query, acquisition before task revelation attains $3/4$ accuracy, whereas acquisition after revelation attains $1$ (Appendix~\ref{app:full-task-timing}). The example isolates timing with identical oracles; applying the general comparison to layout decisions requires an explicit acquisition model.
+
+Third, topological induction establishes that local update commutation and compatible surgical assignments imply nodewise agreement between realized low- and high-level causal traces. The result holds for each intervention satisfying these premises; single-site agreement at a baseline alone cannot establish them across joint interventions (Appendix~\ref{app:full-composition}). It states a sufficient condition for compositional agreement, not a proof that a trained model meets it.
+
+\subsection{A predictive result rather than an unconditional preference}
+The third formal development gives a winner rule before any target learner is fitted. For independent additive-share mechanisms and the window-access law, let $p_i(\sigma)$ be the probability that one fresh observation exposes all required shares of mechanism $i$. Let $w$ be the delayed query distribution. Then
+\begin{equation}
+\boxed{A^*(\sigma,n,0,w)=1-(1-1/q)\sum_i w_i(1-p_i(\sigma))^n.}
+\label{eq:formal-prediction-main}
+\end{equation}
+This exact law motivates a corpus organizer. It also identifies a limit: the linear visibility score agrees with the optimal ranking at one exposure, but generally not after repeated exposures, where recovery saturates. Topology alone is insufficient to choose a universal winner; two worlds with the same candidate graph can attach the information-bearing mechanism to different edges. The practical score below is therefore a falsifiable surrogate rather than a universal learning law.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{.25\linewidth}YY@{}}
+\toprule
+Formal result & Established scope & Neural question left open\\\midrule
+Information equivalence & Same complete linked records and unrestricted Bayes suffix loss & Does layout change learning at fixed compute?\\
+Label separation & Fresh-window masked-mechanism learners; actual RSE forest construction & Do frozen neural representations reduce later supervision?\\
+Memory separation & Full-stream one-pass finite-state readers & Do comparable efficiency gaps occur in neural architectures?\\
+Graph and rank laws & Exact finite posterior and oracle models & Are useful dependencies acquired and reusable in real text?\\
+Predictive law and organizer & Exact visibility and restricted transfer; certified surrogate improvement & Does the rule predict held-out Transformer winners?\\
+Interchange & Shared interpretation on tested donor support under bijective response maps & Does the model causally reuse the intended intermediate state?\\\bottomrule
+\end{tabularx}
+\caption{Formal results and their distinct empirical counterparts. No neural training outcome is reported.}
+\label{tab:formal-scope}
+\end{table}
+
+\section{Predictive semantic organization}
+\label{sec:predictive}
+RSE separates which concepts are made available from how the available concepts are presented. The reference transformation in Eq.~\eqref{eq:rse-operator} uses a fixed traversal. We now ask whether a corpus can determine a better traversal \emph{before the target model is trained}. The goal is a rule that generalizes across corpora, not a universal preference for subtree order. This extension preserves the accepted records, the language-model objective, and trace-free evaluation. The formal development reported in Section~\ref{sec:formal-results} establishes exact restricted-model results and score-level algorithmic guarantees. The Transformer prediction challenge remains prospective.
+
+\subsection{A pretraining-free accessibility score}
+Let $G_s$ be the graph on the records accepted by Algorithm 1 for source $s$. A legal layout $\sigma$ permutes complete record blocks; source tokens, record IDs, links, delimiters, EOS and auxiliary budget are unchanged. Stable IDs make the layouts invertible, so Proposition~\ref{prop:equivalence} applies to any such permutation. Lexical links need not be causal dependencies. Let $e$ denote a declared dependency unit (an edge or a higher-order hyperedge), $P_e(\sigma)$ the nonempty set of token positions required to observe that unit, and $\ell_e=\min P_e$, $r_e=\max P_e$. For length $L$ and a uniformly drawn contiguous window of length $1\le W\le L$, the probability of observing all required positions is
+\begin{equation}
+ p_e(\sigma,W)=\frac{[\min(\ell_e,L-W)-\max(0,r_e-W+1)+1]_+}{L-W+1},
+ \label{eq:visibility}
+\end{equation}
+where positions are zero-indexed and $[x]_+=\max(0,x)$. The numerator counts legal starts that cover the entire dependency. Count identity and link fields unless they are independently public. This formula is exact for the declared window sampler, not a statement about a Transformer's attention or retained memory.
+
+Define the reference score and organizer by
+\begin{equation}
+\boxed{\begin{aligned}
+ V_s(\sigma)&=\sum_W \lambda_W\sum_{e}a_e\,p_e(\sigma,\min(W,L)),\\
+ \widehat\sigma_s&=\operatorname{Optimize}_{\sigma\in\mathcal S_s} V_s(\sigma),\qquad
+ T^*(s)=\operatorname{RSE}_{N,b,\widehat\sigma_s}(s;K).
+\end{aligned}}
+\label{eq:predictive-rse}
+\end{equation}
+The weights $a_e\ge0$ sum to one per nonempty document; $\lambda$ is a public distribution over nominal token windows. The reference uncalibrated configuration uses distinct directed lexical links between emitted records, uniform edge weights and equal weight on $W\in\{32,64,128,256\}$. The required positions cover both complete endpoint blocks. A document with no eligible edges receives zero score; report its frequency. Mechanism hyperedges define a separate, prespecified score. No target labels or target-model training enter either score. The mean document score $V_C$ uses a fixed uniform document distribution. Co-visibility is symmetric in endpoints even when the link is directed; a directed next-token predictor has access only to earlier tokens. If the window covers the complete document, all eligible dependencies are visible under every layout, and this score cannot distinguish them. For actual full-context models the nominal windows are a surrogate for accessibility, not imposed limits or established effective context lengths.
+
+\paragraph{One deterministic implementation.} Fix the candidate set, tie rule, seed list and swap cap on development data. Include subtree, level, stable-ID order, fixed-seed random permutations, and deterministic degree-ordered breadth-first layouts (restart at the lowest-degree unvisited ID, breaking ties by ID). Select the highest-scoring seed, breaking ties by the lexicographic ID sequence; repeatedly select the best legal adjacent-block swap with strictly positive gain, using the same tie rule. Stop when none improves the score or a fixed cap is reached. Return the best layout, including the initial seed. Cache each accepted block's token sequence. This is a drop-in serialization policy, not a second selector. The organizer cannot decrease $V_s$ relative to its seeds; uncapped strict improvement terminates on the finite permutation set. Neither assertion guarantees global optimality or improved neural transfer. Exhaustive search on small documents supplies an exact surrogate optimum and the gap to the heuristic. A practical implementation must log time, memory, scores and the selected permutation, and retain the fixed RSE conformance tests. The original dog and cart fixtures are unchanged; new organizer fixtures must verify exact token multisets and decoded records, including unequal-length blocks and tied scores.
+
+\subsection{A theoretical bridge and its limits}
+The following is a restricted learning model for which a pretraining-free winner rule has an exact interpretation. The reported third Lean development proves the finite version of this model (Theorem~\ref{thm:predictive}). Let $\Theta_i$ be independent uniform mechanisms in $\mathbb Z_q$, $q\ge2$. In each fresh document encode mechanism $i$ by $r_i\ge2$ additive shares: $r_i-1$ independent uniform masks and a final share making their sum equal to $\Theta_i$. Share positions and identities are public; masks are independent across mechanisms and fresh documents. Any proper subset of the shares is independent of the mechanism (the missing share can satisfy every possible secret equally often). Complete documents reveal the same mechanisms in every legal order. A restricted learner sees one value-independent random window per fresh document and retains its observations. In this model a coordinate is learned exactly when a window reveals all its shares; separate incomplete subsets in different fresh documents cannot be combined as if their masks were shared.
+
+After $n$ independent observations, reveal a delayed objective with query weights $w_i\ge0$, $\sum_i w_i=1$. A query asks for the corresponding mechanism value; no target labels have yet been given. Writing $p_i(\sigma)$ for its one-observation visibility probability, the exact optimal accuracy is
+\begin{equation}
+ A^*(\sigma,n,0,w)=1-(1-1/q)\sum_i w_i(1-p_i(\sigma))^n.
+ \label{eq:exact-predictive-law}
+\end{equation}
+Indeed a recovered coordinate is answered correctly, an unrecovered coordinate has Bayes accuracy $1/q$, and the probability of missing it in every observation is $(1-p_i)^n$. Thus the ranking of layouts in this model is exactly the ranking of $\sum_i w_i[1-(1-p_i)^n]$. At $n=1$ this is weighted visibility; for $n>1$ linear visibility need not preserve the ranking. With $k$ exact adaptive coordinate labels, the optimal policy reveals the largest-weight unrecovered coordinates; evaluation requires the joint distribution of recovered sets. A task prior or uniform weights can be declared before the objective arrives; using the realized held-out task to tune the organizer would break the intended latent-learning protocol. This reasoning does not apply to arbitrary overlapping shares, arbitrary linguistic graphs, or a Transformer that sees the entire sequence.
+
+A topology-only score cannot in general identify the relevant distribution or future objective. A graph of candidate relationships can contain both $(a,b)$ and $(a,c)$ even when only one pair carries information about a masked mechanism; changing which pair carries it can reverse the preferred order. Jointly informative hyperedges can also have individually uninformative components. Both the information-equivalence result and the bounded-history reversal examples in Appendix~\ref{app:information} motivate a conditional rule rather than an unconditional optimal traversal. The accompanying report also records exact random-layout expectations and conditional-expectation derandomization for equal-size record slots, score preservation for the variable-length Lean organizer, and counterexamples (Theorems~\ref{thm:derandomize}, \ref{thm:optimizer}, and \ref{thm:nonidentifiability}). These guarantees concern the declared score and learner, not neural performance. The fixed-seed policy above is the intended experimental configuration; implementation equivalence with the reported Lean organizer must be checked before use.
+
+For a bounded neural performance functional $U(\sigma)$, Theorem~\ref{thm:regret-cost} supplies a conditional certificate: if a fixed surrogate obeys $|U(\sigma)-(a+cV(\sigma))|\le\varepsilon$ uniformly over the declared layout family with $c>0$, a score-optimal layout has regret at most $2\varepsilon$, or $c\delta+2\varepsilon$ with surrogate gap $\delta$. A score margin exceeding $2\varepsilon/c$ certifies a pairwise ranking under that premise. The premise is precisely what cannot be assumed for unseen neural models or corpora. Estimate predictive performance empirically; finite development agreement is not a uniform guarantee.
+
+\subsection{The held-out winner prediction challenge}
+\label{sec:winner-challenge}
+This is a new separately registered validation stage, not a replacement for the six primary contrasts in Section~\ref{sec:metrics}. First develop and freeze the bank, resolver, tokenizer, graph typing, weights, window grid, seed list, optimizer, and decision threshold on development corpus families. The uncalibrated reference uses the sign of $V_C(\mathrm{tree})-V_C(\mathrm{level})$; a prespecified dead zone $\eta\ge0$ permits abstention. Any calibrated variant is a separately frozen rule. Do not tune it against final corpora. Split by corpus source and mechanism/configuration family, not by alternative serializations of the same examples.
+
+For each untouched corpus, model scale and delayed-task evaluation budget, record a timestamped, hashed prediction \emph{before training either target order}. Store the graph statistics, scores, selected order, and any abstention. Train paired models on identical blocks, token counts, batch shapes, optimizer schedules, document order and initializations. Evaluate frozen-backbone diagnosis at the declared budget and secondary label-to-target curves, with unchanged inference inputs. Distinguish two claims: (1) the rule predicts the better of the two fixed orders; (2) optimizing the rule yields a better model than strong fixed alternatives. The second does not follow from the first. Compare the optimizer against subtree, level, stable-ID, fixed-seed random and graph-layout baselines, including degree-ordered BFS and a deterministic bandwidth-reduction heuristic. All order-only arms receive the same selected records. Ordinary text, format-matched restatements and direct retrieval remain separate content/selection controls.
+
+Use a practical accuracy tie threshold $\gamma$ fixed on development data, and report continuous paired gaps regardless. For the prediction challenge report sign accuracy, correct/wrong/tie rates over all targets, coverage and conditional accuracy for non-abstained predictions, and performance regret relative to the best measured candidate order. Account for uncertainty in empirical winners and retain inconclusive cases. Report paired seed uncertainty and corpus-family-level uncertainty; a collection of permutations or seeds is not a collection of independent corpora. Cross several independent corpus families, sizes and delayed tasks; preserve held-out natural-language mechanisms as a central test. The chosen score may fail to transport, or may predict suffix loss without predicting transfer. Report both failures separately from enrichment and selection outcomes. No tuning on test-task labels or feedback into pretraining is allowed.
+
+\subsection{Resource savings and adoption}
+\label{sec:cost}
+A predictive rule is useful only if its gain is worth its cost. Record definition-bank construction and verification, teacher generation if used, sense resolution, selection, graph/layout computation, serialization, storage, model training, downstream labeling and readout fitting. Report wall time, GPU-hours, estimated training FLOPs, CPU-hours and other measured resources separately; record unavailable upstream costs rather than silently treating them as zero. Include research-only model search separately from the frozen policy's deployment cost. Compare at matched training compute and separately at matched total cost, or at a fixed performance target with measured resources and uncertainty. Do not compare a censored, nonattaining run as if it had reached the target. Report label savings under the existing grid-restricted endpoint. Include inference costs if asserting deployment-wide benefits.
+
+For an explicit common cost unit (e.g. dollars with stated unit prices), let $F\ge0$ be incremental reusable upfront cost and $S$ be per-use net savings including all non-amortized costs for runs meeting the same target. At reuse count $r$, total net savings are $rS-F$; for $S>0$, weak break-even occurs when $r\ge F/S$, with strict savings above that threshold. For integer $r\ge1$, the first weak break-even use is $\max(1,\lceil F/S\rceil)$ (Theorem~\ref{thm:regret-cost}). Report from-scratch and amortized scenarios and the underlying cost vector; do not substitute this identity for measured savings. If no practical gain or predictable advantage appears on held-out corpora, report that the proposed optimizer has not established broad utility even if its formal restricted-model results hold.
+
+
 \section{Research Hypotheses}
 \begin{description}[leftmargin=1.25em,style=nextline]
 \item[H1 --- Enrichment.] At an equal pretraining budget, lexical RSE improves diagnosis accuracy at a fixed low label budget relative to format- and length-matched restatements. Reduced supervision to reach the target is a separately measured secondary prediction. Ordinary text supplies a second reference.
@@ -419,7 +547,7 @@ Dictionary-based training already uses definitions to build representations. Hil
 
 Controlled corpora have been used to study small language models and emergent world representations \cite{eldan2023,li2023}. Vinyals et al.\ compare depth-first and breadth-first encodings for parsing. He et al.\ use dependency graphs to reorder equivalent reasoning steps. Pengmei et al.\ study learning dynamics with intermediate reasoning before the answer, and Choi studies pre- and post-answer scratchpad placement in compositional tasks \cite{vinyals2016,he2025,pengmei2025,choi2026}. The order experiment here holds the observation and every post-observation record fixed and measures adaptation to a withheld objective in both environments.
 
-Causal representation learning and causal abstraction supply tools for testing the use of internal variables \cite{scholkopf2021,geiger2021,geiger2025}. Ye et al.\ use cross-query patching to test reuse in implicit reasoning \cite{ye2025}. Our interchange proposition states what successful swaps imply on the tested support. The information-equivalence argument follows from invertibility and conditional data processing. These results support the experimental design. Transfer and causal reuse after recursive enrichment are hypotheses to test. The novelty of the combination and the scope of prior recursive selection and corpus-ordering methods require a systematic literature audit before publication.
+Causal representation learning and causal abstraction supply tools for testing the use of internal variables \cite{scholkopf2021,geiger2021,geiger2025}. Ye et al.\ use cross-query patching to test reuse in implicit reasoning \cite{ye2025}. Our interchange proposition states what successful swaps imply on the tested support. The information-equivalence argument follows from invertibility and conditional data processing. These results support the experimental design. Transfer and causal reuse after recursive enrichment are hypotheses to test. The finite decision, masking, graph, rank, and streaming arguments also use established mathematical tools. The formal constructions and their application to actual RSE traversals should be distinguished from the novelty of these underlying tools. The novelty of the combination and the scope of prior recursive selection and corpus-ordering methods require a systematic literature audit before publication.
 \section{An application to public rulemaking}
 DOCKET links public comments to proposed policy provisions and examines agency responses \cite{spangher2026}. A request to change a compliance deadline can refer to an obligation, other affected parties, and dependencies among provisions that the comment leaves implicit. RSE could expand those references using the proposed rule and documents available at the time, with typed links between obligations, stakeholders, and provisions. Record the source and date for each relationship, and attribute stakeholder claims to their authors. The matched-order control would expose the same verified records and links in level order; a direct-retrieval arm would test whether recursion reaches useful dependencies that one-pass retrieval misses.
 
@@ -430,10 +558,12 @@ Recursive definitions cannot necessarily reconstruct all aspects of perceptual e
 A second limitation concerns the provenance of generated definitions. If a pretrained teacher model produces the semantic expansions, improvements may partly reflect knowledge distillation rather than recursion itself. Information-matched controls, independently verified definitions, and procedurally generated environments are required to distinguish these mechanisms.
 
 Further risks include semantic redundancy, circular definitions, word-sense ambiguity, reduced exposure to natural syntax, factual inaccuracies, and leakage of downstream evaluation content. Finally, improved causal prediction would not establish consciousness, subjective experience, or human-equivalent understanding. The proposed investigation concerns measurable functional understanding and the acquisition of reusable internal representations.
+The formal laws have explicit channel, distribution, and oracle assumptions. In particular a learner retaining one window from each fresh independently masked observation differs from a Transformer trained on all tokens of a document. The full-stream lower bound concerns one-pass finite-state readers; it does not identify a neural memory or compute lower bound. The predictive score is exact for a restricted masked-mechanism model when the dependency sets, exposure law, and query weights are specified appropriately. It remains a surrogate for language-model training, and a successful score certificate alone does not certify downstream transfer. The accompanying report, rather than an independently repeated repository audit, is the basis for the formal-verification status in this version.
 \section{Conclusion}
 The sentence \emph{The dog walks} illustrates how much structure an ordinary description leaves implicit. Recursive expansion makes some of that structure available as related definitions and verified mechanisms. The experiments ask whether models learn more effectively when those relationships are explicit, whether recursion selects more useful relationships than direct retrieval, and whether keeping related records together affects learning even when their content is identical.
 
 The implementation goal is a compact, reproducible corpus transformation that can be inserted into an ordinary language-model pretraining pipeline. The two studies connect that question to latent learning. A synthetic world lets us test whether a model reuses a specific internal value in the way a known mechanism predicts. Ordinary-language observations let us test transfer across new combinations of meaningful concepts. In both, a new diagnosis objective arrives only after pretraining. The fixed-budget diagnosis outcome measures how readily a specified readout can exploit the learned representations; the secondary label-savings endpoint separately measures supervision required to reach a target within the observed budget.
+The formal results add a distinct conclusion: complete information equivalence need not imply equal access, memory cost, or later label requirements. Under a specified finite observation model, the probability of exposing complete dependencies predicts optimal delayed-task accuracy; an organizer can therefore improve a declared score without fitting a target model. Whether this principle travels to held-out natural-language corpora and full-context Transformers, and whether its gains exceed the cost of building and organizing the corpus, remain the decisive empirical questions.
 \Needspace{8\baselineskip}
 \begin{thebibliography}{99}
 \small
@@ -498,7 +628,7 @@ The constructions establish a difference in train-stream predictability under a 
 \label{app:interchange}
 \begin{proposition}[A shared interpretation of donor activations]
 \label{prop:shared}
-Let \(X\) and \(D\) be independent draws from nonempty base and donor sets, and suppose each \(F_x\) is bijective. If \(G_x(h_w(d))=F_x(z_w(d))\) for every tested pair, there is a unique map \(\alpha\) on the tested donor activations such that
+Let \(X\) and \(D\) be independent draws from nonempty finite base and donor sets, and suppose each \(F_x\) is bijective. If \(G_x(h_w(d))=F_x(z_w(d))\) for every tested pair, there is a unique map \(\alpha\) on the tested donor activations such that
 \[
 \alpha(h_w(d))=z_w(d),
 \qquad
@@ -515,4 +645,466 @@ For each base \(x\), define \(a_x=F_x^{-1}\circ G_x\) on the donor activations. 
 
 For the approximate statement, select a base \(x_0\) whose donor-averaged error under the common donor law is at most \(\epsilon\). Independence ensures that every base uses that donor law. Then \(\alpha=a_{x_0}\) has decoding error at most \(\epsilon\). If \(G_X(h_w(D))\ne F_X(\alpha(h_w(D)))\), at least one of \(a_X(h_w(D))\) and \(\alpha(h_w(D))\) differs from \(z_w(D)\). The union bound gives the second inequality.
 \end{proof}
+\clearpage
+\section{Formal theory of semantic accessibility and delayed learning}
+\label{app:formal-theory}
+This appendix records the main results of the three Lean developments as mathematical statements with explanatory proofs. The pinned formal proof repository contains the exact Lean declarations, finite encodings, and implementation details. Complete proofs of the flagship results are given in Appendix~\ref{app:full-proofs}. The verification report covers both exact and approximate interchange under the hypotheses in Appendix~\ref{app:interchange}. Throughout, $\log$ denotes natural logarithm unless a base is specified. Label budgets count calls to the specified oracle, not arbitrary natural-language annotations.
+
+\subsection{Order I: verified transformation and restricted learning}
+\begin{theorem}[Selection and serialization invariants]
+\label{thm:rse-invariants}
+For the well-formed finite tagged-record model, successful RSE selection respects its auxiliary token cap, emits distinct accepted IDs, and the tree, level, and canonical traversals permute the same complete record blocks. Their tagged encodings decode to the same accepted IDs, definitions, and links. The full output preserves the source prefix and fits the context limit including EOS.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Maintain the invariant that accepted block cost plus remaining budget equals the initial effective budget. Each acceptance subtracts its full block length; a rejection does not alter the sum. The duplicate test preserves uniqueness. The traversal lemmas establish permutation of accepted blocks; the reserved field grammar gives decoding independently of order. Appending the unchanged source and reserved EOS gives the context bound.
+\end{proof}
+Information equivalence and both bounded-history reversals are already stated as Propositions~\ref{prop:equivalence} and \ref{prop:gap}. The reported Lean development verifies their finite probability and bounded-value versions and the optimal terminating suffix loss. Exact single-site interchange is covered by Proposition~\ref{prop:shared} on the tested activation range.
+
+\begin{theorem}[Information-equivalent latent-label separation]
+\label{thm:label-separation}
+Let $d\ge1$, $q\ge2$, and let $\Theta\in\mathbb Z_q^d$ be uniform. For each independent fresh document, draw independent uniform $U_i\in\mathbb Z_q$ and encode $X_i=U_i$, $Y_i=U_i+\Theta_i$. Use two complete token-permutation layouts: a local one with positive pair-hit probabilities $p_i$, and a dispersed one with no accessible window containing both shares of any pair. The learner observes one value-independent window per fresh document, can retain every observation and use unlimited computation, and has no access to additional windows from those documents. After pretraining, a label oracle reveals a chosen coordinate exactly, up to $k$ calls before a fresh uniform test index. Then the full documents determine the same $\Theta$, the dispersed transcript is independent of $\Theta$ for every finite exposure count, and
+\begin{align}
+A^*_{\mathrm{disp}}(k)&=\frac1q+\left(1-\frac1q\right)\frac{k}{d},\qquad 0\le k\le d,\\
+K^*_{\mathrm{disp}}(a)&=\left\lceil\frac{d(a-1/q)}{1-1/q}\right\rceil,\qquad 1/q<a<1.
+\end{align}
+In the reported local construction $p_{\min}=1/(2d+1)$, and the probability any mechanism is missing after $n$ fresh windows is at most $d(1-p_{\min})^n$. For every $a<1$, sufficiently large finite $n$ gives $K^*_{\mathrm{local}}(n,a)=0$ in expected accuracy. No finite random exposure is claimed to guarantee perfect coverage almost surely.
+\end{theorem}
+\noindent\textit{Complete proof.} See Appendix~\ref{app:full-label} for the full argument and supporting constructions.
+
+\subsection{Order II: decision ordering and exact supervision laws}
+\begin{theorem}[Channel simulation and delayed decision dominance]
+\label{thm:channel}
+For a finite delayed decision problem with a common label oracle and query law, suppose a world-independent observation kernel transforms channel $C_1$ into $C_2$. Under unrestricted decision policies on the resulting transcript, at every common label budget $k$,
+\[
+ A^*(C_1,k)\ge A^*(C_2,k),\qquad K^*(C_1,a)\le K^*(C_2,a),
+\]
+where unreachable thresholds have infinite cost. Mutual simulation implies equality of all such optimal decision values.
+\end{theorem}
+\begin{proof}[Proof sketch]
+A learner with $C_1$ can sample the kernel and simulate the entire policy based on $C_2$, including adaptive label requests. This reproduces the joint distribution of queries, labels and answers, establishing dominance. Reverse the simulation for equality. This statement depends on channel simulation, not merely equality of a scalar mutual information.
+\end{proof}
+
+\begin{theorem}[Weighted adaptive-label optimum]
+\label{thm:weighted}
+Suppose a supported transcript fixes a recovered coordinate set $R$ and leaves all other coordinates independent uniform on $q$ values. A delayed query is drawn with weights $w_i\ge0$, $\sum_iw_i=1$, after the label phase. A label reveals one chosen coordinate exactly. Put $c=1/q$, and let $U_k$ contain the $\min(k,d-|R|)$ highest-weight unknown coordinates. The optimal conditional accuracy is
+\[
+ A^*(R,k,w)=c+(1-c)\left(\sum_{i\in R}w_i+\sum_{i\in U_k}w_i\right).
+\]
+The formula applies even to adaptive label requests; under uniform weights its average over the random recovered set is $1-(1-c)\mathbb E[(d-|R|-k)_+]/d$.
+\end{theorem}
+\noindent\textit{Complete proof.} See Appendix~\ref{app:full-adaptive} for the full argument and supporting constructions.
+
+\begin{theorem}[Physical RSE traversal separation]
+\label{thm:physical-separation}
+For the specific depth-two forest in the reported traversal construction, Algorithm 1 produces the same accepted seven-token blocks in the tree and level serializations. For $14\le W\le 7d$ (and parameters admitting this interval), a single width-$W$ window per fresh document gives positive recovery probability to each mechanism in tree order and no complete mechanism pair in level order. Consequently the label separation of Theorem~\ref{thm:label-separation} holds for those actual token layouts.
+\end{theorem}
+\begin{proof}[Proof sketch]
+The construction pairs a root with its unique child: tree traversal places each pair contiguously, while level traversal groups roots before children. The physical window equivalence in the formal development relates accessible tagged blocks to the masked-record observation law. The pair visibility bounds for the given lengths then permit application of the exact posterior and label theorems. This is an existence result for a particular legal bank, not a claim about all depth-two expansions.
+\end{proof}
+
+\begin{theorem}[Graph posterior, information, and optimal difference labels]
+\label{thm:graph}
+In the finite abelian-group graph model, let $\Theta$ consist of $v$ independent uniform vertex values in a group of cardinality $q$. A supported transcript $t$ reveals consistent differences along observed edges, with the posterior uniform on compatible assignments. Let $C(t)$ count connected components, including isolated vertices. Then
+\[
+ |\{\theta:\theta\text{ is compatible with }t\}|=q^{C(t)},
+ \qquad I(\Theta;T)=(v-\mathbb E[C(T)])\log q.
+\]
+For a complete exact pair-difference oracle and a uniform test query among distinct ordered vertex pairs ($v\ge2$), an optimal $k$-label policy merges the largest $\min(k+1,C(t))$ components into one. For the resulting component sizes $s'_j$, the conditional optimum is
+\[
+ \frac1q+\left(1-\frac1q\right)\frac{\sum_j s'_j(s'_j-1)}{v(v-1)}.
+\]
+\end{theorem}
+\begin{proof}[Proof sketch]
+Choose one anchor value per connected component. The observed differences determine every other value relative to its anchor, leaving one independent uniform common shift per component. This yields the fiber count and conditional entropy. A difference query within a component is known; across two components it is uniform. Each useful oracle call merges two components. For fixed $k$, maximizing the within-component ordered-pair count reduces to maximizing the sum of squared component sizes after at most $k$ merges. Convexity and the exchange argument underlying the reported largest-component policy favor combining the largest available components in one merged block. The policy attains the bound by querying edges between these components.
+\end{proof}
+
+\begin{theorem}[Finite-field rank and delayed linear-query complexity]
+\label{thm:rank}
+Let the hidden vector be uniform on a $d$-dimensional vector space over a finite field of order $q$. For the supported adaptive linear observation model with fresh uniform masks, quotient out each mask image and stack the effective linear maps from the realized history. If the stack on transcript $t$ has rank $r(t)$, its compatible affine fiber is uniform with cardinality $q^{d-r(t)}$. Hence
+\[
+ I(\Theta;T)=\mathbb E[r(T)]\log q.
+\]
+For a uniform nonzero linear test functional, a complete exact linear label oracle, and starting rank $r$, optimal $k$-label accuracy is
+\[
+ A^*(k)=\frac1q+\left(1-\frac1q\right)\frac{q^{\min(d,r+k)}-1}{q^d-1},\qquad d\ge1.
+\]
+For a reachable target, the minimum additional label count is the positive part of the least target rank minus $r$. The graph incidence specialization has rank $v-C(t)$.
+\end{theorem}
+\begin{proof}[Proof sketch]
+The masked-channel likelihood is constant on each compatible affine fiber; rank-nullity gives the fiber size. A test functional in the row span is determined and every functional outside it is uniform under the posterior. At most one independent row is added per label, and independent labels attain the maximum rank $\min(d,r+k)$. Count nonzero vectors in the known span. For an incidence map, the kernel comprises vectors constant on each connected component, giving the graph specialization by rank-nullity.
+\end{proof}
+
+\begin{theorem}[Robustness to leaked pretraining information]
+\label{thm:leakage}
+Let $\Theta$ be the uniform hidden library in the coordinate-query problem, and $T$ the actual transcript. Under the same downstream label oracle and query law, the gain in expected accuracy of any fixed policy relative to the independent joint law $P_\Theta P_T$ is at most $\sqrt{I(\Theta;T)/2}$. In particular the optimal accuracy is bounded by
+\[
+ \min\left\{1,\frac1q+\left(1-\frac1q\right)\frac{\min(k,d)}{d}
+ +\sqrt{I(\Theta;T)/2}\right\}.
+\]
+\end{theorem}
+\begin{proof}[Proof sketch]
+The divergence $D_{\mathrm{KL}}(P_{\Theta,T}\Vert P_\Theta P_T)$ equals mutual information. Pinsker's inequality bounds total variation by its square root divided by $\sqrt2$. Applying the same oracle and downstream policy is a stochastic map and cannot enlarge total variation; accuracy is a bounded payoff. Under the independent law, Theorem~\ref{thm:label-separation} gives the exact optimum.
+\end{proof}
+
+\begin{theorem}[Full-stream finite-state memory separation]
+\label{thm:streaming}
+In the reported physical grouped streaming construction, $g$ groups each contain $d$ pairs of independent uniform bits. The delayed task requests the inner product modulo two of one group. In tree order a one-pass reader stores $g$ parity bits and one current left bit and answers exactly. A level reader with at most $2^S$ states achieving accuracy $a>1/2$ obeys
+\[
+ (2a-1)^2\,2^d\le 2^S.
+\]
+Thus exact accuracy requires $S\ge d$, and for fixed $g$ and fixed $a>1/2$ the data-dependent working-state separation is $O(1)$ versus $\Omega(d)$ in this reader model.
+\end{theorem}
+\noindent\textit{Complete proof.} See Appendix~\ref{app:full-memory} for the full argument and supporting constructions.
+
+\subsection{Order III: exact prediction and certified organization}
+\begin{theorem}[Exact visibility of a token dependency]
+\label{thm:visibility}
+For a nonempty set $P$ of required positions in a length-$L$ document and a uniform contiguous window of width $w=\min(W,L)$, with $1\le w\le L$, the hit probability equals Eq.~\eqref{eq:visibility}, with $\ell=\min P$ and $r=\max P$.
+\end{theorem}
+\begin{proof}
+A legal start $j$ satisfies $0\le j\le L-w$ and contains $P$ exactly when $j\le\ell$ and $j+w-1\ge r$. The integer intersection has cardinality $[\min(\ell,L-w)-\max(0,r-w+1)+1]_+$. Divide by the number of legal starts.
+\end{proof}
+
+\begin{theorem}[Hyperedge posterior and predictive transfer law]
+\label{thm:predictive}
+Let independent secrets $\Theta_i$ be uniform on $\mathbb Z_q$. In every fresh document, encode each secret by $r_i\ge2$ additive shares: $r_i-1$ independent uniform masks and a final share making their sum equal to $\Theta_i$. Masks are independent across mechanisms and documents. Exposure is value-independent, and share identities are public. A complete set of shares recovers the secret; any proper subset is independent of it. After $n$ IID fresh exposure draws, the posterior fixes the recovered coordinates and leaves all others independent uniform. For query weights $w$ revealed after pretraining, with no labels,
+\begin{align}
+ A^*(\sigma,n,0,w)&=1-(1-1/q)\sum_i w_i(1-p_i(\sigma))^n,\\
+ \Phi_n(\sigma,w)&=\sum_i w_i[1-(1-p_i(\sigma))^n].
+\end{align}
+The sign of the difference of $\Phi_n$ between two layouts equals the sign of their optimal accuracy difference. At $n=1$ the score reduces to weighted visibility; for $k>0$ use Theorem~\ref{thm:weighted} and the joint recovered-set distribution, not just marginal probabilities. An exact finite search over label budgets gives a minimum or an explicit unreachable result.
+\end{theorem}
+\noindent\textit{Complete proof.} See Appendix~\ref{app:full-predictive} for the full counting argument, exact winner rule and token fixtures.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Declared dependency and query weight & Tree & Level\\\midrule
+First root and child, weight one & $1/17$ & $0$\\
+Two roots, weight one & $0$ & $1/17$\\
+Equal weight on both & $1/34$ & $1/34$\\\bottomrule
+\end{tabular}
+\caption{Reported checked token fixture: four seven-token records, one source token and EOS; 17 possible starts for width 14. The table gives one-exposure weighted visibility, not measured neural accuracy.}
+\label{tab:lean-fixture}
+\end{table}
+
+\begin{theorem}[Limits of candidate topology and individual information]
+\label{thm:nonidentifiability}
+An unweighted candidate graph alone cannot determine the better layout over all compatible masked-mechanism distributions. Moreover individually uninformative records can jointly determine a secret.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Take a candidate graph containing both $(a,b)$ and $(a,c)$ and two layouts placing respectively $b$ or $c$ adjacent to $a$. Use width two and independent filler records. If the information-bearing pair is $(a,b)$, the first layout wins by Theorem~\ref{thm:predictive}; assigning the secret instead to $(a,c)$ reverses the ranking without changing the candidate graph. For independent uniform bits $U,V$, let $\Theta=U\oplus V$. Each bit alone has zero mutual information with $\Theta$, but the pair determines it and carries $\log 2$ nats. This counterexample concerns a candidate graph; it does not establish nonidentifiability given a fully specified faithful generative law.
+\end{proof}
+A related arithmetic observation is that repeated-exposure saturation may reverse a linear score ranking: for equal weights, $p=(1,0)$ exceeds $p'=(0.45,0.45)$ at one exposure but falls below it at two. This is an illustrative probability-vector example, not a claimed checked token-layout construction.
+
+\begin{theorem}[Directed prediction cost and mask-sum witness]
+\label{thm:directed}
+For a finite variable-length stream $T$ with length $L$ and a retained predecessor context $C_t$, let $D_t$ be the discarded predecessors. The excess optimal summed autoregressive log loss from dropping $D_t$ is
+\[
+ \sum_t \Pr(L\ge t)I(T_t;D_t\mid C_t,L\ge t).
+\]
+For a target that is the sum of independent uniform masks in a group of size $q$, retaining all masks determines it; omitting any one leaves conditional entropy $\log q$ when the context contains only the retained masks and independent public metadata.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Apply the entropy identity for conditional mutual information to each reached position and sum the corresponding optimal Bayes losses. The sum of a uniform missing mask and any independent fixed or random remainder is uniform, which proves the witness example. This is a directed predecessor result, not symmetric co-visibility or a downstream learning guarantee.
+\end{proof}
+
+\begin{theorem}[Random-layout baseline and conditional-expectation guarantee]
+\label{thm:derandomize}
+In the equal-slot model with $m$ records, a fixed window of $w$ slots, and a dependency of $r$ distinct records, a uniformly random permutation places the entire dependency inside the window with probability
+\[
+ \frac{\binom{w}{r}}{\binom{m}{r}},\quad 1\le r\le m,\ 1\le w\le m,
+\]
+with zero numerator if $r>w$. For nonnegative dependency and window weights, a deterministic conditional-expectation placement procedure attains at least the random-permutation mean of their weighted visibility score.
+\end{theorem}
+\begin{proof}[Proof sketch]
+The set occupying the window is uniformly distributed among $w$-subsets. Count the probability of containing the required set. Under a partial permutation, a previously misplaced required record contributes zero; otherwise compute the same ratio on remaining slots and required records. Choosing the next identity with maximal conditional expected score cannot decrease that expectation, since the previous expectation is the average over choices. At the completed permutation the conditional expectation equals the realized score.
+\end{proof}
+
+\begin{theorem}[Certified variable-length layout optimizer]
+\label{thm:optimizer}
+For a finite set of legal complete-block permutations with an exact score, start from the best declared seed and take only strictly score-improving legal adjacent swaps. The reported organizer preserves the decoded selected records and returns a score at least as high as every seed. The uncapped procedure terminates at an adjacent-swap optimum; this need not be a global optimum. Enumeration of all legal layouts provides an exact small-instance surrogate optimum and certifies the returned score gap.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Each swap permutes intact record blocks and maintains the decoding invariant. Strict improvement on a finite set prevents revisits, and the best-seed initialization establishes seed dominance. If no improving adjacent swap remains, adjacent-swap optimality follows by definition. The reported counterexample has a better nonadjacent layout. Exhaustive finite enumeration computes the maximum, so subtracting the achieved score gives an exact gap. These are guarantees for the declared score, not for actual neural transfer.
+\end{proof}
+
+\begin{theorem}[Conditional utility regret and resource break-even]
+\label{thm:regret-cost}
+Let $S$ be a layout score on a finite candidate family and $U$ its actual utility. If $|U(\sigma)-(a+bS(\sigma))|\le\varepsilon$ uniformly with $b>0$, a layout within score gap $\delta$ of the best has utility regret at most $2\varepsilon+b\delta$. Separately, for incremental upfront cost $F\ge0$ and positive net per-use saving $s$, weak break-even after $r\ge1$ integer uses is equivalent to $rs-F\ge0$, with first qualifying count $\max(1,\lceil F/s\rceil)$.
+\end{theorem}
+\begin{proof}
+For any candidate $\sigma'$, bound its utility above by $a+bS(\sigma')+\varepsilon$ and the chosen candidate below by $a+bS(\sigma)-\varepsilon$. Subtract and apply the score gap. The second statement follows by rearranging the inequality and taking the least qualifying integer. The utility approximation premise and the actual cost savings must be established empirically; they are not consequences of the layout geometry.
+\end{proof}
+
+\subsection{Complete proofs and verification scope}
+The three flagship arguments, the common adaptive-label lemma, and three supporting results on recursive acquisition, task timing, and causal composition are expanded in Appendix~\ref{app:full-proofs}. The repository snapshot and verification scope are described in Appendix~\ref{app:lean-audit}. The present manuscript does not claim a Python refinement theorem or a guarantee about Transformer learning.
+
+\clearpage
+\section{Full mathematical proofs of the flagship and supporting results}\label{app:full-proofs}
+
+The three flagship results follow a progression. \textbf{Order I} gives an exact separation in downstream supervision under bounded observation. \textbf{Order II} gives a working-memory separation when both learners read every token. \textbf{Order III} gives an exact, pretraining-free winner rule for a specified exposure and task law. Three further Order II results address the effect of following semantic links under a matched auxiliary cap, the cost of acquiring information before task revelation, and the conditions under which local causal commutation implies global agreement. The proofs below use explicit mathematical models and state the observation, oracle, memory, or intervention assumptions at the point where they are used.
+
+The formal declarations and their machine-checked proof bodies are described in the repository reference in Appendix~\ref{app:lean-audit}.
+
+\subsection{Common lemma --- exact adaptive labels on a product posterior}\label{app:full-adaptive}
+
+Let \(G\) be a finite set with \(q\) elements, let \(\theta=(\theta_i)_{i=0}^{d-1}\in G^d\), and fix a supported pretraining transcript \(t\). Suppose the posterior at \(t\) fixes \(\theta_i\) on a known index set \(R\) and is the independent uniform law on the remaining coordinates. A label request names an index and returns its exact value. The policy chooses its next request from \(t\) and previous answers. A fresh test index \(I\) with law \(w_i\ge0\), \(\sum_i w_i=1\), is drawn after all label requests. The reward is the indicator of correctly predicting \(\theta_I\).
+
+\textbf{Claim.} For \(k\) label requests the maximal conditional success is \[
+B_k(R)=\frac1q+\left(1-\frac1q\right)
+\left(\sum_{i\in R} w_i+\max_{\substack{U\subseteq R^\complement\\ |U|\le k}}\sum_{i\in U} w_i\right).
+\tag{D.1}
+\]
+
+\textbf{Proof.} Fix the policy's independent random seed, if it uses one. For any achievable ordered label history \(h=((i_1,b_1),\ldots,(i_k,b_k))\), let \(Q(h)=\{i_1,\ldots,i_k\}\). A library yielding \(h\) must satisfy \(\theta_{i_\ell}=b_\ell\) for every \(\ell\). Conversely, a library satisfying those constraints follows the same path. Its first request agrees because the pretraining transcript and seed are fixed. If the answers for the first \(\ell\) requests agree, the next request is the same deterministic function of the same history and its answer agrees by the constraint at step \(\ell+1\). Induction proves the converse, including histories with repeated queries. Thus the posterior given \(h\) is the uniform product law on the unfixed coordinates outside \(R\cup Q(h)\). To see the normalization directly, a compatible history fixes exactly the coordinates in \(R\cup Q(h)\). All \(q^{d-|R\cup Q(h)|}\) completions have the same prior conditional mass at \(t\).
+
+For a fixed test index in \(R\cup Q(h)\), the correct value is available. For every other index, any guess has success \(1/q\) since the marginal remains uniform. The test index is independent of the label history, so the optimal conditional success at this history is \[
+\sum_{i\in R\cup Q(h)}w_i+\frac1q\sum_{i\notin R\cup Q(h)}w_i
+=\frac1q+\left(1-\frac1q\right)\sum_{i\in R\cup Q(h)}w_i .
+\] Since \(|Q(h)\setminus R|\le k\), this is at most (D.1) for every achievable history and every fixed independent seed. Averaging preserves the bound. An attaining policy asks for the \(\min(k,d-|R|)\) largest weights outside \(R\) in a fixed tie order. This maximizes the sum because replacing any chosen smaller weight by an omitted larger weight increases it. The policy returns the known answer for covered test indices and a fixed guess for the others. If the protocol requires exactly \(k\) calls, further calls can repeat a legal index. This case presumes \(d\ge1\). \hfill\(\square\)
+
+
+\subsection{Order I --- latent-learning separation}\label{app:full-label}
+
+\subsubsection{Mathematical statement}\label{mathematical-statement}
+
+Fix integers \(q\ge2\), \(d\ge1\), and \(w\ge2\). Write \(G=\mathbb Z/q\mathbb Z\). The hidden library \(\Theta\) is uniform on \(G^d\) and is shared by all observations. In each document draw a fresh independent uniform mask vector \(X\in G^d\). For mechanism \(i\), define the two tagged symbols \(M_i=(\mathrm{mask},i,X_i)\) and \(Y_i=(\mathrm{output},i,X_i+\Theta_i)\). Define the two length-\(2d+w\) documents as follows: \[
+\begin{aligned}
+D_{\mathrm{loc}}(\theta,x)
+  &=(M_0,Y_0,\ldots,M_{d-1},Y_{d-1},\underbrace{\mathrm{pad},\ldots,\mathrm{pad}}_{w}),\\
+D_{\mathrm{disp}}(\theta,x)
+  &=(M_0,\ldots,M_{d-1},\underbrace{\mathrm{pad},\ldots,\mathrm{pad}}_{w},
+     Y_0,\ldots,Y_{d-1}).
+\end{aligned}
+\]
+
+An observation consists of an independent uniform public start \(s\in\{0,\ldots,2d\}\) and the length-\(w\) window from a fresh document. After any number of such observations the learner may request \(k\) exact coordinates of \(\Theta\). Its fresh test index is uniform on \(\{0,\ldots,d-1\}\).
+
+\textbf{Theorem.} The two complete documents are permutations of each other and each decodes the same library. For every target \(a\) with \(1/q<a<1\), the local arm reaches \(a\) with zero labels for all sufficiently large observation counts. For every dispersed observation count \(n\) and \(0\le k\le d\), there exists a policy achieving accuracy at least \(a\) if and only if \[
+k\ \ge\ K^*_{\mathrm{disp}}(a)=
+\left\lceil\frac{d(a-1/q)}{1-1/q}\right\rceil.
+\tag{D.2}
+\]
+
+\subsubsection{Proof}\label{proof}
+
+\textbf{Complete documents.} For fixed \((\theta,x)\), both lists contain each tagged mask and output once and exactly \(w\) copies of the padding symbol. The tags identify the two entries for each index. The decoder subtracts the value in \(M_i\) from the value in \(Y_i\), recovering \(\theta_i\). The two full documents also determine each other by reordering. With uniform \(\Theta\), each full document therefore has mutual information \(d\log q\) about the library, since the prior entropy is \(d\log q\) and the posterior entropy is zero.
+
+\textbf{Dispersed likelihood.} Number token positions from zero. In the dispersed document \(M_i\) is at \(i\) and \(Y_i\) is at \(d+w+i\). Their separation is \(d+w>w-1\), the largest possible separation within one window. Fix a start \(s\) and a secret vector \(\theta\). Define a bijection on the mask vectors by \[
+x'_i=
+\begin{cases}
+x_i+\theta_i,&Y_i\text{ is in this window},\\
+x_i,&Y_i\text{ is outside this window}.
+\end{cases}
+\] If \(Y_i\) is visible, \(M_i\) is outside the window and the visible output under \((\theta,x)\) is the visible output under \((0,x')\). If \(M_i\) is visible, \(Y_i\) is outside the window and the visible mask is \(x_i=x'_i\). The padding and tags are public. Thus the entire observed window at \((\theta,x)\) equals the observed window at \((0,x')\). Translation is invertible in \(G\) even for composite \(q\), so all window likelihoods agree for every \(\theta\). For \(n\) observations fix their starts and apply the map independently to each fresh mask vector. The product map is bijective, so the whole transcript likelihood is constant in \(\theta\). Including the starts in the transcript multiplies by a factor independent of \(\theta\). Consequently every supported dispersed transcript leaves the prior \(G^d\) uniform.
+
+\textbf{Dispersed supervision.} Apply (D.1) with \(R=\varnothing\) and \(w_i=1/d\). For each observation count \(n\) the exact optimal accuracy for \(0\le k\le d\) is \(1/q+(1-1/q)k/d\). The upper bound holds after conditioning on any finite independent private seed. A deterministic policy attains it by asking for the first \(k\) distinct coordinates, answering them exactly, and guessing one fixed value otherwise. Since \(1-1/q>0\), solving the inequality against \(a\) and taking the least integer gives (D.2). The condition \(1/q<a<1\) places this threshold in \(\{1,\ldots,d\}\).
+
+\textbf{Local exposure and zero-label learner.} The local positions for a pair are \(2i\) and \(2i+1\). Both lie in the window iff \(s\le 2i\) and \(s+w-1\ge2i+1\). Thus the eligible starts comprise all integers in the interval \[
+[\max(0,2i+2-w),\,2i].
+\] The upper endpoint is always eligible because \(w\ge2\). The first pair has exactly one eligible start, so the minimum hit probability is \(p_{\min}=1/(2d+1)\). Let \(p_i\) be the actual hit probability for index \(i\). The probability of missing \(i\) in all \(m\) observations is \((1-p_i)^m\), by independence of their starts. When it has seen both shares in any one window, the local learner subtracts them. Otherwise it uses its uniform independent fallback guess in \(G\). For each \(i\) its accuracy is \(1\) on a hit and \(1/q\) on a miss. The resulting accuracy and bound are \[
+\begin{aligned}
+A_{\mathrm{loc}}(m,0)
+ &=\frac1d\sum_{i=0}^{d-1}\left[1-\left(1-\frac1q\right)(1-p_i)^m\right]\\
+ &\ge 1-\left(1-\frac1q\right)\left(1-\frac1{2d+1}\right)^m .
+\end{aligned}
+\] The last power decreases to zero. For \(c=1/q\) and \(\rho=1-1/(2d+1)\in(0,1)\), any \[
+n\ \ge\ \left\lceil
+ \frac{\log((1-c)/(1-a))}{-\log\rho}
+\right\rceil
+\] ensures \((1-c)\rho^m\le1-a\) for every \(m\ge n\). This proves the zero-label assertion for the exhibited local policy and completes the separation. \hfill\(\square\)
+
+For example, \(q=2\) and \(a=3/4\) give \(K^*_{\mathrm{disp}}=\lceil d/2\rceil\), whereas the local label budget eventually equals zero. Order I uses tagged abstract documents with padding. Order II separately realizes the same type of label separation on the reference selector's depth-two forest under \(14\le W\le7d\).
+
+
+
+\subsection{Order II --- information-equivalent full streams with different memory costs}\label{app:full-memory}
+
+\subsubsection{Mathematical statement}\label{mathematical-statement-1}
+
+Fix \(g\ge2\) groups and \(d\ge0\) pairs per group. Let \(X=(X_j)_{j<g}\) and \(Y=(Y_j)_{j<g}\) be independent uniform elements of \((\mathbb F_2^d)^g\). The delayed task \(J\) is independent and uniform on \(\{0,\ldots,g-1\}\) and is revealed only after the stream has been read. The target is \[
+\langle X_J,Y_J\rangle=\sum_{i=0}^{d-1} X_{J,i}Y_{J,i}\quad\text{in }\mathbb F_2.
+\]
+
+Each pair is stored in one root record and its unique child under the reference RSE selector. A one-pass reader sees the entire serialized token stream, the public token position, and an independent finite seed. Its working memory is its finite internal state. A budget of \(S\) bits means at most \(2^S\) possible states. The reader cannot revisit the stream and receives no downstream labels.
+
+\textbf{Theorem.} The tree and level streams contain the same complete tagged records and each determines \((X,Y)\). A tree reader with \(2^{g+1}\) states answers every delayed task exactly for every input. If a level reader with at most \(2^S\) states attains accuracy at least \(a>1/2\), then \[
+(2a-1)^2\,2^d\le 2^S .
+\tag{D.3}
+\] For fixed \(g\) and fixed \(a>1/2\), the tree upper bound is constant in \(d\), and level needs at least \(d+2\log_2(2a-1)\) bits. At \(a=1\), the lower bound is \(d\) bits.
+
+\subsubsection{Proof}\label{proof-1}
+
+\textbf{Realizing the two orders with the selector.} Put \(N=gd\) and flatten \((j,i)\) to \(u=jd+i\). Fix an injective text encoding \(\operatorname{enc}\) of the two bit values. For each \(0\le u<N\) let \(R_u\) be the string of \(2u\) copies of \texttt{r} and \(C_u\) the string of \(2u+1\) copies. These IDs are distinct by length. The root record for \(u\) has ID \(R_u\), definition consisting of the one payload word \(\operatorname{enc}(X_{j,i})\), and a single link to \(C_u\). The child has ID \(C_u\), definition consisting of \(\operatorname{enc}(Y_{j,i})\) and the fixed word \texttt{pad}, and an empty link list. The tagged encodings are \[
+\begin{aligned}
+L_u &= [\mathrm{start},R_u,\mathrm{definition},\operatorname{enc}(X_{j,i}),
+       \mathrm{links},C_u,\mathrm{end}],\\
+R'_u &= [\mathrm{start},C_u,\mathrm{definition},\operatorname{enc}(Y_{j,i}),
+       \mathrm{pad},\mathrm{links},\mathrm{end}].
+\end{aligned}
+\]
+
+Each block costs seven tokens. The resolver gives all roots in order, the tokenized source is empty, the depth cap is two, the auxiliary budget is \(14N\), and the context cap is \(14N+1\). In the first FIFO layer every root has an available, fresh ID. After \(u\) accepts the remaining budget is \(14N-7u\), so each of these records fits. Its child is appended to the next layer. That layer has the children in the corresponding root order. Their IDs are fresh, every child fits, and none emits a further candidate. Hence the acceptance log is all roots followed by all children. The path keys are \((u)\) for root \(u\) and \((u,0)\) for its child. Lexicographic path order puts each root before its child and both before the next root. With the shared EOS delimiter, the serialized streams are exactly \[
+\begin{aligned}
+D_{\mathrm{tree}}(X,Y)&=L_0R'_0\,L_1R'_1\,\cdots\,L_{N-1}R'_{N-1}\,\mathrm{EOS},\\
+D_{\mathrm{level}}(X,Y)&=L_0\cdots L_{N-1}\,R'_0\cdots R'_{N-1}\,\mathrm{EOS}.
+\end{aligned}
+\] Thus both have length \(14N+1\) and permute identical blocks. Each payload is the fourth token of a known block and \(\operatorname{enc}\) is injective, so either full stream determines \(X\) and \(Y\). The empty-pair case \(d=0\) gives the EOS-only stream and an inner product of zero for every group.
+
+\textbf{Explicit tree machine.} Use state \((P,B)\in\mathbb F_2^g\times\mathbb F_2\), initially all zero. At position \(14u+3\) set \(B\) to the decoded left bit. At position \(14u+10\) add \(B\) times the decoded right bit to \(P_j\), where \(j=\lfloor u/d\rfloor\) for the existing pair \(u\). All other tokens leave the state unchanged. The group index is determined by the public position, so it consumes no stored state. No update uses this division when \(d=0\) because there is no pair. After \(m\) pairs, \[
+P_j=\sum_{\substack{0\le u<m\\ u=jd+i}}X_{j,i}Y_{j,i}.
+\] The invariant starts with the empty sum. Pair \(m\) updates precisely the term for its group, so induction establishes it through the final EOS. Return \(P_J\) after \(J\) is revealed. The number of available states is exactly \(2^g\cdot2=2^{g+1}\).
+
+\textbf{Binary inner products with a one-way state.} Consider independent uniform \(x,y\in V=\mathbb F_2^d\), with \(D=|V|=2^d\), and a deterministic protocol \(m=f(x)\in M\), \(\widehat b=h(m,y)\in\mathbb F_2\). We prove its success \(p\) obeys \[
+|2p-1|\le \sqrt{|M|/D}.
+\tag{D.4}
+\] For \(x\in V\) write \(\chi_x(y)=(-1)^{\langle x,y\rangle}\). If \(x=z\), the product \(\chi_x(y)\chi_z(y)\) is one at every \(y\). If \(x\ne z\), choose a coordinate \(\ell\) where they differ. The involution \(y\mapsto y+e_\ell\) reverses the sign of \(\chi_x(y)\chi_z(y)\), so the terms cancel in pairs. Therefore \[
+\sum_{y\in V}\chi_x(y)\chi_z(y)=D\,\mathbf 1_{\{x=z\}}.
+\] For each message \(m\) let \(C_m=f^{-1}(m)\) and \(A_m(y)=\sum_{x\in C_m}\chi_x(y)\). Expanding the square and using orthogonality gives \[
+\sum_y A_m(y)^2
+ =\sum_{x,z\in C_m}\sum_y\chi_x(y)\chi_z(y)
+ =D|C_m|.
+\] Since the cells partition \(V\), \(\sum_{m,y}A_m(y)^2=D^2\). Put \(B_m(y)=(-1)^{h(m,y)}\). The agreement indicator is \((1+\chi_x(y)B_{f(x)}(y))/2\), so \[
+2p-1=D^{-2}\sum_{m,y}A_m(y)B_m(y).
+\] Every \(B_m(y)^2=1\), hence \(\sum_{m,y}B_m(y)^2=|M|D\). The finite Cauchy--Schwarz inequality bounds the absolute value of the last normalized sum by \(D^{-2}\sqrt{D^2|M|D}=\sqrt{|M|/D}\), proving (D.4).
+
+\textbf{Reduction of the physical level reader.} Fix a value of the independent reader seed, a delayed group \(J=j\), and all inputs in groups other than \(j\). The unfixed pair \((X_j,Y_j)\) remains independent and uniform. The first \(7N\) tokens of the level stream are all left blocks. After this prefix the reader's internal state is a function \(f(X_j)\) into its existing state set \(M\), with all fixed data treated as constants. Given that state, a decoder with \(Y_j\) can form the rest of the stream and scan the right blocks and EOS, continuing at the public position \(7N\). It then applies the reader's original post-scan answer rule at \(j\). This is exactly a one-way protocol of the form used in (D.4). Thus conditional accuracy is at most \((1+\sqrt{|M|/2^d})/2\) for each choice of fixed data. Averaging over the other groups, seed, and delayed task yields the same bound for the reader's overall accuracy. If that accuracy is at least \(a>1/2\), then \(0<2a-1\le\sqrt{|M|/2^d}\). Squaring and using \(|M|\le2^S\) proves (D.3). Positivity of \(2a-1\) also justifies taking base-two logarithms for the bit bound. \hfill\(\square\)
+
+The lower bound holds for any independent law on the delayed group, since the conditional bound is uniform in \(j\). The stated flagship specializes to the uniform task.
+
+
+The information-equivalence implication also follows from injectivity of the two physical streams, as established in the construction above. A reader with random access, multiple passes, or storage outside the counted state is a different resource model.
+
+\subsection{Order III --- exact predictive transfer before training}\label{app:full-predictive}
+
+\subsubsection{Mathematical statement}\label{mathematical-statement-2}
+
+Let \(G\) be a finite additive abelian group with \(q\ge2\) elements. There are \(d\ge1\) independent uniform secrets \(\Theta_i\in G\). Mechanism \(i\) has \(r_i\) ordinary masks and one residual share. In every observation fresh masks \(X_{ij}\) are drawn independently and uniformly for every \(i\) and \(j<r_i\), and the complete shares of that observation are \[
+Z_{ij}=X_{ij}\quad(0\le j<r_i),\qquad
+Z_{i,\star}=\Theta_i-\sum_{j<r_i}X_{ij}.
+\] Each admissible layout \(\pi\) specifies a public finite exposure law: a draw \(S\) specifies the subset of shares visible for each \(i\). The draws are independent of the secrets and masks. Their labels and the visible shares are supplied to the learner. With \(n\) IID draws, define \[
+p_i(\pi)=\Pr(\text{all shares of mechanism }i\text{ are visible in one draw}),\qquad
+\Phi_n(\pi)=\sum_i w_i\left[1-(1-p_i(\pi))^n\right].
+\] The fresh downstream query has fixed law \(w_i\ge0\), \(\sum_i w_i=1\). It asks for the selected coordinate, after any exact adaptive coordinate labels have been collected.
+
+\textbf{Theorem.} For zero labels the optimal success is \[
+A^*(\pi,n,0)=\frac1q+\left(1-\frac1q\right)\Phi_n(\pi).
+\tag{D.5}
+\] For two layouts \(\pi_1,\pi_2\), their optimal accuracy difference is \[
+A^*(\pi_1,n,0)-A^*(\pi_2,n,0)
+=\left(1-\frac1q\right)\bigl(\Phi_n(\pi_1)-\Phi_n(\pi_2)\bigr).
+\tag{D.6}
+\] The signs and ties coincide exactly. Thus given the public layout laws, task weights, and \(n\), evaluating the scores before training identifies any maximizer over a finite candidate family. For \(k>0\), the exact optimum is \(\mathbb E[B_k(R)]\) from (D.1), where \(R\) records which mechanisms were ever fully exposed. The positive-label assertion holds for an arbitrary joint public draw law independent of the secrets and fresh masks. Equation (D.5) uses IID draws to obtain the indicated powers.
+
+\subsubsection{Proof}\label{proof-2}
+
+\textbf{One-observation likelihood by counting.} Fix a secret value \(\theta_i\) and an exposed set \(D\) of \(m\) shares in one observation of mechanism \(i\). If \(D\) is proper and the residual share is absent, prescribing the values of \(D\) fixes exactly \(m\) ordinary masks. There are \(q^{r_i-m}\) mask vectors with those values. If \(D\) is proper and includes the residual, prescribing \(D\) fixes \(m-1\) ordinary masks and the residual. At least one ordinary mask is absent. Choose one absent mask. After choosing the other \(r_i-m\) free ordinary masks, the single equation for the residual fixes the chosen missing mask uniquely by group subtraction. Thus there are again \(q^{r_i-m}\) mask vectors, independently of the prescribed values and \(\theta_i\). Dividing by \(q^{r_i}\) gives probability \(q^{-m}\) for every prescribed tuple on a proper set. If all shares are exposed, they sum to the secret. A tuple with sum unequal to \(\theta_i\) has probability zero. A tuple with sum equal to \(\theta_i\) fixes the entire mask vector and has probability \(q^{-r_i}\).
+
+\textbf{Joint posterior.} Fix an achievable full transcript \(t\), including the public draw sequence and all observed share values, and let \(R(t)\) be the set of mechanisms fully exposed in at least one draw. For \(i\in R(t)\), the sum from any full exposure fixes a value \(\widehat\theta_i(t)\). Different full exposures are consistent because \(t\) is achievable. Conditioned on the public draw sequence and a library \(\theta\), the mask choices are independent across observation and mechanism. The conditional likelihood is the product of the factors just computed. It is zero unless \(\theta_i=\widehat\theta_i(t)\) for every \(i\in R(t)\). For each compatible \(\theta\), its value is the same positive product, since proper exposures contribute \(q^{-|D|}\) and compatible full exposures contribute \(q^{-r_i}\). The probability of the public draw sequence is independent of the library. Multiplying by the uniform prior and normalizing therefore yields \[
+\Pr(\Theta=\theta\mid t)=
+\begin{cases}
+q^{-(d-|R(t)|)},&\theta_i=\widehat\theta_i(t)\;\text{for every }i\in R(t),\\
+0,&\text{otherwise}.
+\end{cases}
+\tag{D.7}
+\] All unfixed coordinates are consequently independent and uniform. The counting argument uses a separate mask vector on each observation. Its probabilities cannot be multiplied in this way for multiple views of the same mask vector.
+
+\textbf{Optimal policy and the average.} Apply (D.1) to (D.7). At each supported \(t\), all adaptive policies have conditional success at most \(B_k(R(t))\). The policy that reads off the recovered values, queries the largest remaining weights, and predicts from the known coordinates attains this conditional bound at every \(t\). Therefore averaging gives the exact optimal value, also when the public draws are correlated. In particular with zero labels, \[
+A^*(\pi,n,0)=\frac1q+\left(1-\frac1q\right)
+\sum_i w_i\,\Pr(i\in R).
+\] The last equality is linearity of expectation over the recovered-coordinate indicators. It requires no independence between different mechanisms' visibility events. Under IID draws, the events of missing a fixed mechanism on successive observations are independent with the same probability \(1-p_i(\pi)\). Thus \(\Pr(i\in R)=1-(1-p_i(\pi))^n\), which gives (D.5). The zero-draw case uses the empty product equal to one and gives accuracy \(1/q\). Subtract (D.5) for the two layouts to obtain (D.6). Since \(q\ge2\), the coefficient is strictly positive, so it preserves strict comparisons and equality. \hfill\(\square\)
+
+\textbf{Computing the public hit law from token positions.} Suppose a document of length \(L\ge1\) uses uniform length-\(W\) windows, clipped to \(w'=\min(W,L)\), and let \(P\subseteq\{0,\ldots,L-1\}\) be the nonempty set of positions needed to see all relevant shares. A full hit occurs iff \(\max(0,\max P-w'+1)\le s\le\min(\min P,L-w')\). Counting integers in this interval and dividing by the \(L-w'+1\) valid starts gives \[
+p(P)=\frac{[\min(\min P,L-w')-\max(0,\max P-w'+1)+1]_+}{L-w'+1}.
+\] The fixed lexical scorer uses whole emitted record blocks as its required sets. Equation (D.5) applies when the exposure sets really reveal the declared mechanism shares under the specified law. The lexical score and the masked-mechanism score each have separate definitions and guarantees.
+
+\textbf{Two exact checks.} The token fixture uses four seven-token records, a source token, and EOS. Subtree gives \((r_0,c_0,r_1,c_1)\) and level gives \((r_0,r_1,c_0,c_1)\). A 14-token window in this 30-token document has 17 starts. The first two blocks occupy positions \(1\) through \(14\) and are jointly visible at exactly one start. A dependence between the first and third blocks cannot fit. Hence the dependency \((r_0,c_0)\) has tree/level hit scores \((1/17,0)\), and \((r_0,r_1)\) has \((0,1/17)\). Equal weights yield \(1/34\) in both orders. Also, the saturated exposure score can reverse the one-draw ranking. With equal weights and hit vectors \((1,0)\) and \((9/20,9/20)\), the first vector wins at \(n=1\) by \(1/2>9/20\). At \(n=2\) the second wins by \(279/400>1/2\).
+
+
+\subsection{Order II --- recursion improves acquisition at a matched budget cap}\label{app:full-recursion}
+
+\subsubsection{Mathematical statement}
+
+Use the paired depth-two forest from Appendix~\ref{app:full-memory} with \(d\ge1\) roots. Let \(G\) be a finite additive abelian group of size \(q\), and fix an injective value encoding \(\operatorname{enc}:G\to\mathrm{String}\). Draw the library \(\Theta\) uniformly from \(G^d\). Root \(j\) has a fixed definition \(x_j\) and a link to its unique child. The child has definition \([\operatorname{enc}(\Theta_j),\mathrm{pad}]\) and no outgoing links. Every block costs seven tokens. The root definitions, IDs, and links are fixed independently of \(\Theta\).
+
+Compare the depth-one selector, which can retrieve only the roots, with the depth-two selector, which can follow their links. Both have auxiliary cap \(14d\) and both serialize their selected blocks in level order with the same EOS. Call the resulting streams \(D_{\mathrm{direct}}(\Theta)\) and \(D_{\mathrm{recursive}}(\Theta)\).
+
+\textbf{Theorem.} For every fixed \(i\in\{0,\ldots,d-1\}\) and every direct predictor \(f\), \(\Pr[f(D_{\mathrm{direct}}(\Theta))=\Theta_i]=1/q\). There exists a recursive predictor \(g\) with \(\Pr[g(D_{\mathrm{recursive}}(\Theta))=\Theta_i]=1\).
+
+\subsubsection{Proof}
+
+All \(d\) root IDs are distinct and their lookups succeed. The initial cap covers all \(14d\) tokens of the possible root and child blocks. In each arm the first layer therefore accepts all roots in order. The depth-one arm ends after that layer and spends \(7d\). The depth-two arm still has \(7d\) tokens of budget, and each root supplies a distinct fresh child ID. The second layer accepts all \(d\) children in order and the selector spends exactly \(14d\). Both arms use the same level serialization. The difference between their observable records is produced by selection.
+
+The direct stream consists entirely of the fixed root blocks and EOS, so it is the same list \(t_0\) for every library. For any \(f\), the output \(b=f(t_0)\) is fixed. Exactly \(q^{d-1}\) of the \(q^d\) possible libraries have \(\Theta_i=b\), giving success \(1/q\). Conditioning on any independent random seed gives the same bound for randomized predictors.
+
+In the recursive stream, child \(i\) follows the \(d\) roots and \(i\) earlier children. Its first definition word is at zero-based position \(7(d+i)+3\). That word is \(\operatorname{enc}(\Theta_i)\). Inverting \(\operatorname{enc}\) on its image determines \(\Theta_i\) for every possible library and yields success one. \hfill\(\square\)
+
+\textbf{Supervision consequence.} With a fixed target \(i\) and access to the same exact coordinate labels as in (D.1), a target accuracy greater than \(1/q\) requires one label in the direct arm and zero in the recursive arm. If instead a uniform test index is drawn after the label phase, the direct posterior has \(R=\varnothing\). Equation (D.1) then gives optimal direct accuracy \[
+\frac1q+\left(1-\frac1q\right)\frac{\min(k,d)}{d}.
+\] For \(q\ge2\) and \(1/q<a\le1\), the direct minimum is \(\lceil d(a-1/q)/(1-1/q)\rceil\), whereas the recursive minimum is zero because the full recursive stream determines all coordinates. These thresholds are mathematical corollaries of the zero-label Lean declaration and the product-posterior result in (D.1).
+
+The matched resource is the auxiliary cap. The two arms spend different numbers of tokens. The conclusion concerns direct retrieval restricted to the resolved roots. A global retriever allowed to look up every root and child ID can emit the same recursive records in the same order within \(14d\).
+
+\subsection{Order II --- shared acquisition versus acquisition after task revelation}\label{app:full-task-timing}
+
+\subsubsection{Mathematical statement}
+
+Let \(\Theta,T,U,Q,A,O\) be finite sets of worlds, pretraining transcripts, tasks, test queries, answers, and common acquisition actions, with \(A\) nonempty. Draw a world \(\theta\) from a prior \(\mu\), a transcript \(t\) from the law \(K_\theta\), and a task \(u\) from a fixed law \(\nu\) independently of the world and transcript. After acquisition, draw the final query \(q\) from the test law for \(u\). The reward is one when the readout returns the target value \(a^*(\theta,u,q)\in A\) and zero otherwise. A shared policy can choose up to \(k\) actions using \(t\) and the preceding answers, and its final readout can use both \(u\) and \(q\). A task-specific policy also knows \(u\) during acquisition and may use its finite action set \(D_u\).
+
+For each \(u\), there is a map \(\ell_u:O\to D_u\). At every world, the task oracle's answer to \(\ell_u(o)\) equals the common oracle's answer to \(o\). Put \(A(s,u)\) for the success of shared policy \(s\) evaluated on task \(u\), and \(V_u\) for the optimum of the task-specific acquisition policy on that task at budget \(k\).
+
+\textbf{Theorem.} Both optima are attained, and \[
+V_{\mathrm{shared}}
+=\max_s\sum_u\nu(u)A(s,u)
+\quad\le\quad
+\sum_u\nu(u)V_u
+=V_{\mathrm{specific}}.
+\tag{D.8}
+\] The exact gap satisfies \[
+V_{\mathrm{specific}}-V_{\mathrm{shared}}
+=\min_s\sum_u\nu(u)\bigl[V_u-A(s,u)\bigr].
+\tag{D.9}
+\] In particular, equality holds exactly when one shared acquisition policy is optimal on every task with positive probability.
+
+\subsubsection{Proof}
+
+A bounded acquisition strategy is a finite tree. A leaf gives a readout. An action node chooses a legal action and has one continuation for each possible answer. The sets of trees at depth zero are finite and nonempty because the readout's arguments are finite and a constant answer exists. At depth \(k+1\), the set is the union of leaves and action nodes whose continuations are drawn from finite sets of depth-\(k\) trees. Induction gives finiteness. Choosing one tree for each \(t\), or for each \((u,t)\) in the task-specific model, also gives finite nonempty policy sets. Consequently the shared optimum and each \(V_u\) are attained.
+
+Fix a shared tree and a task \(u\). Replace every common action \(o\) in the tree by \(\ell_u(o)\), and substitute \(u\) into each readout. This gives a legal task-specific tree of the same depth. A leaf returns exactly the shared answer for \((u,q)\). At an action node the two oracles return the same value by compatibility, so both runs continue on the corresponding branch. Induction on depth gives equality of predictions for every world, transcript, and query. Thus \(A(s,u)\le V_u\) for each \(s,u\). Averaging over \(\nu\) and maximizing gives (D.8). A family of task-specific trees attaining every \(V_u\) attains the average on the right.
+
+To obtain (D.9), subtract the maximum defining \(V_{\mathrm{shared}}\) from the constant \(\sum_u\nu(u)V_u\). All summands of the minimizing deficit are nonnegative by the specialization argument. The finite minimum is zero exactly when its attaining policy has zero deficit for every \(u\) with \(\nu(u)>0\). This gives the equality criterion. \hfill\(\square\)
+
+Equations (D.9) and the equality criterion are mathematical consequences of the finite attainment and pointwise specialization in the checked results. They allow the general action sets to differ. The example below isolates task timing by giving both arms the same coordinate oracle. The Lean theorem concerns acquisition actions and task-aware readout. Using the same comparison for a layout decision requires specifying the layouts as admissible choices in an acquisition model.
+
+\subsubsection{Exact strict example}
+
+Let the world be two independent fair bits \((B_0,B_1)\), the pretraining transcript be constant, and the task ask for \(B_U\) for an independent uniform \(U\in\{0,1\}\). Every action reveals one chosen bit exactly. With one action, a shared policy must either stop or fix its queried index \(j\) before \(U\) is known. Stopping gives accuracy \(1/2\). Querying \(j\) gives certainty on \(U=j\). Conditional on the response, the other bit is still uniform, so every predictor has accuracy \(1/2\) on \(U\ne j\). Returning the acquired value for its own task and guessing zero for the other attains \[
+V_{\mathrm{shared}}=\tfrac12\cdot1+\tfrac12\cdot\tfrac12=\tfrac34.
+\] The task-specific policy queries \(U\) and attains \(V_{\mathrm{specific}}=1\), giving an exact gap of \(1/4\). It follows that perfect accuracy needs two shared queries and one task-specific query in this example. Zero queries give only chance.
+
+\subsection{Order II --- local causal commutation implies global agreement}\label{app:full-composition}
+
+\subsubsection{Mathematical statement}
+
+Index the nodes of a directed acyclic computation in topological order, so any parent of node \(i\) has index \(j<i\). Let \(\ell_i\in L\) and \(h_i\in H\) be the realized low- and high-level node values, \(\alpha_i:L\to H\) the abstraction at \(i\), and \(F_i:H^{\{j:j<i\}}\to H\) the high-level update. Each \(F_i\) may ignore earlier nodes that are outside its parent set. A surgical intervention assigns a common high-level value \(\eta_i\in H\) at a targeted node and otherwise leaves that node's update in place.
+
+Assume the high-level trace follows \(F_i\) at untargeted nodes and equals \(\eta_i\) at targeted nodes. Assume the low-level trace satisfies the corresponding equality after abstraction: \(\alpha_i(\ell_i)=F_i((\alpha_j(\ell_j))_{j<i})\) at untargeted nodes and \(\alpha_i(\ell_i)=\eta_i\) at targeted nodes. The untargeted equation is local commutation along the realized trace. The targeted equation is intervention compatibility.
+
+\textbf{Theorem.} Under these assumptions, \(\alpha_i(\ell_i)=h_i\) for every node \(i\).
+
+\subsubsection{Proof}
+
+Proceed by strong induction on \(i\). At a targeted node both the abstracted low-level value and the high-level value equal the assigned value \(\eta_i\). At an untargeted node, the induction hypothesis gives \(\alpha_j(\ell_j)=h_j\) for every \(j<i\). The two predecessor tuples are equal by equality in every coordinate. Applying the same \(F_i\) to these equal tuples gives equal outputs. The assumptions identify those outputs with \(\alpha_i(\ell_i)\) and \(h_i\). At \(i=0\) the predecessor tuple is empty and the same argument uses no prior equality. Induction proves agreement at every node, and hence any readout of the agreed abstracted values agrees as well. \hfill\(\square\)
+
+The theorem applies to each intervention for which the two realized traces satisfy the stated assumptions. A condition quantified over every allowed parent tuple and every compatible intervention is sufficient to apply it across an intervention family. The Lean theorem itself assumes the two realized step equations for the common intervention.
+
+\textbf{Why single-site checks are insufficient.} Take baseline inputs \((a,b)=(\mathrm{false},\mathrm{false})\), low output \(a\land b\), and high output always false. Replacing only \(a\) leaves \(b\) false, so both outputs are false for either replacement value. Replacing only \(b\) has the same property. The joint intervention \((a,b)=(\mathrm{true},\mathrm{true})\) gives low output true and high output false. These single-site tests therefore fail to establish the local commutation premise at the jointly reached parent configuration.
+
+\subsection{Scope of the formal development and reproducibility}\label{app:lean-audit}
+The formal development concerns the explicit finite learner models and the Lean reference algorithms. The recursive-selection result matches the budget cap, the timing result requires oracle compatibility, and causal composition requires local commutation along the realized traces. The optimizer certifies its declared score, and the utility-regret bound requires calibration. None of these results establishes Transformer performance or external Python conformance.
+
+\paragraph{Repository and verification.} \RSERepository\ The source is identified by Git commit \path{7b453888484b6e0803fcdcf253055a472b3daadf}, with Lean 4.19.0 and mathlib commit \path{c44e0c8ee63ca166450922a373c7409c5d26b00b}. The supplied report records a successful clean build and 192 axiom checks (23, 97, and 72 across Orders I--III), listing only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. This revision did not independently rebuild Lean. The reported portable bundle has SHA-256 \path{a3657d9ea4543311d03eb9ce16fb01fbb874087f0f2a72a9e83fa9e908b37112}. To reproduce, obtain the pinned snapshot and dependencies and run \texttt{lake build} from the Lean project root.
+
 \end{document}

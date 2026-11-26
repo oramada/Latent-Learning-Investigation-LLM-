@@ -1,6 +1,18 @@
 # Fixture verification
 
-The supplied ZIP contains the manuscript. The independently frozen `config.json`, `fixtures.json`, and `reference.py` were unavailable. The test adapter transcribes the manuscript's numeric examples and uses a small bank sufficient for those cases. The ramp is skipped in the published example, which provides its cost without providing the emitted block. The adapter uses a synthetic block of the same cost. The cart check uses the two printed record blocks.
+## Frozen reference fixture
+
+The supplied [fixture ZIP](../../fixtures/rse_fixture_v1.zip) and its [extracted files](../../fixtures/rse_fixture_v1/README.md) contain the frozen configuration, expected outputs, and standalone Python reference. From the repository root, run the following command.
+
+```sh
+python3 fixtures/rse_fixture_v1/reference.py
+```
+
+The reference passes all four supplied cases: `dog`, `skip_then_fit`, `cart`, and `depth_zero`. It compares exact fixture outputs and token IDs in tree, level, and canonical order, and checks that the token multiset agrees across orders. The configuration SHA-256 is `1f1578fe47d24aedaf7879bc344d869745cb7f6cb161d0e1506b4267ca0cb22d`.
+
+## Lean fixture checks
+
+The Lean adapter was constructed from the manuscript examples before the frozen fixture archive was available. It uses a small bank for those cases, a synthetic ramp block with the published cost, and the two printed cart blocks. The Lean checks and the supplied Python reference tests are separate verification artifacts. An equivalence proof between the implementations remains open.
 
 | Case | Expected and actual |
 | --- | --- |
@@ -15,7 +27,7 @@ The supplied ZIP contains the manuscript. The independently frozen `config.json`
 | Unknown vocabulary | The adapter rejects an unknown source token. |
 | Cycle, duplicate, missing entry | The checked synthetic case accepts `a b` with events `accepted missing accepted duplicate duplicate`. |
 
-From `lean/`, reproduce the executable checks with `lake env lean RSE/Fixtures.lean`. The cycle assertion uses kernel `decide`. The other checks compare executable values using `#eval`. The SHA-256 paths are relative to `lean/`.
+From `lean/`, reproduce the executable checks with `lake env lean RSE/Fixtures.lean`. The cycle assertion uses kernel `decide`. The other checks compare executable values using `#eval`. The checksums below identify the archived inputs at the [pinned proof snapshot](https://github.com/oramada/rse-lean/tree/7b453888484b6e0803fcdcf253055a472b3daadf). The paths are relative to that snapshot's `lean/` directory.
 
 ```text
 557c300d81a1a7748fdae289a77a8b77485ede71b332e65c5f23a636c91a5970  ../main.tex
