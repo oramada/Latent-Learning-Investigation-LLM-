@@ -1,10 +1,10 @@
 # RSE mathematical appendix and verification ledger
 
-The three flagship results follow a progression. **Order I** gives an exact separation in downstream supervision under bounded observation. **Order II** gives a working-memory separation when both learners read every token. **Order III** gives an exact, pretraining-free winner rule for a specified exposure and task law. The proofs below use finite probability spaces and state the observation, oracle, or memory assumptions at the point where they are used.
+Four proof orders connect acquisition, resources, layout choice, and approximate transfer. **Order I** gives an exact separation in downstream supervision under bounded observation. **Order II** gives a working-memory separation when both learners read every token. **Order III** gives an exact, pretraining-free winner rule for a specified exposure and task law. **Order IV** bounds what is lost through a representation channel and gives conditions under which a masked-exposure advantage survives prediction and decoding. The proofs below use finite probability spaces and state the observation, oracle, memory, or sampling assumptions where they are used.
 
 Three further Order II theorems establish the effect of following semantic links under a matched budget cap, the cost of acquiring information before the task is known, and sufficient conditions for local causal agreement to compose across a directed acyclic computation.
 
-The Lean blocks give source signatures for the corresponding declarations. The surrounding namespaces and implicit parameters are stated in prose. The [commit-pinned Lean snapshot](#reproduce-the-verified-project) contains the proof bodies, supporting lemmas, audits, and build configuration.
+The Lean blocks give source signatures or exact declaration-printer output. The surrounding namespaces and implicit parameters are stated where needed. The [commit-pinned Lean snapshot](#reproduce-the-verified-project) contains the proof bodies, supporting lemmas, audits, and build configuration.
 
 ## Common lemma — exact adaptive labels on a product posterior
 
@@ -26,7 +26,7 @@ $$
 $$
 Since $|Q(h)\setminus R|\le k$, this is at most (1) for every achievable history and every fixed independent seed. Averaging preserves the bound. An attaining policy asks for the $\min(k,d-|R|)$ largest weights outside $R$ in a fixed tie order. This maximizes the sum because replacing any chosen smaller weight by an omitted larger weight increases it. The policy returns the known answer for covered test indices and a fixed guess for the others. If the protocol requires exactly $k$ calls, further calls can repeat a legal index. This case presumes $d\ge1$. ∎
 
-Lean witnesses include [adaptive trace invariance](lean/RSE/DelayedTransfer.lean#L31), [posterior completions](lean/RSE/DelayedTransfer.lean#L212), and [weighted top-k optimality](lean/RSE/Advanced/AdaptiveLabels.lean#L267).
+Lean witnesses include [adaptive trace invariance](lean/RSE/DelayedTransfer.lean#L31), [posterior completions](lean/RSE/DelayedTransfer.lean#L212), and [weighted top-k optimality](lean/RSE/Advanced/AdaptiveLabels.lean#L274).
 
 ## 1. Order I — latent-learning separation
 
@@ -438,9 +438,174 @@ theorem dag_local_commutation_implies_global (α : Nat → L → H)
     ∀ i, α i (low i) = high i
 ```
 
+## 7. Order IV — predictive representation and approximate transfer
+
+Let $\Theta$ be the finite latent world, $T$ the full observation transcript, and $Z$ the representation sampled from a channel $E(\,\cdot\mid T)$ with no additional dependence on $\Theta$. Fix a common task and a label budget. An action is a full legal adaptive strategy tree, including its response to the test query at each leaf. Let $V_T$ and $V_Z$ be the greatest attainable expected rewards using $T$ and $Z$, respectively. Both optima exist by finiteness. The reward of a fixed world and strategy is in $[0,1]$.
+
+### Adaptive value and the information lost by the channel
+
+For a joint law $J(\theta,t,z)$, form the comparison law
+$$
+J^*(\theta,t,z)=J_Z(z)J_{\Theta\mid Z}(\theta\mid z)J_{T\mid Z}(t\mid z).
+$$
+This law preserves the $(\Theta,Z)$ marginal. It also makes the transcript and world conditionally independent given the representation. Write $D=\mathbb E_Z\,\mathrm{TV}(J_{\Theta,T\mid Z},J_{\Theta\mid Z}J_{T\mid Z})$, with $\mathrm{TV}(P,Q)=\tfrac12\sum_x|P(x)-Q(x)|$. Factoring $J_Z(z)$ out of the inner sum gives $\mathrm{TV}(J,J^*)=D$.
+
+A transcript policy can sample $Z$ through $E$ and run any representation strategy tree. For a fixed transcript, the average reward of that randomized tree cannot exceed the best available tree, so $V_T\ge V_Z$. For the reverse bound on the gap, run a transcript-optimal strategy under both $J$ and $J^*$. The expected rewards differ by at most $D$, since for $f\in[0,1]$, $\mathbb E_P f-\mathbb E_Q f\le\sum_x(P(x)-Q(x))_+$. Under $J^*$, conditional on $Z=z$, drawing a transcript selects a strategy independently of the world. Its average reward is at most the best strategy's reward at $z$, computed with the shared $(\Theta,Z)$ law. This proves $0\le V_T-V_Z\le D$.
+
+For any finite joint law of $(\Theta,A)$, mutual information is $\mathbb E[\log P(\Theta\mid A)-\log P_\Theta(\Theta)]$. This is the density-ratio formula with $P(\theta,a)=P_A(a)P(\theta\mid a)$ substituted at each positive-mass pair. Terms with zero mass contribute zero. Apply the same formula in each supported conditional row at $Z=z$. For supported $(t,z)$, the factor $E(z\mid t)$ cancels in the posterior of $\Theta$, giving $J(\Theta\mid t,z)=J(\Theta\mid t)$. Therefore
+$$
+I(\Theta;T\mid Z)
+=\mathbb E_J[\log J(\Theta\mid T)-\log J(\Theta\mid Z)]
+=I(\Theta;T)-I(\Theta;Z).
+$$
+The last equality holds because the two projections have the same world prior, so its log term cancels. The product of the row marginals is positive on the support of the corresponding joint row. Finite Pinsker applies in each row, and $(\mathbb E X)^2\le\mathbb E X^2$ gives
+$$
+0\le V_T-V_Z\le D
+\le \sqrt{\tfrac12\bigl(I(\Theta;T)-I(\Theta;Z)\bigr)}.
+$$
+If a sufficient summary is decoded correctly with probability $1-\eta$, the original and decoded policies run the same tree and encounter the same oracle replies on a correct decode in the same world. Their reward difference is at most one on a decoding error, so the implemented summary policy loses at most $\eta$. [Adaptive strategies](lean/RSE/Representation/AdaptiveRepresentation.lean) · [Conditional information](lean/RSE/Representation/ConditionalInformation.lean)
+
+### From masked exposure to a certified accuracy gap
+
+In the Order III experiment, a public draw independent of the uniformly sampled library and fresh masks specifies which shares are visible. Let $R(T)$ be the coordinates whose complete share sets are visible in some window. Summing visible complete shares recovers the values in $R(T)$. For missing shares the Order III mask reindexing bijection gives equal likelihood to all consistent libraries, so the posterior is uniform over the consistent fiber. If the alphabet has $q$ elements, the posterior vector $p_i(T)$ of coordinate $i$ is a one-hot vector $e_{\theta_i}$ for $i\in R(T)$ and the uniform vector $u=(1/q,\ldots,1/q)$ otherwise.
+
+For a categorical target $Y$ with posterior $p$, any real score vector $f$ has conditional Brier risk
+$$
+\mathbb E\|f-e_Y\|_2^2=1-\|p\|_2^2+\|f-p\|_2^2.
+$$
+This follows by expanding the square and using $\mathbb E e_Y=p$ and $\|e_Y\|_2^2=1$. Averaging the first term over the task weights and transcripts gives the masked Bayes floor $1-V_0$, where $V_0$ is the Order III zero-label curve. The second term gives the excess $E=\sum_i w_i\,\mathbb E\|f_i-p_i(T)\|_2^2$, with the task weights $w_i\ge0$ summing to one.
+
+Every deterministic prediction has accuracy $1/q$ at a uniform-posterior coordinate, so its deficit there is zero. At a revealed coordinate, a wrong argmax $b$ for the true value $a$ gives $f_b\ge f_a$. Then
+$$
+\|f-e_a\|_2^2\ge(1-f_a)^2+f_b^2
+\ge \tfrac12((1-f_a)+f_b)^2\ge\tfrac12 .
+$$
+A wrong decision loses one and a correct decision loses zero. Averaging proves $0\le V_0-A\le2E$ for the realized argmax accuracy $A$. The coefficient two is sharp on the binary tie $(1/2,1/2)$ at a revealed value disfavored by the tie rule. For layouts $1,2$ with ideal gap $G=V_{0,1}-V_{0,2}$, subtract the two deficits to obtain
+$$
+G-2E_1 \le A_1-A_2\le G+2E_2 .
+$$
+A positive lower endpoint certifies layout 1 and a negative upper endpoint certifies layout 2. Practical equivalence at margin $\tau\ge0$ requires the entire interval to lie in $[-\tau,\tau]$. The binary fixture has $G=1/2$ and a first-layout pointwise excess of $2/25$ for scores $(4/5,1/5)$ on a known target, giving lower bound $17/50$. [Masked bridge](lean/RSE/Representation/MaskedPredictiveBridge.lean) · [Exact fixtures](lean/RSE/Representation/Examples.lean)
+
+### A concrete policy for positive label budgets
+
+The summary records either an unknown symbol or the recovered value at each coordinate. Decode to the nearest vector among $\{u,e_a:a\in G_q\}$ for each coordinate, where $G_q$ denotes the alphabet. For $q>1$ the minimum squared code distance is $\Delta=1-1/q$. Two distinct atoms are squared distance two apart, and the squared distance from $u$ to an atom is $(1-1/q)^2+(q-1)/q^2$. If the nearest decoder disagrees with the true code $p_i$, then
+$$
+\Delta
+\le \|\widehat p_i-p_i\|_2^2
+\le 2\bigl(\|\widehat p_i-f_i\|_2^2+\|f_i-p_i\|_2^2\bigr)
+\le 4\|f_i-p_i\|_2^2.
+$$
+The middle step follows by expanding the square, and the last is nearest-code optimality. Thus the probability of any summary mismatch is at most $\min\{1,4\sum_i E_i/(1-1/q)\}$, where $E_i=\mathbb E\|f_i-p_i\|_2^2$ and the sum is unweighted. Use exactly the verified top-$k$ plan from (1) on the decoded summary. On a correct whole-summary decode this is the same plan as the ideal learner's, so its label history and reward agree. Every other case costs at most one in reward. Hence the stated mismatch bound also bounds the loss relative to the exact Order III curve at budget $k$. Zero task weights are permitted, and the bound uses the unweighted errors because an error can change which labels the plan requests. [Decoder and policy](lean/RSE/Representation/SummaryDecoder.lean)
+
+### IID concentration, bounded optimization and the masked winner
+
+For a bounded loss $X\in[0,B]$, $B>0$, normalize $Y=X/B$ and write $u=\mathbb E Y$. Convexity gives $e^{tY}\le1-Y+Ye^t$ for $t\ge0$. With $M(t)=1-u+ue^t>0$ and $r(t)=ue^t/M(t)$, the second derivative of $\log M(t)$ is $r(t)(1-r(t))\le1/4$. The function $t^2/8+ut-\log M(t)$ and its first derivative both vanish at zero, and its second derivative is nonnegative. Thus $\mathbb E e^{t(Y-u)}\le e^{t^2/8}$. After rescaling, $\mathbb E e^{t(X-\mathbb E X)}\le e^{t^2 B^2/8}$.
+
+For $n>0$ IID samples the exponential moment of the centered sum factors into $n$ single-draw moments. On the event $\overline X-\mathbb E X\ge\varepsilon$, the exponential of $t$ times that sum is at least $e^{tn\varepsilon}$. Taking expectations and dividing by this threshold gives $\exp(nt^2B^2/8-tn\varepsilon)$. Choosing $t=4\varepsilon/B^2$ gives $e^{-2n\varepsilon^2/B^2}$. Using $B-X$ gives the other tail. The two-sided event and a union over a fixed finite class $H$ give a failure probability at most
+$$
+\min\{1,\,2|H|e^{-2n\varepsilon^2/B^2}\}.
+$$
+For a fixed decoder's IID error indicators, invert the one-sided tail at $\alpha\in(0,1)$ to obtain an upper confidence endpoint $\min\{1,\widehat e+\sqrt{\log(1/\alpha)/(2n)}\}$ with confidence at least $1-\alpha$.
+
+On the uniform generalization event, an empirical $\xi$-minimizer $\hat h$ has $L(\hat h)\le\inf_{h\in H}L(h)+2\varepsilon+\xi$, by comparing the empirical and population losses at $\hat h$ and a population minimizer. A simplex-valued predictor has squared one-hot loss at most two, since $\sum_a f_a^2\le1$ and $\|f-e_y\|^2=1-2f_y+\sum_a f_a^2$. This applies to the weighted masked loss. With one fresh library and transcript per independent training draw, the theorem identifies the population loss with masked Brier risk. If the ideal gap exceeds twice the sum of the approximation error above the Bayes floor, $2\varepsilon$, and $\xi$, the one-sided accuracy certificate proves a winner with probability at least one minus the displayed failure bound for $B=2$. [Concentration](lean/RSE/Representation/IIDHoeffding.lean) · [Masked IID winner](lean/RSE/Representation/RestrictedPredictiveLearning.lean)
+
+### Counterexamples and compositional scope
+
+Independent nuisance signs give a predicted embedding with zero squared loss and identity covariance while every decoder's accuracy on an independent binary target is $1/2$. For composition, consider the earliest disagreement in the queried node's predecessor-closed region. At that node the parent inputs still agree, so the output error implies a local primitive error on the reference inputs. Taking probabilities gives the ancestor-local union bound. For sequential conditional failure at most $\varepsilon$, survival satisfies $s_{j+1}\ge(1-\varepsilon)s_j$, so $s_m\ge(1-\varepsilon)^m$. In the quantitative DAG theorem the triangle inequality bounds a node by $\epsilon_i+\sum_{j<i}L_{ij}B_j$. Strong induction with nonnegative $L_{ij}$ propagates this bound. A targeted intervention fixes the node's reference value and cuts incoming terms, leaving its own residual $\epsilon_i$. Expanding the recurrence yields the weighted path sum. [Nuisance witness](lean/RSE/Representation/CollapseAndIdentifiability.lean) · [Composition](lean/RSE/Representation/PrimitiveComposition.lean) · [DAG bounds](lean/RSE/Representation/RobustAbstraction.lean)
+
+### Exact Lean signatures
+
+The blocks below are generated by Lean's declaration printer. The audit lists additional definitions, sharpness examples, and scope conditions. [All Order IV signatures](lean/docs/ORDER_IV_SIGNATURES.txt) · [Order IV results and assumptions](lean/docs/ORDER_IV_RESULTS.md)
+
+~~~lean
+RSE.Representation.adaptive_value_gap_le_posterior_tv.{u_1, u_2, u_3, u_4} {X : Type u_1} {T : Type u_2} {Z : Type u_3}
+  {D : Type u_4} [Fintype X] [Fintype T] [Fintype Z] [Nonempty (X × T)] [Fintype D] [Nonempty D] [Nonempty X]
+  (J : RSE.Advanced.Law (X × T)) (E : T → RSE.Advanced.Law Z) (r : X → D → ℝ)
+  (hr : ∀ (x : X) (a : D), 0 ≤ r x a ∧ r x a ≤ 1) :
+  0 ≤ value J r - value (representationMarginal (represent J E)) r ∧
+    value J r - value (representationMarginal (represent J E)) r ≤ posteriorDistortion (represent J E)
+~~~
+
+~~~lean
+RSE.Representation.conditional_information_eq_mutual_information_difference.{u_1, u_2, u_3} {X : Type u_1}
+  {T : Type u_2} {Z : Type u_3} [Fintype X] [Fintype T] [Fintype Z] [Nonempty X] [Nonempty (X × T)]
+  (p : RSE.Advanced.Law (X × T)) (E : T → RSE.Advanced.Law Z) :
+  conditionalInformation (represent p E) =
+    RSE.Advanced.fullTranscriptMI p - RSE.Advanced.fullTranscriptMI (representationMarginal (represent p E))
+~~~
+
+~~~lean
+RSE.Representation.masked_order_predictive_loss_certificate.{u_1, u_3} {d n : ℕ} {r : Fin d → ℕ} {A : Type u_1}
+  [AddCommGroup A] [Fintype A] [DecidableEq A] {S : Type u_3} [Fintype S] (draw₁ draw₂ : RSE.Advanced.Law (Fin n → S))
+  (exp₁ exp₂ : S → (i : Fin d) → Finset (RSE.Predictive.ShareIndex (r i))) (w : Fin d → ℝ) (hw : ∀ (i : Fin d), 0 ≤ w i)
+  (ht : ∑ i, w i = 1) (f₁ f₂ : MaskedObs (Fin n → S) n r A → Fin d → A → ℝ) :
+  let E₁ := fun s j => exp₁ (s j);
+  let E₂ := fun s j => exp₂ (s j);
+  let G :=
+    RSE.Predictive.publicCurve draw₁ exp₁ (RSE.Latent.chance A) w 0 -
+      RSE.Predictive.publicCurve draw₂ exp₂ (RSE.Latent.chance A) w 0;
+  let e₁ := maskedRisk draw₁ E₁ w f₁ - maskedFloor draw₁ E₁ w;
+  let e₂ := maskedRisk draw₂ E₂ w f₂ - maskedFloor draw₂ E₂ w;
+  let actual := maskedAccuracy draw₁ E₁ w f₁ - maskedAccuracy draw₂ E₂ w f₂;
+  G - 2 * e₁ ≤ actual ∧ actual ≤ G + 2 * e₂
+~~~
+
+~~~lean
+RSE.Representation.masked_decoded_topk_transfer_bound.{u_1, u_2} {A : Type u_1} [AddCommGroup A] [Fintype A]
+  [DecidableEq A] {d n : ℕ} {r : Fin d → ℕ} {S : Type u_2} [Fintype S] (draws : RSE.Advanced.Law (Fin n → S))
+  (expose : S → (i : Fin d) → Finset (RSE.Predictive.ShareIndex (r i))) (fallback : Fin d) (w : Fin d → ℝ)
+  (hw : ∀ (i : Fin d), 0 ≤ w i) (ht : ∑ i, w i = 1) (k : ℕ) (hq : 1 < Fintype.card A)
+  (f : MaskedObs (Fin n → S) n r A → Fin d → A → ℝ) :
+  let E := fun s j => expose (s j);
+  let B := fun i => maskedExpect draws E fun x t => sqError (f t i) (code (summary (E t.1) t.2 i));
+  let p := fun s t => topkSummaryPolicy fallback w k (decodeMasked (f (s, t)));
+  0 ≤
+      RSE.Predictive.publicCurve draws expose (RSE.Latent.chance A) w k -
+        RSE.Predictive.publicAccuracy draws expose w k p ∧
+    RSE.Predictive.publicCurve draws expose (RSE.Latent.chance A) w k -
+        RSE.Predictive.publicAccuracy draws expose w k p ≤
+      min 1 ((4 * ∑ i, B i) / (1 - RSE.Latent.chance A))
+~~~
+
+~~~lean
+RSE.Representation.finite_class_uniform_bound.{u_1, u_2} {Ω : Type u_1} [Fintype Ω] {H : Type u_2} [Fintype H]
+  (p : RSE.Advanced.Law Ω) (loss : H → Ω → ℝ) {n : ℕ} (hn : 0 < n) (B ε : ℝ) (hB : 0 < B) (hε : 0 < ε)
+  (bounded : ∀ (h : H) (x : Ω), 0 ≤ loss h x ∧ loss h x ≤ B) :
+  (finiteEventMass (RSE.Predictive.iidExposure p n) fun s =>
+      ∃ h, ε < |iidSampleMean (loss h) s - RSE.Advanced.expect p (loss h)|) ≤
+    min 1 (2 * ↑(Fintype.card H) * Real.exp (-2 * ↑n * ε ^ 2 / B ^ 2))
+~~~
+
+~~~lean
+RSE.Representation.masked_finite_class_iid_winner.{u_1, u_2, u_3} {I : Type u_1} {S : Type u_2} {A : Type u_3}
+  [Fintype I] [Nonempty I] [Fintype S] [AddCommGroup A] [Fintype A] [DecidableEq A] {d n m : ℕ} {r : Fin d → ℕ}
+  (draw₁ draw₂ : RSE.Advanced.Law (Fin n → S))
+  (expose₁ expose₂ : S → (i : Fin d) → Finset (RSE.Predictive.ShareIndex (r i))) (w : Fin d → ℝ)
+  (hw : ∀ (i : Fin d), 0 ≤ w i) (ht : ∑ i, w i = 1) (first : I → MaskedObs (Fin n → S) n r A → Fin d → A → ℝ)
+  (second : MaskedObs (Fin n → S) n r A → Fin d → A → ℝ)
+  (nonneg : ∀ (h : I) (t : MaskedObs (Fin n → S) n r A) (i : Fin d) (a : A), 0 ≤ first h t i a)
+  (total : ∀ (h : I) (t : MaskedObs (Fin n → S) n r A) (i : Fin d), ∑ a, first h t i a = 1) (hm : 0 < m) (ε ξ : ℝ)
+  (hε : 0 < ε) (choose : (Fin m → RSE.Latent.Library d A × MaskedObs (Fin n → S) n r A) → I)
+  (fit :
+    ∀ (sample : Fin m → RSE.Latent.Library d A × MaskedObs (Fin n → S) n r A),
+      let emp := fun h => iidSampleMean (maskedExampleLoss w (first h)) sample;
+      emp (choose sample) ≤ emp (lossMinimizer emp) + ξ)
+  (margin :
+    let E := fun s j => expose₁ (s j);
+    let L := fun h => maskedRisk draw₁ E w (first h);
+    2 * (L (lossMinimizer L) - maskedFloor draw₁ E w + 2 * ε + ξ) <
+      RSE.Predictive.publicCurve draw₁ expose₁ (RSE.Latent.chance A) w 0 -
+        RSE.Predictive.publicCurve draw₂ expose₂ (RSE.Latent.chance A) w 0) :
+  1 - min 1 (2 * ↑(Fintype.card I) * Real.exp (-2 * ↑m * ε ^ 2 / 2 ^ 2)) ≤
+    finiteEventMass (RSE.Predictive.iidExposure (RSE.Predictive.hyperedgeJoint draw₁ fun s j => expose₁ (s j)) m)
+      fun sample =>
+      maskedAccuracy draw₂ (fun s j => expose₂ (s j)) w second <
+        maskedAccuracy draw₁ (fun s j => expose₁ (s j)) w (first (choose sample))
+~~~
+
 ## Theorem dependency map
 
-An arrow records a mathematical dependency or a reuse of a verified construction. Each box names the corresponding part of the Lean project. The full Lake entry point imports the three audited result modules.
+An arrow records a mathematical dependency or a reuse of a verified construction. Each box names the corresponding part of the Lean project. The Lake entry point imports the four audited proof orders and the Order IV fixtures.
 
 ```mermaid
 flowchart TD
@@ -457,10 +622,16 @@ flowchart TD
   II6["II · RecursiveSelection<br/>same-cap acquisition separation"]
   II7["II · SharedAcquisition<br/>timing of task revelation"]
   II8["II · AbstractionComposition<br/>topological causal agreement"]
+  II9["II · ChannelOrder and Pinsker<br/>finite reward and information bounds"]
   III1["III · LayoutSpec and Accessibility<br/>legal layouts and hyperedge visibility"]
   III2["III · HyperedgePosterior<br/>proper shares and uniform fibers"]
   III3["III · PublicExposure<br/>optimal accuracy and exact winner"]
   III4["III · LocalOptimizer and ExactOracle<br/>legal score improvement and exact gap"]
+  IV1["IV · ApproximateDecision and ConditionalInformation<br/>adaptive TV and mutual information lost"]
+  IV2["IV · PredictiveRisk<br/>Brier excess and decoding error"]
+  IV3["IV · MaskedPredictiveBridge and SummaryDecoder<br/>zero-label certificates and decoded top-k"]
+  IV4["IV · IIDHoeffding and RestrictedPredictiveLearning<br/>bounded concentration and masked winner"]
+  IV5["IV · PrimitiveComposition and RobustAbstraction<br/>first error, intervention cuts and weighted paths"]
 
   I2 --> I3
   I2 --> I4
@@ -481,9 +652,18 @@ flowchart TD
   III2 --> III3
   III1 --> III3
   III1 --> III4
+  II2 --> IV3
+  III2 --> IV3
+  III3 --> IV3
+  I3 --> IV1
+  II9 --> IV1
+  IV1 --> IV3
+  IV2 --> IV3
+  IV3 --> IV4
+  II8 --> IV5
 ```
 
-The paired-record forest supports both the physical streaming result and the comparison of root-only selection with depth-two recursion. The adaptive label argument carries from independent pairs to weighted tasks and multi-share mechanisms. It also bounds the shared policy in the two-bit timing example. The causal branch carries the single-site counterexample into the analysis of topological composition. The geometry branch connects public window laws to computable exposure probabilities. [Traversal bridge](lean/RSE/Advanced/TraversalBridge.lean#L143) · [Weighted posterior optimum](lean/RSE/Advanced/AdaptiveLabels.lean#L267) · [Mask-shift likelihood](lean/RSE/Predictive/HyperedgePosterior.lean#L183) · [Lean entry point](lean/RSE.lean)
+The paired-record forest supports both the physical streaming result and the comparison of root-only selection with depth-two recursion. The adaptive label argument carries from independent pairs to weighted tasks and multi-share mechanisms. It also bounds the shared policy in the two-bit timing example. The causal branch carries the single-site counterexample into the analysis of topological composition. The geometry branch connects public window laws to computable exposure probabilities. Order IV calibrates Order III’s exact exposure curve with a predictive error budget and reuses Order II’s concrete query plan after decoding. Its IID theorem supplies a probabilistic bound on the estimation term. [Traversal bridge](lean/RSE/Advanced/TraversalBridge.lean#L143) · [Weighted posterior optimum](lean/RSE/Advanced/AdaptiveLabels.lean#L274) · [Mask-shift likelihood](lean/RSE/Predictive/HyperedgePosterior.lean#L183) · [Lean entry point](lean/RSE.lean)
 
 ## Formal verification ledger
 
@@ -510,28 +690,35 @@ Each **Proved** row identifies kernel-checked declarations and the hypotheses th
 | III | `certified_slot_layout_at_least_random` | Proved | Equal record slots, an exact combinatorial conditional expectation, and rational weights. The result guarantees the random-permutation mean for that objective. [Derandomized layout](lean/RSE/Predictive/Derandomize.lean) |
 | III | `reference_organizer_preserves_document`, `optimizer_score_ge_each_seed`, `uncapped_optimizer_adjacent_local_optimum`, `optimizer_certified_surrogate_gap` | Proved | Optimize legal whole-block permutations after selection. The capped optimizer dominates its seeds in the declared score. The uncapped guarantee concerns adjacent swaps. Enumeration certifies the exact small-instance surrogate gap. [Lean organizer](lean/RSE/Predictive/LocalOptimizer.lean) · [Exact oracle](lean/RSE/Predictive/ExactOracle.lean) |
 | III | `surrogate_regret_bound`, `compatible_mixture_stability`, `amortized_weak_break_even`, `restricted_resource_optimum` | Proved | Regret assumes a uniform affine calibration error. Mixture stability compares compatible feature spaces. Break-even uses declared cost and saving inputs. The resource optimum is over the explicit finite access grid. [Robust prediction](lean/RSE/Predictive/RobustPrediction.lean) · [Mixture stability](lean/RSE/Predictive/CrossCorpus.lean) · [Resource economics](lean/RSE/Predictive/ResourceEconomics.lean) |
-| I–III | Measurable benefits in neural-network training, held-out transfer, and deployment | Empirical | Test selection depth, serialization, and task timing as distinct interventions. Quantify transfer, calibration, and resource use on actual training and evaluation runs. |
-| I–III | Conformance against the original external Python fixture and optional stronger layout results | Outside the pinned Lean verification | The project supplies its own Lean fixtures and exact reference organizer. The independent Python fixture and the optional stronger claims are tracked separately in the source ledgers. |
+| IV | `adaptive_value_gap_le_posterior_tv`, `conditional_information_eq_mutual_information_difference` | Proved | Finite common experiment, bounded rewards, legal adaptive strategy trees, and a Markov representation channel for the equality and the two-sided value comparison. The conditional-KL formula handles null events. [TV](lean/RSE/Representation/ApproximateDecision.lean) · [Information difference](lean/RSE/Representation/ConditionalInformation.lean) |
+| IV | `brier_excess_risk_identity`, `brier_representation_loss_identity`, `argmax_accuracy_regret_le_sqrt_excess`, `nearest_code_decoder_error_bound` | Proved | Finite categorical outcomes and real score vectors. Projection uses a world-independent channel. Nearest-code calibration uses positive minimum squared separation. [Predictive risk](lean/RSE/Representation/PredictiveRisk.lean) |
+| IV | `masked_brier_bayes_risk_exact`, `masked_order_predictive_loss_certificate`, `masked_decoded_topk_transfer_bound` | Proved | Uniform additive library, fresh independent masks, public exposure independent of the library, normalized nonnegative task weights, and exact queried labels. The positive-label bound assumes a legal fallback index and an alphabet of size greater than one. [Masked bridge](lean/RSE/Representation/MaskedPredictiveBridge.lean) · [Decoder](lean/RSE/Representation/SummaryDecoder.lean) |
+| IV | `full_rank_nuisance_zero_loss_no_transfer`, `teacher_summary_error_composition_bound` | Proved | An independent binary target remains at chance despite an identity-covariance nuisance embedding and zero prediction loss. The teacher bound adds semantic interpretation error and prediction-induced code mismatch. [Nuisance](lean/RSE/Representation/CollapseAndIdentifiability.lean) · [Teacher recovery](lean/RSE/Representation/TeacherRecovery.lean) |
+| IV | `composition_error_union_bound`, `conditional_step_success_product_bound`, `approximate_dag_abstraction_recursive_bound`, `causal_error_weighted_path_expansion` | Proved | First-error analysis requires a predecessor-closed region and a common routing graph. The sequential bound requires conditional success along correct prefixes. The DAG bound uses local residuals, nonnegative Lipschitz coefficients and surgical targets. [Composition](lean/RSE/Representation/PrimitiveComposition.lean) · [Abstraction](lean/RSE/Representation/RobustAbstraction.lean) |
+| IV | `iid_hoeffding_two_sided`, `finite_class_uniform_bound`, `fixed_decoder_error_upper_confidence`, `masked_finite_class_iid_winner` | Proved | IID draws and uniformly bounded losses. The masked winner uses independent full library-and-transcript draws, a fixed finite nonempty class, simplex-valued predictions, a fit tolerance and a strict population margin. [Concentration](lean/RSE/Representation/IIDHoeffding.lean) · [Masked winner](lean/RSE/Representation/RestrictedPredictiveLearning.lean) |
+| IV | `one_sided_pairwise_margin_certificate`, `certified_practical_equivalence_sound`, `finite_candidate_actual_regret_bound` | Proved | A common performance target, feasible policies and valid deficit bounds. The certificate can abstain, and practical equivalence requires the full interval to meet the margin. [Winner certificates](lean/RSE/Representation/WinnerCertificates.lean) |
+| I–IV | Benefits in neural-network training, held-out transfer, and deployment | Empirical | Measure performance, error budgets, sampling assumptions and resource use on actual experiments. The Order IV masked experiment and the empirical Stage II protocol have separate evidence requirements. [Empirical audit specification](lean/docs/ORDER_IV_EMPIRICAL_AUDIT.md) |
+| I–IV | External Python conformance, arbitrary learned abstraction maps, numerical runtime equivalence and optimizer dynamics | Outside the pinned Lean verification | The project supplies Lean reference algorithms and its own exact fixtures. [Verification scope](lean/docs/ORDER_IV_RESULTS.md) |
 
-Full indexes and audits. [Order I theorem index](lean/docs/THEOREMS.md) · [Order II ledger](lean/docs/ORDER_II_RESULTS.md) · [Order III ledger](lean/docs/ORDER_III_RESULTS.md) · [Fixture report](lean/docs/FIXTURES.md)
+[Order I theorem index](lean/docs/THEOREMS.md) · [Order II ledger](lean/docs/ORDER_II_RESULTS.md) · [Order III ledger](lean/docs/ORDER_III_RESULTS.md) · [Order IV ledger](lean/docs/ORDER_IV_RESULTS.md) · [Fixture report](lean/docs/FIXTURES.md)
 
 ## Reproduce the verified project
 
-The verified source is available at [GitHub commit `7b453888484b6e0803fcdcf253055a472b3daadf`](https://github.com/oramada/rse-lean/tree/7b453888484b6e0803fcdcf253055a472b3daadf). The repository is private. The [portable Git bundle](lean/reproducibility/rse-lean.bundle) contains the same pinned commit, including the full Lean project, audited declarations, documentation, manuscript, and three original proof-order specifications. This appendix is the companion narrative for that source snapshot.
+Build the source snapshot at [GitHub commit e6db4a283a0bbed4878de72ffdf53f1771d83d4c](https://github.com/oramada/rse-lean/tree/e6db4a283a0bbed4878de72ffdf53f1771d83d4c). It contains all four proof orders, the Order IV signatures and axiom audit, and the pinned build configuration.
 
-**Bundle SHA-256** `a3657d9ea4543311d03eb9ce16fb01fbb874087f0f2a72a9e83fa9e908b37112`
-
-Run the following with Git, Elan, and access to the GitHub repository.
-
-```sh
+~~~sh
 git clone https://github.com/oramada/rse-lean.git rse-lean-checkout
-git -C rse-lean-checkout checkout --detach 7b453888484b6e0803fcdcf253055a472b3daadf
+git -C rse-lean-checkout checkout --detach e6db4a283a0bbed4878de72ffdf53f1771d83d4c
 cd rse-lean-checkout/lean
+lake clean rse
 lake build
-```
+lake env lean RSE/Fixtures.lean
+lake env lean RSE/Representation/AxiomAudit.lean
+lake env lean RSE/Representation/Signatures.lean
+~~~
 
-To clone the bundle locally, run `git clone lean/reproducibility/rse-lean.bundle rse-lean-checkout` from the directory containing this appendix and continue at the checkout command. A first build may fetch the dependencies pinned by the Lake manifest. The project uses Lean `v4.19.0` and mathlib commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The [build instructions](lean/README.md) give the cache setup. To rebuild the project modules while retaining the installed dependencies, use `lake clean rse && lake build`. [Toolchain](lean/lean-toolchain) · [Lake manifest](lean/lake-manifest.json)
+The toolchain is Lean v4.19.0 and mathlib is pinned at c44e0c8ee63ca166450922a373c7409c5d26b00b. The clean source-snapshot build and all 10 legacy fixture checks passed. The audits cover 23 Order I, 97 Order II, 72 Order III, and 76 Order IV declarations. Their union of reported axioms is propext, Classical.choice, and Quot.sound. [Build instructions](lean/README.md) · [Toolchain](lean/lean-toolchain) · [Lake manifest](lean/lake-manifest.json) · [Order I audit](lean/RSE/Results.lean) · [Order II audit](lean/docs/ORDER_II_AXIOMS.txt) · [Order III audit](lean/docs/ORDER_III_AXIOMS.txt) · [Order IV audit](lean/docs/ORDER_IV_AXIOMS.txt)
 
-A clean build of the detached bundle commit passed with the pinned dependency cache. It rebuilt all project modules and ran 23 Order I, 97 Order II, and 72 Order III axiom checks. Across those 192 checks, the only reported axioms were `propext`, `Classical.choice`, and `Quot.sound`. [Order I audit](lean/RSE/Results.lean) · [Order II audit](lean/docs/ORDER_II_AXIOMS.txt) · [Order III audit](lean/docs/ORDER_III_AXIOMS.txt)
+The historical Orders I–III [portable Git bundle](lean/reproducibility/rse-lean.bundle) pins [commit 7b453888484b6e0803fcdcf253055a472b3daadf](https://github.com/oramada/rse-lean/tree/7b453888484b6e0803fcdcf253055a472b3daadf), with bundle SHA-256 a3657d9ea4543311d03eb9ce16fb01fbb874087f0f2a72a9e83fa9e908b37112.
 
-[Manuscript](main.tex) · [Order I specification](RSE_Lean_Proof_Order.md) · [Order II specification](RSE_Lean_Proof_Order_II_General_Theory.md) · [Order III specification](RSE_Lean_Proof_Order_III_Predictive_Organization.md)
+[Manuscript](main.tex) · [Order I specification](RSE_Lean_Proof_Order.md) · [Order II specification](RSE_Lean_Proof_Order_II_General_Theory.md) · [Order III specification](RSE_Lean_Proof_Order_III_Predictive_Organization.md) · [Order IV full proof notes](lean/docs/ORDER_IV_PROOFS.md)
