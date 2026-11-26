@@ -2,6 +2,8 @@
 
 The three flagship results follow a progression. **Order I** gives an exact separation in downstream supervision under bounded observation. **Order II** gives a working-memory separation when both learners read every token. **Order III** gives an exact, pretraining-free winner rule for a specified exposure and task law. The proofs below use finite probability spaces and state the observation, oracle, or memory assumptions at the point where they are used.
 
+Three further Order II theorems establish the effect of following semantic links under a matched budget cap, the cost of acquiring information before the task is known, and sufficient conditions for local causal agreement to compose across a directed acyclic computation.
+
 The Lean blocks give source signatures for the corresponding declarations. The surrounding namespaces and implicit parameters are stated in prose. The [commit-pinned Lean snapshot](#reproduce-the-verified-project) contains the proof bodies, supporting lemmas, audits, and build configuration.
 
 ## Common lemma — exact adaptive labels on a product posterior
@@ -290,6 +292,152 @@ theorem iid_public_predictive_order_sign_exact [Fintype S] (first second : Law S
     a₁ - a₂ = (1-c) * (φ₁ - φ₂) ∧ (a₂ < a₁ ↔ φ₂ < φ₁) ∧ (a₁ = a₂ ↔ φ₁ = φ₂)
 ```
 
+## 4. Order II — recursion improves acquisition at a matched budget cap
+
+### Mathematical statement
+
+Use the paired depth-two forest from Section 2 with $d\ge1$ roots. Let $G$ be a finite additive abelian group of size $q$, and fix an injective value encoding $\operatorname{enc}:G\to\mathrm{String}$. Draw the library $\Theta$ uniformly from $G^d$. Root $j$ has a fixed definition $x_j$ and a link to its unique child. The child has definition $[\operatorname{enc}(\Theta_j),\mathrm{pad}]$ and no outgoing links. Every block costs seven tokens. The root definitions, IDs, and links are fixed independently of $\Theta$.
+
+Compare the depth-one selector, which can retrieve only the roots, with the depth-two selector, which can follow their links. Both have auxiliary cap $14d$ and both serialize their selected blocks in level order with the same EOS. Call the resulting streams $D_{\mathrm{direct}}(\Theta)$ and $D_{\mathrm{recursive}}(\Theta)$.
+
+**Theorem.** For every fixed $i\in\{0,\ldots,d-1\}$ and every direct predictor $f$, $\Pr[f(D_{\mathrm{direct}}(\Theta))=\Theta_i]=1/q$. There exists a recursive predictor $g$ with $\Pr[g(D_{\mathrm{recursive}}(\Theta))=\Theta_i]=1$.
+
+### Proof
+
+All $d$ root IDs are distinct and their lookups succeed. The initial cap covers all $14d$ tokens of the possible root and child blocks. In each arm the first layer therefore accepts all roots in order. The depth-one arm ends after that layer and spends $7d$. The depth-two arm still has $7d$ tokens of budget, and each root supplies a distinct fresh child ID. The second layer accepts all $d$ children in order and the selector spends exactly $14d$. Both arms use the same level serialization. The difference between their observable records is produced by selection.
+
+The direct stream consists entirely of the fixed root blocks and EOS, so it is the same list $t_0$ for every library. For any $f$, the output $b=f(t_0)$ is fixed. Exactly $q^{d-1}$ of the $q^d$ possible libraries have $\Theta_i=b$, giving success $1/q$. Conditioning on any independent random seed gives the same bound for randomized predictors.
+
+In the recursive stream, child $i$ follows the $d$ roots and $i$ earlier children. Its first definition word is at zero-based position $7(d+i)+3$. That word is $\operatorname{enc}(\Theta_i)$. Inverting $\operatorname{enc}$ on its image determines $\Theta_i$ for every possible library and yields success one. ∎
+
+**Supervision consequence.** With a fixed target $i$ and access to the same exact coordinate labels as in (1), a target accuracy greater than $1/q$ requires one label in the direct arm and zero in the recursive arm. If instead a uniform test index is drawn after the label phase, the direct posterior has $R=\varnothing$. Equation (1) then gives optimal direct accuracy
+$$
+\frac1q+\left(1-\frac1q\right)\frac{\min(k,d)}{d}.
+$$
+For $q\ge2$ and $1/q<a\le1$, the direct minimum is $\lceil d(a-1/q)/(1-1/q)\rceil$, whereas the recursive minimum is zero because the full recursive stream determines all coordinates. These thresholds are mathematical corollaries of the zero-label Lean declaration and the product-posterior result in (1).
+
+The matched resource is the auxiliary cap. The two arms spend different numbers of tokens. The conclusion concerns direct retrieval restricted to the resolved roots. A global retriever allowed to look up every root and child ID can emit the same recursive records in the same order within $14d$. [Depth-one acceptance](lean/RSE/Advanced/RecursiveSelection.lean#L6) · [Coverage separation](lean/RSE/Advanced/RecursiveSelection.lean#L19) · [Global retrieval witness](lean/RSE/Advanced/RecursiveSelection.lean#L36) · [Payload positions](lean/RSE/Advanced/TraversalBridge.lean#L412)
+
+### Exact Lean signature
+
+The declaration is in `RSE.Advanced` with the definitions from `RSE.Latent` in scope. `probability (Library d A)` uses the uniform law on the full library. [Zero-label separation](lean/RSE/Advanced/RecursiveSelection.lean#L53)
+
+```lean
+theorem recursive_selection_latent_transfer_gap [AddCommGroup A] [Fintype A] [DecidableEq A]
+    (encode : A → String) (injective : Function.Injective encode) (x : Nat → String) (i : Fin d) :
+    (∀ predict : List Token → A, probability (Library d A)
+      (fun θ => θ i = predict (directTokens x (printValues encode θ) d)) = chance A) ∧
+    ∃ predict : List Token → A, probability (Library d A)
+      (fun θ => θ i = predict (referenceTokens .level x (printValues encode θ) d)) = 1
+```
+
+## 5. Order II — shared acquisition versus acquisition after task revelation
+
+### Mathematical statement
+
+Let $\Theta,T,U,Q,A,O$ be finite sets of worlds, pretraining transcripts, tasks, test queries, answers, and common acquisition actions, with $A$ nonempty. Draw a world $\theta$ from a prior $\mu$, a transcript $t$ from the law $K_\theta$, and a task $u$ from a fixed law $\nu$ independently of the world and transcript. After acquisition, draw the final query $q$ from the test law for $u$. The reward is one when the readout returns the target value $a^*(\theta,u,q)\in A$ and zero otherwise. A shared policy can choose up to $k$ actions using $t$ and the preceding answers, and its final readout can use both $u$ and $q$. A task-specific policy also knows $u$ during acquisition and may use its finite action set $D_u$.
+
+For each $u$, there is a map $\ell_u:O\to D_u$. At every world, the task oracle's answer to $\ell_u(o)$ equals the common oracle's answer to $o$. Put $A(s,u)$ for the success of shared policy $s$ evaluated on task $u$, and $V_u$ for the optimum of the task-specific acquisition policy on that task at budget $k$.
+
+**Theorem.** Both optima are attained, and
+$$
+V_{\mathrm{shared}}
+=\max_s\sum_u\nu(u)A(s,u)
+\quad\le\quad
+\sum_u\nu(u)V_u
+=V_{\mathrm{specific}}.
+\tag{8}
+$$
+The exact gap satisfies
+$$
+V_{\mathrm{specific}}-V_{\mathrm{shared}}
+=\min_s\sum_u\nu(u)\bigl[V_u-A(s,u)\bigr].
+\tag{9}
+$$
+In particular, equality holds exactly when one shared acquisition policy is optimal on every task with positive probability.
+
+### Proof
+
+A bounded acquisition strategy is a finite tree. A leaf gives a readout. An action node chooses a legal action and has one continuation for each possible answer. The sets of trees at depth zero are finite and nonempty because the readout's arguments are finite and a constant answer exists. At depth $k+1$, the set is the union of leaves and action nodes whose continuations are drawn from finite sets of depth-$k$ trees. Induction gives finiteness. Choosing one tree for each $t$, or for each $(u,t)$ in the task-specific model, also gives finite nonempty policy sets. Consequently the shared optimum and each $V_u$ are attained.
+
+Fix a shared tree and a task $u$. Replace every common action $o$ in the tree by $\ell_u(o)$, and substitute $u$ into each readout. This gives a legal task-specific tree of the same depth. A leaf returns exactly the shared answer for $(u,q)$. At an action node the two oracles return the same value by compatibility, so both runs continue on the corresponding branch. Induction on depth gives equality of predictions for every world, transcript, and query. Thus $A(s,u)\le V_u$ for each $s,u$. Averaging over $\nu$ and maximizing gives (8). A family of task-specific trees attaining every $V_u$ attains the average on the right.
+
+To obtain (9), subtract the maximum defining $V_{\mathrm{shared}}$ from the constant $\sum_u\nu(u)V_u$. All summands of the minimizing deficit are nonnegative by the specialization argument. The finite minimum is zero exactly when its attaining policy has zero deficit for every $u$ with $\nu(u)>0$. This gives the equality criterion. ∎
+
+Equations (9) and the equality criterion are mathematical consequences of the finite attainment and pointwise specialization in the checked results. They allow the general action sets to differ. The example below isolates task timing by giving both arms the same coordinate oracle. The Lean theorem concerns acquisition actions and task-aware readout. Using the same comparison for a layout decision requires specifying the layouts as admissible choices in an acquisition model. [Specialization identity](lean/RSE/Advanced/SharedAcquisition.lean#L22) · [Attained optima](lean/RSE/Advanced/SharedAcquisition.lean#L63)
+
+### Exact strict example
+
+Let the world be two independent fair bits $(B_0,B_1)$, the pretraining transcript be constant, and the task ask for $B_U$ for an independent uniform $U\in\{0,1\}$. Every action reveals one chosen bit exactly. With one action, a shared policy must either stop or fix its queried index $j$ before $U$ is known. Stopping gives accuracy $1/2$. Querying $j$ gives certainty on $U=j$. Conditional on the response, the other bit is still uniform, so every predictor has accuracy $1/2$ on $U\ne j$. Returning the acquired value for its own task and guessing zero for the other attains
+$$
+V_{\mathrm{shared}}=\tfrac12\cdot1+\tfrac12\cdot\tfrac12=\tfrac34.
+$$
+The task-specific policy queries $U$ and attains $V_{\mathrm{specific}}=1$, giving an exact gap of $1/4$. It follows that perfect accuracy needs two shared queries and one task-specific query in this example. Zero queries give only chance. [Strict example in Lean](lean/RSE/Advanced/SharedAcquisition.lean#L144)
+
+### Exact Lean signatures
+
+The declarations are in `RSE.Advanced`. The general theorem uses `{Θ T U Q A O : Type u}` and `{Act : U → Type u}`, where `Act u` is the mathematical $D_u$.
+
+```lean
+theorem shared_and_task_specific_optima [Fintype Θ] [Fintype T] [Fintype U]
+    [Fintype Q] [Fintype A] [Nonempty A] [Fintype O] [∀ u, Fintype (Act u)]
+    (problem : (u : U) → Problem Θ Unit Q A (Act u)) (common : Θ → O → A)
+    (legal : ∀ u, O → Act u)
+    (agree : ∀ u θ o, (problem u).oracle θ () (legal u o) = common θ o)
+    (prior : Law Θ) (pretrain : Θ → Law T) (tasks : Law U) (k : Nat) :
+    let shared := sharedAcquisitionScore (fun u => (problem u).test ())
+      (fun θ u => (problem u).target θ ()) common prior pretrain tasks (k := k)
+    ∃ (s : T → Strategy (U × Q) A O k) (p : ∀ u, T → Strategy Q A (Act u) k),
+      (∀ r, shared r ≤ shared s) ∧
+      (∀ r : ∀ u, T → Strategy Q A (Act u) k,
+        expect tasks (fun u => score (problem u) prior pretrain () (r u)) ≤
+          expect tasks (fun u => score (problem u) prior pretrain () (p u))) ∧
+      shared s ≤ expect tasks (fun u => score (problem u) prior pretrain () (p u))
+```
+
+```lean
+theorem shared_acquisition_strict_example :
+    (∀ s : TwoBitShared, twoBitSharedScore s ≤ 3/4) ∧
+    (∃ s : TwoBitShared, twoBitSharedScore s = 3/4) ∧
+    (∃ policy : Fin 2 → Unit → Strategy Unit (ZMod 2) (Fin 2) 1,
+      expect (Information.uniform (Fin 2)) (fun u =>
+        score (twoBitTask u) (Information.uniform TwoBitWorld) (fun _ => point ()) () (policy u)) = 1) ∧
+    (3/4 : ℝ) < 1
+```
+
+## 6. Order II — local causal commutation implies global agreement
+
+### Mathematical statement
+
+Index the nodes of a directed acyclic computation in topological order, so any parent of node $i$ has index $j<i$. Let $\ell_i\in L$ and $h_i\in H$ be the realized low- and high-level node values, $\alpha_i:L\to H$ the abstraction at $i$, and $F_i:H^{\{j:j<i\}}\to H$ the high-level update. Each $F_i$ may ignore earlier nodes that are outside its parent set. A surgical intervention assigns a common high-level value $\eta_i\in H$ at a targeted node and otherwise leaves that node's update in place.
+
+Assume the high-level trace follows $F_i$ at untargeted nodes and equals $\eta_i$ at targeted nodes. Assume the low-level trace satisfies the corresponding equality after abstraction: $\alpha_i(\ell_i)=F_i((\alpha_j(\ell_j))_{j<i})$ at untargeted nodes and $\alpha_i(\ell_i)=\eta_i$ at targeted nodes. The untargeted equation is local commutation along the realized trace. The targeted equation is intervention compatibility.
+
+**Theorem.** Under these assumptions, $\alpha_i(\ell_i)=h_i$ for every node $i$.
+
+### Proof
+
+Proceed by strong induction on $i$. At a targeted node both the abstracted low-level value and the high-level value equal the assigned value $\eta_i$. At an untargeted node, the induction hypothesis gives $\alpha_j(\ell_j)=h_j$ for every $j<i$. The two predecessor tuples are equal by equality in every coordinate. Applying the same $F_i$ to these equal tuples gives equal outputs. The assumptions identify those outputs with $\alpha_i(\ell_i)$ and $h_i$. At $i=0$ the predecessor tuple is empty and the same argument uses no prior equality. Induction proves agreement at every node, and hence any readout of the agreed abstracted values agrees as well. ∎
+
+The theorem applies to each intervention for which the two realized traces satisfy the stated assumptions. A condition quantified over every allowed parent tuple and every compatible intervention is sufficient to apply it across an intervention family. The Lean theorem itself assumes the two realized step equations for the common intervention.
+
+**Why single-site checks are insufficient.** Take baseline inputs $(a,b)=(\mathrm{false},\mathrm{false})$, low output $a\land b$, and high output always false. Replacing only $a$ leaves $b$ false, so both outputs are false for either replacement value. Replacing only $b$ has the same property. The joint intervention $(a,b)=(\mathrm{true},\mathrm{true})$ gives low output true and high output false. These single-site tests therefore fail to establish the local commutation premise at the jointly reached parent configuration. [Lean counterexample](lean/RSE/CausalComposition.lean#L18)
+
+### Exact Lean signature
+
+The declaration is in `RSE.Advanced` with implicit types `L` and `H`. `Fin i` indexes the earlier nodes, and `intervene i` is `some` at a surgically assigned node and `none` elsewhere. [Topological induction](lean/RSE/Advanced/AbstractionComposition.lean#L12)
+
+```lean
+theorem dag_local_commutation_implies_global (α : Nat → L → H)
+    (low : Nat → L) (high : Nat → H)
+    (equation : (i : Nat) → (Fin i → H) → H)
+    (intervene : Nat → Option H)
+    (highStep : ∀ i, high i = (intervene i).getD (equation i (fun j => high j.val)))
+    (lowStep : ∀ i, α i (low i) =
+      (intervene i).getD (equation i (fun j => α j.val (low j.val)))) :
+    ∀ i, α i (low i) = high i
+```
+
 ## Theorem dependency map
 
 An arrow records a mathematical dependency or a reuse of a verified construction. Each box names the corresponding part of the Lean project. The full Lake entry point imports the three audited result modules.
@@ -300,11 +448,15 @@ flowchart TD
   I2["I · LatentWorld and AccessSeparation<br/>tagged windows and mask reindexing"]
   I3["I · DelayedTransfer<br/>adaptive trace fibers"]
   I4["I · SampleComplexity<br/>latent label separation"]
+  I5["I · CausalComposition<br/>local transitions and joint-intervention counterexample"]
   II1["II · TraversalBridge and TraversalObservations<br/>literal RSE blocks and window equivalence"]
   II2["II · AdaptiveLabels and CoverageScaling<br/>weighted optimum and recovered sets"]
   II3["II · ResourceLimits<br/>Walsh orthogonality and one-way bound"]
   II4["II · GroupedStreaming<br/>physical full-stream memory gap"]
   II5["II · WindowGeometry<br/>exact boundary-clipped hit count"]
+  II6["II · RecursiveSelection<br/>same-cap acquisition separation"]
+  II7["II · SharedAcquisition<br/>timing of task revelation"]
+  II8["II · AbstractionComposition<br/>topological causal agreement"]
   III1["III · LayoutSpec and Accessibility<br/>legal layouts and hyperedge visibility"]
   III2["III · HyperedgePosterior<br/>proper shares and uniform fibers"]
   III3["III · PublicExposure<br/>optimal accuracy and exact winner"]
@@ -319,6 +471,9 @@ flowchart TD
   II5 --> II1
   II1 --> II4
   II3 --> II4
+  II1 --> II6
+  I3 --> II7
+  I5 --> II8
   I1 --> III1
   II5 --> III1
   I2 --> III2
@@ -328,7 +483,7 @@ flowchart TD
   III1 --> III4
 ```
 
-The **physical traversal** arrows connect the Order I selector to the explicit Order II paired-record forest. The **posterior** arrows carry the adaptive label argument from independent pairs to weighted tasks and then to multi-share mechanisms. The **geometry** arrows connect a public window law to computable exposure probabilities. The full-stream separation also uses its own communication lower bound, and the exact optimizer certificates concern the declared score. [Traversal bridge](lean/RSE/Advanced/TraversalBridge.lean#L143) · [Weighted posterior optimum](lean/RSE/Advanced/AdaptiveLabels.lean#L267) · [Mask-shift likelihood](lean/RSE/Predictive/HyperedgePosterior.lean#L183) · [Lean entry point](lean/RSE.lean)
+The paired-record forest supports both the physical streaming result and the comparison of root-only selection with depth-two recursion. The adaptive label argument carries from independent pairs to weighted tasks and multi-share mechanisms. It also bounds the shared policy in the two-bit timing example. The causal branch carries the single-site counterexample into the analysis of topological composition. The geometry branch connects public window laws to computable exposure probabilities. [Traversal bridge](lean/RSE/Advanced/TraversalBridge.lean#L143) · [Weighted posterior optimum](lean/RSE/Advanced/AdaptiveLabels.lean#L267) · [Mask-shift likelihood](lean/RSE/Predictive/HyperedgePosterior.lean#L183) · [Lean entry point](lean/RSE.lean)
 
 ## Formal verification ledger
 
@@ -346,14 +501,16 @@ Each **Proved** row identifies kernel-checked declarations and the hypotheses th
 | II | `linear_information_rank_law`, `graph_incidence_rank`, `rank_target_adaptive_label_complexity` | Proved | Finite-field adaptive measurements with fresh independent masks. Information counts the rank of the effective quotient maps along the realized transcript. The closed rank-to-label threshold uses a uniform nonzero test functional and a complete exact linear oracle. [Linear information](lean/RSE/Advanced/LinearInformation.lean) · [Incidence specialization](lean/RSE/Advanced/LinearSpecializations.lean) · [Optimal labels](lean/RSE/Advanced/LinearRankOptimality.lean) |
 | II | `finite_pinsker`, `mutual_information_leakage_corollary` | Proved | Finite laws with the domination hypothesis for finite KL. Taking the independent product of the full transcript and library marginals gives the $\sqrt{I/2}$ accuracy perturbation. [Pinsker and leakage](lean/RSE/Advanced/Pinsker.lean) |
 | II | `rse_full_stream_memory_separation`, `grouped_level_physical_memory` | Proved | One pass over the physical RSE stream, public token position, finite independent seed, no labels, independent uniform input bits, and a group supplied after the scan. The second declaration allows any independent distribution on the group. [Grouped streaming proof](lean/RSE/Advanced/GroupedStreaming.lean) |
-| II | `recursive_selection_latent_transfer_gap`, `shared_and_task_specific_optima`, `dag_local_commutation_implies_global` | Proved | Separate models for root-only versus recursive retrieval, shared versus task-specific acquisition, and topologically ordered compositional reuse under commuting updates. [Selection](lean/RSE/Advanced/RecursiveSelection.lean) · [Objective timing](lean/RSE/Advanced/SharedAcquisition.lean) · [Compositional abstraction](lean/RSE/Advanced/AbstractionComposition.lean) |
+| II | `recursive_vs_local_retrieval_coverage_gap`, `recursive_selection_latent_transfer_gap` | Proved | Depth one and depth two use the same auxiliary cap and level order in the explicit forest. Uniform independent child values give direct accuracy $1/q$ and recursive accuracy one at zero labels. The supervision thresholds in Section 4 follow by applying (1). [Coverage](lean/RSE/Advanced/RecursiveSelection.lean#L19) · [Zero-label separation](lean/RSE/Advanced/RecursiveSelection.lean#L53) |
+| II | `shared_and_task_specific_optima`, `shared_acquisition_strict_example` | Proved | Finite bounded strategies and oracle-compatible common actions. Shared readout sees the task, which is independent of pretraining. The identical-oracle two-bit example has one-label accuracies $3/4$ and one, respectively. The equality criterion follows from attainment and specialization. [Attainment](lean/RSE/Advanced/SharedAcquisition.lean#L63) · [Strict example](lean/RSE/Advanced/SharedAcquisition.lean#L144) |
+| II | `dag_local_commutation_implies_global`, `single_site_not_multi_site_counterexample` | Proved | Topological equations and matching surgical assignments on the realized traces imply nodewise agreement. Boolean conjunction exhibits a joint parent configuration that single-site tests at the baseline miss. [Compositional abstraction](lean/RSE/Advanced/AbstractionComposition.lean#L12) · [Joint-intervention counterexample](lean/RSE/Advanced/AbstractionComposition.lean#L87) |
 | III | `proper_share_subset_uniform`, `fresh_hyperedge_transcript_posterior` | Proved | Uniform finite additive-group secrets, fresh independent masks across observations and mechanisms, and a public exposure law independent of secrets. Posterior equality applies at supported transcripts. [Share posterior](lean/RSE/Predictive/HyperedgePosterior.lean) |
 | III | `public_exposure_adaptive_topk_optimal`, `iid_public_predictive_order_sign_exact`, `hyperedge_finite_label_requirement` | Proved | The exact label optimum averages over the joint recovered set. IID draws give the saturated comparison. The executable threshold uses an exact rational curve with an explicit unreachable result. [Public exposure](lean/RSE/Predictive/PublicExposure.lean) · [Executable threshold](lean/RSE/Predictive/FiniteLabelSearch.lean) |
 | III | `hyperedge_hit_probability_exact`, `bounded_loss_excess_sum`, `xor_information_synergy` | Proved | Uniform windows count eligible starts. Directed loss conditions on actually reached positions and retained predecessors. The XOR example gives $\log 2$ joint information and zero individual information. [Geometry](lean/RSE/Predictive/Accessibility.lean) · [Directed loss](lean/RSE/Predictive/AutoregressiveAccess.lean) · [Counterexamples](lean/RSE/Predictive/NonIdentifiability.lean) |
 | III | `certified_slot_layout_at_least_random` | Proved | Equal record slots, an exact combinatorial conditional expectation, and rational weights. The result guarantees the random-permutation mean for that objective. [Derandomized layout](lean/RSE/Predictive/Derandomize.lean) |
 | III | `reference_organizer_preserves_document`, `optimizer_score_ge_each_seed`, `uncapped_optimizer_adjacent_local_optimum`, `optimizer_certified_surrogate_gap` | Proved | Optimize legal whole-block permutations after selection. The capped optimizer dominates its seeds in the declared score. The uncapped guarantee concerns adjacent swaps. Enumeration certifies the exact small-instance surrogate gap. [Lean organizer](lean/RSE/Predictive/LocalOptimizer.lean) · [Exact oracle](lean/RSE/Predictive/ExactOracle.lean) |
 | III | `surrogate_regret_bound`, `compatible_mixture_stability`, `amortized_weak_break_even`, `restricted_resource_optimum` | Proved | Regret assumes a uniform affine calibration error. Mixture stability compares compatible feature spaces. Break-even uses declared cost and saving inputs. The resource optimum is over the explicit finite access grid. [Robust prediction](lean/RSE/Predictive/RobustPrediction.lean) · [Mixture stability](lean/RSE/Predictive/CrossCorpus.lean) · [Resource economics](lean/RSE/Predictive/ResourceEconomics.lean) |
-| I–III | Held-out Transformer transfer, calibration, and measured deployment savings | Empirical | These questions require data from actual training, evaluation, and resource measurements. The finite theorems supply precise hypotheses and evaluation targets. |
+| I–III | Measurable benefits in neural-network training, held-out transfer, and deployment | Empirical | Test selection depth, serialization, and task timing as distinct interventions. Quantify transfer, calibration, and resource use on actual training and evaluation runs. |
 | I–III | Conformance against the original external Python fixture and optional stronger layout results | Outside the pinned Lean verification | The project supplies its own Lean fixtures and exact reference organizer. The independent Python fixture and the optional stronger claims are tracked separately in the source ledgers. |
 
 Full indexes and audits. [Order I theorem index](lean/docs/THEOREMS.md) · [Order II ledger](lean/docs/ORDER_II_RESULTS.md) · [Order III ledger](lean/docs/ORDER_III_RESULTS.md) · [Fixture report](lean/docs/FIXTURES.md)
