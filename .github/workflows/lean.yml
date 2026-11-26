@@ -15,3 +15,9 @@ jobs:
           use-mathlib-cache: true
           build: true
           test: false
+      - name: Check legacy fixtures and audit Order IV
+        working-directory: lean
+        run: |
+          lake env lean RSE/Fixtures.lean
+          lake env lean RSE/Representation/AxiomAudit.lean
+          lake env lean RSE/Representation/Signatures.lean

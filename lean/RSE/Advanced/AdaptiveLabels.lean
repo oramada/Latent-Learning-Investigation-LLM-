@@ -219,14 +219,15 @@ theorem plan_lists_all [Zero A] (fallback : Fin d) (S : Finset (Fin d)) (base θ
       left
       simp [queryPlan, hi]
 
-theorem weighted_attained [AddCommGroup A] [Fintype A] [DecidableEq A]
+theorem weighted_queryPlan_attains [AddCommGroup A] [Fintype A] [DecidableEq A]
     (fallback : Fin d) (S : Finset (Fin d)) (base : Library d A) (w : Fin d → ℝ)
     (hn : ∀ i, 0 ≤ w i) (ht : ∑ i, w i = 1) (k : Nat) :
-    ∃ p : Policy d A, weightedAccuracy S base w p k = weightedOpt (chance A) w S k := by
+    weightedAccuracy S base w (queryPlan fallback S base (topSet w S k).val.toList) k =
+      weightedOpt (chance A) w S k := by
   classical
   let T := (topSet w S k).val
   let p := queryPlan fallback S base T.toList
-  refine ⟨p, le_antisymm (weighted_upper S base w hn ht p k) ?_⟩
+  refine le_antisymm (weighted_upper S base w hn ht p k) ?_
   rw [weighted_accuracy_decomposition, ← mean_const (Library d A) (weightedOpt _ w S k)]
   apply mean_mono
   intro free
@@ -263,6 +264,12 @@ theorem weighted_attained [AddCommGroup A] [Fintype A] [DecidableEq A]
   simp_rw [he]
   rw [weighted_partition w ht, weightedOpt, ← hs]
   exact add_le_add_left (mul_le_mul_of_nonneg_left (coveredWeight_mono w hn hsub) hc) _
+
+theorem weighted_attained [AddCommGroup A] [Fintype A] [DecidableEq A]
+    (fallback : Fin d) (S : Finset (Fin d)) (base : Library d A) (w : Fin d → ℝ)
+    (hn : ∀ i, 0 ≤ w i) (ht : ∑ i, w i = 1) (k : Nat) :
+    ∃ p : Policy d A, weightedAccuracy S base w p k = weightedOpt (chance A) w S k := by
+  exact ⟨_, weighted_queryPlan_attains fallback S base w hn ht k⟩
 
 theorem weighted_topk_optimal [AddCommGroup A] [Fintype A] [DecidableEq A]
     (fallback : Fin d) (S : Finset (Fin d)) (base : Library d A) (w : Fin d → ℝ)
