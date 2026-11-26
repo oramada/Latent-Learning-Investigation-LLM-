@@ -1,0 +1,53 @@
+{
+  "corpus_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+  "measurements": [
+    {
+      "accuracy": 0.20000000298023224,
+      "batch_loss": 0.31522953510284424,
+      "seconds": 18.32888841815293,
+      "step": 400
+    },
+    {
+      "accuracy": 0.20000000298023224,
+      "batch_loss": 0.3155866861343384,
+      "seconds": 36.61423940490931,
+      "step": 800
+    },
+    {
+      "accuracy": 0.23000000417232513,
+      "batch_loss": 0.31448256969451904,
+      "seconds": 51.35864471504465,
+      "step": 1200
+    },
+    {
+      "accuracy": 0.49000000953674316,
+      "batch_loss": 0.29966166615486145,
+      "seconds": 71.02372809313238,
+      "step": 1600
+    },
+    {
+      "accuracy": 0.9750000238418579,
+      "batch_loss": 0.24965724349021912,
+      "seconds": 88.8528120261617,
+      "step": 2000
+    },
+    {
+      "accuracy": 1.0,
+      "batch_loss": 0.24109746515750885,
+      "seconds": 107.06997049087659,
+      "step": 2400
+    }
+  ],
+  "primitive_documents_sha256": "f1b2d98a7cd578644d9ab99e961c2066b3cc73bf26221a6272c79431f318dad4",
+  "purpose": "isolated training recall diagnostic",
+  "training": {
+    "batch": 64,
+    "checkpoint_every": 400,
+    "learning_rate": 0.0005,
+    "pad_multiple": 16,
+    "primitive_per_batch": 0,
+    "seed": 2730,
+    "steps": 2400,
+    "warmup_steps": 20
+  }
+}

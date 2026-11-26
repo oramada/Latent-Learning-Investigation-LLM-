@@ -1,0 +1,13 @@
+{
+  "auxiliary_budget": 190,
+  "context": 320,
+  "development_partitions": {
+    "audit": 144,
+    "labels": 384,
+    "validation": 144
+  },
+  "reference_commit": "d1c25c30100291378418e11f63ec103164e51764",
+  "schema_version": 1,
+  "seed": 68312,
+  "status": "development"
+}

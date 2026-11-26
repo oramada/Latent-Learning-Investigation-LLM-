@@ -1,0 +1,17 @@
+{
+  "earlier_audit_sha256": "84843b83bd724676673255e5b14c1d0c206c7ac526fddfa402fe3df7bb4c0c64",
+  "files_sha256": {
+    "research/challenge.py": "2cc39a238e6b609e1947875f853e321310c105f119f87d2aeb966d6aa21917cd",
+    "research/challenge_baselines.py": "40f50a1d499eb60876a04e5523c5f04f53d7ec946f0bb52d96c27a092b87ea13",
+    "research/challenge_data.py": "588525c3d3f77fc6198a596be1276f3ce66cf4b82e9330f8510a4b1051900467",
+    "research/challenge_evaluation.py": "e39f5d464ea959c1bc06b124fd561b053d43336657a1d1249e5f87a65f92c15f",
+    "research/challenge_queue.sh": "24af11c2b93c9ed0fd7431cbc5fb67f260b3ffc27bf0f004187841e9ed3580cf",
+    "research/challenge_report.py": "3486147863b329a509d0ba7c0fceb29007aa47234ff3cebaca6ebfec3ad4e5ee",
+    "research/challenge_workflow.py": "3c5182e6e2ef12d72978d1853e39e60477d49eef309f152040a5542c44ff3fe0",
+    "research/challenge_worlds.py": "8d7f535d2eaa70a21dcd40fb801af7086f43ec7777344169d30a2fb3e4656227",
+    "research/diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "research/model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "research/train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "registration_file_sha256": "0d6bbaf077e04b4d0bc5c351fe4566abe6462d87a41248fe6b655b3b1f8805d7"
+}

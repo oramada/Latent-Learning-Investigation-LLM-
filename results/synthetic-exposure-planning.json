@@ -1,0 +1,74 @@
+{
+  "batch": 32,
+  "checked_up_to_step": 3000,
+  "common_exposure_checkpoints": [
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 2459616,
+        "canonical-rse": 2459616,
+        "level": 2459616,
+        "mechanism": 2459616,
+        "ordinary": 1296352,
+        "restatement": 2459616,
+        "tree": 2459616
+      },
+      "step": 537
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 4919232,
+        "canonical-rse": 4919232,
+        "level": 4919232,
+        "mechanism": 4919232,
+        "ordinary": 2592704,
+        "restatement": 4919232,
+        "tree": 4919232
+      },
+      "step": 1074
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 7378848,
+        "canonical-rse": 7378848,
+        "level": 7378848,
+        "mechanism": 7378848,
+        "ordinary": 3889056,
+        "restatement": 7378848,
+        "tree": 7378848
+      },
+      "step": 1611
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 9838464,
+        "canonical-rse": 9838464,
+        "level": 9838464,
+        "mechanism": 9838464,
+        "ordinary": 5185408,
+        "restatement": 9838464,
+        "tree": 9838464
+      },
+      "step": 2148
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 12298080,
+        "canonical-rse": 12298080,
+        "level": 12298080,
+        "mechanism": 12298080,
+        "ordinary": 6481760,
+        "restatement": 12298080,
+        "tree": 12298080
+      },
+      "step": 2685
+    }
+  ],
+  "document_counts": {
+    "composed": 4096,
+    "primitive": 200
+  },
+  "manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+  "mixed_step_period": 537,
+  "primitive_per_batch": 0,
+  "primitive_warmup_steps": 0
+}

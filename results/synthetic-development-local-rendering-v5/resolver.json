@@ -1,0 +1,7 @@
+{
+  "anchors": {
+    "ordered": "ordered-input",
+    "stage": "stage"
+  },
+  "policy": "left-to-right unambiguous synthetic grammar"
+}

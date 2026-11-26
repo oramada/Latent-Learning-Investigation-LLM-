@@ -1,0 +1,31 @@
+{
+  "auxiliary_budget": 71,
+  "calibration": "shared positional observations",
+  "calibration_examples_per_role": 1024,
+  "calibration_seed": 781211,
+  "context": 192,
+  "depth": 2,
+  "development_candidate_seed": 47764,
+  "development_cases": 1200,
+  "development_device_seed": 88769,
+  "development_partitions": {
+    "audit": 320,
+    "labels": 640,
+    "validation": 240
+  },
+  "motif_split_seed": 127305,
+  "motifs_per_reserved_split": 32,
+  "organizer_seeds": [
+    14,
+    28,
+    41
+  ],
+  "organizer_swap_cap": 32,
+  "reference_commit": "d1c25c30100291378418e11f63ec103164e51764",
+  "rule_seed": 45239,
+  "schema_version": 1,
+  "status": "development",
+  "training_devices": 4096,
+  "training_rewires": 256,
+  "training_seed": 812499
+}

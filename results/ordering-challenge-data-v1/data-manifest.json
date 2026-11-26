@@ -1,0 +1,190 @@
+{
+  "corpora": {
+    "calorimetry": {
+      "configuration_families": [
+        "calorimetry-graph-0",
+        "calorimetry-graph-1"
+      ],
+      "corpus_id": "calorimetry",
+      "documents": 384,
+      "lexicon_sha256": "81dbc7ea7f1b5c14e559e1509321efdfbed8c66faf96afe5bc0d89b233cb45cc",
+      "parameter_configurations_disjoint": true,
+      "records_file": "calorimetry/accepted-records.jsonl",
+      "records_sha256": "10d4492c0c87c32fdd69eb6e7a5bd588a795ecb52c62090510f3dac48304edf6",
+      "source_groups": [
+        "authored-calorimetry-lab-notes"
+      ],
+      "source_sha256": "a88858963cbfb77f4291946f12301698117f747594b527580a95b3d95b3e319d",
+      "statistics": {
+        "different_order_documents": 384,
+        "emitted_tokens": 78315,
+        "records": 1536
+      },
+      "tasks": {
+        "outcome-0": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "equilibrium temperature",
+          "evaluation_source_group": "authored-calorimetry-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "7851b03c33a881812b48e0569bd5c25507a96507258bd721f7216791993a56b3",
+            "labels-train.jsonl": "845f96e3a8c7285260162f81f1be5dc1f919599c8c28afafe76340715db53b08",
+            "labels.jsonl": "41c080155f38cb762adca49102b5a4d7cb262f957f8a76983a735b7772bbbed4",
+            "validation.jsonl": "7fd0cac0eccd6e4fb6fd307c246566d187e38622e629d84dc803b9e5a64edf36"
+          },
+          "reserved_configuration_family": "calorimetry-graph-2",
+          "seen_training_topology": false
+        },
+        "outcome-1": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "heat released by the first sample",
+          "evaluation_source_group": "authored-calorimetry-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "3694a2209e3fc42f883d27397cbab9a534c195479cb674fa1131a9fac58da51c",
+            "labels-train.jsonl": "4c63f2f28f6aa0f82576d9acbea28cd3e2526ba300be595b36cb826e93a5ed33",
+            "labels.jsonl": "89a6649985b103fd99507e06263ed61e8c459abc28bfae7701b7faca86d48261",
+            "validation.jsonl": "be08c06f4f7b983620ed99e0c4208c636af936e49769caea2e14eab8f73d9df2"
+          },
+          "reserved_configuration_family": "calorimetry-graph-2",
+          "seen_training_topology": false
+        }
+      },
+      "tokenizer_sha256": "9aeddedaa83ae0a373d8be994a03224d9e4cd8cbddb38bb3e249b186fc910acd"
+    },
+    "circuits": {
+      "configuration_families": [
+        "circuits-graph-0",
+        "circuits-graph-1"
+      ],
+      "corpus_id": "circuits",
+      "documents": 384,
+      "lexicon_sha256": "04174e9101e7fbe56568c03bf229f216ffe4ab3e75b25612f197f8a7900a99c5",
+      "parameter_configurations_disjoint": true,
+      "records_file": "circuits/accepted-records.jsonl",
+      "records_sha256": "dc9b047ab361f5e86ebb73b20cf68c9df8f7338beaa8979e773e4f31ab07380f",
+      "source_groups": [
+        "authored-circuits-lab-notes"
+      ],
+      "source_sha256": "983f74ac4b6a7bbc3f3c28aca005fc4a473c2ecad6c5cb34dbf2cec4ac2ace57",
+      "statistics": {
+        "different_order_documents": 384,
+        "emitted_tokens": 63267,
+        "records": 1536
+      },
+      "tasks": {
+        "outcome-0": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "supply current",
+          "evaluation_source_group": "authored-circuits-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "58050b12c357b257d2f4ac1f6ead1bb8cc5f395df5459480ec3e48dc8669ced0",
+            "labels-train.jsonl": "870743c7db528ef53a66b06d09413efed0017de86fa1586e78456533be356098",
+            "labels.jsonl": "55e4c35c837a246461ccf794c9d2502fc573a7cd853bd35da4d092888fd39424",
+            "validation.jsonl": "67725dbcae375d4463a916c94b8a2a8fb017716a2509e2760476f2765b2f0b4c"
+          },
+          "reserved_configuration_family": "circuits-graph-2",
+          "seen_training_topology": false
+        },
+        "outcome-1": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "voltage across the first resistor",
+          "evaluation_source_group": "authored-circuits-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "e3e072d17c1f2a9065e209c0dede4bb6bad6081e5c396c1883eda4ec9fac48d4",
+            "labels-train.jsonl": "26c5fee0f71c0315c5655e184c758722d08d542f8f1269112e09c5b377c1bfd7",
+            "labels.jsonl": "d24db8bd4b0db7eaf1a9b902cd76dcbcf3b7a8b34500529bd9d86bed78e1c8af",
+            "validation.jsonl": "38d4d0ef0b0e928dc0e6746b699d54f94504e3cd52499b40b58b448971dcd7c7"
+          },
+          "reserved_configuration_family": "circuits-graph-2",
+          "seen_training_topology": false
+        }
+      },
+      "tokenizer_sha256": "70e2d7f7170b47921dac4e737adc8ea076a47b20267e75f17426a0fd6b9f2189"
+    },
+    "levers": {
+      "configuration_families": [
+        "levers-graph-0",
+        "levers-graph-1"
+      ],
+      "corpus_id": "levers",
+      "documents": 384,
+      "lexicon_sha256": "24e92759843bcde735d2eb081bd4e9d429ec794adccbf8d35d60cf23008ce18c",
+      "parameter_configurations_disjoint": true,
+      "records_file": "levers/accepted-records.jsonl",
+      "records_sha256": "39d90eb9fa367cd21df06a9a0d89455ccf8aced0caa2d28e8447aa5f99fdd76c",
+      "source_groups": [
+        "authored-levers-lab-notes"
+      ],
+      "source_sha256": "4ebfaa53f75391868ac2de3b71a0050097011f9febf1996b325245cd57a1ca21",
+      "statistics": {
+        "different_order_documents": 384,
+        "emitted_tokens": 73157,
+        "records": 1536
+      },
+      "tasks": {
+        "outcome-0": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "clockwise moment of the loads",
+          "evaluation_source_group": "authored-levers-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "6a9ca9cc5ea6c5f814cbfffaf26bef9d778502fd3c5874ed2c2fb297e885c315",
+            "labels-train.jsonl": "a0da125e9d96a21555fe15c40a380d3a1927fc41a7398146fb7a75db3a750a44",
+            "labels.jsonl": "c1623d27ccea03f027f72172292497cd8f401830344db111f15e901147dc7c1f",
+            "validation.jsonl": "2ed6dc4aae66793e8d5b17945a6140f9b2fb84e9076460f0ea14853d53c19f72"
+          },
+          "reserved_configuration_family": "levers-graph-2",
+          "seen_training_topology": false
+        },
+        "outcome-1": {
+          "eligibility_exclusions": 0,
+          "eligible_counts": {
+            "items": 192,
+            "labels-train": 128,
+            "validation": 64
+          },
+          "endpoint": "upward reaction at the pivot",
+          "evaluation_source_group": "authored-levers-inspections",
+          "panel_files_sha256": {
+            "items.jsonl": "44a8a12bdd4807abc6bc53f528205db732b54537f8a985517ac6ab0a6587f00c",
+            "labels-train.jsonl": "f2444f0b750d4940b531fa6c05ebcc6007ee3cb1b008677f22f3dd3c46e317ed",
+            "labels.jsonl": "8599181ca20fca9ddf4e08ea3190ef3436d14ebf1919e3a684c3b4f083e00dbb",
+            "validation.jsonl": "a8bdf51b65e2cd43b419c63d4769c0a035c6e8a0e5f0c9a41f1911ba78ddd0db"
+          },
+          "reserved_configuration_family": "levers-graph-2",
+          "seen_training_topology": false
+        }
+      },
+      "tokenizer_sha256": "9dc63766b34378ac6e7c42fe658948fdee168159578d74996234781aa971f7be"
+    }
+  },
+  "implementation_sha256": {
+    "challenge_data.py": "2a6e2608e75b31333a1803fd6b496d8d6c96e91dad1ca6f642695731828c4abb",
+    "challenge_worlds.py": "79607f7cfddff843ef141a6e320287f57a6b8b3aa4b2bb4d03665e551a28fe63"
+  },
+  "schema_version": 1,
+  "settings_sha256": "49c87d70ea01d492d469837d4ee22b16267cb968413e831e10792afe497b8144"
+}

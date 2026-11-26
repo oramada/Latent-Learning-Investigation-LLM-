@@ -1,0 +1,42 @@
+{
+  "depth": 2,
+  "records": {
+    "energy-balance": {
+      "definition": "Heat released by warmer material balances heat gained by cooler material.",
+      "links": [
+        "equilibrium"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    },
+    "equilibrium": {
+      "definition": "Thermal contact continues until the participating materials have a common temperature.",
+      "links": [],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    },
+    "heat-capacity": {
+      "definition": "Heat capacity is the energy needed for a unit change in the sample temperature.",
+      "links": [
+        "heat-transfer"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    },
+    "heat-transfer": {
+      "definition": "Without phase changes the energy transferred is capacity times temperature change.",
+      "links": [
+        "energy-balance"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    },
+    "vessel": {
+      "definition": "An insulated vessel prevents heat exchange with its surroundings.",
+      "links": [
+        "energy-balance"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    }
+  },
+  "roots": [
+    "vessel",
+    "heat-capacity"
+  ]
+}

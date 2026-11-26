@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "phase": "development curriculum calibration",
+  "dataset": "synthetic-development-v1",
+  "reason": "The isolated-only diagnostic recovered all 200 primitive tables after 2400 updates. Mixed exposure failed to learn them in the first two versions.",
+  "seeds": [2730],
+  "arms": ["mechanism", "tree"],
+  "batch": 64,
+  "primitive_warmup_steps": 2400,
+  "primitive_per_batch": 32,
+  "steps": 3600,
+  "checkpoint_every": 600,
+  "warmup_steps": 20,
+  "factual_accuracy_for_alignment": 0.4
+}

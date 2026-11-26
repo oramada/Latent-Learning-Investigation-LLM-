@@ -1,0 +1,129 @@
+{
+  "datasets": {
+    "ordinary": {
+      "development_manifest_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+      "files_sha256": {
+        "items.jsonl": "a9a5abae4abff0d883c7f517e263fa8abfc973fc7101070b8140f42233ffda3f",
+        "labels.jsonl": "7543208e75939ce1388c20436ed2a7090fdfdc50aa9deaf8fe013685495c340b"
+      },
+      "statistics": {
+        "cases": 1152,
+        "families": [
+          {
+            "ambiguous": 0,
+            "eligible": 768,
+            "family": [
+              "ramp",
+              "push"
+            ],
+            "sampled": 384
+          },
+          {
+            "ambiguous": 0,
+            "eligible": 768,
+            "family": [
+              "spring",
+              "push"
+            ],
+            "sampled": 384
+          },
+          {
+            "ambiguous": 0,
+            "eligible": 3072,
+            "family": [
+              "ramp",
+              "spring",
+              "push"
+            ],
+            "sampled": 384
+          }
+        ],
+        "reference_methods": [
+          "work-energy",
+          "stage-wise Newton-force integration"
+        ],
+        "source_groups": [
+          "commissioning"
+        ]
+      }
+    },
+    "synthetic": {
+      "development_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+      "files_sha256": {
+        "items.jsonl": "0f84c9a030bdd65e25aae63dc7c4d032f09c5032e819be669de5b8f540fe56bd",
+        "labels.jsonl": "c6247fc5764b32a3af970c46f0a084d464f462714f1d9d46237a449d6c0c1a37"
+      },
+      "statistics": {
+        "cases": 1200,
+        "matched_rewirings": 587,
+        "reserved_motifs": 32,
+        "validation": {
+          "devices": 1200,
+          "motifs": 32,
+          "ordered_pair_counts_by_site": [
+            {
+              "0,1": 85,
+              "0,3": 39,
+              "0,5": 47,
+              "0,7": 109,
+              "1,0": 76,
+              "1,3": 44,
+              "1,4": 33,
+              "2,1": 77,
+              "2,3": 35,
+              "2,5": 31,
+              "3,2": 35,
+              "3,4": 74,
+              "3,5": 27,
+              "3,7": 36,
+              "4,3": 30,
+              "4,5": 34,
+              "4,6": 79,
+              "5,4": 36,
+              "5,7": 36,
+              "6,2": 84,
+              "6,4": 42,
+              "6,5": 34,
+              "7,2": 37,
+              "7,5": 40
+            },
+            {
+              "0,1": 47,
+              "0,2": 39,
+              "0,3": 38,
+              "0,5": 47,
+              "0,6": 64,
+              "0,7": 45,
+              "1,0": 33,
+              "1,5": 74,
+              "1,7": 46,
+              "2,0": 39,
+              "2,1": 31,
+              "2,4": 35,
+              "2,5": 38,
+              "3,1": 35,
+              "3,2": 32,
+              "3,6": 105,
+              "4,0": 37,
+              "4,1": 64,
+              "4,5": 42,
+              "5,3": 36,
+              "5,6": 36,
+              "6,0": 42,
+              "6,4": 42,
+              "6,5": 42,
+              "6,7": 34,
+              "7,1": 77
+            }
+          ],
+          "ordered_pairs_by_site": [
+            24,
+            26
+          ]
+        }
+      }
+    }
+  },
+  "plan_sha256": "0175c660c8a2d1904f84be12c12a22cb049412ddd724e42635b4524f58f1c90a",
+  "schema_version": 1
+}

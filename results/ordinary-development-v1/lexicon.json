@@ -1,0 +1,122 @@
+{
+  "applied-work": {
+    "definition": "Aligned constant force transfers energy in proportion to the distance it acts.",
+    "links": [
+      "motion-energy"
+    ],
+    "sense": "applied-work",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "brake-strip": {
+    "definition": "A brake strip slows motion through a force directed against the travel.",
+    "links": [
+      "opposing-force"
+    ],
+    "sense": "brake-strip",
+    "source": "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem"
+  },
+  "cart": {
+    "definition": "A rolling cart translates when its wheels travel along a supporting track.",
+    "links": [
+      "kinetic-energy"
+    ],
+    "sense": "cart",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "elastic-work": {
+    "definition": "Ideal spring work depends on stiffness and the square of the compression.",
+    "links": [
+      "motion-energy"
+    ],
+    "sense": "elastic-work",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-key-equations"
+  },
+  "entry-speed": {
+    "definition": "Approach speed describes motion before the cart reaches a new track section.",
+    "links": [
+      "kinetic-energy"
+    ],
+    "sense": "entry-speed",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "gravity-work": {
+    "definition": "Gravity does positive work during descent according to the vertical height lost.",
+    "links": [
+      "motion-energy"
+    ],
+    "sense": "gravity-work",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "kinetic-energy": {
+    "definition": "Translation energy increases with mass and with the square of the speed.",
+    "links": [
+      "motion-energy"
+    ],
+    "sense": "kinetic-energy",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "mass-setting": {
+    "definition": "The mass describes how much inertia the cart has during its travel.",
+    "links": [
+      "kinetic-energy"
+    ],
+    "sense": "mass-setting",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "motion-energy": {
+    "definition": "The work of all forces equals the change in energy of motion.",
+    "links": [
+      "kinetic-energy"
+    ],
+    "sense": "motion-energy",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "opposing-force": {
+    "definition": "A force against displacement removes motion energy as the object travels onward.",
+    "links": [
+      "stopping-distance"
+    ],
+    "sense": "opposing-force",
+    "source": "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem"
+  },
+  "push": {
+    "definition": "A steady push delivers work when its direction follows the resulting motion.",
+    "links": [
+      "applied-work"
+    ],
+    "sense": "push",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "ramp": {
+    "definition": "A smooth ramp can trade gravitational energy for motion during a descent.",
+    "links": [
+      "gravity-work"
+    ],
+    "sense": "ramp",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  },
+  "spring": {
+    "definition": "A compressed ideal spring releases stored energy as it moves toward equilibrium.",
+    "links": [
+      "elastic-work"
+    ],
+    "sense": "spring",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-key-equations"
+  },
+  "stopping-distance": {
+    "definition": "A constant opposing force stops motion after its work removes initial energy.",
+    "links": [
+      "opposing-force"
+    ],
+    "sense": "stopping-distance",
+    "source": "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem"
+  },
+  "track": {
+    "definition": "The track provides a surface and guides the direction of cart motion.",
+    "links": [
+      "cart"
+    ],
+    "sense": "track",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+  }
+}

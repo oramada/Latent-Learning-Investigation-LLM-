@@ -1,0 +1,80 @@
+{
+  "arms": {
+    "canonical-direct": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    },
+    "canonical-rse": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    },
+    "level": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    },
+    "mechanism": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    },
+    "ordinary": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 6144,
+        "82": 1024
+      },
+      "tokens": 567800
+    },
+    "restatement": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    },
+    "tree": {
+      "documents": 7368,
+      "length_counts": {
+        "23": 200,
+        "78": 2048,
+        "82": 1024,
+        "149": 4096
+      },
+      "tokens": 858616
+    }
+  },
+  "original_corpus_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+  "phase": "synthetic development",
+  "shared_train_only_documents": {
+    "a": 1024,
+    "b": 1024,
+    "root": 1024
+  }
+}

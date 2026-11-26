@@ -1,0 +1,19 @@
+{
+  "build_module_sha256": "ef2a44fc62d18f323fd20271960c272794a612272442db8a53a765bc075f79fb",
+  "files_sha256": {
+    "configuration.json": "4e5c7ded0983b9cd99b8c7917ad052227cca3b81f1ca72450b71842691e016ac",
+    "corpus-statistics.json": "e94fc1449a240674cc8d5731203f4300426b4fd2f21e6a53a718ba877482a9fe",
+    "development-audit.jsonl": "39b7d2d71acadaa3a47dad9a05fe46483ae23aee78731c082f29bf8e13177b78",
+    "development-labels.jsonl": "7e0481bdc639af455ae6380685b425b43ca991db52b56c9e40e63c7b820de1e8",
+    "development-validation.jsonl": "8135d9d680b951ba5e50b7ae1ec461518116d182eb2ba66b6108b99e8e1db301",
+    "golden-production-example.json": "c0c1d1224f049b3cbfb4e714e3edb939063bb5a19f06b1f1a2d01565ecf0184c",
+    "lexicon.json": "a04695de880d5696e7461cd5b018701889b8af291f589c3111b554e2b6fc212c",
+    "pretraining.jsonl": "48b33eef11f035bbc5046446fc858eff820a053820656b6c20bdd7338667dfa0",
+    "resolver.json": "f6b050d67210a30a8c85d242a4dee80658ec0c725e9aaeccd0f96b90ab1de507",
+    "tokenizer.json": "7a6769077d4026f2e0c800d7c94caabe9f3c73ee2c01728542cca3ea9302d036",
+    "training-world.json": "e1fe561ee46ba25dea7d66b918ee7e823abb1f9557b80c54daa312263cbf6a6a"
+  },
+  "primary_config_sha256": "797dc8d106ac814376868bb46b3edc202b754fdd74806616461019f1567dca1a",
+  "schema_version": 1,
+  "source_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607"
+}

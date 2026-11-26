@@ -1,0 +1,1308 @@
+{
+  "approximate_parameter_flops": 22178856198733824,
+  "checkpoint_bytes": 12767619648,
+  "fixed_budget_attainment": [
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "calorimetry-8-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "calorimetry-8-outcome-1"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "calorimetry-25-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "calorimetry-25-outcome-1"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "circuits-8-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "circuits-8-outcome-1"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "circuits-25-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "circuits-25-outcome-1"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "levers-8-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "levers-8-outcome-1"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "levers-25-outcome-0"
+    },
+    {
+      "attainment": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "target_id": "levers-25-outcome-1"
+    }
+  ],
+  "fixed_target_accuracy": 0.75,
+  "organizer_elapsed_seconds": {
+    "calorimetry": 2.4524801620282233,
+    "circuits": 2.2405216828919947,
+    "levers": 2.4413886279799044
+  },
+  "per_family_prediction": {
+    "calorimetry": "tree",
+    "circuits": "tree",
+    "levers": "tree"
+  },
+  "preflight_projections": {
+    "calorimetry/25": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 6340646126223360.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 18.166640549898148,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.08074062466621398
+    },
+    "calorimetry/8": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 1892310161817600.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 7.30935177532956,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.0324860078903536
+    },
+    "circuits/25": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 4982334868684800.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 14.43404293153435,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.06415130191793045
+    },
+    "circuits/8": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 1487064268800000.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 5.652411044575274,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.025121826864778995
+    },
+    "levers/25": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 5737693115842560.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 16.488274151924998,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.073281218453
+    },
+    "levers/8": {
+      "arms": 8,
+      "independent_blocks": 2,
+      "rough_parameter_flops": 1712663927193600.0,
+      "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+      "seconds_per_arm": 6.64990114280954,
+      "steps_per_arm": 360,
+      "training_gpu_hours": 0.029555116190264623
+    }
+  },
+  "registration_sha256": "1eb4a790da02078747f94f02cc3f17b017b09dd55f60b9e3867c51044f4bae92",
+  "resource_limits": [
+    "causal pairings hold padded positions fixed within each scale",
+    "parameter FLOPs exclude attention and evaluation",
+    "energy and upstream human authoring effort are unavailable",
+    "capped targets with incomplete attainment cannot establish practical break-even savings"
+  ],
+  "same_compute_cost_observations": {
+    "calorimetry/25": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.438723554369062,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.65561917424202,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.58521189307794,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.464117276016623,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.4636143730022,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.482785725966096,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.84466034686193,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.518093545921147,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.737839037086815,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.529535031877458,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.79619842302054,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.524765578098595,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.834528164938092,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.462052751798183,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 395582721490944,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.560532405041158,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 395975866712064,
+          "checkpoint_bytes": 204815286,
+          "elapsed_training_seconds": 18.47720329184085,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ]
+    },
+    "calorimetry/8": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.444471186026931,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.446107556112111,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.462459797039628,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.473106767050922,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.4396130330860615,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.441655385773629,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.45769412163645,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.5642427881248295,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.442515483126044,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.488229677081108,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.482795583084226,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.477844014298171,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.434901125263423,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.577541465871036,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 118058189783040,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.474880500230938,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2575872
+        },
+        {
+          "approximate_parameter_flops": 118175520522240,
+          "checkpoint_bytes": 61150166,
+          "elapsed_training_seconds": 7.482795007992536,
+          "emitted_tokens": 2349450,
+          "padded_positions": 2578432
+        }
+      ]
+    },
+    "circuits/25": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.680861223023385,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.652775605674833,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.649012493435293,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.615671860054135,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.680527946911752,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.674706662073731,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.646885259076953,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.687529920600355,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.637097137980163,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.683762222994119,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.749395817983896,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.696501133963466,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.697641601786017,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.64707188308239,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.6447007288225,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 311395929292800,
+          "checkpoint_bytes": 204831670,
+          "elapsed_training_seconds": 14.6746087949723,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ]
+    },
+    "circuits/8": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.914688576944172,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.907113090157509,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.860968278255314,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.886437863111496,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 6.088483795989305,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.909426270052791,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.919430494774133,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.899827070999891,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.875770917162299,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.853658153209835,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 6.0265932362526655,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.883124423678964,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.904788529034704,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.852022138889879,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.8619119501672685,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        },
+        {
+          "approximate_parameter_flops": 92941516800000,
+          "checkpoint_bytes": 61160406,
+          "elapsed_training_seconds": 5.895849677734077,
+          "emitted_tokens": 1898010,
+          "padded_positions": 2027520
+        }
+      ]
+    },
+    "levers/25": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.833672169595957,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.98245719121769,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.92380442423746,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 17.035313463769853,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.97272094897926,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.925763317849487,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.972816361114383,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.992299653124064,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.934247163590044,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 17.022167595103383,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.966932674404234,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 17.00060094706714,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.87501680618152,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 17.00935144163668,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 360021369028608,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 16.904710960108787,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 360729143672832,
+          "checkpoint_bytes": 204848054,
+          "elapsed_training_seconds": 17.08731212001294,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ]
+    },
+    "levers/8": {
+      "bandwidth_bfs": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.860936792101711,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.851132677868009,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "canonical": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.838239334989339,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.817746705841273,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "degree_bfs": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 7.011418682988733,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.856088367290795,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "level": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.82130165817216,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.868891716003418,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "optimized": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.826317906845361,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.84733724873513,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "random_14": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.8410787070170045,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.851097671780735,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "reverse_degree_bfs": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.877153833862394,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.864353240933269,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ],
+      "tree": [
+        {
+          "approximate_parameter_flops": 107464027668480,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.8256871262565255,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2343936
+        },
+        {
+          "approximate_parameter_flops": 107675293777920,
+          "checkpoint_bytes": 61170646,
+          "elapsed_training_seconds": 6.862428917083889,
+          "emitted_tokens": 2194710,
+          "padded_positions": 2348544
+        }
+      ]
+    }
+  },
+  "scores_sha256": "a9e93af4bb3a80ce49369c412c4d961e5cb82050c3543e5282b6347eae835b9b",
+  "training_gpu_hours_elapsed": 0.3131626601804358
+}

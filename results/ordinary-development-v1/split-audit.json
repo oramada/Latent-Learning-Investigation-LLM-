@@ -1,0 +1,55 @@
+{
+  "development_layouts": [
+    [
+      "ramp",
+      "spring"
+    ]
+  ],
+  "development_source_styles": [
+    "field",
+    "notebook"
+  ],
+  "distance_tolerance_m": "0.05",
+  "instruction_source_urls": [
+    "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-key-equations"
+  ],
+  "reserved_layouts": [
+    [
+      "ramp",
+      "push"
+    ],
+    [
+      "spring",
+      "push"
+    ],
+    [
+      "ramp",
+      "spring",
+      "push"
+    ]
+  ],
+  "reserved_source_styles": [
+    "commissioning"
+  ],
+  "speed_tolerance_m_per_s": "0.05",
+  "train_layouts": [
+    [],
+    [
+      "ramp"
+    ],
+    [
+      "spring"
+    ],
+    [
+      "push"
+    ]
+  ],
+  "train_source_styles": [
+    "log",
+    "classroom",
+    "technician"
+  ]
+}

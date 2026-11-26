@@ -1,0 +1,393 @@
+{
+  "design": {
+    "budget_rationale": "32 labels from the pilot grid. Six fresh paired blocks per environment provide approximately 90 percent power for 5 percentage points at paired SD 0.02, conditional on model assumptions. Report achieved precision because pilot variances from two blocks are unstable and six blocks do not provide that power at larger SD.",
+    "draws": [
+      411,
+      723,
+      998
+    ],
+    "expected_environments": {
+      "ordinary-language": {
+        "checkpoint_every": 315,
+        "corpus": "ordinary-development-v2",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "shortcut_audit": "ordinary-shortcut-audit-v2.json",
+        "steps": 630,
+        "target_accuracy": 0.75
+      },
+      "synthetic": {
+        "checkpoint_every": 537,
+        "corpus": "synthetic-development-v1",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "shortcut_audit": "synthetic-shortcut-audit-v1.json",
+        "steps": 1074,
+        "target_accuracy": 0.42
+      }
+    },
+    "inference_batch": 96,
+    "label_budget": 32,
+    "minimum_meaningful_accuracy_difference": 0.05,
+    "model_scale": 25,
+    "ordinary_text_reference": "same sources, update count, and padded batch shapes; separate emitted-token count",
+    "protocol": "RSE manuscript six paired fixed-budget contrasts",
+    "regularization_grid": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "schema_version": 1,
+    "scientific_scope": "One frozen synthetic rule library and authored ordinary-language mechanics sources. Positive-control failure limits interpretation of synthetic nulls. Activation interchange is separately gated by factual competence. Neither held-out release informs training or readout selection.",
+    "seeds": [
+      1103,
+      2049,
+      3407,
+      4591,
+      5623,
+      6871
+    ],
+    "training_batch": 32,
+    "warmup_steps": 20
+  },
+  "design_sha256": "df60cb91a315433a08332ea85430f4e578705f623a88c32d3a8d3e62186a1695",
+  "environments": {
+    "ordinary-language": {
+      "batch": 96,
+      "checkpoint_step": 630,
+      "checkpoint_tokens": 3707712,
+      "checkpoints": [
+        0,
+        315,
+        630
+      ],
+      "corpus_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+      "draws": [
+        411,
+        723,
+        998
+      ],
+      "emitted_tokens_by_checkpoint": {
+        "315": {
+          "canonical-direct": 1853856,
+          "canonical-rse": 1853856,
+          "level": 1853856,
+          "ordinary": 744864,
+          "restatement": 1853856,
+          "tree": 1853856
+        },
+        "630": {
+          "canonical-direct": 3707712,
+          "canonical-rse": 3707712,
+          "level": 3707712,
+          "ordinary": 1489728,
+          "restatement": 3707712,
+          "tree": 3707712
+        }
+      },
+      "estimated_checkpoint_bytes": 26318790324,
+      "label_budget": 32,
+      "label_grid": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "panel_sha256": "db2d1c38ec11772fcf7c334e50a7d6dd5f778659b268ebf3597b12edb9f88f8b",
+      "parameters": 25597952,
+      "profile": {
+        "corpus_manifest_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+        "hardware": {
+          "bf16": true,
+          "capability": [
+            12,
+            1
+          ],
+          "cuda_runtime": "13.0",
+          "device": "cuda",
+          "driver": "580.142",
+          "memory_bytes": 130663821312,
+          "name": "NVIDIA GB10",
+          "os": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+          "python": "3.12.3",
+          "torch": "2.11.0+cu130",
+          "torch_architectures": [
+            "sm_80",
+            "sm_90",
+            "sm_100",
+            "sm_110",
+            "sm_120"
+          ]
+        },
+        "measurements": {
+          "emitted_tokens": 141637,
+          "emitted_tokens_per_second": 123575.73331504667,
+          "last_loss": 0.47364646196365356,
+          "loss_target_tokens": 140869,
+          "loss_targets_per_second": 122905.66713752276,
+          "peak_allocated_bytes": 1444322304,
+          "peak_reserved_bytes": 1692401664,
+          "processed_positions": 159744,
+          "processed_positions_per_second": 139373.76492497593,
+          "seconds": 1.1461554481647909,
+          "timed_steps": 24,
+          "warmup_steps": 5
+        },
+        "model": {
+          "context": 320,
+          "expansion": 4,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 490,
+          "width": 512
+        },
+        "parameters": 25597952,
+        "phases": {
+          "first": {
+            "processed_positions_per_step": 6656.0,
+            "seconds_per_step": 0.047756477006866284
+          }
+        },
+        "projection": {
+          "arms": 6,
+          "independent_blocks": 6,
+          "rough_parameter_flops": 2.318530611511296e+16,
+          "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+          "seconds_per_arm": 30.08658051432576,
+          "steps_per_arm": 630,
+          "training_gpu_hours": 0.3008658051432576
+        },
+        "training": {
+          "batch": 32,
+          "checkpoint_every": 315,
+          "learning_rate": 0.0005,
+          "pad_multiple": 16,
+          "primitive_per_batch": 0,
+          "primitive_warmup_steps": 0,
+          "seed": 1103,
+          "steps": 630,
+          "warmup_steps": 20
+        }
+      },
+      "regularization_grid": [
+        0.001,
+        0.01,
+        0.1
+      ],
+      "seeds": [
+        1103,
+        2049,
+        3407,
+        4591,
+        5623,
+        6871
+      ],
+      "shortcut_audit_sha256": "315bf617a930e2155838343d81a8ff7ee4bfbf7e11e9b97927c3ff08ccbf39ff",
+      "shortcut_development_maximum": 0.7152777711550394,
+      "target_accuracy": 0.75,
+      "training_arm_names": [
+        "ordinary",
+        "restatement",
+        "tree",
+        "level",
+        "canonical-rse",
+        "canonical-direct"
+      ],
+      "training_corpus": "ordinary-development-v2",
+      "training_runs": "confirmatory-v1/ordinary",
+      "training_settings": {
+        "batch": 32,
+        "checkpoint_every": 315,
+        "learning_rate": 0.0005,
+        "pad_multiple": 16,
+        "primitive_per_batch": 0,
+        "primitive_warmup_steps": 0,
+        "seed": 1103,
+        "steps": 630,
+        "warmup_steps": 20
+      }
+    },
+    "synthetic": {
+      "batch": 96,
+      "checkpoint_step": 1074,
+      "checkpoint_tokens": 4919232,
+      "checkpoints": [
+        0,
+        537,
+        1074
+      ],
+      "corpus_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+      "draws": [
+        411,
+        723,
+        998
+      ],
+      "emitted_tokens_by_checkpoint": {
+        "537": {
+          "canonical-direct": 2459616,
+          "canonical-rse": 2459616,
+          "level": 2459616,
+          "mechanism": 2459616,
+          "ordinary": 1296352,
+          "restatement": 2459616,
+          "tree": 2459616
+        },
+        "1074": {
+          "canonical-direct": 4919232,
+          "canonical-rse": 4919232,
+          "level": 4919232,
+          "mechanism": 4919232,
+          "ordinary": 2592704,
+          "restatement": 4919232,
+          "tree": 4919232
+        }
+      },
+      "estimated_checkpoint_bytes": 30423358560,
+      "label_budget": 32,
+      "label_grid": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "panel_sha256": "6f6e0011444885d025f8c9a0a12d6991f81d676a3db3a5ee548ab9ecd7c7977e",
+      "parameters": 25362944,
+      "profile": {
+        "corpus_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+        "hardware": {
+          "bf16": true,
+          "capability": [
+            12,
+            1
+          ],
+          "cuda_runtime": "13.0",
+          "device": "cuda",
+          "driver": "580.142",
+          "memory_bytes": 130663821312,
+          "name": "NVIDIA GB10",
+          "os": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+          "python": "3.12.3",
+          "torch": "2.11.0+cu130",
+          "torch_architectures": [
+            "sm_80",
+            "sm_90",
+            "sm_100",
+            "sm_110",
+            "sm_120"
+          ]
+        },
+        "measurements": {
+          "emitted_tokens": 109140,
+          "emitted_tokens_per_second": 125749.84360859773,
+          "last_loss": 0.15035562217235565,
+          "loss_target_tokens": 108372,
+          "loss_targets_per_second": 124864.9629059094,
+          "peak_allocated_bytes": 1189171200,
+          "peak_reserved_bytes": 1224736768,
+          "processed_positions": 122880,
+          "processed_positions_per_second": 141580.9124301309,
+          "seconds": 0.8679136042483151,
+          "timed_steps": 24,
+          "warmup_steps": 5
+        },
+        "model": {
+          "context": 192,
+          "expansion": 4,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 159,
+          "width": 512
+        },
+        "parameters": 25362944,
+        "phases": {
+          "first": {
+            "processed_positions_per_step": 5120.0,
+            "seconds_per_step": 0.03616306684367979
+          }
+        },
+        "projection": {
+          "arms": 7,
+          "independent_blocks": 6,
+          "rough_parameter_flops": 3.514588194668544e+16,
+          "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+          "seconds_per_arm": 38.8391337901121,
+          "steps_per_arm": 1074,
+          "training_gpu_hours": 0.45312322755130785
+        },
+        "training": {
+          "batch": 32,
+          "checkpoint_every": 537,
+          "learning_rate": 0.0005,
+          "pad_multiple": 16,
+          "primitive_per_batch": 0,
+          "primitive_warmup_steps": 0,
+          "seed": 1103,
+          "steps": 1074,
+          "warmup_steps": 20
+        }
+      },
+      "regularization_grid": [
+        0.001,
+        0.01,
+        0.1
+      ],
+      "seeds": [
+        1103,
+        2049,
+        3407,
+        4591,
+        5623,
+        6871
+      ],
+      "shortcut_audit_sha256": "068da9bcd37ecfd5395a4159b2ccb812a4b6d7e2f5e064d68b4913cbb9ea0f4a",
+      "shortcut_development_maximum": 0.3562499980131785,
+      "target_accuracy": 0.42,
+      "training_arm_names": [
+        "ordinary",
+        "restatement",
+        "tree",
+        "level",
+        "canonical-rse",
+        "canonical-direct",
+        "mechanism"
+      ],
+      "training_corpus": "synthetic-development-v1",
+      "training_runs": "confirmatory-v1/synthetic",
+      "training_settings": {
+        "batch": 32,
+        "checkpoint_every": 537,
+        "learning_rate": 0.0005,
+        "pad_multiple": 16,
+        "primitive_per_batch": 0,
+        "primitive_warmup_steps": 0,
+        "seed": 1103,
+        "steps": 1074,
+        "warmup_steps": 20
+      }
+    }
+  },
+  "estimated_checkpoint_bytes": 56742148884,
+  "held_out_release_sha256": "06a0a6c66af5287557aa18755c0ac6de93c0406c3120d9e294e79aa48d1b2f20",
+  "primary_interval": "paired t, 1 - 0.05/6",
+  "registered_at_utc": "2026-11-26T07:52:29.515998+00:00",
+  "schema_version": 1,
+  "status": "locked before final evaluation"
+}

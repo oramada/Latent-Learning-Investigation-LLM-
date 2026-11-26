@@ -1,0 +1,52 @@
+{
+  "config_sha256": "24d4d0b98a672baf380892d3ef22fd280e8a583b647634c0fc25fe376762f55a",
+  "files_sha256": {
+    "configuration.json": "03f6e54973f17b47a20ef8a8e8603d42ecf7635e522e79a8c3127a9c03ec10b0",
+    "corpus-statistics.json": "4a82a2fe4cf3fe1c694210ba4334ea1eeb4b74d2ac4247da111699cc58944247",
+    "development-audit.jsonl": "39b7d2d71acadaa3a47dad9a05fe46483ae23aee78731c082f29bf8e13177b78",
+    "development-labels.jsonl": "7e0481bdc639af455ae6380685b425b43ca991db52b56c9e40e63c7b820de1e8",
+    "development-validation.jsonl": "8135d9d680b951ba5e50b7ae1ec461518116d182eb2ba66b6108b99e8e1db301",
+    "golden-production-example.json": "c0c1d1224f049b3cbfb4e714e3edb939063bb5a19f06b1f1a2d01565ecf0184c",
+    "lexicon.json": "a04695de880d5696e7461cd5b018701889b8af291f589c3111b554e2b6fc212c",
+    "pretraining.jsonl": "24e5f66a30063b54779ec1b661e181c92af41f30a9245b61b958e0a34ffce24e",
+    "resolver.json": "f6b050d67210a30a8c85d242a4dee80658ec0c725e9aaeccd0f96b90ab1de507",
+    "tokenizer.json": "7a6769077d4026f2e0c800d7c94caabe9f3c73ee2c01728542cca3ea9302d036",
+    "training-world.json": "e1fe561ee46ba25dea7d66b918ee7e823abb1f9557b80c54daa312263cbf6a6a"
+  },
+  "implementation_sha256": {
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "organization.py": "7a93ca95c8add0e6b04f2ebcedf68e5243723c9b35c8b54acd80b91b0dad092a",
+    "rse.py": "e00c47330feb31604708ad8d18f5eb0c5879df05b62c5b758d4d94d72b6cdc81",
+    "synthetic.py": "fedc9cc57842bbf0104bd9f6091cf5ae75af967874add0c93197d2350977bbfb"
+  },
+  "ranker": "BM25 k1=1.2 b=0.75, unique source lexemes, stable ID tie break",
+  "record_schema": "<R> ID <D> definition <L> ID <I> ID ... </R>",
+  "reference_commit": "d1c25c30100291378418e11f63ec103164e51764",
+  "schema_version": 1,
+  "selection_policy": "breadth-first accept whole blocks, skip non-fitting records",
+  "serialization": [
+    "tree",
+    "level",
+    "canonical",
+    "organizer"
+  ],
+  "window_distribution": [
+    [
+      32,
+      "1/4"
+    ],
+    [
+      64,
+      "1/4"
+    ],
+    [
+      128,
+      "1/4"
+    ],
+    [
+      256,
+      "1/4"
+    ]
+  ]
+}

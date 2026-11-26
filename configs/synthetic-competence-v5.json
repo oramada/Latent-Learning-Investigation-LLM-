@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "phase": "development-only source-rendering calibration",
+  "comparison": "v4 mechanism with individual stage leaf assignments placed near the consuming stage, using the same source tokens and unchanged auxiliary blocks",
+  "original_corpus": "synthetic-development-role-calibration-v4",
+  "calibration_corpus": "synthetic-development-local-rendering-v5",
+  "development_panel": "audit",
+  "metrics": ["primitive recall", "trace-free root and intermediate accuracy on original and stage-local renderings", "oracle-routed diagnosis control"],
+  "factual_accuracy_for_alignment": 0.4,
+  "seed": 2730,
+  "arm": "mechanism",
+  "batch": 64,
+  "steps": 3600,
+  "checkpoint_every": 600,
+  "warmup_steps": 20,
+  "primitive_per_batch": 32,
+  "primitive_warmup_steps": 2400
+}

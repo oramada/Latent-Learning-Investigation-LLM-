@@ -1,0 +1,302 @@
+{
+  "independent_blocks_per_scale": 1,
+  "phase": "ordinary-language development smoke study",
+  "same_real_and_padded_tokens": true,
+  "scales_millions_nominal": {
+    "25": {
+      "average_gap_by_labels": {
+        "8": 0.011574079593022665,
+        "32": 0.03472222884496053,
+        "128": -0.0023148258527119956,
+        "256": -0.02546297510464986
+      },
+      "blocks": [
+        {
+          "arms": {
+            "level": {
+              "checkpoint_sha256": "57971ae6f9687a0482560c08a237902de7dc5b08b10e64b4005190362eff4055",
+              "mean_accuracy": {
+                "128": 0.39120371143023175,
+                "256": 0.39120371143023175,
+                "32": 0.32870370149612427,
+                "8": 0.2916666666666667
+              },
+              "result_sha256": "8b77697b874649b1b9bd806086ad1674e3aca737802b5ffd90a608526af4a382"
+            },
+            "tree": {
+              "checkpoint_sha256": "4b3629bd69728365840ecb9fcc42c4ac67f84556c2d6a283ffc1e8837bd131e0",
+              "mean_accuracy": {
+                "128": 0.3888888855775197,
+                "256": 0.36574073632558185,
+                "32": 0.3634259303410848,
+                "8": 0.30324074625968933
+              },
+              "result_sha256": "a4628ddca286c2842e021038555e3280078b22021539e4f43198cedb0f41bc9f"
+            }
+          },
+          "paired_gaps": {
+            "8": 0.011574079593022665,
+            "32": 0.03472222884496053,
+            "128": -0.0023148258527119956,
+            "256": -0.02546297510464986
+          },
+          "seed": 2730
+        }
+      ],
+      "compute": {
+        "flops_accounting": "6 times parameter count times processed positions, excluding explicit attention arithmetic",
+        "runs": [
+          {
+            "arm": "level",
+            "checkpoint_bytes": 409679798,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 98138861862912,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "e4f01251a3bd3fa2681a8d9a25385f4137d3560ebdeb5116f050c37ed0f9f7f9",
+            "parameters": 25597952,
+            "processed_positions": 638976,
+            "run": "2730-level",
+            "single_device_elapsed_gpu_hours": 0.0033877985249273477,
+            "wall_time_includes_checkpointing": true
+          },
+          {
+            "arm": "tree",
+            "checkpoint_bytes": 409679798,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 98138861862912,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "39d354eb12d7889593a3bd6e85d4fc87ed0922a43f8aeb697f3dd807af07baf6",
+            "parameters": 25597952,
+            "processed_positions": 638976,
+            "run": "2730-tree",
+            "single_device_elapsed_gpu_hours": 0.003368117875005636,
+            "wall_time_includes_checkpointing": true
+          }
+        ],
+        "totals_by_arm": {
+          "level": {
+            "checkpoint_bytes": 409679798,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 98138861862912,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.0033877985249273477
+          },
+          "tree": {
+            "checkpoint_bytes": 409679798,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 98138861862912,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.003368117875005636
+          }
+        },
+        "unavailable": [
+          "device energy and occupancy",
+          "upstream definition authoring and verification time",
+          "downstream human labeling effort",
+          "development CPU-hours",
+          "readout fitting cost"
+        ]
+      },
+      "parameters": 25597952
+    },
+    "100": {
+      "average_gap_by_labels": {
+        "8": 0.0023148159186045327,
+        "32": 0.006944447755813599,
+        "128": -0.009259253740310669,
+        "256": -0.011574079593022665
+      },
+      "blocks": [
+        {
+          "arms": {
+            "level": {
+              "checkpoint_sha256": "ef021ecb5064e663434235fff2720a9ec5676c42a09ac0e4111006dee164e2c4",
+              "mean_accuracy": {
+                "128": 0.41435185074806213,
+                "256": 0.3888888955116272,
+                "32": 0.3472222189108531,
+                "8": 0.29629629850387573
+              },
+              "result_sha256": "e98e0a1a94c382aac199bb82ab86a6032e2c7a44a8cdd9c33ffd7414d4e80754"
+            },
+            "tree": {
+              "checkpoint_sha256": "03d180c555e7771d983f99934ef85902f12903580098f5bda642e3051b5cb2db",
+              "mean_accuracy": {
+                "128": 0.40509259700775146,
+                "256": 0.37731481591860455,
+                "32": 0.3541666666666667,
+                "8": 0.2986111144224803
+              },
+              "result_sha256": "7bf4ea387ffabc2a804cb05da902e386d2fbbc077133ad9af17ca5b2362eaa78"
+            }
+          },
+          "paired_gaps": {
+            "8": 0.0023148159186045327,
+            "32": 0.006944447755813599,
+            "128": -0.009259253740310669,
+            "256": -0.011574079593022665
+          },
+          "seed": 2730
+        }
+      ],
+      "compute": {
+        "flops_accounting": "6 times parameter count times processed positions, excluding explicit attention arithmetic",
+        "runs": [
+          {
+            "arm": "level",
+            "checkpoint_bytes": 1596303382,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 382454187687936,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "199c1c55ac2790fc0cc45630c0c4fec5dcdbd6cd1e374a3d10ee6251a29e7636",
+            "parameters": 99757056,
+            "processed_positions": 638976,
+            "run": "2730-level",
+            "single_device_elapsed_gpu_hours": 0.011117083904488633,
+            "wall_time_includes_checkpointing": true
+          },
+          {
+            "arm": "tree",
+            "checkpoint_bytes": 1596303382,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 382454187687936,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "2dbf71340e9259e11f9a7b183af3d92f8b87a78354c3748e7362057ba370253d",
+            "parameters": 99757056,
+            "processed_positions": 638976,
+            "run": "2730-tree",
+            "single_device_elapsed_gpu_hours": 0.01125800671055913,
+            "wall_time_includes_checkpointing": true
+          }
+        ],
+        "totals_by_arm": {
+          "level": {
+            "checkpoint_bytes": 1596303382,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 382454187687936,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.011117083904488633
+          },
+          "tree": {
+            "checkpoint_bytes": 1596303382,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 382454187687936,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.01125800671055913
+          }
+        },
+        "unavailable": [
+          "device energy and occupancy",
+          "upstream definition authoring and verification time",
+          "downstream human labeling effort",
+          "development CPU-hours",
+          "readout fitting cost"
+        ]
+      },
+      "parameters": 99757056
+    },
+    "300": {
+      "average_gap_by_labels": {
+        "8": 0.0439814825852712,
+        "32": 0.009259263674418131,
+        "128": 0.016203701496124268,
+        "256": -0.0185185174147288
+      },
+      "blocks": [
+        {
+          "arms": {
+            "level": {
+              "checkpoint_sha256": "b383cf13d5958886678a2e45e99ff782e83e997d0b6b7872d4ccbda6a7534827",
+              "mean_accuracy": {
+                "128": 0.3310185174147288,
+                "256": 0.3495370348294576,
+                "32": 0.3379629651705424,
+                "8": 0.28240740299224854
+              },
+              "result_sha256": "c75aeb18942e5cdc7473e191824da3a6896edd191f946f471e61c0917d0a86c0"
+            },
+            "tree": {
+              "checkpoint_sha256": "936352cbc48613df93b96084903962ce7095e2fba7f72ad7b58913eac2eff9c5",
+              "mean_accuracy": {
+                "128": 0.3472222189108531,
+                "256": 0.3310185174147288,
+                "32": 0.3472222288449605,
+                "8": 0.3263888855775197
+              },
+              "result_sha256": "f741996b5c1a53d60692f8f055fbf4ac9ab81f3f4398c26bc78d21e70de8d628"
+            }
+          },
+          "paired_gaps": {
+            "8": 0.0439814825852712,
+            "32": 0.009259263674418131,
+            "128": 0.016203701496124268,
+            "256": -0.0185185174147288
+          },
+          "seed": 2730
+        }
+      ],
+      "compute": {
+        "flops_accounting": "6 times parameter count times processed positions, excluding explicit attention arithmetic",
+        "runs": [
+          {
+            "arm": "level",
+            "checkpoint_bytes": 4847035606,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 1161350432686080,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "cd01ba249771b61a3f6be20476b6faf8edf5d27e950408a965a0dfb5db34ee76",
+            "parameters": 302919680,
+            "processed_positions": 638976,
+            "run": "2730-level",
+            "single_device_elapsed_gpu_hours": 0.014161532386723491,
+            "wall_time_includes_checkpointing": true
+          },
+          {
+            "arm": "tree",
+            "checkpoint_bytes": 4847035606,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 1161350432686080,
+            "loss_target_tokens": 562139,
+            "manifest_sha256": "083fa37fcb84cd77a9cd2686bb3242a346ea0a7fb2bd68699306206f49b7afb4",
+            "parameters": 302919680,
+            "processed_positions": 638976,
+            "run": "2730-tree",
+            "single_device_elapsed_gpu_hours": 0.016905312778609287,
+            "wall_time_includes_checkpointing": true
+          }
+        ],
+        "totals_by_arm": {
+          "level": {
+            "checkpoint_bytes": 4847035606,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 1161350432686080,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.014161532386723491
+          },
+          "tree": {
+            "checkpoint_bytes": 4847035606,
+            "emitted_tokens": 565211,
+            "estimated_parameter_flops": 1161350432686080,
+            "loss_target_tokens": 562139,
+            "processed_positions": 638976,
+            "single_device_elapsed_gpu_hours": 0.016905312778609287
+          }
+        },
+        "unavailable": [
+          "device energy and occupancy",
+          "upstream definition authoring and verification time",
+          "downstream human labeling effort",
+          "development CPU-hours",
+          "readout fitting cost"
+        ]
+      },
+      "parameters": 302919680
+    }
+  },
+  "update_steps": 96
+}

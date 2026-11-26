@@ -1,0 +1,16 @@
+{
+  "corpus_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+  "counts": {
+    "audit": 121,
+    "examined": 768,
+    "labels": 241,
+    "matched_triples_unavailable": 286,
+    "validation": 120
+  },
+  "files_sha256": {
+    "development-audit.jsonl": "b42507f7f90d6985c60e72200cf9787f886be65ebd642af6f4889710beb5bf83",
+    "development-labels.jsonl": "b4481a71c12a860ebd1361a3e062211109aad1708b9174b6e2e75b1866d984b4",
+    "development-validation.jsonl": "728f1c93b4dc1538a5759a53b5b863a412805580082aa781d89199d84d1b72b7"
+  },
+  "purpose": "development-only shortcut diagnostic"
+}

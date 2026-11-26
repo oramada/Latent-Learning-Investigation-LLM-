@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "phase": "frozen data-construction rules for independent authored ordinary-language challenge families",
+  "domains": ["circuits", "levers", "calorimetry"],
+  "seeds": {"circuits": 73913, "levers": 42167, "calorimetry": 96571},
+  "pretraining_examples_per_configuration": 192,
+  "label_fit_examples_per_task": 128,
+  "validation_examples_per_task": 64,
+  "reserved_examples_per_task": 192,
+  "context": 320,
+  "depth": 2,
+  "auxiliary_budget": 120,
+  "test_layout": 2,
+  "selection_rule": "first two configurations for pretraining, third for delayed task; sample distinct parameter tuples and retain only three distinguishable changes on distinct fields",
+  "scoring_rule": "exact rational physics checked by a second derivation; displayed outcomes distinct at the frozen rounding precision",
+  "source_scope": "authored prose and independently checked idealized reference values; no experimental measurements"
+}

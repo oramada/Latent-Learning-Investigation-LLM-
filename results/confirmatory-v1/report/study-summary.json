@@ -1,0 +1,2222 @@
+{
+  "paired_mean_learning_curves": {
+    "ordinary-language": {
+      "canonical-direct": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 1853856,
+          "mean_accuracy_by_budget": {
+            "128": 0.3355034705665376,
+            "16": 0.3341531654198964,
+            "256": 0.34215856426291996,
+            "32": 0.33791474170154995,
+            "64": 0.33367091086175704,
+            "8": 0.3290895074605942
+          }
+        },
+        "630": {
+          "emitted_tokens": 3707712,
+          "mean_accuracy_by_budget": {
+            "128": 0.3385898934470283,
+            "16": 0.3315972222222222,
+            "256": 0.34751157297028434,
+            "32": 0.3372878068023258,
+            "64": 0.3328993055555556,
+            "8": 0.3308256169160207
+          }
+        }
+      },
+      "canonical-rse": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 1853856,
+          "mean_accuracy_by_budget": {
+            "128": 0.3382523159186045,
+            "16": 0.3333815601136949,
+            "256": 0.3402295493417316,
+            "32": 0.3313078698184755,
+            "64": 0.3315007719728682,
+            "8": 0.3341049402952194
+          }
+        },
+        "630": {
+          "emitted_tokens": 3707712,
+          "mean_accuracy_by_budget": {
+            "128": 0.34032600124677026,
+            "16": 0.33304398589664036,
+            "256": 0.34563078814082676,
+            "32": 0.3303433640135659,
+            "64": 0.32918595605426365,
+            "8": 0.3343942877319124
+          }
+        }
+      },
+      "level": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 1853856,
+          "mean_accuracy_by_budget": {
+            "128": 0.3374807122680876,
+            "16": 0.33632330265310073,
+            "256": 0.3415316409534878,
+            "32": 0.3376253843307495,
+            "64": 0.3365644266208013,
+            "8": 0.33135609825452167
+          }
+        },
+        "630": {
+          "emitted_tokens": 3707712,
+          "mean_accuracy_by_budget": {
+            "128": 0.34186921351485783,
+            "16": 0.33487654229005176,
+            "256": 0.3498746156692505,
+            "32": 0.33232059909237754,
+            "64": 0.33179012272093034,
+            "8": 0.3276909738779068
+          }
+        }
+      },
+      "ordinary": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 744864,
+          "mean_accuracy_by_budget": {
+            "128": 0.338348764512274,
+            "16": 0.3360339519050386,
+            "256": 0.3427854941950904,
+            "32": 0.33183834950129193,
+            "64": 0.3311149660083983,
+            "8": 0.3361304004987081
+          }
+        },
+        "630": {
+          "emitted_tokens": 1489728,
+          "mean_accuracy_by_budget": {
+            "128": 0.33878279560142094,
+            "16": 0.33613040215439266,
+            "256": 0.35218942993217045,
+            "32": 0.3351658963494831,
+            "64": 0.33145254188113743,
+            "8": 0.33000578648514217
+          }
+        }
+      },
+      "restatement": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 1853856,
+          "mean_accuracy_by_budget": {
+            "128": 0.336564431587855,
+            "16": 0.33714313473966384,
+            "256": 0.3499710675742891,
+            "32": 0.3298611094554265,
+            "64": 0.32826967537403107,
+            "8": 0.3424479166666667
+          }
+        },
+        "630": {
+          "emitted_tokens": 3707712,
+          "mean_accuracy_by_budget": {
+            "128": 0.3405671285258399,
+            "16": 0.33834876120090485,
+            "256": 0.3480420509974162,
+            "32": 0.33222415049870807,
+            "64": 0.33135609659883714,
+            "8": 0.3325135045581394
+          }
+        }
+      },
+      "tree": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.3445698304308785,
+            "16": 0.3284625775284237,
+            "256": 0.3486689759625329,
+            "32": 0.3254243830839793,
+            "64": 0.33053626285658944,
+            "8": 0.32851080265310073
+          }
+        },
+        "315": {
+          "emitted_tokens": 1853856,
+          "mean_accuracy_by_budget": {
+            "128": 0.3364679747157627,
+            "16": 0.3333815601136949,
+            "256": 0.3382523175742891,
+            "32": 0.33227237396770054,
+            "64": 0.3258584092060725,
+            "8": 0.33617862562338513
+          }
+        },
+        "630": {
+          "emitted_tokens": 3707712,
+          "mean_accuracy_by_budget": {
+            "128": 0.3321276985936695,
+            "16": 0.3271604925394058,
+            "256": 0.3315489970975452,
+            "32": 0.33439428773191243,
+            "64": 0.32788387272093034,
+            "8": 0.33280285199483234
+          }
+        }
+      }
+    },
+    "synthetic": {
+      "canonical-direct": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.33560185299979317,
+            "16": 0.34384259084860486,
+            "256": 0.3219907366567188,
+            "32": 0.3272685209910075,
+            "512": 0.3204166673951679,
+            "64": 0.33078704277674353,
+            "8": 0.3404629644420412
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.3317592607604133,
+            "16": 0.34356481499142116,
+            "256": 0.32175925705167985,
+            "32": 0.3291666689846251,
+            "512": 0.32115741074085236,
+            "64": 0.33120370904604596,
+            "8": 0.3414814803335402
+          }
+        }
+      },
+      "canonical-rse": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.33953703277640873,
+            "16": 0.34583333134651184,
+            "256": 0.3229629612631268,
+            "32": 0.32722221977180904,
+            "512": 0.3219907383124034,
+            "64": 0.33032407859961194,
+            "8": 0.3418055540985531
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.3391666660706202,
+            "16": 0.3450925913121965,
+            "256": 0.320185179511706,
+            "32": 0.3279629631174935,
+            "512": 0.319768519865142,
+            "64": 0.33467593126826817,
+            "8": 0.3438888837893804
+          }
+        }
+      },
+      "level": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.33254630035824245,
+            "16": 0.3436111112435659,
+            "256": 0.32282407581806183,
+            "32": 0.33032407528824276,
+            "512": 0.3121759295463562,
+            "64": 0.3312037057346768,
+            "8": 0.344999995496538
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.33560185631116235,
+            "16": 0.3410185178120931,
+            "256": 0.321666666203075,
+            "32": 0.3308796286582947,
+            "512": 0.3143055588006973,
+            "64": 0.3333333366447025,
+            "8": 0.3449999954965379
+          }
+        }
+      },
+      "mechanism": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.3389814843734105,
+            "16": 0.33851851688490975,
+            "256": 0.32976851860682166,
+            "32": 0.3292592614889145,
+            "512": 0.32527777552604675,
+            "64": 0.33157407244046533,
+            "8": 0.33856481313705444
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.33879629605346256,
+            "16": 0.3390277773141861,
+            "256": 0.32902777857250637,
+            "32": 0.330416664481163,
+            "512": 0.32462962799602085,
+            "64": 0.3311574094825321,
+            "8": 0.3352314813269509
+          }
+        }
+      },
+      "ordinary": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 2592704,
+          "mean_accuracy_by_budget": {
+            "128": 0.3349074125289917,
+            "16": 0.34222222367922467,
+            "256": 0.3283796293867959,
+            "32": 0.3333333399560716,
+            "512": 0.3206944482194053,
+            "64": 0.3333333383003871,
+            "8": 0.33856481479273903
+          }
+        },
+        "537": {
+          "emitted_tokens": 1296352,
+          "mean_accuracy_by_budget": {
+            "128": 0.33532407383124035,
+            "16": 0.3447916656732559,
+            "256": 0.32532407177819145,
+            "32": 0.33185185492038727,
+            "512": 0.3187037060658137,
+            "64": 0.3329629682832294,
+            "8": 0.342870369553566
+          }
+        }
+      },
+      "restatement": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.3349074108733071,
+            "16": 0.3491203685601552,
+            "256": 0.32615740928384995,
+            "32": 0.3324074066347546,
+            "512": 0.32689814766248065,
+            "64": 0.33212962912188637,
+            "8": 0.34175925619072384
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.336574074294832,
+            "16": 0.3440740754206975,
+            "256": 0.3233796308437983,
+            "32": 0.32652778095669216,
+            "512": 0.3213888870345222,
+            "64": 0.329490742749638,
+            "8": 0.3381481468677521
+          }
+        }
+      },
+      "tree": {
+        "0": {
+          "emitted_tokens": 0,
+          "mean_accuracy_by_budget": {
+            "128": 0.33944444855054223,
+            "16": 0.3447685175471836,
+            "256": 0.3286574052439796,
+            "32": 0.3269907434781392,
+            "512": 0.32523148092958665,
+            "64": 0.33069444861676955,
+            "8": 0.3393055581384235
+          }
+        },
+        "1074": {
+          "emitted_tokens": 4919232,
+          "mean_accuracy_by_budget": {
+            "128": 0.33703704012764824,
+            "16": 0.34351852039496106,
+            "256": 0.32157406707604724,
+            "32": 0.3332407424847285,
+            "512": 0.3264814880159166,
+            "64": 0.3350000066889657,
+            "8": 0.34129629532496136
+          }
+        },
+        "537": {
+          "emitted_tokens": 2459616,
+          "mean_accuracy_by_budget": {
+            "128": 0.33694444596767426,
+            "16": 0.34587962759865654,
+            "256": 0.32236110667387646,
+            "32": 0.33004630108674365,
+            "512": 0.3207870423793793,
+            "64": 0.33324074579609764,
+            "8": 0.3422222187121709
+          }
+        }
+      }
+    }
+  },
+  "primary": [
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "content",
+      "environment": "ordinary-language",
+      "half_width": 0.014740828589178944,
+      "independent_blocks": 6,
+      "interval": [
+        -0.012570691355974634,
+        0.016910965822383255
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": 0.0021701372332043117,
+      "paired_gaps": [
+        -0.0020254552364349365,
+        -0.006365756193796794,
+        -0.005208343267440796,
+        0.0078125,
+        0.015914360682169598,
+        0.0028935174147288003
+      ]
+    },
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "order",
+      "environment": "ordinary-language",
+      "half_width": 0.010926193840378965,
+      "independent_blocks": 6,
+      "interval": [
+        -0.008852505200844121,
+        0.01299988247991381
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": 0.002073688639534844,
+      "paired_gaps": [
+        -0.004050920406977336,
+        0.0020254552364349365,
+        -0.006655097007751465,
+        0.004050930341084798,
+        0.008680562178293863,
+        0.008391201496124268
+      ]
+    },
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "selection",
+      "environment": "ordinary-language",
+      "half_width": 0.021030560517592417,
+      "independent_blocks": 6,
+      "interval": [
+        -0.027975003306352286,
+        0.014086117728832549
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": -0.006944442788759868,
+      "paired_gaps": [
+        -0.002893527348836263,
+        0.01041667660077413,
+        -0.0023148159186045327,
+        -0.006944437821706136,
+        -0.014178236325581869,
+        -0.025752315918604534
+      ]
+    },
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "content",
+      "environment": "synthetic",
+      "half_width": 0.02053116144425805,
+      "independent_blocks": 6,
+      "interval": [
+        -0.01969782559428416,
+        0.02136449729423194
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": 0.0008333358499738901,
+      "paired_gaps": [
+        -0.00750000278155009,
+        0.008333335320154825,
+        0.011944452921549479,
+        0.014166653156280518,
+        -0.012499988079071045,
+        -0.009444435437520346
+      ]
+    },
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "order",
+      "environment": "synthetic",
+      "half_width": 0.018304568346269718,
+      "independent_blocks": 6,
+      "interval": [
+        -0.015387901149783986,
+        0.02122123554275545
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": 0.0029166671964857313,
+      "paired_gaps": [
+        0.005833337704340617,
+        0.0,
+        0.017222225666046143,
+        0.011666655540466309,
+        -0.0091666579246521,
+        -0.008055557807286581
+      ]
+    },
+    {
+      "confidence": 0.9916666666666667,
+      "contrast": "selection",
+      "environment": "synthetic",
+      "half_width": 0.0042411389520359485,
+      "independent_blocks": 6,
+      "interval": [
+        -0.004287440171234388,
+        0.004194837732837509
+      ],
+      "interval_excludes_zero": false,
+      "interval_within_meaningful_effect_band": true,
+      "mean": -4.630121919843894e-05,
+      "paired_gaps": [
+        0.0016666650772094727,
+        -0.0027777751286824546,
+        0.0008333325386047363,
+        0.0027777651945749917,
+        -0.0033333500226338706,
+        0.0005555550257364908
+      ]
+    }
+  ],
+  "registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2",
+  "secondary_capped_label_savings": {
+    "ordinary-language": {
+      "arms": {
+        "canonical-direct": {
+          "accuracy_at_cap": 0.34751157297028434,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.33998842040697735,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3498263855775197,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3399884303410848,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.3457754651705424,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3541666666666667,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3553240696589152,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "canonical-rse": {
+          "accuracy_at_cap": 0.34563078814082676,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.34172454476356506,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.34172454476356506,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3550347288449605,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.35995370149612427,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3434606393178304,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3318865696589152,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "level": {
+          "accuracy_at_cap": 0.3498746156692505,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.35358795523643494,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3315972288449605,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3622685174147288,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.35792824625968933,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3472222288449605,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3466435174147288,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "ordinary": {
+          "accuracy_at_cap": 0.35218942993217045,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.3428819477558136,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.35879629850387573,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3559027810891469,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.373842587073644,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3489583333333333,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.33275463183720905,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "restatement": {
+          "accuracy_at_cap": 0.3480420509974162,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.34577545523643494,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.36255786816279095,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3396990696589152,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.3469328780968984,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.33998842040697735,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3532986144224803,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "tree": {
+          "accuracy_at_cap": 0.3315489970975452,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.3232060174147288,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.31626157959302265,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.32002314925193787,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.3486689825852712,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.32870370149612427,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3524305522441864,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 256
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        }
+      },
+      "contrasts": {
+        "content": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        },
+        "order": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        },
+        "selection": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        }
+      },
+      "label_cap": 256,
+      "target_accuracy": 0.75
+    },
+    "synthetic": {
+      "arms": {
+        "canonical-direct": {
+          "accuracy_at_cap": 0.3204166673951679,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.32277777791023254,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3294444481531779,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3105555574099223,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.3149999976158142,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3172222276528676,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.32749999562899273,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "canonical-rse": {
+          "accuracy_at_cap": 0.3219907383124034,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.3169444501399994,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.32083332538604736,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.32583333055178326,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.32083332538604736,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3180555502573649,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3294444481531779,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "level": {
+          "accuracy_at_cap": 0.3121759295463562,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.3100000023841858,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3283333381017049,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.30055556694666546,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.31388888756434125,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.30972222487131756,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3105555574099223,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "mechanism": {
+          "accuracy_at_cap": 0.32527777552604675,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.32777777314186096,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3241666555404663,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.32361112038294476,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.32527776559193927,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.32750000556310016,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.32333333293596905,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "ordinary": {
+          "accuracy_at_cap": 0.3206944482194053,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.33222223321596783,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.3169444501399994,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3375000059604645,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.31111111243565875,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.31638888518015545,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3100000023841858,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "restatement": {
+          "accuracy_at_cap": 0.32689814766248065,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.33305556575457257,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.32499998807907104,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.3188888927300771,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.32944443821907043,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3211111028989156,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.3338888982931773,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        },
+        "tree": {
+          "accuracy_at_cap": 0.3264814880159166,
+          "attainment_rate": 0,
+          "blocks": {
+            "1103": {
+              "accuracy_at_cap": 0.3172222276528676,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "2049": {
+              "accuracy_at_cap": 0.32305555542310077,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "3407": {
+              "accuracy_at_cap": 0.33222223321596783,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "4591": {
+              "accuracy_at_cap": 0.3316666781902313,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "5623": {
+              "accuracy_at_cap": 0.3316666781902313,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            },
+            "6871": {
+              "accuracy_at_cap": 0.32305555542310077,
+              "attainment_rate": 0,
+              "draw_crossings": [
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                },
+                {
+                  "attained": false,
+                  "capped_labels": 512
+                }
+              ]
+            }
+          },
+          "fraction_censored": 1
+        }
+      },
+      "contrasts": {
+        "content": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        },
+        "order": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        },
+        "selection": {
+          "descriptive_95_percent_paired_interval": [
+            0.0,
+            0.0
+          ],
+          "mean_capped_label_savings": 0,
+          "paired_block_savings": {
+            "1103": 0,
+            "2049": 0,
+            "3407": 0,
+            "4591": 0,
+            "5623": 0,
+            "6871": 0
+          }
+        }
+      },
+      "label_cap": 512,
+      "target_accuracy": 0.42
+    }
+  }
+}

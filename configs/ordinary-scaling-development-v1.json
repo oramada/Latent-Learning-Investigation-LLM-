@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "phase": "development scaling smoke study",
+  "corpus": "ordinary-development-v2",
+  "arms": ["tree", "level"],
+  "scales_millions_nominal": [25, 100, 300],
+  "init_and_batch_seeds": [2730],
+  "steps": 96,
+  "checkpoint_every": 96,
+  "batch": 32,
+  "warmup_steps": 20,
+  "readout_labels": [8, 32, 128, 256],
+  "readout_draws": [411, 723, 998]
+}

@@ -1,0 +1,16 @@
+{
+  "match_checks": [
+    "same document IDs and order",
+    "same source token multiset in every document",
+    "identical suffix IDs across versions within each arm",
+    "identical development panels"
+  ],
+  "phase": "development rendering calibration",
+  "rows": {
+    "changed_source_rows": 7168,
+    "changed_source_token_positions": 254043,
+    "source_rows": 7368,
+    "unchanged_primitive_rows": 200
+  },
+  "source_manifest_sha256": "87aabffb2b0f4e107265d79195cb336b011a3a8874a0aa74108d73525a4553f8"
+}

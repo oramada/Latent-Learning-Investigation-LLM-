@@ -1,0 +1,80 @@
+{
+  "batch": 32,
+  "checked_up_to_step": 2000,
+  "common_exposure_checkpoints": [
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 1853856,
+        "canonical-rse": 1853856,
+        "level": 1853856,
+        "ordinary": 744864,
+        "restatement": 1853856,
+        "tree": 1853856
+      },
+      "step": 315
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 3707712,
+        "canonical-rse": 3707712,
+        "level": 3707712,
+        "ordinary": 1489728,
+        "restatement": 3707712,
+        "tree": 3707712
+      },
+      "step": 630
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 5561568,
+        "canonical-rse": 5561568,
+        "level": 5561568,
+        "ordinary": 2234592,
+        "restatement": 5561568,
+        "tree": 5561568
+      },
+      "step": 945
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 7415424,
+        "canonical-rse": 7415424,
+        "level": 7415424,
+        "ordinary": 2979456,
+        "restatement": 7415424,
+        "tree": 7415424
+      },
+      "step": 1260
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 9269280,
+        "canonical-rse": 9269280,
+        "level": 9269280,
+        "ordinary": 3724320,
+        "restatement": 9269280,
+        "tree": 9269280
+      },
+      "step": 1575
+    },
+    {
+      "emitted_tokens_by_arm": {
+        "canonical-direct": 11123136,
+        "canonical-rse": 11123136,
+        "level": 11123136,
+        "ordinary": 4469184,
+        "restatement": 11123136,
+        "tree": 11123136
+      },
+      "step": 1890
+    }
+  ],
+  "document_counts": {
+    "composed": 624,
+    "primitive": 6
+  },
+  "manifest_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+  "mixed_step_period": 315,
+  "primitive_per_batch": 0,
+  "primitive_warmup_steps": 0
+}

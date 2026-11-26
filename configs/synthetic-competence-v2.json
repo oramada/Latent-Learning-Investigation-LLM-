@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "phase": "development sensitivity calibration",
+  "pilot_version": "synthetic-pilot-v1",
+  "reason": "Isolated primitive observations occupied 4.7 percent of documents and all final pilot arms remained near chance on primitive lookup and reserved composition.",
+  "batch": 32,
+  "primitive_per_batch": 16,
+  "steps": 2400,
+  "checkpoint_every": 600,
+  "warmup_steps": 20,
+  "factual_accuracy_for_alignment": 0.4,
+  "init_and_batch_seed": 2730,
+  "arms": ["mechanism", "tree"],
+  "development_corpus_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607"
+}

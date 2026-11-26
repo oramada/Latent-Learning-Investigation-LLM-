@@ -1,0 +1,26 @@
+{
+  "budget_policy": "minimum of the configured cap and two blocks per distinct resolved source sense",
+  "config_sha256": "1da3f92a269949750ec6ec4f4fc68974a0beadd39e0df45c3a7f5089355fdb39",
+  "files_sha256": {
+    "configuration.json": "bb5ec92c050dd85f8a5e25e92bfa67407dbe31a51deef01516165a47e31ee768",
+    "corpus-statistics.json": "258caecf004e3478b3ad3473342e2b07256616fcba0d0b7cfca132a358e057f2",
+    "development-audit.jsonl": "3c994a5f11d43824c34361b050d340eccf019886133e4c827914c3541f194b6c",
+    "development-labels.jsonl": "a97a280acc7c1b3884b140db4ed7e049875b315b4741a49e7da796d2a0bf1e34",
+    "development-validation.jsonl": "57abd79ee300b94c5489b1cbee40813143b54a13a57ce22509e84aff06806bcd",
+    "golden-production-example.json": "09170ef85451db7d0ac61ced18422a931050ea722cfa5c371b904de2bbbdb2d3",
+    "lexicon.json": "79515babe2392b75189943b5ea426f64a4fa4591712ef51d6fb71ab52e27adbe",
+    "pretraining.jsonl": "d437c05f4a97e3e077ae91aca1ae2a722bc422f7219c0c6ea657d2972830a934",
+    "split-audit.json": "b4fdb1a47daf82e607b14ee7fdbca2bee15bf6f7846553a2e63bf3ad111c64fc",
+    "tokenizer.json": "72eaf2757752ab55dbd6f3402de5cfcb62c8d012ec7fda170a21b7762b0ad995"
+  },
+  "implementation_sha256": {
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "natural.py": "7477bfba1aa841e560094d236c51802fa83b8c9abfc73127399ab40749ee424b",
+    "organization.py": "7a93ca95c8add0e6b04f2ebcedf68e5243723c9b35c8b54acd80b91b0dad092a",
+    "physics.py": "bb11ac8d02f4ff7562ed7d2aa4466008106847215b904143b1b0a72c1da8bce3",
+    "rse.py": "e00c47330feb31604708ad8d18f5eb0c5879df05b62c5b758d4d94d72b6cdc81"
+  },
+  "reference_commit": "d1c25c30100291378418e11f63ec103164e51764",
+  "schema_version": 1,
+  "split_unit": "source group and mechanism configuration family"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "phase": "development-only pilot",
+  "arms": ["tree", "level", "restatement", "mechanism"],
+  "init_and_batch_seeds": [2730, 6948],
+  "batch": 32,
+  "steps": 400,
+  "checkpoint_every": 100,
+  "warmup_steps": 20,
+  "label_budgets": [8, 16, 32, 64, 128, 256, 512],
+  "readout_draws": [411, 723, 998],
+  "readout_l2_grid": [0.001, 0.01, 0.1],
+  "target_accuracy_for_development": 0.42,
+  "factual_accuracy_for_alignment": 0.4,
+  "development_corpus_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607"
+}

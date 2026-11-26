@@ -1,0 +1,97 @@
+{
+  "arm_means": {
+    "canonical-direct": {
+      "development/held_out_composition": 0.21111111094554266,
+      "development/intermediate": 0.21527777860562006,
+      "development/primitives": 0.20000000298023224,
+      "development/swap_prompt_factual": 0.21458333233992258,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.19250000268220901,
+      "reserved/intermediate": 0.20000000049670538,
+      "reserved/primitives": 0.20000000298023224,
+      "reserved/swap_prompt_factual": 0.19333333522081375,
+      "shortcut/candidate-only": 0.32467592590385014,
+      "shortcut/wiring-ablated": 0.3232407404316796
+    },
+    "canonical-rse": {
+      "development/held_out_composition": 0.2173611099521319,
+      "development/intermediate": 0.2152777761220932,
+      "development/primitives": 0.20000000298023224,
+      "development/swap_prompt_factual": 0.22013888756434122,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.19194444765647253,
+      "reserved/intermediate": 0.20638888825972876,
+      "reserved/primitives": 0.20000000298023224,
+      "reserved/swap_prompt_factual": 0.18902778128782907,
+      "shortcut/candidate-only": 0.3208796332279841,
+      "shortcut/wiring-ablated": 0.3218981474637985
+    },
+    "level": {
+      "development/held_out_composition": 0.21388888855775198,
+      "development/intermediate": 0.21805555373430252,
+      "development/primitives": 0.20000000298023224,
+      "development/swap_prompt_factual": 0.2131944422920545,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.19194444765647253,
+      "reserved/intermediate": 0.20208333184321722,
+      "reserved/primitives": 0.20000000298023224,
+      "reserved/swap_prompt_factual": 0.19263889143864313,
+      "shortcut/candidate-only": 0.32361111210452187,
+      "shortcut/wiring-ablated": 0.3207870341009564
+    },
+    "mechanism": {
+      "development/held_out_composition": 0.20416666815678278,
+      "development/intermediate": 0.22569444278875986,
+      "development/primitives": 0.20000000049670538,
+      "development/swap_prompt_factual": 0.20138889302810034,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.2075000007947286,
+      "reserved/intermediate": 0.19486110905806223,
+      "reserved/primitives": 0.20000000049670538,
+      "reserved/swap_prompt_factual": 0.19597222407658896,
+      "shortcut/candidate-only": 0.3325925949547026,
+      "shortcut/wiring-ablated": 0.32782407767242855
+    },
+    "ordinary": {
+      "development/held_out_composition": 0.21041666467984518,
+      "development/intermediate": 0.2138888860742251,
+      "development/primitives": 0.19916666795810065,
+      "development/swap_prompt_factual": 0.21249999850988388,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.19194444765647253,
+      "reserved/intermediate": 0.20055555552244186,
+      "reserved/primitives": 0.19916666795810065,
+      "reserved/swap_prompt_factual": 0.19208333641290665,
+      "shortcut/candidate-only": 0.32430555919806164,
+      "shortcut/wiring-ablated": 0.3257407430145476
+    },
+    "restatement": {
+      "development/held_out_composition": 0.19930555671453476,
+      "development/intermediate": 0.20555555572112402,
+      "development/primitives": 0.19666666785875955,
+      "development/swap_prompt_factual": 0.19374999900658926,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.20111111054817835,
+      "reserved/intermediate": 0.19430555403232574,
+      "reserved/primitives": 0.19666666785875955,
+      "reserved/swap_prompt_factual": 0.20305555562178293,
+      "shortcut/candidate-only": 0.3285648160510593,
+      "shortcut/wiring-ablated": 0.3267592589060465
+    },
+    "tree": {
+      "development/held_out_composition": 0.20972222338120142,
+      "development/intermediate": 0.2201388900478681,
+      "development/primitives": 0.20000000298023224,
+      "development/swap_prompt_factual": 0.20624999950329462,
+      "development_gate_attained": 0.0,
+      "reserved/held_out_composition": 0.1922222226858139,
+      "reserved/intermediate": 0.20236110935608545,
+      "reserved/primitives": 0.20000000298023224,
+      "reserved/swap_prompt_factual": 0.19819444666306177,
+      "shortcut/candidate-only": 0.32120370368162793,
+      "shortcut/wiring-ablated": 0.3211574074294832
+    }
+  },
+  "blocks": 6,
+  "checkpoint_step": 1074
+}

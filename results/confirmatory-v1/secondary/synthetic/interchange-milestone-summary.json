@@ -1,0 +1,66 @@
+{
+  "blocks_with_either_attained": 0,
+  "mean_capped_gap": 0,
+  "paired_blocks": {
+    "1103": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    },
+    "2049": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    },
+    "3407": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    },
+    "4591": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    },
+    "5623": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    },
+    "6871": {
+      "level": {
+        "attained": false,
+        "capped_tokens": 4919232
+      },
+      "tree": {
+        "attained": false,
+        "capped_tokens": 4919232
+      }
+    }
+  }
+}

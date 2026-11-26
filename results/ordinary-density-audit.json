@@ -1,0 +1,132 @@
+{
+  "arms": {
+    "canonical-direct": {
+      "mean_document_facts_per_token": 0.06334256448630682,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448,
+        "reusable conceptual definition": 9
+      },
+      "tokens": 115866,
+      "unique_corpus_facts_per_token": 0.03202837760861685,
+      "unique_verified_propositions": 3711
+    },
+    "canonical-rse": {
+      "mean_document_facts_per_token": 0.06334256448630682,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448,
+        "reusable conceptual definition": 10
+      },
+      "tokens": 115866,
+      "unique_corpus_facts_per_token": 0.03203700826817185,
+      "unique_verified_propositions": 3712
+    },
+    "level": {
+      "mean_document_facts_per_token": 0.06334256448630682,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448,
+        "reusable conceptual definition": 10
+      },
+      "tokens": 115866,
+      "unique_corpus_facts_per_token": 0.03203700826817185,
+      "unique_verified_propositions": 3712
+    },
+    "ordinary": {
+      "mean_document_facts_per_token": 0.07970617143682647,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448
+      },
+      "tokens": 46554,
+      "unique_corpus_facts_per_token": 0.07952055677278,
+      "unique_verified_propositions": 3702
+    },
+    "restatement": {
+      "mean_document_facts_per_token": 0.03211593603222202,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448
+      },
+      "tokens": 115866,
+      "unique_corpus_facts_per_token": 0.031950701672621824,
+      "unique_verified_propositions": 3702
+    },
+    "tree": {
+      "mean_document_facts_per_token": 0.06334256448630682,
+      "propositions_by_type": {
+        "instructional passage": 6,
+        "physical output": 1248,
+        "physical setting": 2448,
+        "reusable conceptual definition": 10
+      },
+      "tokens": 115866,
+      "unique_corpus_facts_per_token": 0.03203700826817185,
+      "unique_verified_propositions": 3712
+    }
+  },
+  "corpus_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+  "documents_by_lexical_edge_count": {
+    "0": 6,
+    "2": 48,
+    "3": 576
+  },
+  "lexical_start_distance": {
+    "canonical-direct": {
+      "median": 76,
+      "observations": 745,
+      "p90": 76,
+      "within_window": {
+        "32": 0,
+        "64": 0.22684563758389262,
+        "128": 1,
+        "256": 1
+      }
+    },
+    "canonical-rse": {
+      "median": 57.0,
+      "observations": 1824,
+      "p90": 95,
+      "within_window": {
+        "32": 0.13157894736842105,
+        "64": 0.6842105263157895,
+        "128": 1,
+        "256": 1
+      }
+    },
+    "level": {
+      "median": 57.0,
+      "observations": 1824,
+      "p90": 57,
+      "within_window": {
+        "32": 0,
+        "64": 1,
+        "128": 1,
+        "256": 1
+      }
+    },
+    "tree": {
+      "median": 19.0,
+      "observations": 1824,
+      "p90": 19,
+      "within_window": {
+        "32": 1,
+        "64": 1,
+        "128": 1,
+        "256": 1
+      }
+    }
+  },
+  "mean_selected_branch_jaccard": 0.0,
+  "rubric": "Deduplicate scene-scoped checked settings, outputs, wiring and local tuples. Reusable definitions and attributed short passages count once under the frozen lexical identities. Control restatements add no facts. This operational count is not a semantic equivalence oracle.",
+  "selected_records_by_depth": {
+    "1": 1824,
+    "2": 1824
+  }
+}

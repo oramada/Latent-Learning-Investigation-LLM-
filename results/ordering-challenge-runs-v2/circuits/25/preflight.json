@@ -1,0 +1,74 @@
+{
+  "corpus_manifest_sha256": "32f73c5bcb56cc4e4ac6e7feefc6ab806b7321a3f7fb4097c587900ed053142e",
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      12,
+      1
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "580.142",
+    "memory_bytes": 130663821312,
+    "name": "NVIDIA GB10",
+    "os": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_80",
+      "sm_90",
+      "sm_100",
+      "sm_110",
+      "sm_120"
+    ]
+  },
+  "measurements": {
+    "emitted_tokens": 126543,
+    "emitted_tokens_per_second": 131504.73564499963,
+    "last_loss": 0.28120195865631104,
+    "loss_target_tokens": 125775,
+    "loss_targets_per_second": 130706.62245837247,
+    "peak_allocated_bytes": 1266971136,
+    "peak_reserved_bytes": 1673527296,
+    "processed_positions": 135168,
+    "processed_positions_per_second": 140467.92084637878,
+    "seconds": 0.9622695287689567,
+    "timed_steps": 24,
+    "warmup_steps": 5
+  },
+  "model": {
+    "context": 320,
+    "expansion": 4,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 489,
+    "width": 512
+  },
+  "parameters": 25597440,
+  "phases": {
+    "first": {
+      "processed_positions_per_step": 5632.0,
+      "seconds_per_step": 0.04009456369870653
+    }
+  },
+  "projection": {
+    "arms": 8,
+    "independent_blocks": 2,
+    "rough_parameter_flops": 4982334868684800.0,
+    "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+    "seconds_per_arm": 14.43404293153435,
+    "steps_per_arm": 360,
+    "training_gpu_hours": 0.06415130191793045
+  },
+  "training": {
+    "batch": 32,
+    "checkpoint_every": 360,
+    "learning_rate": 0.0005,
+    "pad_multiple": 16,
+    "primitive_per_batch": 0,
+    "primitive_warmup_steps": 0,
+    "seed": 2797,
+    "steps": 360,
+    "warmup_steps": 20
+  }
+}

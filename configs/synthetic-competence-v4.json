@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "phase": "development-only synthetic control calibration",
+  "reason": "Isolated lookup survived the v3 curriculum, while development composition remained near chance. Add equal train-only exposure to intermediate roles and the swap marker format.",
+  "source_corpus": "synthetic-development-role-calibration-v4",
+  "arms": ["mechanism"],
+  "seeds": [2730],
+  "batch": 64,
+  "primitive_warmup_steps": 2400,
+  "primitive_per_batch": 32,
+  "steps": 3600,
+  "checkpoint_every": 600,
+  "warmup_steps": 20,
+  "factual_accuracy_for_alignment": 0.4
+}

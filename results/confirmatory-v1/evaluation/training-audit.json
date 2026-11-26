@@ -1,0 +1,564 @@
+{
+  "cpu_threads": 1,
+  "evaluator_implementation_sha256": {
+    "analysis.py": "e15cf6a5ba1e439a96ff6ab03c994a92e4c048a3da7f6859da89107718aeedde",
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "final_evaluation.py": "02e4b0718e5a916b77e03b7946c26d6a5c3721832be632683da47708ed62e477",
+    "label_savings.py": "c91799d0090627dac86c0f0c3e8ae8638c4ac037f84b4259c685ef4ca11a2226",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122"
+  },
+  "registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2",
+  "schedules": {
+    "ordinary-language": {
+      "1103-canonical-direct": {
+        "elapsed_training_seconds": 31.0065957470797,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "06360b3c91871bcd266d86be57e795d46d259040543ebb5c37bc040284716265"
+      },
+      "1103-canonical-rse": {
+        "elapsed_training_seconds": 31.015303570311517,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "917c3d9122201131a44e09f4f3b0daece1224b7ecc87651996bb8e7c20196495"
+      },
+      "1103-level": {
+        "elapsed_training_seconds": 30.9833797942847,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "92e60e18985d83e746a498b95c5524719ee6b58964026682e5955c90c665a0ea"
+      },
+      "1103-ordinary": {
+        "elapsed_training_seconds": 31.11750811478123,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "32b31de5ddbefdb34f413134fdb19848b31c255fdf57c18bcc37447b5073905d"
+      },
+      "1103-restatement": {
+        "elapsed_training_seconds": 30.89959341008216,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "5eb7a4bf3c2807f81cadc10270048c9a3cab293b1d3833fe73f40f79104c8e1c"
+      },
+      "1103-tree": {
+        "elapsed_training_seconds": 30.984903942793608,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "fe894256cbf034ce18534a7c6e27084fbeac332d8a3a936384f941c3e78bb104"
+      },
+      "2049-canonical-direct": {
+        "elapsed_training_seconds": 32.841554374899715,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "ede83da5266aaa4941099c1933d617cdfd389cd7adfd7583e63358d6a49bc59f"
+      },
+      "2049-canonical-rse": {
+        "elapsed_training_seconds": 30.97520148800686,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "8f784877f75775f60c4202c715c799805ba5760fb3faf90a0588b4d7486a26cf"
+      },
+      "2049-level": {
+        "elapsed_training_seconds": 30.91650901734829,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "7ba240e6986ea649448f20cf079ff7889297a60ad74813c2da1fd2bfe3647c6c"
+      },
+      "2049-ordinary": {
+        "elapsed_training_seconds": 30.99855320621282,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "92699d3ca6071f7fc21beb3b47e21dc07914a1b369ee7cdd4685257e4bb8c62d"
+      },
+      "2049-restatement": {
+        "elapsed_training_seconds": 31.003156531602144,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "865333dd717d88145134b77a7c1247c29b152d290bd1f10395fb21b1428067ee"
+      },
+      "2049-tree": {
+        "elapsed_training_seconds": 31.00939022982493,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "edfd46aaa0644c970bdffad1e56f998d7f5246a3735ed8a295e526f8240e1482"
+      },
+      "3407-canonical-direct": {
+        "elapsed_training_seconds": 30.999390125274658,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "a85a883a3efd05aa603ea4395834b446191a41ebc1d91ff500858b60c5138f08"
+      },
+      "3407-canonical-rse": {
+        "elapsed_training_seconds": 31.005535589065403,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "1163fa1117502197d1368625f7f09a3acfc95b1f70fdc0cda7a3c1215a36c9eb"
+      },
+      "3407-level": {
+        "elapsed_training_seconds": 30.973931680899113,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "1b674a5dff958a5bddaf982453c7342134a2db3c49aab50dd88fe9bb2669a2d7"
+      },
+      "3407-ordinary": {
+        "elapsed_training_seconds": 30.979842349886894,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "f60e695d3ffdd306968ec0e853968ebcbbe77f382b3855e0096b097fe9b2ee7d"
+      },
+      "3407-restatement": {
+        "elapsed_training_seconds": 31.039274213369936,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "7bd0021dc91852c7cb822fec3c567cfe30a631567f2dbf51651b81797b01c002"
+      },
+      "3407-tree": {
+        "elapsed_training_seconds": 30.963467434048653,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "1a38ad9fc3a83f8387e12b1eb8aa2e51f87fb21d5461e4a83d2ab01611ad456c"
+      },
+      "4591-canonical-direct": {
+        "elapsed_training_seconds": 34.324852135032415,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "cb5d7be1b4c5a6369214a0c5104c6f39edb2c973bb8a14749badff86966e0ff6"
+      },
+      "4591-canonical-rse": {
+        "elapsed_training_seconds": 30.94721788028255,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "968a4bffbc97246681126faf27b8779e21c9574065a81abcdd2aec414ca38bb3"
+      },
+      "4591-level": {
+        "elapsed_training_seconds": 30.947583527769893,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "21b78632062b2e498ca939b350f8ca5c71c600b748daf32022024656d78ed375"
+      },
+      "4591-ordinary": {
+        "elapsed_training_seconds": 31.152342894580215,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "51156d3ffedd67a1d785c8e2997d9546073d83cb9515f479970960ce6f0c60ab"
+      },
+      "4591-restatement": {
+        "elapsed_training_seconds": 40.14748032996431,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "d4505f5243f2850a77e38544dbda6b12de844fe32a5291b36b969e22271bb56e"
+      },
+      "4591-tree": {
+        "elapsed_training_seconds": 31.083818071056157,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "ff31e93a34b1658f77d478d2b4d96e8ffa8775557a3877dcce047c8a2c2fc819"
+      },
+      "5623-canonical-direct": {
+        "elapsed_training_seconds": 30.95760996779427,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "158fb0a2723208a528353d025bccacde6c9168bd25c00b6d8e82f59cb5e5d716"
+      },
+      "5623-canonical-rse": {
+        "elapsed_training_seconds": 30.924712504725903,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "40fd2534b2def063e81825f2bcd146cb91495fe52ea7d8825918359b2b123658"
+      },
+      "5623-level": {
+        "elapsed_training_seconds": 30.954580267891288,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "97fe8207d25dfe1275ec3abb39f23b6e06041ad11ee7e003392d917151a14354"
+      },
+      "5623-ordinary": {
+        "elapsed_training_seconds": 30.89343975763768,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "9cd3a8edd4ba97486ee315834d9f96f31894167b9fd74e6a19ec5822c6fbae77"
+      },
+      "5623-restatement": {
+        "elapsed_training_seconds": 30.8998079537414,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "7b04e3e21e91de89e15dbe41e5d2170efd2fbd21ccc415a37f973b1823de4b7d"
+      },
+      "5623-tree": {
+        "elapsed_training_seconds": 30.92916480312124,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "1723fe61e75dd4b93d53699c722e6ae6e96e4b7384aae3b7ca111d8128734396"
+      },
+      "6871-canonical-direct": {
+        "elapsed_training_seconds": 30.977510676253587,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "24c31ae37a0e2ed685d4fe0ba9a4b744a43207f4e835a7af054da4ab17c69954"
+      },
+      "6871-canonical-rse": {
+        "elapsed_training_seconds": 30.98516565328464,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "55dacc14219a2d20dfb7f268b68fb325765f1e15fb8ef15d32f14542cc069974"
+      },
+      "6871-level": {
+        "elapsed_training_seconds": 30.92467724531889,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "df095d172ed9cb3d68ab1e2033bc33dd31e4c1c8882cba53320ea1da3e3830cb"
+      },
+      "6871-ordinary": {
+        "elapsed_training_seconds": 31.004523342940956,
+        "emitted_tokens": 1489728,
+        "loss_target_tokens": 1469568,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "7afea177735ba906105aa5081a053e6694356945fa6bffcfe63df8499c5a4d09"
+      },
+      "6871-restatement": {
+        "elapsed_training_seconds": 30.898809001315385,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "1babdaedfb80f0e6a9df49789e34860ab47c0032e875dcecb494573af073ddfd"
+      },
+      "6871-tree": {
+        "elapsed_training_seconds": 30.97410760167986,
+        "emitted_tokens": 3707712,
+        "loss_target_tokens": 3687552,
+        "processed_positions": 4193280,
+        "run_manifest_sha256": "93e31a744e94493e364800ee2a2cbe0b075bfc877b5dbdebb5ba9a07f3f4eb63"
+      }
+    },
+    "synthetic": {
+      "1103-canonical-direct": {
+        "elapsed_training_seconds": 40.33837502589449,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "9e89153e7c8b4d81cdec323e3fc2ddcf9bd5b11159010bd0836291178fa59f22"
+      },
+      "1103-canonical-rse": {
+        "elapsed_training_seconds": 40.117428821045905,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "6448dc837ccd74855740edb84f4e388f77046801e2ee44a97f628d28eac801b9"
+      },
+      "1103-level": {
+        "elapsed_training_seconds": 40.043265213724226,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "7f8d3936d44cf279dab903c7edb5c12703d31e44d6895719146bb188e5e3d234"
+      },
+      "1103-mechanism": {
+        "elapsed_training_seconds": 40.0431521628052,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "3a3f7a8efde66ec7d86eac95d2519b9271034fecaeef9e71bc33bc1107526f35"
+      },
+      "1103-ordinary": {
+        "elapsed_training_seconds": 39.846063878852874,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "866b05b6fb0d6786e6ff5292cd8341c2fe2b4ad1b26cc421bab2e930b190630c"
+      },
+      "1103-restatement": {
+        "elapsed_training_seconds": 40.058447853662074,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "09a027e95c58e5de04676791913c3354fa194583a1f2ff6a3c7d9f77ad869b3e"
+      },
+      "1103-tree": {
+        "elapsed_training_seconds": 44.086938303895295,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "d70abb240d9e4c2c342a3bd3b5a23ecb71733534ec62b0a772dbe57d774688d3"
+      },
+      "2049-canonical-direct": {
+        "elapsed_training_seconds": 40.102826710790396,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "bd6fc9cf34fefa3d9218658e47a4dfac41c174b9ae8016f118c012457f1a7a21"
+      },
+      "2049-canonical-rse": {
+        "elapsed_training_seconds": 40.06970224576071,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "9f49dccf126f4c5d2e99026dbeb31722158113f7cce0db4baf911077fc5bcfe5"
+      },
+      "2049-level": {
+        "elapsed_training_seconds": 40.284022299107164,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "c9047aedbf4bc8ca08845de2358257bc62ba1832712f221125c1103536b78b68"
+      },
+      "2049-mechanism": {
+        "elapsed_training_seconds": 40.051817684900016,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "be0b39b694ec1f952b4a646f3084ff469749bbd3d8d5eb19a3f0ad977e39ddb9"
+      },
+      "2049-ordinary": {
+        "elapsed_training_seconds": 39.908297521062195,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "4e91f116bbdfd08891cd7345f49284f95e039e31e51b3fdde1d4841635b0dd7b"
+      },
+      "2049-restatement": {
+        "elapsed_training_seconds": 40.069219052325934,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "9580f22a67aca860dd68847d9ce3a82b32330553d2c5883da836c7c843b17ab2"
+      },
+      "2049-tree": {
+        "elapsed_training_seconds": 40.28843640582636,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "58f2e680e3d43dba3a4bed4f60537d6e8aa7354cb508b65f2f058f3d78d7bfe8"
+      },
+      "3407-canonical-direct": {
+        "elapsed_training_seconds": 41.93289422709495,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "c550af6fe8a7ca10a673ff8980bae89dc9b05da084bb732d4107130bf5b045d3"
+      },
+      "3407-canonical-rse": {
+        "elapsed_training_seconds": 40.107709016650915,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "99e897d6f36611ee9ef3f68cbf6d754b8f4768db537470e89de1f7f7c4b8ff08"
+      },
+      "3407-level": {
+        "elapsed_training_seconds": 40.03294765204191,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "39d587c6a8021cb4c6448fc5301870707e0422c2cc4eb1709602466c7ccc703a"
+      },
+      "3407-mechanism": {
+        "elapsed_training_seconds": 43.56878056516871,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "923a5826df32d414ee8d7cd7d289568da89ffa8fe399ff54ee5a67ab35bf2abd"
+      },
+      "3407-ordinary": {
+        "elapsed_training_seconds": 41.51148209301755,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "dd92c164a3e44fa27c841232f151510d8107334ec66948f39c553625b5d8eeb7"
+      },
+      "3407-restatement": {
+        "elapsed_training_seconds": 40.098287497181445,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "df777e69e909e6c1a3d1833c62da8312af319016cfbac708c39dbdea5030cf04"
+      },
+      "3407-tree": {
+        "elapsed_training_seconds": 40.041504490189254,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "45e4b141d083756210ba66bd9c4252b2a204df5e053880686fc1ac96742aaf0d"
+      },
+      "4591-canonical-direct": {
+        "elapsed_training_seconds": 40.17489284602925,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "17dca58e5203c3c9fc5b6157d02051cdaa797cafa41cf70d29d3c47c9c0825bf"
+      },
+      "4591-canonical-rse": {
+        "elapsed_training_seconds": 44.28069003019482,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "b6787fa60bf1c44d0058fb44dcc1fb91991eba60d8e6210fe8efc9d2a017ee26"
+      },
+      "4591-level": {
+        "elapsed_training_seconds": 44.34361308021471,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "fb4a94c423f98b0b9b55bffefa4d32e5a422f6f4b0ca455325045e77ddc8d05b"
+      },
+      "4591-mechanism": {
+        "elapsed_training_seconds": 39.99500892404467,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "bb6a2132283bf42632f9f5ea5d3916a38e1a474bbe301b95ddbe5f6f5585670e"
+      },
+      "4591-ordinary": {
+        "elapsed_training_seconds": 45.90932468418032,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "048b9acd8a08640edd9f6fbf1a88d3ea758185c62b09a164a53b46688d8706b6"
+      },
+      "4591-restatement": {
+        "elapsed_training_seconds": 40.0642216601409,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "f8f2fedd29dfb093742262973a861852f8fc7a32a4ded075811798cf63d1b799"
+      },
+      "4591-tree": {
+        "elapsed_training_seconds": 40.25425198674202,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "914f95a227d207188ebf3c74f8bcccfbbdf3d9a152da95270a4268d58fd8ced1"
+      },
+      "5623-canonical-direct": {
+        "elapsed_training_seconds": 40.17384367994964,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "2e972bc4028fe7555e81121072165148cf22762f668749d44113be0d57950a09"
+      },
+      "5623-canonical-rse": {
+        "elapsed_training_seconds": 39.99023455707356,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "e2150bcb071c1c5ae4404454f2cd25a9cbc19fb4ef5e1d5a3c2db25cb6fd4ce1"
+      },
+      "5623-level": {
+        "elapsed_training_seconds": 40.03045369591564,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "5e1b7b9aaadaf421b6c8dbb0f07d7bc5848ac4d86fe9961ae7fdcc40e91335b7"
+      },
+      "5623-mechanism": {
+        "elapsed_training_seconds": 40.04060041625053,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "eefc0e7bead9127d4a3b0bc3659cc538623f27e339410ab26291b87a49a716d6"
+      },
+      "5623-ordinary": {
+        "elapsed_training_seconds": 40.058807672932744,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "d5831922a5a6271b96c5b807ab537ba80cdd9ac9213968f1b55c202807c2a79c"
+      },
+      "5623-restatement": {
+        "elapsed_training_seconds": 40.12613366032019,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "3fa2d8af41064546d461d39022e227671b8e709a8ad79182a5b24b003a9083a6"
+      },
+      "5623-tree": {
+        "elapsed_training_seconds": 40.04224035795778,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "df4e2dd44a82a466940e1dd5f962e076919c0a0fab6f8b94fd484cc72ac3f2ef"
+      },
+      "6871-canonical-direct": {
+        "elapsed_training_seconds": 40.080179480835795,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "9076c89d7708e2a315e6b8504e7c331f2e0580e9e20d9b63554a7ea85623e867"
+      },
+      "6871-canonical-rse": {
+        "elapsed_training_seconds": 40.0928461891599,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "effb380b74b8b77335588d8bd2069d63ab66ef8ff7a838c9001a0aad842291e2"
+      },
+      "6871-level": {
+        "elapsed_training_seconds": 39.99428053200245,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "7619f8dbcfcc49b0331ba4dcccbd7bd2cd8d1f6d458f4c5e8ecba92cb10077f1"
+      },
+      "6871-mechanism": {
+        "elapsed_training_seconds": 40.04112162115052,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "f8e133990300800dd3c9f2977ed0a49bc1bb040059fdfe4778f604cb64be2ed9"
+      },
+      "6871-ordinary": {
+        "elapsed_training_seconds": 39.76335612591356,
+        "emitted_tokens": 2592704,
+        "loss_target_tokens": 2558336,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "c9f57706e6d09210b1d696faeb94bde7b3de26b4f250f9f652e48f258f061b77"
+      },
+      "6871-restatement": {
+        "elapsed_training_seconds": 39.92065291572362,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "fcf6d14726c4a40660c0367449599fc974fd7215c8cb29636d97e337226628cb"
+      },
+      "6871-tree": {
+        "elapsed_training_seconds": 40.0750844120048,
+        "emitted_tokens": 4919232,
+        "loss_target_tokens": 4884864,
+        "processed_positions": 5498880,
+        "run_manifest_sha256": "10a59e2299f37529ae1bc9aeb880cb3186086cb00df44d647c790a7dd47ba3d0"
+      }
+    }
+  },
+  "torch_version": "2.11.0+cu130"
+}

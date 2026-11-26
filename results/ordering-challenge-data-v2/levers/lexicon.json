@@ -1,0 +1,42 @@
+{
+  "depth": 2,
+  "records": {
+    "lever-arm": {
+      "definition": "Lever arms on opposite sides give opposite signs for the same downward force.",
+      "links": [],
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    },
+    "load": {
+      "definition": "A vertical load contributes to the support reaction and can exert a moment about the pivot.",
+      "links": [
+        "vertical-equilibrium"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    },
+    "moment": {
+      "definition": "A perpendicular force produces a moment equal to force times the lever arm.",
+      "links": [
+        "lever-arm"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    },
+    "pivot": {
+      "definition": "A pivot defines the axis about which moments are measured.",
+      "links": [
+        "moment"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    },
+    "vertical-equilibrium": {
+      "definition": "A stationary beam has zero total vertical force.",
+      "links": [
+        "moment"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    }
+  },
+  "roots": [
+    "pivot",
+    "load"
+  ]
+}

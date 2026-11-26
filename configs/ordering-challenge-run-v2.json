@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "phase": "held-out ordinary-language winner challenge",
+  "scales": [8, 25],
+  "seeds": [2797, 8537],
+  "batch": 32,
+  "steps": 360,
+  "warmup_steps": 20,
+  "inference_batch": 64,
+  "label_budget": 32,
+  "label_grid": [8, 16, 32, 64, 128],
+  "draws": [1999, 7331, 9703],
+  "regularization_grid": [0.001, 0.01, 0.1],
+  "target_accuracy": 0.75,
+  "abstention": "0",
+  "practical_tie": 0.02,
+  "random_seeds": [14],
+  "swap_cap": 32,
+  "bootstrap_seed": 1699,
+  "bootstrap_draws": 2000,
+  "checkpoint_archive": "FP32 model weights and run metadata at initialization and final step",
+  "planning": "The reference score uses no accuracy calibration and abstains only on exact accessibility ties. Use a 2 percentage point practical winner band given development readout gaps and 192 reserved cases per task. Two matched seeds and three corpus-family clusters support a feasibility estimate with wide uncertainty. The 8M scale is an additional compact architecture for the ordering challenge. The 25M scale matches the main study architecture family."
+}

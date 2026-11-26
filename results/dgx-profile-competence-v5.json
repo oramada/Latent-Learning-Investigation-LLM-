@@ -1,0 +1,79 @@
+{
+  "corpus_manifest_sha256": "ac3b49a359ef5431c58356b72275513b70193f58ca6771b55b9a068a891d8a7d",
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      12,
+      1
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "580.142",
+    "memory_bytes": 130663821312,
+    "name": "NVIDIA GB10",
+    "os": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_80",
+      "sm_90",
+      "sm_100",
+      "sm_110",
+      "sm_120"
+    ]
+  },
+  "measurements": {
+    "emitted_tokens": 29440,
+    "emitted_tokens_per_second": 82233.9518713412,
+    "last_loss": 0.3280124366283417,
+    "loss_target_tokens": 28160,
+    "loss_targets_per_second": 78658.56265954375,
+    "peak_allocated_bytes": 1972422656,
+    "peak_reserved_bytes": 2023751680,
+    "processed_positions": 40960,
+    "processed_positions_per_second": 114412.45477751819,
+    "seconds": 0.3580029821023345,
+    "timed_steps": 20,
+    "warmup_steps": 5
+  },
+  "model": {
+    "context": 192,
+    "expansion": 4,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 159,
+    "width": 512
+  },
+  "parameters": 25362944,
+  "phases": {
+    "first": {
+      "processed_positions_per_step": 2048.0,
+      "seconds_per_step": 0.017900149105116725
+    },
+    "mixed": {
+      "emitted_tokens_per_second": 57964.983464018995,
+      "processed_positions_per_step": 10240.0,
+      "seconds_per_step": 0.0781532181892544
+    }
+  },
+  "projection": {
+    "arms": 1,
+    "independent_blocks": 1,
+    "rough_parameter_flops": 2617942789324800.0,
+    "scope": "6 x parameters x processed positions; excludes explicit attention and evaluation",
+    "seconds_per_arm": 136.74421967938542,
+    "steps_per_arm": 3600,
+    "training_gpu_hours": 0.03798450546649595
+  },
+  "training": {
+    "batch": 64,
+    "checkpoint_every": 600,
+    "learning_rate": 0.0005,
+    "pad_multiple": 16,
+    "primitive_per_batch": 32,
+    "primitive_warmup_steps": 2400,
+    "seed": 2730,
+    "steps": 3600,
+    "warmup_steps": 20
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "completed_runs": {
+    "ordinary-language": [
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.359215441625565,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.153959654271603,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.24229733692482,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.22683258727193,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.268390499055386,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.25249058380723,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.25052855303511,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.26670271065086,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.259665634017438,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.032218936365098,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.233645726926625,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 33.01448923582211,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.22695033531636,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.303536158055067,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.219497009180486,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.229778758715838,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.261295420117676,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.31977518927306,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.315465210936964,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 40.35956632299349,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.327841206919402,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.20150113897398,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.19976039417088,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 34.58059670962393,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.142343452665955,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.157822293695062,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.173549049999565,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.208640198223293,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.17287627980113,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.215357285924256,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "ordinary",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.25101968087256,
+        "emitted_tokens": 1489728,
+        "padded_positions": 4193280,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "restatement",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.104141246061772,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "tree",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.233776080887765,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "level",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.114145176950842,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.288045175373554,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 644036280975360,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 716941553,
+        "elapsed_seconds": 31.236526757013053,
+        "emitted_tokens": 3707712,
+        "padded_positions": 4193280,
+        "seed": 6871
+      }
+    ],
+    "synthetic": [
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.097571139223874,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.38808729266748,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 44.33980353921652,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.22432311391458,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.3655506297946,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.57824454596266,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.29435483412817,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 1103
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.15537257678807,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.32046210905537,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.55094069475308,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.53926238231361,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.3134931451641,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.36296343803406,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.3039557072334,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 2049
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 41.774286933243275,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.33774423226714,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.29307801183313,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.28464577905834,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.364790461957455,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 42.20557359512895,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 43.81642087502405,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 3407
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 46.16093069314957,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.305425404105335,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.51082076784223,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 44.769301013089716,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 44.53997942619026,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.41974578099325,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.2419088059105,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 4591
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.30994523130357,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.37761978711933,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.29427958931774,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.28743724571541,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.243050401099026,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.52013037819415,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.29934197803959,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 5623
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "ordinary",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 39.92956042382866,
+        "emitted_tokens": 2592704,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "restatement",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.10979884210974,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "tree",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.32387852994725,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "level",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.23830564832315,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-rse",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.346541251055896,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "canonical-direct",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.33233421901241,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      },
+      {
+        "approximate_parameter_flops": 836806713016320,
+        "arm": "mechanism",
+        "checkpoint_bytes": 710361329,
+        "elapsed_seconds": 40.28757394803688,
+        "emitted_tokens": 4919232,
+        "padded_positions": 5498880,
+        "seed": 6871
+      }
+    ]
+  },
+  "registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2",
+  "unavailable": [
+    "physical energy measurements",
+    "upstream human authoring time"
+  ]
+}

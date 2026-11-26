@@ -1,0 +1,42 @@
+{
+  "depth": 2,
+  "records": {
+    "current": {
+      "definition": "Charge conservation makes currents entering and leaving a junction equal in total.",
+      "links": [
+        "voltage-drop"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    },
+    "equivalent-resistance": {
+      "definition": "Series resistances add and parallel conductances add.",
+      "links": [
+        "current"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    },
+    "resistor": {
+      "definition": "A resistor relates the voltage across it to the current through it.",
+      "links": [
+        "equivalent-resistance"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    },
+    "source-voltage": {
+      "definition": "An ideal supply maintains a voltage difference between its two terminals.",
+      "links": [
+        "current"
+      ],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    },
+    "voltage-drop": {
+      "definition": "Voltage drops along a path depend on the current and the resistance of each element.",
+      "links": [],
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    }
+  },
+  "roots": [
+    "source-voltage",
+    "resistor"
+  ]
+}

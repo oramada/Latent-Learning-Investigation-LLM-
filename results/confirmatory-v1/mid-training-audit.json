@@ -1,0 +1,21 @@
+{
+  "completed_blocks": {
+    "ordinary-language": {
+      "blocks": [
+        1103,
+        2049,
+        3407
+      ],
+      "valid_paired_runs": 18
+    },
+    "synthetic": {
+      "blocks": [
+        1103,
+        2049,
+        3407
+      ],
+      "valid_paired_runs": 21
+    }
+  },
+  "registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2"
+}

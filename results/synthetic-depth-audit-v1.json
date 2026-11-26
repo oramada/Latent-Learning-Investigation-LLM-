@@ -1,0 +1,171 @@
+{
+  "audited_sources": 4096,
+  "caps": {
+    "71": {
+      "0": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 0,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 319488,
+          "total_records": 0
+        }
+      },
+      "1": {
+        "new_senses": {
+          "ordered-input": 4096,
+          "stage": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 147456,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 466944,
+          "total_records": 8192
+        }
+      },
+      "2": {
+        "new_senses": {
+          "dependency": 4096,
+          "reversible": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 290816,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 610304,
+          "total_records": 16384
+        }
+      },
+      "3": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 290816,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 610304,
+          "total_records": 16384
+        }
+      },
+      "4": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 290816,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 610304,
+          "total_records": 16384
+        }
+      }
+    },
+    "128": {
+      "0": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 0,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 319488,
+          "total_records": 0
+        }
+      },
+      "1": {
+        "new_senses": {
+          "ordered-input": 4096,
+          "stage": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 147456,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 466944,
+          "total_records": 8192
+        }
+      },
+      "2": {
+        "new_senses": {
+          "dependency": 4096,
+          "reversible": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 290816,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 610304,
+          "total_records": 16384
+        }
+      },
+      "3": {
+        "new_senses": {
+          "cascade": 4096,
+          "completion": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 430080,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 749568,
+          "total_records": 24576
+        }
+      },
+      "4": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 430080,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 749568,
+          "total_records": 24576
+        }
+      }
+    },
+    "512": {
+      "0": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 0,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 319488,
+          "total_records": 0
+        }
+      },
+      "1": {
+        "new_senses": {
+          "ordered-input": 4096,
+          "stage": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 147456,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 466944,
+          "total_records": 8192
+        }
+      },
+      "2": {
+        "new_senses": {
+          "dependency": 4096,
+          "reversible": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 290816,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 610304,
+          "total_records": 16384
+        }
+      },
+      "3": {
+        "new_senses": {
+          "cascade": 4096,
+          "completion": 4096
+        },
+        "totals": {
+          "auxiliary_tokens": 430080,
+          "documents_with_new_records": 4096,
+          "emitted_tokens": 749568,
+          "total_records": 24576
+        }
+      },
+      "4": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 430080,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 749568,
+          "total_records": 24576
+        }
+      }
+    }
+  },
+  "corpus_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607"
+}

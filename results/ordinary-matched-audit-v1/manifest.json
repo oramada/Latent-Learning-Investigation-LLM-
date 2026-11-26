@@ -1,0 +1,22 @@
+{
+  "budget": 32,
+  "construction_seed": 31267,
+  "diagnosis_switch": [
+    "spring compression",
+    "push force"
+  ],
+  "files_sha256": {
+    "items.jsonl": "0870faffe6234f83d7a6ec23141878d1d648c2bcd8d92e71a1cf924ebb37ef5f",
+    "labels.jsonl": "9987db886ca038d4e4abb79cb24b9716db830dac87b6eac4d1a4752d307d2a5a"
+  },
+  "main_study_registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2",
+  "pairs": 64,
+  "phase": "exploratory audit added after confirmatory analysis",
+  "retained_nuisance_fields": [
+    "mass",
+    "entry_speed",
+    "brake",
+    "drop"
+  ],
+  "score": "joint credit and strict correctness on outcome-matched counterfactual twins"
+}

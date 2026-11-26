@@ -1,0 +1,77 @@
+{
+  "cascade": {
+    "definition": "A series of stages passes a value from one stage to another.",
+    "links": [],
+    "proposition": "multiple-stages-compose",
+    "sense": "cascade",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "completion": {
+    "definition": "Knowing a result and one input determines the other input.",
+    "links": [],
+    "proposition": "one-argument-plus-output-determines-other-argument",
+    "sense": "completion",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "dependency": {
+    "definition": "A downstream result can change when an upstream value changes.",
+    "links": [
+      "cascade"
+    ],
+    "proposition": "upstream-change-can-affect-downstream-output",
+    "sense": "dependency",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "label": {
+    "definition": "A label names a site without giving its current value.",
+    "links": [],
+    "proposition": "name-does-not-give-value",
+    "sense": "label",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "ordered-input": {
+    "definition": "The first input and second input occupy distinct positions in a rule.",
+    "links": [
+      "reversible"
+    ],
+    "proposition": "input-order-defines-argument-roles",
+    "sense": "ordered-input",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "query-output": {
+    "definition": "The queried value is the output value asked for by name.",
+    "links": [
+      "label"
+    ],
+    "proposition": "query-picks-output-site",
+    "sense": "query-output",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "reversible": {
+    "definition": "Fixing either input makes the other input recoverable from the result.",
+    "links": [
+      "completion"
+    ],
+    "proposition": "fixed-argument-permits-inverse",
+    "sense": "reversible",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "rule-name": {
+    "definition": "A rule name identifies the calculation that a stage applies.",
+    "links": [
+      "label"
+    ],
+    "proposition": "named-rule-identifies-calculation",
+    "sense": "rule-name",
+    "source": "synthetic device equations in manuscript section 6.3"
+  },
+  "stage": {
+    "definition": "A stage sends its computed result to a receiving stage.",
+    "links": [
+      "dependency"
+    ],
+    "proposition": "computed-result-can-feed-receiving-stage",
+    "sense": "stage",
+    "source": "synthetic device equations in manuscript section 6.3"
+  }
+}

@@ -1,0 +1,840 @@
+{
+  "classification_fraction": {
+    "abstained": 0.0,
+    "correct": 0.0,
+    "tie": 1.0,
+    "wrong": 0.0
+  },
+  "conditional_accuracy": 0.0,
+  "coverage": 1.0,
+  "family_bootstrap_correct_fraction_interval": [
+    0.0,
+    0.0
+  ],
+  "inconclusive_targets": 11,
+  "interval_classification_fraction": {
+    "abstained": 0.0,
+    "correct": 0.0,
+    "inconclusive": 0.9166666666666666,
+    "tie": 0.08333333333333333,
+    "wrong": 0.0
+  },
+  "targets": [
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.0008680572112401419,
+      "corpus_id": "calorimetry",
+      "interval_classification": "tie",
+      "interval_conclusion": "tie",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3376736144224803,
+        "canonical": 0.3402777711550395,
+        "degree_bfs": 0.3376736144224803,
+        "level": 0.33159721891085303,
+        "optimized": 0.3376736144224803,
+        "random_14": 0.3402777810891469,
+        "reverse_degree_bfs": 0.3446180472771327,
+        "tree": 0.3324652761220932
+      },
+      "optimized_layout_regret": 0.006944432854652405,
+      "paired_interval": [
+        -0.010161655437489946,
+        0.01189776985997023
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.012152771155039488,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0005529798797947749,
+          0.0005233623000175899
+        ],
+        "paired_level_minus_tree": -1.4808789888592466e-05,
+        "point_winner": "level"
+      },
+      "target_id": "calorimetry-8-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.0034722238779067993,
+      "corpus_id": "calorimetry",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3194444452722867,
+        "canonical": 0.30989583333333337,
+        "degree_bfs": 0.3194444452722867,
+        "level": 0.3125,
+        "optimized": 0.3194444452722867,
+        "random_14": 0.31076389054457343,
+        "reverse_degree_bfs": 0.3168402711550395,
+        "tree": 0.3090277761220932
+      },
+      "optimized_layout_regret": 0.0,
+      "paired_interval": [
+        -0.11376903480319851,
+        0.10682458704738491
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.010416669150193514,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0005529798797947749,
+          0.0005233623000175899
+        ],
+        "paired_level_minus_tree": -1.4808789888592466e-05,
+        "point_winner": "level"
+      },
+      "target_id": "calorimetry-8-outcome-1"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.012152781089146913,
+      "corpus_id": "calorimetry",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.33420139054457343,
+        "canonical": 0.3420138905445735,
+        "degree_bfs": 0.33420139054457343,
+        "level": 0.3315972238779068,
+        "optimized": 0.33420139054457343,
+        "random_14": 0.3480902761220932,
+        "reverse_degree_bfs": 0.3524305621782938,
+        "tree": 0.3437500049670537
+      },
+      "optimized_layout_regret": 0.018229171633720398,
+      "paired_interval": [
+        -0.009906644208313262,
+        0.03421220638660709
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.008680557211240114,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.00022844075259577533,
+          0.0002140188706240051
+        ],
+        "paired_level_minus_tree": -7.210940985885112e-06,
+        "point_winner": "level"
+      },
+      "target_id": "calorimetry-25-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.008680544793605804,
+      "corpus_id": "calorimetry",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3307291716337204,
+        "canonical": 0.3342013955116272,
+        "degree_bfs": 0.3307291716337204,
+        "level": 0.3342013830939929,
+        "optimized": 0.3307291716337204,
+        "random_14": 0.3350694477558136,
+        "reverse_degree_bfs": 0.34548611442248023,
+        "tree": 0.3255208383003871
+      },
+      "optimized_layout_regret": 0.01475694278875983,
+      "paired_interval": [
+        -0.22927438753759452,
+        0.2119132979503829
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.019965276122093145,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.00022844075259577533,
+          0.0002140188706240051
+        ],
+        "paired_level_minus_tree": -7.210940985885112e-06,
+        "point_winner": "level"
+      },
+      "target_id": "calorimetry-25-outcome-1"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.012152781089146941,
+      "corpus_id": "circuits",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3498263955116272,
+        "canonical": 0.33680555721124017,
+        "degree_bfs": 0.3498263955116272,
+        "level": 0.34201388557751977,
+        "optimized": 0.3498263955116272,
+        "random_14": 0.32986111442248023,
+        "reverse_degree_bfs": 0.34288195272286737,
+        "tree": 0.3298611044883728
+      },
+      "optimized_layout_regret": 0.0,
+      "paired_interval": [
+        -0.05627163168406693,
+        0.03196606950577305
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.019965291023254395,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0006808273382760631,
+          0.0005373470928086103
+        ],
+        "paired_level_minus_tree": -7.174012273372641e-05,
+        "point_winner": "level"
+      },
+      "target_id": "circuits-8-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.0034722189108530588,
+      "corpus_id": "circuits",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3697916616996129,
+        "canonical": 0.36545139054457343,
+        "degree_bfs": 0.3697916616996129,
+        "level": 0.36024305721124017,
+        "optimized": 0.3697916616996129,
+        "random_14": 0.36458333333333337,
+        "reverse_degree_bfs": 0.3645833283662796,
+        "tree": 0.3637152761220932
+      },
+      "optimized_layout_regret": 0.0,
+      "paired_interval": [
+        -0.06270593075672358,
+        0.0696503685784297
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.006076385577519716,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0006808273382760631,
+          0.0005373470928086103
+        ],
+        "paired_level_minus_tree": -7.174012273372641e-05,
+        "point_winner": "level"
+      },
+      "target_id": "circuits-8-outcome-1"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.0078124950329462595,
+      "corpus_id": "circuits",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3289930621782938,
+        "canonical": 0.34114583333333337,
+        "degree_bfs": 0.3289930621782938,
+        "level": 0.3376736044883728,
+        "optimized": 0.3289930621782938,
+        "random_14": 0.3324652761220932,
+        "reverse_degree_bfs": 0.3255208333333333,
+        "tree": 0.32986110945542657
+      },
+      "optimized_layout_regret": 0.012152771155039543,
+      "paired_interval": [
+        -0.1511983807920261,
+        0.13557339072613359
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.0112847238779068,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0009194396094749034,
+          0.0009433173622478793
+        ],
+        "paired_level_minus_tree": 1.1938876386487943e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "circuits-25-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.001736114422480256,
+      "corpus_id": "circuits",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.37065971891085303,
+        "canonical": 0.3706597238779068,
+        "degree_bfs": 0.37065971891085303,
+        "level": 0.3706597238779068,
+        "optimized": 0.37065971891085303,
+        "random_14": 0.359375,
+        "reverse_degree_bfs": 0.3715277761220932,
+        "tree": 0.372395838300387
+      },
+      "optimized_layout_regret": 0.0017361193895339966,
+      "paired_interval": [
+        -0.04238273617243973,
+        0.045854965017400245
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.0,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.0009194396094749034,
+          0.0009433173622478793
+        ],
+        "paired_level_minus_tree": 1.1938876386487943e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "circuits-25-outcome-1"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.012152776122093173,
+      "corpus_id": "levers",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.36371528108914697,
+        "canonical": 0.3585069477558136,
+        "degree_bfs": 0.36371528108914697,
+        "level": 0.3654513855775197,
+        "optimized": 0.354166661699613,
+        "random_14": 0.35590278108914697,
+        "reverse_degree_bfs": 0.3532986044883728,
+        "tree": 0.35329860945542657
+      },
+      "optimized_layout_regret": 0.011284723877906744,
+      "paired_interval": [
+        -0.07833098890207123,
+        0.05402543665788488
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.012152776122093145,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.001080885152957357,
+          0.0011046443213231201
+        ],
+        "paired_level_minus_tree": 1.1879584182881647e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "levers-8-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.010416656732559176,
+      "corpus_id": "levers",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3229166716337204,
+        "canonical": 0.3298611094554265,
+        "degree_bfs": 0.3229166716337204,
+        "level": 0.32725695272286737,
+        "optimized": 0.3385416666666667,
+        "random_14": 0.3428819477558136,
+        "reverse_degree_bfs": 0.3359375,
+        "tree": 0.3376736094554265
+      },
+      "optimized_layout_regret": 0.0043402810891469135,
+      "paired_interval": [
+        -0.05576149293501746,
+        0.07659480640013581
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.005208338300387083,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.001080885152957357,
+          0.0011046443213231201
+        ],
+        "paired_level_minus_tree": 1.1879584182881647e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "levers-8-outcome-1"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": 0.004340276122093201,
+      "corpus_id": "levers",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3454861094554265,
+        "canonical": 0.36111110945542657,
+        "degree_bfs": 0.3454861094554265,
+        "level": 0.3420138855775197,
+        "optimized": 0.35329861442248023,
+        "random_14": 0.34982639054457343,
+        "reverse_degree_bfs": 0.3515625,
+        "tree": 0.3463541616996129
+      },
+      "optimized_layout_regret": 0.007812495032946343,
+      "paired_interval": [
+        -0.13904573586178984,
+        0.14772628810597624
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.014756947755813654,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.00013530525068595494,
+          0.00017747843457125445
+        ],
+        "paired_level_minus_tree": 2.1086591942649758e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "levers-25-outcome-0"
+    },
+    {
+      "classification": "tie",
+      "continuous_paired_gap": -0.005208338300387055,
+      "corpus_id": "levers",
+      "interval_classification": "inconclusive",
+      "interval_conclusion": "inconclusive",
+      "label_target": {
+        "bandwidth_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "canonical": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "level": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "optimized": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "random_14": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "reverse_degree_bfs": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        },
+        "tree": {
+          "fraction_attained": 0,
+          "mean_capped_labels": 128
+        }
+      },
+      "mean_accuracy": {
+        "bandwidth_bfs": 0.3255208383003871,
+        "canonical": 0.32986111442248023,
+        "degree_bfs": 0.3255208383003871,
+        "level": 0.32986111442248023,
+        "optimized": 0.3237847189108531,
+        "random_14": 0.328125,
+        "reverse_degree_bfs": 0.3289930522441864,
+        "tree": 0.3246527761220932
+      },
+      "optimized_layout_regret": 0.006076395511627142,
+      "paired_interval": [
+        -0.027267826710248994,
+        0.016851150109474883
+      ],
+      "point_winner": "tie",
+      "predicted_layout_regret": 0.005208338300387028,
+      "prediction": "tree",
+      "suffix_probe": {
+        "paired_interval": [
+          -0.00013530525068595494,
+          0.00017747843457125445
+        ],
+        "paired_level_minus_tree": 2.1086591942649758e-05,
+        "point_winner": "tree"
+      },
+      "target_id": "levers-25-outcome-1"
+    }
+  ]
+}

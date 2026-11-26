@@ -1,0 +1,130 @@
+{
+  "audited_sources": 624,
+  "caps": {
+    "190": {
+      "0": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 0,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 46366,
+          "total_records": 0
+        }
+      },
+      "1": {
+        "new_senses": {
+          "brake-strip": 624,
+          "cart": 624,
+          "push": 192,
+          "ramp": 192,
+          "spring": 192
+        },
+        "totals": {
+          "auxiliary_tokens": 34656,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 81022,
+          "total_records": 1824
+        }
+      },
+      "2": {
+        "new_senses": {
+          "applied-work": 192,
+          "elastic-work": 192,
+          "gravity-work": 192,
+          "kinetic-energy": 624,
+          "opposing-force": 624
+        },
+        "totals": {
+          "auxiliary_tokens": 69312,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 115678,
+          "total_records": 3648
+        }
+      },
+      "3": {
+        "new_senses": {
+          "motion-energy": 624,
+          "stopping-distance": 624
+        },
+        "totals": {
+          "auxiliary_tokens": 93024,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 139390,
+          "total_records": 4896
+        }
+      },
+      "4": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 93024,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 139390,
+          "total_records": 4896
+        }
+      }
+    },
+    "512": {
+      "0": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 0,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 46366,
+          "total_records": 0
+        }
+      },
+      "1": {
+        "new_senses": {
+          "brake-strip": 624,
+          "cart": 624,
+          "push": 192,
+          "ramp": 192,
+          "spring": 192
+        },
+        "totals": {
+          "auxiliary_tokens": 34656,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 81022,
+          "total_records": 1824
+        }
+      },
+      "2": {
+        "new_senses": {
+          "applied-work": 192,
+          "elastic-work": 192,
+          "gravity-work": 192,
+          "kinetic-energy": 624,
+          "opposing-force": 624
+        },
+        "totals": {
+          "auxiliary_tokens": 69312,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 115678,
+          "total_records": 3648
+        }
+      },
+      "3": {
+        "new_senses": {
+          "motion-energy": 624,
+          "stopping-distance": 624
+        },
+        "totals": {
+          "auxiliary_tokens": 93024,
+          "documents_with_new_records": 624,
+          "emitted_tokens": 139390,
+          "total_records": 4896
+        }
+      },
+      "4": {
+        "new_senses": {},
+        "totals": {
+          "auxiliary_tokens": 93024,
+          "documents_with_new_records": 0,
+          "emitted_tokens": 139390,
+          "total_records": 4896
+        }
+      }
+    }
+  },
+  "corpus_manifest_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b"
+}

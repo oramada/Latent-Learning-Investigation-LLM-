@@ -1,0 +1,74 @@
+{
+  "assumption": "independent Gaussian paired-block differences with common contrast-specific variance",
+  "desired_power": 0.8,
+  "illustrative_label_budget": 32,
+  "illustrative_minimum_effect": 0.05,
+  "limitations": "two pilot blocks per condition give unstable variance estimates; the scenarios are not a locked final plan",
+  "per_contrast_alpha": 0.008333333333333333,
+  "phase": "development planning sensitivity grid",
+  "scenarios": [
+    {
+      "assumed_paired_sd": 0.02,
+      "blocks": 6,
+      "nominal_half_width": 0.03445051466996007,
+      "power": 0.8975453866592247
+    },
+    {
+      "assumed_paired_sd": 0.04,
+      "blocks": 12,
+      "nominal_half_width": 0.037044205852957236,
+      "power": 0.8387427556600828
+    },
+    {
+      "assumed_paired_sd": 0.06,
+      "blocks": 21,
+      "nominal_half_width": 0.038324985486158855,
+      "power": 0.8005892598543819
+    },
+    {
+      "assumed_paired_sd": 0.08,
+      "blocks": 35,
+      "nominal_half_width": 0.03788353435904669,
+      "power": 0.8073935752895106
+    }
+  ],
+  "variance_evidence": [
+    {
+      "descriptive_variance": {
+        "content": {
+          "pilot_paired_gap": 0.0,
+          "pilot_sd": 0.013258260576617468,
+          "training_blocks": 2
+        },
+        "order": {
+          "pilot_paired_gap": -0.007812504967053732,
+          "pilot_sd": 0.011048536431565054,
+          "training_blocks": 2
+        }
+      },
+      "environment": "synthetic",
+      "source_sha256": "b3a286f501846460f5c1af011433878874b0a8d27c7cb51666c337ff41157368"
+    },
+    {
+      "descriptive_variance": {
+        "content": {
+          "pilot_paired_gap": -0.012731482585271198,
+          "pilot_sd": 0.02127867940769507,
+          "training_blocks": 2
+        },
+        "order": {
+          "pilot_paired_gap": 0.005787039796511332,
+          "pilot_sd": 0.004910466099731497,
+          "training_blocks": 2
+        },
+        "selection": {
+          "pilot_paired_gap": 0.02430555721124013,
+          "pilot_sd": 0.011457754232706825,
+          "training_blocks": 2
+        }
+      },
+      "environment": "ordinary-language",
+      "source_sha256": "35403a8de45d177d088930469c7edd0a65e883605ae51c5c375ed28797f45dc6"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "calorimetry/25": {
+    "expected_final_tokens": 2349450,
+    "paired_runs": 16
+  },
+  "calorimetry/8": {
+    "expected_final_tokens": 2349450,
+    "paired_runs": 16
+  },
+  "circuits/25": {
+    "expected_final_tokens": 1898010,
+    "paired_runs": 16
+  },
+  "circuits/8": {
+    "expected_final_tokens": 1898010,
+    "paired_runs": 16
+  }
+}

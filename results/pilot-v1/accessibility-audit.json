@@ -1,0 +1,30 @@
+{
+  "corpus_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+  "delayed_diagnosis_subtree_minus_level_by_labels": {
+    "128": -0.015104164679845173,
+    "16": 0.0005208402872085571,
+    "256": -0.004166667660077413,
+    "32": -0.007812504967053732,
+    "512": 0.0005208353201548258,
+    "64": -0.0031250019868214927,
+    "8": 0.004687512914339701
+  },
+  "diagnosis_analysis_sha256": "b3a286f501846460f5c1af011433878874b0a8d27c7cb51666c337ff41157368",
+  "distinct_layout_signatures": 2,
+  "documents": 4296,
+  "mean_accessibility": {
+    "canonical": "96128/254001",
+    "degree_bfs": "105184/254001",
+    "level": "8704/23091",
+    "optimized": "105184/254001",
+    "random_14": "94016/254001",
+    "random_28": "94016/254001",
+    "random_41": "94016/254001",
+    "reverse_degree_bfs": "104128/254001",
+    "tree": "105184/254001"
+  },
+  "no_dependency_graph_fraction": "25/537",
+  "phase": "development descriptive audit",
+  "scoring_seconds": 0.2911247150041163,
+  "subtree_minus_level_accessibility": "9440/254001"
+}

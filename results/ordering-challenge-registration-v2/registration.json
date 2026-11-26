@@ -1,0 +1,698 @@
+{
+  "bundle_sha256": "ed7b35d3b497a0832616b16a9947cb7403dc673b7132e73966e074e2be961350",
+  "configuration": {
+    "abstention": "0",
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 1699,
+    "confidence": 0.95,
+    "frozen_development_manifest": "18c4758a95c37d91de7319825fa34fc0c60b13562a7555161861111ed8fbe929",
+    "practical_tie": 0.02,
+    "random_seeds": [
+      14
+    ],
+    "swap_cap": 32
+  },
+  "corpora": {
+    "calorimetry": {
+      "documents": 384,
+      "empty_dependency_graphs": 0,
+      "exact_checked_documents": 384,
+      "families": [
+        "calorimetry-graph-0",
+        "calorimetry-graph-1"
+      ],
+      "mean_exact_gap": "2073378338555150158016934551413/123543201573842971370704421207040",
+      "mean_scores": {
+        "bandwidth_bfs": "5721313273973154927395539728211/16923726242992187859000605644800",
+        "canonical": "648754785149514557089730446381/2115465780374023482375075705600",
+        "degree_bfs": "5721313273973154927395539728211/16923726242992187859000605644800",
+        "level": "50186823166610786377618927787741/176490287962632816243863458867200",
+        "optimized": "5721313273973154927395539728211/16923726242992187859000605644800",
+        "random_14": "50186823166610786377618927787741/176490287962632816243863458867200",
+        "reverse_degree_bfs": "2722917095562682057640023265053/7673490780984035488863628646400",
+        "tree": "402906844159115977511926653157/1260644914018805830313310420480"
+      },
+      "organizer_elapsed_seconds": 2.4524801620282233,
+      "organizer_peak_python_traced_bytes": 383448,
+      "prediction": "tree",
+      "selected_records_sha256": "10d4492c0c87c32fdd69eb6e7a5bd588a795ecb52c62090510f3dac48304edf6",
+      "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+      "source_groups": [
+        "authored-calorimetry-lab-notes"
+      ],
+      "suffix_probe": {
+        "cases": 48,
+        "sha256": "4fed29a076a43f1591e23f684325de1f172456f37ee0a8321f6916695744ff62"
+      },
+      "tokenizer_sha256": "9aeddedaa83ae0a373d8be994a03224d9e4cd8cbddb38bb3e249b186fc910acd"
+    },
+    "circuits": {
+      "documents": 384,
+      "empty_dependency_graphs": 0,
+      "exact_checked_documents": 384,
+      "families": [
+        "circuits-graph-0",
+        "circuits-graph-1"
+      ],
+      "mean_exact_gap": "114170731486829/82110229453324800",
+      "mean_scores": {
+        "bandwidth_bfs": "7175786233456993/16843123990425600",
+        "canonical": "278779607899857881/656881835626598400",
+        "degree_bfs": "7175786233456993/16843123990425600",
+        "level": "200242686826462199/656881835626598400",
+        "optimized": "7175786233456993/16843123990425600",
+        "random_14": "209113736905794743/656881835626598400",
+        "reverse_degree_bfs": "91942702942324421/218960611875532800",
+        "tree": "238029108746643181/656881835626598400"
+      },
+      "organizer_elapsed_seconds": 2.2405216828919947,
+      "organizer_peak_python_traced_bytes": 139861,
+      "prediction": "tree",
+      "selected_records_sha256": "dc9b047ab361f5e86ebb73b20cf68c9df8f7338beaa8979e773e4f31ab07380f",
+      "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+      "source_groups": [
+        "authored-circuits-lab-notes"
+      ],
+      "suffix_probe": {
+        "cases": 48,
+        "sha256": "1e89612ec21c50c4f373ac57729ceeec466abd1200e538c811dbb013830d1116"
+      },
+      "tokenizer_sha256": "70e2d7f7170b47921dac4e737adc8ea076a47b20267e75f17426a0fd6b9f2189"
+    },
+    "levers": {
+      "documents": 384,
+      "empty_dependency_graphs": 0,
+      "exact_checked_documents": 384,
+      "families": [
+        "levers-graph-0",
+        "levers-graph-1"
+      ],
+      "mean_exact_gap": "0",
+      "mean_scores": {
+        "bandwidth_bfs": "18577185987871391403141659/51577750392509931093504000",
+        "canonical": "13295621357116895530431499/45846889237786605416448000",
+        "degree_bfs": "18577185987871391403141659/51577750392509931093504000",
+        "level": "116963337951555453303285101/412622003140079448748032000",
+        "optimized": "31076568177082777890288019/82524400628015889749606400",
+        "random_14": "335572717852565457100751/906861545362811975270400",
+        "reverse_degree_bfs": "106290931341089532159907/284240185859985842995200",
+        "tree": "50861688740319454529140643/154733251177529793280512000"
+      },
+      "organizer_elapsed_seconds": 2.4413886279799044,
+      "organizer_peak_python_traced_bytes": 203221,
+      "prediction": "tree",
+      "selected_records_sha256": "39d90eb9fa367cd21df06a9a0d89455ccf8aced0caa2d28e8447aa5f99fdd76c",
+      "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+      "source_groups": [
+        "authored-levers-lab-notes"
+      ],
+      "suffix_probe": {
+        "cases": 48,
+        "sha256": "bd5a660dbae99693e3bf244641b0993a6904eb3cc8e749e88fc14526f34f3f58"
+      },
+      "tokenizer_sha256": "9dc63766b34378ac6e7c42fe658948fdee168159578d74996234781aa971f7be"
+    }
+  },
+  "predictions": [
+    {
+      "corpus_id": "calorimetry",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2349450,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "4c35f71eb45a2e40f400f7582a64fd392491b45c7d78066b90af29b6794e76db",
+          "labels-train.jsonl": "e444db6a93f661f38ad5cc1b072c4cca94528257f749f50efb23d33eef0b726c",
+          "labels.jsonl": "aba816fe0e808e80c2443a3815506533f45ee4c4c379c49aa1f91460252a3767",
+          "validation.jsonl": "00318c7cca71af50f8f1a30237a66a8476a993a1236497a6b7822c124aa8ff66"
+        },
+        "parameter_count": 7638720,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "calorimetry-8-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "calorimetry",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2349450,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "3fb5767f70581df2db4203a9e1db1e8b31d8f5c26a4d229d346f9837a6e52fb8",
+          "labels-train.jsonl": "3bec6d3dcf3ca06f8520561baefa96f8ba958a02b9e71527f650096b49e08ea8",
+          "labels.jsonl": "e3d106c1166c97a7e3d0f01cb53eaa57f21baf54a8596fb0aea5d7064289f63c",
+          "validation.jsonl": "be4a6745e15969c4fe4698e01512cb09de16f6b4209c2e984075922e5dc31224"
+        },
+        "parameter_count": 7638720,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "calorimetry-8-outcome-1",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "calorimetry",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2349450,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "4c35f71eb45a2e40f400f7582a64fd392491b45c7d78066b90af29b6794e76db",
+          "labels-train.jsonl": "e444db6a93f661f38ad5cc1b072c4cca94528257f749f50efb23d33eef0b726c",
+          "labels.jsonl": "aba816fe0e808e80c2443a3815506533f45ee4c4c379c49aa1f91460252a3767",
+          "validation.jsonl": "00318c7cca71af50f8f1a30237a66a8476a993a1236497a6b7822c124aa8ff66"
+        },
+        "parameter_count": 25595392,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "calorimetry-25-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "calorimetry",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2349450,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "3fb5767f70581df2db4203a9e1db1e8b31d8f5c26a4d229d346f9837a6e52fb8",
+          "labels-train.jsonl": "3bec6d3dcf3ca06f8520561baefa96f8ba958a02b9e71527f650096b49e08ea8",
+          "labels.jsonl": "e3d106c1166c97a7e3d0f01cb53eaa57f21baf54a8596fb0aea5d7064289f63c",
+          "validation.jsonl": "be4a6745e15969c4fe4698e01512cb09de16f6b4209c2e984075922e5dc31224"
+        },
+        "parameter_count": 25595392,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "calorimetry-25-outcome-1",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "circuits",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 1898010,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "62c04675584c0b640a5467b57457cfb8159b4782cc7a51d55659846d13a424a5",
+          "labels-train.jsonl": "b1f840e83855b140e07d0de8dd20b23b492451defa03522f6dfa95c38aca1e67",
+          "labels.jsonl": "0dfd72fff950d67dfa245d2ef2569d807e2010b25493bfa08e9487a6f7b7989d",
+          "validation.jsonl": "291ff7cbebbc9993f0c699a7a8940c74f44c3d147577ae062c8b2ec78b26fa05"
+        },
+        "parameter_count": 7640000,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "circuits-8-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "circuits",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 1898010,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "6eed01ac3fbf3044d5863225a3a285f5560f7a594acf717b7084f76a106bc213",
+          "labels-train.jsonl": "2f03fd8bb772a090370cd940407f169afcaa62d5da5930d2cc3a5f464352fbba",
+          "labels.jsonl": "ed66f984ec83c37f9a5f1840491a2fd14f3ba8f0cef854cb58c2f409cf27f219",
+          "validation.jsonl": "76fd148661fe3c167ae5b13ff09506481a861b712073677c6e1184e79150b7fe"
+        },
+        "parameter_count": 7640000,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "circuits-8-outcome-1",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "circuits",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 1898010,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "62c04675584c0b640a5467b57457cfb8159b4782cc7a51d55659846d13a424a5",
+          "labels-train.jsonl": "b1f840e83855b140e07d0de8dd20b23b492451defa03522f6dfa95c38aca1e67",
+          "labels.jsonl": "0dfd72fff950d67dfa245d2ef2569d807e2010b25493bfa08e9487a6f7b7989d",
+          "validation.jsonl": "291ff7cbebbc9993f0c699a7a8940c74f44c3d147577ae062c8b2ec78b26fa05"
+        },
+        "parameter_count": 25597440,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "circuits-25-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "circuits",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 1898010,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "6eed01ac3fbf3044d5863225a3a285f5560f7a594acf717b7084f76a106bc213",
+          "labels-train.jsonl": "2f03fd8bb772a090370cd940407f169afcaa62d5da5930d2cc3a5f464352fbba",
+          "labels.jsonl": "ed66f984ec83c37f9a5f1840491a2fd14f3ba8f0cef854cb58c2f409cf27f219",
+          "validation.jsonl": "76fd148661fe3c167ae5b13ff09506481a861b712073677c6e1184e79150b7fe"
+        },
+        "parameter_count": 25597440,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "circuits-25-outcome-1",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "levers",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2194710,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "36f88754a6e97ed9a78acbf9b8bb55abf92bcb9a2339a06a7684b38949466ee1",
+          "labels-train.jsonl": "2ead7f379ac3d549662a021a04ea0201a117d0ebce4c002d5de94dba428a919a",
+          "labels.jsonl": "605be6a4cea06ffb3a601e87f4ced76c669332fe8e1d191df68d043be6f61423",
+          "validation.jsonl": "bd77df3b1141de6ef2715a4ab69cf9fc01cea2f02b3f15819e27cd0770319b44"
+        },
+        "parameter_count": 7641280,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "levers-8-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "levers",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2194710,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "9b2f811d369a0b16480ae877583a38c6a58595b0917e002b3d3584cbd188ac57",
+          "labels-train.jsonl": "3ea3a315ed4e0414a45fd829d53a86cfafb609486546b5c60d74d91535acb753",
+          "labels.jsonl": "9b838b52f619aeb68503f5d8ae4e364bc8b8b01384d8d56079d3a7d008bb7fc9",
+          "validation.jsonl": "3e5b5f603cf809be24a41748848255ec139910f573102cb007475c343302ae9c"
+        },
+        "parameter_count": 7641280,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 8,
+      "target_id": "levers-8-outcome-1",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "levers",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2194710,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "36f88754a6e97ed9a78acbf9b8bb55abf92bcb9a2339a06a7684b38949466ee1",
+          "labels-train.jsonl": "2ead7f379ac3d549662a021a04ea0201a117d0ebce4c002d5de94dba428a919a",
+          "labels.jsonl": "605be6a4cea06ffb3a601e87f4ced76c669332fe8e1d191df68d043be6f61423",
+          "validation.jsonl": "bd77df3b1141de6ef2715a4ab69cf9fc01cea2f02b3f15819e27cd0770319b44"
+        },
+        "parameter_count": 25599488,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-0"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "levers-25-outcome-0",
+      "winner": "tree"
+    },
+    {
+      "corpus_id": "levers",
+      "evaluation": {
+        "batch": 64,
+        "case_format": "authored-text-v1",
+        "checkpoint_step": 360,
+        "checkpoint_tokens": 2194710,
+        "draws": [
+          1999,
+          7331,
+          9703
+        ],
+        "environment": "ordinary-language",
+        "label_grid": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "panel_files_sha256": {
+          "items.jsonl": "9b2f811d369a0b16480ae877583a38c6a58595b0917e002b3d3584cbd188ac57",
+          "labels-train.jsonl": "3ea3a315ed4e0414a45fd829d53a86cfafb609486546b5c60d74d91535acb753",
+          "labels.jsonl": "9b838b52f619aeb68503f5d8ae4e364bc8b8b01384d8d56079d3a7d008bb7fc9",
+          "validation.jsonl": "3e5b5f603cf809be24a41748848255ec139910f573102cb007475c343302ae9c"
+        },
+        "parameter_count": 25599488,
+        "regularization_grid": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          2797,
+          8537
+        ],
+        "target_accuracy": 0.75,
+        "task_id": "outcome-1"
+      },
+      "label_budget": 32,
+      "scale": 25,
+      "target_id": "levers-25-outcome-1",
+      "winner": "tree"
+    }
+  ],
+  "registered_at_utc": "2026-11-26T08:08:40.872404+00:00",
+  "registration_sha256": "1eb4a790da02078747f94f02cc3f17b017b09dd55f60b9e3867c51044f4bae92",
+  "run_protocol": {
+    "abstention": "0",
+    "batch": 32,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 1699,
+    "checkpoint_archive": "FP32 model weights and run metadata at initialization and final step",
+    "data_manifest_sha256": "8c84b2e30e0f9f3048bc2cc35c99b64f0f5c1699c5137427f479467d439f2114",
+    "development_evidence_sha256": "18c4758a95c37d91de7319825fa34fc0c60b13562a7555161861111ed8fbe929",
+    "draws": [
+      1999,
+      7331,
+      9703
+    ],
+    "estimated_checkpoint_bytes": 13018440499,
+    "inference_batch": 64,
+    "label_budget": 32,
+    "label_grid": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "phase": "held-out ordinary-language winner challenge",
+    "planning": "The reference score uses no accuracy calibration and abstains only on exact accessibility ties. Use a 2 percentage point practical winner band given development readout gaps and 192 reserved cases per task. Two matched seeds and three corpus-family clusters support a feasibility estimate with wide uncertainty. The 8M scale is an additional compact architecture for the ordering challenge. The 25M scale matches the main study architecture family.",
+    "practical_tie": 0.02,
+    "random_seeds": [
+      14
+    ],
+    "regularization_grid": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "scales": [
+      8,
+      25
+    ],
+    "schema_version": 1,
+    "seeds": [
+      2797,
+      8537
+    ],
+    "settings_sha256": "ec2f44c1f02b258132100cdded1552282191d17095ad2dc7797c032c5ad32257",
+    "steps": 360,
+    "swap_cap": 32,
+    "target_accuracy": 0.75,
+    "warmup_steps": 20
+  },
+  "schema_version": 1
+}

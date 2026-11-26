@@ -1,0 +1,182 @@
+{
+  "measurements": {
+    "curriculum_mechanism": {
+      "checkpoint_sha256": "f844f88a88774985786d24d3dde386c6dabb208883edfe0c90e83a401003c8b7",
+      "panels": {
+        "new_devices_with_seen_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.19921875,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.2109375,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.216796875,
+            "cases": 512
+          }
+        },
+        "reserved_development_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.20000000298023224,
+            "cases": 240
+          },
+          "intermediate": {
+            "accuracy": 0.1666666716337204,
+            "cases": 240
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.2666666805744171,
+            "cases": 240
+          }
+        },
+        "seen_training_devices": {
+          "held_out_composition": {
+            "accuracy": 0.212890625,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.189453125,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.185546875,
+            "cases": 512
+          }
+        }
+      }
+    },
+    "pilot_tree": {
+      "checkpoint_sha256": "958c4bb71e4bc03e90f9cbdc84e8ebd035ad224115d09a68f063504abd658f1d",
+      "panels": {
+        "new_devices_with_seen_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.19921875,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.181640625,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 0.20000000298023224,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.19921875,
+            "cases": 512
+          }
+        },
+        "reserved_development_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.22083333134651184,
+            "cases": 240
+          },
+          "intermediate": {
+            "accuracy": 0.22499999403953552,
+            "cases": 240
+          },
+          "primitives": {
+            "accuracy": 0.20000000298023224,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.22083333134651184,
+            "cases": 240
+          }
+        },
+        "seen_training_devices": {
+          "held_out_composition": {
+            "accuracy": 0.22265625,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.216796875,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 0.20000000298023224,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.22265625,
+            "cases": 512
+          }
+        }
+      }
+    },
+    "role_calibration_mechanism": {
+      "checkpoint_sha256": "8f97a2a96ab4f61bef8dcaed5b0ec05213706e48d4e63aeb118709d5f02c835c",
+      "panels": {
+        "new_devices_with_seen_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.220703125,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.17578125,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.220703125,
+            "cases": 512
+          }
+        },
+        "reserved_development_motifs": {
+          "held_out_composition": {
+            "accuracy": 0.22499999403953552,
+            "cases": 240
+          },
+          "intermediate": {
+            "accuracy": 0.21666666865348816,
+            "cases": 240
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.21666666865348816,
+            "cases": 240
+          }
+        },
+        "seen_training_devices": {
+          "held_out_composition": {
+            "accuracy": 0.216796875,
+            "cases": 512
+          },
+          "intermediate": {
+            "accuracy": 0.220703125,
+            "cases": 512
+          },
+          "primitives": {
+            "accuracy": 1.0,
+            "cases": 200
+          },
+          "swap_prompt_factual": {
+            "accuracy": 0.212890625,
+            "cases": 512
+          }
+        }
+      }
+    }
+  },
+  "phase": "development"
+}

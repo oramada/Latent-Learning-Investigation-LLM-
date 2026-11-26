@@ -1,0 +1,55 @@
+{
+  "block_means": {
+    "canonical-direct": {
+      "accuracy": 0.3602430555555556,
+      "rewiring_both_strictly_correct": 0.1111111111111111,
+      "rewiring_joint_credit": 0.1111111111111111
+    },
+    "canonical-rse": {
+      "accuracy": 0.3871527777777778,
+      "rewiring_both_strictly_correct": 0.16927083333333334,
+      "rewiring_joint_credit": 0.16927083333333334
+    },
+    "level": {
+      "accuracy": 0.3680555555555556,
+      "rewiring_both_strictly_correct": 0.12413194444444445,
+      "rewiring_joint_credit": 0.12413194444444445
+    },
+    "ordinary": {
+      "accuracy": 0.4262152777777778,
+      "rewiring_both_strictly_correct": 0.17708333333333331,
+      "rewiring_joint_credit": 0.17708333333333331
+    },
+    "restatement": {
+      "accuracy": 0.390625,
+      "rewiring_both_strictly_correct": 0.14756944444444445,
+      "rewiring_joint_credit": 0.14756944444444445
+    },
+    "tree": {
+      "accuracy": 0.4105902777777778,
+      "rewiring_both_strictly_correct": 0.17100694444444445,
+      "rewiring_joint_credit": 0.17100694444444445
+    }
+  },
+  "data_manifest_sha256": "32f6594508b0c9b71943f92703c4f1d11bfe4af3cb2f167d5cc2b999c29d70d8",
+  "labels": 32,
+  "matched_pairs": 64,
+  "phase": "exploratory audit added after confirmatory analysis",
+  "simple_controls": {
+    "candidate-only": {
+      "accuracy": 0.3333333333333333,
+      "rewiring_both_strictly_correct": 0.0,
+      "rewiring_joint_credit": 0.0
+    },
+    "full": {
+      "accuracy": 0.421875,
+      "rewiring_both_strictly_correct": 0.0,
+      "rewiring_joint_credit": 0.0
+    },
+    "wiring-ablated": {
+      "accuracy": 0.421875,
+      "rewiring_both_strictly_correct": 0.0,
+      "rewiring_joint_credit": 0.0
+    }
+  }
+}

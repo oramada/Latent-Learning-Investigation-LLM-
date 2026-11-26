@@ -1,0 +1,30 @@
+{
+  "configuration_families": [
+    "[\"push\"]",
+    "[\"ramp\"]",
+    "[\"shared_instruction\"]",
+    "[\"spring\"]",
+    "[]"
+  ],
+  "counts": {
+    "accepted_blocks": 3648,
+    "different_order_documents": 624,
+    "documents": 630,
+    "emitted_tokens": 115866
+  },
+  "lexical_snapshot_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+  "lexicon_sha256": "79515babe2392b75189943b5ea426f64a4fa4591712ef51d6fb71ab52e27adbe",
+  "records_file": "accepted-records.jsonl",
+  "records_sha256": "37537afed7e93092d88cd8eee99f767c26cb41e36c46673a3f3cf0dfdb655c7b",
+  "source_groups": [
+    "classroom",
+    "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-key-equations",
+    "log",
+    "technician"
+  ],
+  "source_sha256": "d437c05f4a97e3e077ae91aca1ae2a722bc422f7219c0c6ea657d2972830a934",
+  "tokenizer_sha256": "72eaf2757752ab55dbd6f3402de5cfcb62c8d012ec7fda170a21b7762b0ad995"
+}

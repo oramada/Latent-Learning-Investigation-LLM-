@@ -1,0 +1,150 @@
+{
+  "flops_accounting": "6 times parameter count times processed positions, excluding explicit attention arithmetic",
+  "runs": [
+    {
+      "arm": "level",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1832104,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1819304,
+      "manifest_sha256": "b95fa68820221c853f832fd23763f3f4f371d0523b29d8a26d739f74c03538e1",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "2730-level",
+      "single_device_elapsed_gpu_hours": 0.004440300005307007,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "mechanism",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1832104,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1819304,
+      "manifest_sha256": "e4721c3512387d2ff138e66e1dfc6ea84504f6c45d846352ecaf222a1e9bcc2e",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "2730-mechanism",
+      "single_device_elapsed_gpu_hours": 0.004451757882876942,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "restatement",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1832104,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1819304,
+      "manifest_sha256": "b5476533bef465400076639e3043235d0dd5e147eb2dc8ac85a8fbcb0464bf70",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "2730-restatement",
+      "single_device_elapsed_gpu_hours": 0.004443559204228223,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "tree",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1832104,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1819304,
+      "manifest_sha256": "9c9eabf93c970098302205b2eaccf9abe70be0ea7af021016e3ab0d4e98a2eae",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "2730-tree",
+      "single_device_elapsed_gpu_hours": 0.0054742992206269665,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "level",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1831726,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1818926,
+      "manifest_sha256": "3e885bc212ceedf71f0f5898545ce7e61ae5f5d602f5124ed170388ce97e88ef",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "6948-level",
+      "single_device_elapsed_gpu_hours": 0.004986432179963837,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "mechanism",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1831726,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1818926,
+      "manifest_sha256": "6df58f2e660d079ad082ce8faabf609b30b6641795bd4359e98da80cfa22e548",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "6948-mechanism",
+      "single_device_elapsed_gpu_hours": 0.006327697106947501,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "restatement",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1831726,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1818926,
+      "manifest_sha256": "2a2cfdfc6584af423ba1f96d304e549c23cb081eb1c00c1b6495dc5369337030",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "6948-restatement",
+      "single_device_elapsed_gpu_hours": 0.005359080248098407,
+      "wall_time_includes_checkpointing": true
+    },
+    {
+      "arm": "tree",
+      "checkpoint_bytes": 1319244263,
+      "emitted_tokens": 1831726,
+      "estimated_parameter_flops": 311659855872000,
+      "loss_target_tokens": 1818926,
+      "manifest_sha256": "19a1fedcac3b5c3f2a258dfeff26bbc3f52483855e22f4755f0da735f4d18968",
+      "parameters": 25362944,
+      "processed_positions": 2048000,
+      "run": "6948-tree",
+      "single_device_elapsed_gpu_hours": 0.004444073976612547,
+      "wall_time_includes_checkpointing": true
+    }
+  ],
+  "totals_by_arm": {
+    "level": {
+      "checkpoint_bytes": 2638488526,
+      "emitted_tokens": 3663830,
+      "estimated_parameter_flops": 623319711744000,
+      "loss_target_tokens": 3638230,
+      "processed_positions": 4096000,
+      "single_device_elapsed_gpu_hours": 0.009426732185270844
+    },
+    "mechanism": {
+      "checkpoint_bytes": 2638488526,
+      "emitted_tokens": 3663830,
+      "estimated_parameter_flops": 623319711744000,
+      "loss_target_tokens": 3638230,
+      "processed_positions": 4096000,
+      "single_device_elapsed_gpu_hours": 0.010779454989824444
+    },
+    "restatement": {
+      "checkpoint_bytes": 2638488526,
+      "emitted_tokens": 3663830,
+      "estimated_parameter_flops": 623319711744000,
+      "loss_target_tokens": 3638230,
+      "processed_positions": 4096000,
+      "single_device_elapsed_gpu_hours": 0.00980263945232663
+    },
+    "tree": {
+      "checkpoint_bytes": 2638488526,
+      "emitted_tokens": 3663830,
+      "estimated_parameter_flops": 623319711744000,
+      "loss_target_tokens": 3638230,
+      "processed_positions": 4096000,
+      "single_device_elapsed_gpu_hours": 0.009918373197239514
+    }
+  },
+  "unavailable": [
+    "device energy and occupancy",
+    "upstream definition authoring and verification time",
+    "downstream human labeling effort",
+    "development CPU-hours",
+    "readout fitting cost"
+  ]
+}

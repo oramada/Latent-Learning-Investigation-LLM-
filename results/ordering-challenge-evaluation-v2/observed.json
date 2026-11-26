@@ -1,0 +1,1481 @@
+{
+  "registration_sha256": "1eb4a790da02078747f94f02cc3f17b017b09dd55f60b9e3867c51044f4bae92",
+  "results": [
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3298611144224803,
+            "canonical": 0.3333333233992259,
+            "degree_bfs": 0.3298611144224803,
+            "level": 0.3263888855775197,
+            "optimized": 0.3298611144224803,
+            "random_14": 0.3402777810891469,
+            "reverse_degree_bfs": 0.3489583233992259,
+            "tree": 0.3263888855775197
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0005988375162578201,
+            "canonical": 0.000643469029654787,
+            "degree_bfs": 0.0005988375162578201,
+            "level": 0.0004783126022709219,
+            "optimized": 0.0005988375162578201,
+            "random_14": 0.000553438768479718,
+            "reverse_degree_bfs": 0.0005553055833174621,
+            "tree": 0.0005354763754987961
+          },
+          "training_started_at_utc": "2026-11-26T09:11:47.511216+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3454861144224803,
+            "canonical": 0.3472222189108531,
+            "degree_bfs": 0.3454861144224803,
+            "level": 0.3368055522441864,
+            "optimized": 0.3454861144224803,
+            "random_14": 0.3402777810891469,
+            "reverse_degree_bfs": 0.3402777711550395,
+            "tree": 0.3385416666666667
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0005700575170791857,
+            "canonical": 0.0007045492572395225,
+            "degree_bfs": 0.0005700575170791857,
+            "level": 0.0005802605598824753,
+            "optimized": 0.0005700575170791857,
+            "random_14": 0.0005316334132309238,
+            "reverse_degree_bfs": 0.0005881548795389803,
+            "tree": 0.000552714366431786
+          },
+          "training_started_at_utc": "2026-11-26T09:12:48.076768+00:00"
+        }
+      ],
+      "target_id": "calorimetry-8-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.2916666616996129,
+            "canonical": 0.2916666666666667,
+            "degree_bfs": 0.2916666616996129,
+            "level": 0.2881944477558136,
+            "optimized": 0.2916666616996129,
+            "random_14": 0.296875,
+            "reverse_degree_bfs": 0.3020833233992259,
+            "tree": 0.2934027711550395
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0005988375162578201,
+            "canonical": 0.000643469029654787,
+            "degree_bfs": 0.0005988375162578201,
+            "level": 0.0004783126022709219,
+            "optimized": 0.0005988375162578201,
+            "random_14": 0.000553438768479718,
+            "reverse_degree_bfs": 0.0005553055833174621,
+            "tree": 0.0005354763754987961
+          },
+          "training_started_at_utc": "2026-11-26T09:11:47.511216+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3472222288449605,
+            "canonical": 0.328125,
+            "degree_bfs": 0.3472222288449605,
+            "level": 0.3368055522441864,
+            "optimized": 0.3472222288449605,
+            "random_14": 0.3246527810891469,
+            "reverse_degree_bfs": 0.3315972189108531,
+            "tree": 0.3246527810891469
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0005700575170791857,
+            "canonical": 0.0007045492572395225,
+            "degree_bfs": 0.0005700575170791857,
+            "level": 0.0005802605598824753,
+            "optimized": 0.0005700575170791857,
+            "random_14": 0.0005316334132309238,
+            "reverse_degree_bfs": 0.0005881548795389803,
+            "tree": 0.000552714366431786
+          },
+          "training_started_at_utc": "2026-11-26T09:12:48.076768+00:00"
+        }
+      ],
+      "target_id": "calorimetry-8-outcome-1"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3246527810891469,
+            "canonical": 0.3385416666666667,
+            "degree_bfs": 0.3246527810891469,
+            "level": 0.3263888855775197,
+            "optimized": 0.3246527810891469,
+            "random_14": 0.3645833333333333,
+            "reverse_degree_bfs": 0.3472222288449605,
+            "tree": 0.3402777810891469
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002372490832705442,
+            "canonical": 0.0002561957026793532,
+            "degree_bfs": 0.0002372490832705442,
+            "level": 0.00020361834920126282,
+            "optimized": 0.0002372490832705442,
+            "random_14": 0.00023307547889666878,
+            "reverse_degree_bfs": 0.0002035064376639755,
+            "tree": 0.00019341812641296077
+          },
+          "training_started_at_utc": "2026-11-26T09:13:49.133064+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.34375,
+            "canonical": 0.3454861144224803,
+            "degree_bfs": 0.34375,
+            "level": 0.3368055621782939,
+            "optimized": 0.34375,
+            "random_14": 0.3315972189108531,
+            "reverse_degree_bfs": 0.3576388955116272,
+            "tree": 0.3472222288449605
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00021144638920296408,
+            "canonical": 0.00026160705362586944,
+            "degree_bfs": 0.00021144638920296408,
+            "level": 0.00017668426379170184,
+            "optimized": 0.00021144638920296408,
+            "random_14": 0.00028685714622117477,
+            "reverse_degree_bfs": 0.0003104010494808628,
+            "tree": 0.00020130636855177411
+          },
+          "training_started_at_utc": "2026-11-26T09:16:21.311335+00:00"
+        }
+      ],
+      "target_id": "calorimetry-25-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3263888955116272,
+            "canonical": 0.3368055621782939,
+            "degree_bfs": 0.3263888955116272,
+            "level": 0.3194444427887599,
+            "optimized": 0.3263888955116272,
+            "random_14": 0.3350694477558136,
+            "reverse_degree_bfs": 0.34375,
+            "tree": 0.3281250099341075
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002372490832705442,
+            "canonical": 0.0002561957026793532,
+            "degree_bfs": 0.0002372490832705442,
+            "level": 0.00020361834920126282,
+            "optimized": 0.0002372490832705442,
+            "random_14": 0.00023307547889666878,
+            "reverse_degree_bfs": 0.0002035064376639755,
+            "tree": 0.00019341812641296077
+          },
+          "training_started_at_utc": "2026-11-26T09:13:49.133064+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3350694477558136,
+            "canonical": 0.3315972288449605,
+            "degree_bfs": 0.3350694477558136,
+            "level": 0.3489583233992259,
+            "optimized": 0.3350694477558136,
+            "random_14": 0.3350694477558136,
+            "reverse_degree_bfs": 0.3472222288449605,
+            "tree": 0.3229166666666667
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "982b9a4545c1e1b629afae986150d327705df0b714111c6d0bc9b68fee373c7c",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00021144638920296408,
+            "canonical": 0.00026160705362586944,
+            "degree_bfs": 0.00021144638920296408,
+            "level": 0.00017668426379170184,
+            "optimized": 0.00021144638920296408,
+            "random_14": 0.00028685714622117477,
+            "reverse_degree_bfs": 0.0003104010494808628,
+            "tree": 0.00020130636855177411
+          },
+          "training_started_at_utc": "2026-11-26T09:16:21.311335+00:00"
+        }
+      ],
+      "target_id": "calorimetry-25-outcome-1"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3576388955116272,
+            "canonical": 0.3350694477558136,
+            "degree_bfs": 0.3576388955116272,
+            "level": 0.34375,
+            "optimized": 0.3576388955116272,
+            "random_14": 0.3263888855775197,
+            "reverse_degree_bfs": 0.3368055621782939,
+            "tree": 0.3281249900658925
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00039981213298493197,
+            "canonical": 0.00036273603493879947,
+            "degree_bfs": 0.00039981213298493197,
+            "level": 0.0003032023175841286,
+            "optimized": 0.00039981213298493197,
+            "random_14": 0.0002771054577481534,
+            "reverse_degree_bfs": 0.0003275574839097403,
+            "tree": 0.0003270062368496188
+          },
+          "training_started_at_utc": "2026-11-26T09:18:52.496755+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3420138955116272,
+            "canonical": 0.3385416666666667,
+            "degree_bfs": 0.3420138955116272,
+            "level": 0.3402777711550395,
+            "optimized": 0.3420138955116272,
+            "random_14": 0.3333333432674408,
+            "reverse_degree_bfs": 0.3489583432674408,
+            "tree": 0.3315972189108531
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0003373839726139392,
+            "canonical": 0.0003867915554326915,
+            "degree_bfs": 0.0003373839726139392,
+            "level": 0.00028792394413834524,
+            "optimized": 0.0003373839726139392,
+            "random_14": 0.0002947046460273365,
+            "reverse_degree_bfs": 0.00033977719389700466,
+            "tree": 0.00040760027034030785
+          },
+          "training_started_at_utc": "2026-11-26T09:19:40.950546+00:00"
+        }
+      ],
+      "target_id": "circuits-8-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3663194378217061,
+            "canonical": 0.3645833333333333,
+            "degree_bfs": 0.3663194378217061,
+            "level": 0.359375,
+            "optimized": 0.3663194378217061,
+            "random_14": 0.3628472189108531,
+            "reverse_degree_bfs": 0.3628472189108531,
+            "tree": 0.3680555522441864
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00039981213298493197,
+            "canonical": 0.00036273603493879947,
+            "degree_bfs": 0.00039981213298493197,
+            "level": 0.0003032023175841286,
+            "optimized": 0.00039981213298493197,
+            "random_14": 0.0002771054577481534,
+            "reverse_degree_bfs": 0.0003275574839097403,
+            "tree": 0.0003270062368496188
+          },
+          "training_started_at_utc": "2026-11-26T09:18:52.496755+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3732638855775197,
+            "canonical": 0.3663194477558136,
+            "degree_bfs": 0.3732638855775197,
+            "level": 0.3611111144224803,
+            "optimized": 0.3732638855775197,
+            "random_14": 0.3663194477558136,
+            "reverse_degree_bfs": 0.3663194378217061,
+            "tree": 0.359375
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0003373839726139392,
+            "canonical": 0.0003867915554326915,
+            "degree_bfs": 0.0003373839726139392,
+            "level": 0.00028792394413834524,
+            "optimized": 0.0003373839726139392,
+            "random_14": 0.0002947046460273365,
+            "reverse_degree_bfs": 0.00033977719389700466,
+            "tree": 0.00040760027034030785
+          },
+          "training_started_at_utc": "2026-11-26T09:19:40.950546+00:00"
+        }
+      ],
+      "target_id": "circuits-8-outcome-1"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3263888955116272,
+            "canonical": 0.3368055621782939,
+            "degree_bfs": 0.3263888955116272,
+            "level": 0.3385416567325592,
+            "optimized": 0.3263888955116272,
+            "random_14": 0.3420138855775197,
+            "reverse_degree_bfs": 0.3090277810891469,
+            "tree": 0.3194444477558136
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00014645359783788169,
+            "canonical": 0.00017093048275758824,
+            "degree_bfs": 0.00014645359783788169,
+            "level": 0.00014379106550699189,
+            "optimized": 0.00014645359783788169,
+            "random_14": 0.00013844595634422843,
+            "reverse_degree_bfs": 0.0001831168256190029,
+            "tree": 0.00020515326565752426
+          },
+          "training_started_at_utc": "2026-11-26T09:20:29.156423+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3315972288449605,
+            "canonical": 0.3454861044883728,
+            "degree_bfs": 0.3315972288449605,
+            "level": 0.3368055522441864,
+            "optimized": 0.3315972288449605,
+            "random_14": 0.3229166666666667,
+            "reverse_degree_bfs": 0.3420138855775197,
+            "tree": 0.3402777711550395
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 9.85066090444369e-05,
+            "canonical": 0.00010906963323664275,
+            "degree_bfs": 9.85066090444369e-05,
+            "level": 0.00019960039810809705,
+            "optimized": 9.85066090444369e-05,
+            "random_14": 0.0001851145316669274,
+            "reverse_degree_bfs": 0.00010261086794170773,
+            "tree": 0.00011436044518458879
+          },
+          "training_started_at_utc": "2026-11-26T09:22:29.622707+00:00"
+        }
+      ],
+      "target_id": "circuits-25-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3611111044883728,
+            "canonical": 0.3628472189108531,
+            "degree_bfs": 0.3611111044883728,
+            "level": 0.3732638855775197,
+            "optimized": 0.3611111044883728,
+            "random_14": 0.3559027810891469,
+            "reverse_degree_bfs": 0.3802083333333333,
+            "tree": 0.3784722288449605
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.00014645359783788169,
+            "canonical": 0.00017093048275758824,
+            "degree_bfs": 0.00014645359783788169,
+            "level": 0.00014379106550699189,
+            "optimized": 0.00014645359783788169,
+            "random_14": 0.00013844595634422843,
+            "reverse_degree_bfs": 0.0001831168256190029,
+            "tree": 0.00020515326565752426
+          },
+          "training_started_at_utc": "2026-11-26T09:20:29.156423+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3802083333333333,
+            "canonical": 0.3784722288449605,
+            "degree_bfs": 0.3802083333333333,
+            "level": 0.3680555621782939,
+            "optimized": 0.3802083333333333,
+            "random_14": 0.3628472189108531,
+            "reverse_degree_bfs": 0.3628472189108531,
+            "tree": 0.3663194477558136
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "8e82dd6aebb5d3e3f7bb53a007a2e31ec5cbda47979200c72db9f4ea169dd1d0",
+          "suffix_nll": {
+            "bandwidth_bfs": 9.85066090444369e-05,
+            "canonical": 0.00010906963323664275,
+            "degree_bfs": 9.85066090444369e-05,
+            "level": 0.00019960039810809705,
+            "optimized": 9.85066090444369e-05,
+            "random_14": 0.0001851145316669274,
+            "reverse_degree_bfs": 0.00010261086794170773,
+            "tree": 0.00011436044518458879
+          },
+          "training_started_at_utc": "2026-11-26T09:22:29.622707+00:00"
+        }
+      ],
+      "target_id": "circuits-25-outcome-1"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3697916666666667,
+            "canonical": 0.3402777810891469,
+            "degree_bfs": 0.3697916666666667,
+            "level": 0.3645833333333333,
+            "optimized": 0.3611111044883728,
+            "random_14": 0.3611111144224803,
+            "reverse_degree_bfs": 0.3611111044883728,
+            "tree": 0.3472222189108531
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002662035786650247,
+            "canonical": 0.0003229814540180895,
+            "degree_bfs": 0.0002662035786650247,
+            "level": 0.00033130743178642457,
+            "optimized": 0.00022918100158373514,
+            "random_14": 0.0002821957521761457,
+            "reverse_degree_bfs": 0.0002671838111968504,
+            "tree": 0.00023342539763285055
+          },
+          "training_started_at_utc": "2026-11-26T09:24:30.000834+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3576388955116272,
+            "canonical": 0.3767361144224803,
+            "degree_bfs": 0.3576388955116272,
+            "level": 0.3663194378217061,
+            "optimized": 0.3472222189108531,
+            "random_14": 0.3506944477558136,
+            "reverse_degree_bfs": 0.3454861044883728,
+            "tree": 0.359375
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002695190249424842,
+            "canonical": 0.0002575058536604047,
+            "degree_bfs": 0.0002695190249424842,
+            "level": 0.00023540209461417463,
+            "optimized": 0.0003776444649944703,
+            "random_14": 0.00023658066056668757,
+            "reverse_degree_bfs": 0.0002957755539359318,
+            "tree": 0.00030952496040198536
+          },
+          "training_started_at_utc": "2026-11-26T09:25:25.923478+00:00"
+        }
+      ],
+      "target_id": "levers-8-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3333333432674408,
+            "canonical": 0.3420138855775197,
+            "degree_bfs": 0.3333333432674408,
+            "level": 0.3333333432674408,
+            "optimized": 0.3472222189108531,
+            "random_14": 0.3472222288449605,
+            "reverse_degree_bfs": 0.3385416666666667,
+            "tree": 0.3489583333333333
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002662035786650247,
+            "canonical": 0.0003229814540180895,
+            "degree_bfs": 0.0002662035786650247,
+            "level": 0.00033130743178642457,
+            "optimized": 0.00022918100158373514,
+            "random_14": 0.0002821957521761457,
+            "reverse_degree_bfs": 0.0002671838111968504,
+            "tree": 0.00023342539763285055
+          },
+          "training_started_at_utc": "2026-11-26T09:24:30.000834+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3125,
+            "canonical": 0.3177083333333333,
+            "degree_bfs": 0.3125,
+            "level": 0.3211805621782939,
+            "optimized": 0.3298611144224803,
+            "random_14": 0.3385416666666667,
+            "reverse_degree_bfs": 0.3333333333333333,
+            "tree": 0.3263888855775197
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0002695190249424842,
+            "canonical": 0.0002575058536604047,
+            "degree_bfs": 0.0002695190249424842,
+            "level": 0.00023540209461417463,
+            "optimized": 0.0003776444649944703,
+            "random_14": 0.00023658066056668757,
+            "reverse_degree_bfs": 0.0002957755539359318,
+            "tree": 0.00030952496040198536
+          },
+          "training_started_at_utc": "2026-11-26T09:25:25.923478+00:00"
+        }
+      ],
+      "target_id": "levers-8-outcome-1"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3263888855775197,
+            "canonical": 0.3472222189108531,
+            "degree_bfs": 0.3263888855775197,
+            "level": 0.3263888855775197,
+            "optimized": 0.3420138855775197,
+            "random_14": 0.3506944378217061,
+            "reverse_degree_bfs": 0.3420138855775197,
+            "tree": 0.3194444378217061
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0001866434131645494,
+            "canonical": 0.00012959059664151734,
+            "degree_bfs": 0.0001866434131645494,
+            "level": 0.00018722500729685028,
+            "optimized": 0.00019758941295246283,
+            "random_14": 0.00019049609519748224,
+            "reverse_degree_bfs": 9.627110790461302e-05,
+            "tree": 0.0001538301104058822
+          },
+          "training_started_at_utc": "2026-11-26T09:26:21.864936+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3645833333333333,
+            "canonical": 0.375,
+            "degree_bfs": 0.3645833333333333,
+            "level": 0.3576388855775197,
+            "optimized": 0.3645833432674408,
+            "random_14": 0.3489583432674408,
+            "reverse_degree_bfs": 0.3611111144224803,
+            "tree": 0.3732638855775197
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0001370693122347196,
+            "canonical": 0.00012958283639616437,
+            "degree_bfs": 0.0001370693122347196,
+            "level": 0.00013125754142594007,
+            "optimized": 0.00016750938802336654,
+            "random_14": 0.00015053483191877605,
+            "reverse_degree_bfs": 0.00016878423720805181,
+            "tree": 0.00012247925443160864
+          },
+          "training_started_at_utc": "2026-11-26T09:28:40.315523+00:00"
+        }
+      ],
+      "target_id": "levers-25-outcome-0"
+    },
+    {
+      "paired_blocks": [
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3142361144224803,
+            "canonical": 0.3194444477558136,
+            "degree_bfs": 0.3142361144224803,
+            "level": 0.3333333432674408,
+            "optimized": 0.3246527711550395,
+            "random_14": 0.328125,
+            "reverse_degree_bfs": 0.328125,
+            "tree": 0.3263888855775197
+          },
+          "block_id": "2797",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0001866434131645494,
+            "canonical": 0.00012959059664151734,
+            "degree_bfs": 0.0001866434131645494,
+            "level": 0.00018722500729685028,
+            "optimized": 0.00019758941295246283,
+            "random_14": 0.00019049609519748224,
+            "reverse_degree_bfs": 9.627110790461302e-05,
+            "tree": 0.0001538301104058822
+          },
+          "training_started_at_utc": "2026-11-26T09:26:21.864936+00:00"
+        },
+        {
+          "accuracy": {
+            "bandwidth_bfs": 0.3368055621782939,
+            "canonical": 0.3402777810891469,
+            "degree_bfs": 0.3368055621782939,
+            "level": 0.3263888855775197,
+            "optimized": 0.3229166666666667,
+            "random_14": 0.328125,
+            "reverse_degree_bfs": 0.3298611044883728,
+            "tree": 0.3229166666666667
+          },
+          "block_id": "8537",
+          "label_target": {
+            "bandwidth_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "canonical": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "level": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "optimized": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "random_14": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "reverse_degree_bfs": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            },
+            "tree": {
+              "fraction_attained": 0,
+              "mean_capped_labels": 128
+            }
+          },
+          "serialized_sha256": "5706b1c81c76f2590fdb538374a0822f1aa8179af8419283c6283774c9d72c3e",
+          "suffix_nll": {
+            "bandwidth_bfs": 0.0001370693122347196,
+            "canonical": 0.00012958283639616437,
+            "degree_bfs": 0.0001370693122347196,
+            "level": 0.00013125754142594007,
+            "optimized": 0.00016750938802336654,
+            "random_14": 0.00015053483191877605,
+            "reverse_degree_bfs": 0.00016878423720805181,
+            "tree": 0.00012247925443160864
+          },
+          "training_started_at_utc": "2026-11-26T09:28:40.315523+00:00"
+        }
+      ],
+      "target_id": "levers-25-outcome-1"
+    }
+  ]
+}

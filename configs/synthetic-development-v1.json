@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "development",
+  "reference_commit": "d1c25c30100291378418e11f63ec103164e51764",
+  "depth": 2,
+  "auxiliary_budget": 71,
+  "context": 192,
+  "motif_split_seed": 127305,
+  "motifs_per_reserved_split": 32,
+  "rule_seed": 45239,
+  "training_seed": 812499,
+  "training_devices": 4096,
+  "training_rewires": 256,
+  "development_device_seed": 88769,
+  "development_candidate_seed": 47764,
+  "development_cases": 1200,
+  "development_partitions": {"labels": 640, "validation": 240, "audit": 320},
+  "organizer_seeds": [14, 28, 41],
+  "organizer_swap_cap": 32
+}

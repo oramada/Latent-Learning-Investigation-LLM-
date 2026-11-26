@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "purpose": "freeze held-out data construction before final protocol selection and scoring",
+  "synthetic": {
+    "development_manifest_sha256": "46021f8456c550318a5834b299c76452ab7bcd21ae0486222e5841df62460607",
+    "device_seed": 260227,
+    "candidate_seed": 694029,
+    "cases": 1200
+  },
+  "ordinary": {
+    "development_manifest_sha256": "58901adf03696917270271009360d205546a533462a1e9a443f36eee054bc26b",
+    "device_seed": 99873,
+    "candidate_seed": 991335,
+    "cases_per_family": 384
+  }
+}

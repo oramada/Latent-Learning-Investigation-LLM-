@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "registration_sha256": "f6d7ee696a0b1e7adf022dc589c8562b203be87a72616477c727930a96fb10f2",
+  "ordinary_factual_test_per_family": 48,
+  "ordinary_factual_training_count": 144,
+  "ordinary_factual_sampling_seed": 12630,
+  "factual_gate": 0.4,
+  "joint_interchange_threshold": 0.35,
+  "selective_gain_threshold": 0.05,
+  "alignment_layer": 3,
+  "alignment_rank": 8,
+  "alignment_epochs": 8,
+  "alignment_seed": 4120,
+  "inference_batch": 48,
+  "shortcut_primary_labels": 32,
+  "purpose": "Pre-score secondary factual and shortcut evaluation. Factual competence uses development validation for the interchange gate. Projection fitting uses only development labels. Evaluate the fixed crossed panel and the filtered panel separately."
+}

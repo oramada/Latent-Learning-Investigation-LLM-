@@ -1,0 +1,82 @@
+{
+  "calorimetry": {
+    "complete_layout_equivalence_classes": [
+      [
+        "bandwidth_bfs",
+        "degree_bfs",
+        "optimized"
+      ],
+      [
+        "canonical"
+      ],
+      [
+        "level"
+      ],
+      [
+        "random_14"
+      ],
+      [
+        "reverse_degree_bfs"
+      ],
+      [
+        "tree"
+      ]
+    ],
+    "documents": 384,
+    "predicted": "tree"
+  },
+  "circuits": {
+    "complete_layout_equivalence_classes": [
+      [
+        "bandwidth_bfs",
+        "degree_bfs",
+        "optimized"
+      ],
+      [
+        "canonical"
+      ],
+      [
+        "level"
+      ],
+      [
+        "random_14"
+      ],
+      [
+        "reverse_degree_bfs"
+      ],
+      [
+        "tree"
+      ]
+    ],
+    "documents": 384,
+    "predicted": "tree"
+  },
+  "levers": {
+    "complete_layout_equivalence_classes": [
+      [
+        "bandwidth_bfs",
+        "degree_bfs"
+      ],
+      [
+        "canonical"
+      ],
+      [
+        "level"
+      ],
+      [
+        "optimized"
+      ],
+      [
+        "random_14"
+      ],
+      [
+        "reverse_degree_bfs"
+      ],
+      [
+        "tree"
+      ]
+    ],
+    "documents": 384,
+    "predicted": "tree"
+  }
+}
