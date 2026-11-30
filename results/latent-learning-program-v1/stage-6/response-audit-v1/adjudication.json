@@ -1,0 +1,973 @@
+{
+  "AMS-FGIS-20-0001/1": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.4",
+      "1.9"
+    ],
+    "reason": "The preamble discusses timing and the adopted policy, but attribution to the specific publication request is unclear."
+  },
+  "AMS-FGIS-20-0001/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.4",
+      "1.9"
+    ],
+    "reason": "The agency connects support for predictable intervals to the annual adjustment procedure it adopts."
+  },
+  "AMS-FTPP-21-0015/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.8",
+      "1.37",
+      "1.41"
+    ],
+    "reason": "The preamble summarizes general support but does not respond to the specific clarity and consistency argument."
+  },
+  "AMS-FTPP-21-0015/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.41",
+      "1.45"
+    ],
+    "reason": "AMS explains cash sellers' statutory payment protection and addresses competitive parity."
+  },
+  "AMS-FTPP-21-0015/3": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.8",
+      "1.49"
+    ],
+    "reason": "The record discusses outreach and implementation but does not clearly adjudicate the request to require outreach in the regulation."
+  },
+  "AMS-LP-18-0095/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.83",
+      "1.84"
+    ],
+    "reason": "AMS reviews the state cooperative-rate objections and retains the proposal."
+  },
+  "AMS-LP-18-0095/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.83",
+      "1.84"
+    ],
+    "reason": "The summary identifies the phase-in request and the agency explicitly declines to change the proposal."
+  },
+  "AMS-LP-18-0095/3": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.82",
+      "1.83",
+      "1.84"
+    ],
+    "reason": "The discussion does not evaluate the slaughterhouse speed or welfare allegations."
+  },
+  "AMS-LP-19-0113/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "Comment inventory covers the welfare concern only as unclassified material and gives no issue-specific disposition."
+  },
+  "AMS-LP-19-0113/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "The agency groups industry support without addressing United Egg Producers' experience."
+  },
+  "AMS-LP-19-0113/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS answers the small-area representation concern using the proposed distribution."
+  },
+  "AMS-LP-19-0113/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS acknowledges Oregon's omission and explains the correction."
+  },
+  "AMS-LP-19-0113/5": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "The record gives a support tally without responding to this comment's reasoning."
+  },
+  "AMS-LP-20-0085/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS acknowledges climate and production variation and explains the mandated adjusted average."
+  },
+  "AMS-LP-20-0085/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS explains why the formula prevents retaining both Alabama seats."
+  },
+  "AMS-LP-20-0085/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS explicitly addresses the regional representation rationale and retains the statutory allocation."
+  },
+  "AMS-LP-20-0085/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "The comment excerpt does not distinguish retaining a second seat from claiming no seat at all."
+  },
+  "AMS-LP-20-0085/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "AMS explains which official series and years determined whether production met the threshold."
+  },
+  "AMS-LP-20-0085/6": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "reason": "The agency explicitly applies the threshold and explains its averaging rule."
+  },
+  "AMS-LP-22-0032/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "reason": "The rule reduces assessments and gives no issue-specific answer on increasing hog output."
+  },
+  "AMS-LP-22-0032/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "reason": "The agency summarizes the plant-based proposal and explains the assessment reduction without addressing the proposed transition."
+  },
+  "AMS-LP-22-0032/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "reason": "The agency explains the requested date in terms of notice and adjustment costs."
+  },
+  "AMS-NOP-17-0065/1": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.81",
+      "1.84"
+    ],
+    "reason": "The long preamble has many specific issue dispositions but the general statewide assertion cannot be matched confidently."
+  },
+  "AMS-NOP-17-0065/2": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.81"
+    ],
+    "reason": "The public comment period is described without a verified disposition of this extension request."
+  },
+  "AMS-NOP-17-0065/3": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.81"
+    ],
+    "reason": "The timing record does not establish a response to this particular procedural request."
+  },
+  "AMS-NOP-17-0065/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.81",
+      "1.84"
+    ],
+    "reason": "The chronology does not establish an explicit response to the request for speedy publication."
+  },
+  "AMS-NOP-17-0065/5": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.84"
+    ],
+    "reason": "A long traceability analysis exists, but the extracted assertion does not identify a specific disputed requirement."
+  },
+  "AMS-NOP-17-0065/6": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.561",
+      "1.570"
+    ],
+    "reason": "The rule discusses databases, but advocacy of a particular global standards approach has no verified match."
+  },
+  "AMS-NOP-18-0051/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.10",
+      "1.73"
+    ],
+    "reason": "The substantive discussion covers sulfur, polyoxin and magnesium chloride, with no potassium acid tartrate disposition."
+  },
+  "AMS-NOP-18-0051/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.69",
+      "1.71"
+    ],
+    "reason": "AMS explicitly rejects objections to permitting polyoxin D zinc salt."
+  },
+  "AMS-NOP-18-0051/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "reason": "AMS addresses potential harm to beneficial organisms and the use-as-labeled condition."
+  },
+  "AMS-NOP-18-0051/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.68",
+      "1.71"
+    ],
+    "reason": "The record responds on alternative fungicides but the specific copper accumulation rationale is unclear."
+  },
+  "AMS-NOP-18-0051/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "reason": "The response addresses risks to farmworkers and allowable use conditions."
+  },
+  "AMS-NOP-18-0051/6": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "reason": "AMS explicitly summarizes fossil sourcing and acidification objections and gives its basis for allowing labeled use."
+  },
+  "AMS-NOP-19-0023/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.58",
+      "1.60",
+      "1.62"
+    ],
+    "reason": "AMS declines finalization and identifies potential further evaluation of information and risks."
+  },
+  "AMS-NOP-19-0023/2": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.46",
+      "1.58",
+      "1.62"
+    ],
+    "reason": "The preamble covers sourcing of blood meal and defers the proposal, but a distinct disposition on sourcing sodium citrate is unclear."
+  },
+  "AMS-NOP-19-0023/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.55",
+      "1.56",
+      "1.59",
+      "1.60"
+    ],
+    "reason": "AMS specifically addresses sodium citrate classification and implications of the processing-aid precedent."
+  },
+  "AMS-NOP-19-0023/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.58",
+      "1.61",
+      "1.64"
+    ],
+    "reason": "The published response addresses the substance-specific suitability objections and distinguishes the three actions."
+  },
+  "AMS-NOP-19-0023/5": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.49",
+      "1.61"
+    ],
+    "reason": "Resistance is discussed in the context of natamycin, but the extracted claim alone lacks a connection to this rule."
+  },
+  "AMS-NOP-19-0053/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.49",
+      "1.51",
+      "1.55"
+    ],
+    "reason": "AMS discusses alternative methods and whether pullulan manufactured with organic inputs can be certified."
+  },
+  "AMS-NOP-19-0053/2": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.72",
+      "1.88"
+    ],
+    "reason": "The text describes an edible casing and ingredient disclosure, but a separate reply on consumer awareness is unclear."
+  },
+  "AMS-NOP-19-0053/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.57",
+      "1.58"
+    ],
+    "reason": "AMS responds to the GMO objection with the governing excluded-methods prohibition."
+  },
+  "AMS-NOP-19-0053/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.29",
+      "1.60",
+      "1.88"
+    ],
+    "reason": "AMS directly responds to categorical opposition to synthetic or nonorganic substances."
+  },
+  "AMS-NOP-19-0053/5": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.29",
+      "1.60"
+    ],
+    "reason": "The extracted claim contains a general preference without an identifiable substantive request."
+  },
+  "AMS-NOP-19-0053/6": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.61",
+      "1.62"
+    ],
+    "reason": "AMS explicitly engages the vegetarian capsule rationale and decides to add pullulan."
+  },
+  "AMS-NOP-19-0102/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.21",
+      "1.42",
+      "1.60"
+    ],
+    "reason": "The substantive discussions cover irrigation chemicals, sucker control and dairy cultures without addressing sewage application."
+  },
+  "AMS-NOP-19-0102/2": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.23",
+      "1.24"
+    ],
+    "reason": "The fragment lacks a subject in the extracted claim."
+  },
+  "AMS-NOP-19-0106/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.34",
+      "1.37"
+    ],
+    "reason": "AMS identifies benefits for crop-friendly insects and retains the listing after comment."
+  },
+  "AMS-NOP-19-0106/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34",
+      "1.37"
+    ],
+    "reason": "The agency discusses lack of alternatives, environmental characteristics, and legally approved integrated pest management uses."
+  },
+  "AMS-NOP-19-0106/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.57",
+      "1.61",
+      "1.65"
+    ],
+    "reason": "The agency cites the specific therapeutic uses and retains oxytocin subject to limits."
+  },
+  "AMS-NOP-19-0106/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.34",
+      "1.37"
+    ],
+    "reason": "The rule discusses biodegradation generally without clearly connecting the runoff claim to its answer."
+  },
+  "AMS-NOP-19-0106/5": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.24",
+      "1.49"
+    ],
+    "reason": "The public dispositions concern particular substances and make no issue-specific decision on a categorical purge."
+  },
+  "AMS-NOP-19-0106/6": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34",
+      "1.37"
+    ],
+    "reason": "The response discusses the effectiveness and environmental case before retaining the substance."
+  },
+  "AMS-NOP-21-0060/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39",
+      "1.52",
+      "1.57"
+    ],
+    "reason": "AMS discusses the efficiency for small farms and addresses regulatory obstacles to transplanting."
+  },
+  "AMS-NOP-21-0060/2": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.52",
+      "1.72"
+    ],
+    "reason": "The extracted statement asserts broad compatibility and leaves an uncertain issue-level match."
+  },
+  "AMS-NOP-21-0060/3": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.39",
+      "1.52"
+    ],
+    "reason": "The agency reviews planting alternatives but a direct response to substitution for plastic is unclear."
+  },
+  "AMS-NOP-21-0060/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39",
+      "1.52",
+      "1.57"
+    ],
+    "reason": "The agency cites labor and planting efficiency and adopts the planting aid."
+  },
+  "AMS-NOP-21-0060/5": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.8",
+      "1.23",
+      "1.30"
+    ],
+    "reason": "Gellan gum meets the product-use description, but this general product fact has no issue-specific response."
+  },
+  "AMS-NOP-21-0060/6": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.68",
+      "1.72"
+    ],
+    "reason": "The agency discusses degradation and safety broadly without a verified response to the specific supplier's analyses."
+  },
+  "AMS-SC-18-0009/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "reason": "AMS explains why the two-year stagger proposal is rejected."
+  },
+  "AMS-SC-18-0009/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.38"
+    ],
+    "reason": "The response addresses producer diversity, production methods and the geographic representation constraint."
+  },
+  "AMS-SC-18-0009/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "reason": "AMS specifically describes the proposed seat changes and retains the reallocation."
+  },
+  "AMS-SC-18-0009/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "reason": "The published disposition keeps the named transfer of a seat between regions."
+  },
+  "AMS-SC-18-0009/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "reason": "The agency addresses the same precise regional reallocation advanced by the comment."
+  },
+  "AMS-SC-18-0009/6": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.36",
+      "1.38"
+    ],
+    "reason": "The agency counts out-of-scope submissions and gives no disposition on insulation."
+  },
+  "AMS-SC-18-0062/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.43",
+      "1.44",
+      "1.45"
+    ],
+    "reason": "The preamble responds to third-party authority, safety terminology and a refinancing request, without addressing the stated audit-standard claim."
+  },
+  "AMS-SC-18-0072/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "reason": "AMS discusses the named membership redesign and gives a specific transition disposition."
+  },
+  "AMS-SC-18-0072/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "reason": "The agency addresses region counts and the phasing schedule without responding to this generic assertion about the Board's role."
+  },
+  "AMS-SC-18-0072/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "reason": "The agency explicitly addresses the five-to-two region change and its implementation."
+  },
+  "AMS-SC-18-0072/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "reason": "The published comments analysis adopts the same specific region reduction with phased implementation."
+  },
+  "AMS-SC-18-0072/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "reason": "AMS explains how the transitional approach limits disruption and spells out the schedule."
+  },
+  "AMS-SC-18-0075/1": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "Original distinction between inspection generally and weight certification needs verification."
+  },
+  "AMS-SC-18-0075/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "The agency explains the retained and optional inspections in response to concerns about quality assurance."
+  },
+  "AMS-SC-18-0075/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "The agency addresses how producers can maintain consistent quality assurance with optional certification."
+  },
+  "AMS-SC-18-0075/4": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.38",
+      "1.39",
+      "1.41"
+    ],
+    "reason": "The analysis does not answer the question about the lower net-weight tolerance."
+  },
+  "AMS-SC-18-0075/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.40"
+    ],
+    "reason": "AMS specifically answers the labor-force concern and gives its efficiency rationale."
+  },
+  "AMS-SC-19-0026/1": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.33"
+    ],
+    "reason": "The agency counts one supporting comment and does not respond to its cooperative-action claim."
+  },
+  "AMS-SC-19-0073/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.38"
+    ],
+    "reason": "The published discussion explicitly explains producer benefits and agricultural research."
+  },
+  "AMS-SC-19-0073/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "The agency answers the premise about taxpayer funding and explains producer assessments."
+  },
+  "AMS-SC-19-0073/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "The response states the program receives no taxpayer funding."
+  },
+  "AMS-SC-19-0073/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "reason": "The response explicitly confirms AMS administrative oversight is charged to the Board."
+  },
+  "AMS-SC-19-0109/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.73",
+      "1.74"
+    ],
+    "reason": "AMS explains the consolidation and resultant candidate shortage."
+  },
+  "AMS-SC-19-0109/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.71",
+      "1.72",
+      "1.74"
+    ],
+    "reason": "The rule supplies context about Board recommendations but no issue-specific disposition of the unanimity claim."
+  },
+  "AMS-SC-19-0109/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.73",
+      "1.75"
+    ],
+    "reason": "The agency explains why consolidation helps fill vacancies and keeps the realignment."
+  },
+  "AMS-SC-19-0109/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.74"
+    ],
+    "reason": "AMS specifically acknowledges quorum difficulties as a rationale for the reorganization."
+  },
+  "AMS-SC-19-0109/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.74"
+    ],
+    "reason": "The response identifies the additional factors considered by the Board."
+  },
+  "AMS-SC-19-0109/6": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.73",
+      "1.74"
+    ],
+    "reason": "The rule uses production data but provides no responsively argued disposition about the claimed three-year duration."
+  },
+  "AMS-SC-20-0013/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.198",
+      "1.204"
+    ],
+    "reason": "The final rule addresses import assessments and explains its authority over labeling claims."
+  },
+  "AMS-SC-20-0013/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.186",
+      "1.189"
+    ],
+    "reason": "This is general support for the proposal without a distinct issue for the agency to address."
+  },
+  "AMS-SC-20-0013/3": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.198",
+      "1.204"
+    ],
+    "reason": "Import assessments and customs codes are considered without answering the claim about tariff retaliation."
+  },
+  "AMS-SC-20-0013/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.191",
+      "1.192"
+    ],
+    "reason": "AMS addresses the argument that growers already pay a promotional assessment and the burden of adding another."
+  },
+  "AMS-SC-20-0013/5": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.191",
+      "1.192"
+    ],
+    "reason": "The agency discusses regional grower economics but a response to the specific local production history is unverified."
+  },
+  "AMS-SC-20-0013/6": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.185"
+    ],
+    "reason": "The standalone number lacks a sufficiently specified substantive issue."
+  },
+  "AMS-SC-20-0014/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "reason": "AMS analyzes the funding and proposed increase against anticipated promotion and revenue benefits."
+  },
+  "AMS-SC-20-0014/2": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.39",
+      "1.40",
+      "1.41"
+    ],
+    "reason": "The disposition addresses rates and market promotion without evaluating the named education platform."
+  },
+  "AMS-SC-20-0014/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "reason": "AMS responds to opposition about assessment and sawmill costs while retaining the increase."
+  },
+  "AMS-SC-20-0014/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.40"
+    ],
+    "reason": "The discussion of industry market benefits may overlap the comment, but the environmental rationale is not clearly addressed."
+  },
+  "AMS-SC-20-0014/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "reason": "The agency engages market-share and new-use rationale while deciding to adopt the funding increase."
+  },
+  "AMS-SC-20-0014/6": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.40"
+    ],
+    "reason": "Competition is discussed, but label linkage to the specific code-acceptance and materials claims is unclear."
+  },
+  "AMS-ST-19-0004/1": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.35",
+      "1.36"
+    ],
+    "reason": "The agency responds with the history and authority of varietal deposits and deposit fees."
+  },
+  "AMS-ST-19-0004/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34"
+    ],
+    "reason": "The agency addresses keeping material at an alternate site instead of requiring a repository deposit."
+  },
+  "AMS-ST-19-0004/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.22",
+      "1.23"
+    ],
+    "reason": "The final rule explicitly addresses the deposit's public availability and use in disputes."
+  },
+  "AMS-ST-19-0004/4": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.61",
+      "1.62"
+    ],
+    "reason": "AMS discusses proposed labeling, but the narrower information-benefit argument is not clearly addressed."
+  },
+  "AMS-ST-19-0039/1": {
+    "complete_preamble_review": false,
+    "label": null,
+    "paragraphs": [
+      "1.50"
+    ],
+    "reason": "The isolated statutory heading is insufficient to define a claim."
+  },
+  "AMS-ST-19-0039/2": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.62",
+      "1.63"
+    ],
+    "reason": "The comments analysis directly addresses scientific updates and additions to recognized seed kinds."
+  },
+  "AMS-ST-19-0039/3": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "reason": "The preamble explicitly identifies the tariff and trade request and places it outside the scope of this action."
+  },
+  "AMS-ST-19-0039/4": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.64",
+      "1.65"
+    ],
+    "reason": "AMS explicitly responds to the hybrid alfalfa pollen standard and adopts the proposal."
+  },
+  "AMS-ST-19-0039/5": {
+    "complete_preamble_review": false,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "reason": "The preamble specifically identifies the aloe vera proposal and explains that the topic is outside the action's scope."
+  },
+  "AMS-ST-19-0039/6": {
+    "complete_preamble_review": true,
+    "label": 0,
+    "paragraphs": [
+      "1.37",
+      "1.64",
+      "1.65"
+    ],
+    "reason": "The complete published comments analysis gives no issue-specific reply to the named gel treatment or its yield."
+  }
+}

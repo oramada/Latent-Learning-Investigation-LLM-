@@ -1,0 +1,1954 @@
+[
+  {
+    "audit_id": "AMS-FGIS-20-0001/1",
+    "claim_id": "ams_2021_2022::AMS-FGIS-20-0001-0003__5",
+    "cluster_key": "ams_2021_2022::AMS-FGIS-20-0001::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-FGIS-20-0001",
+    "document_id": "AMS-FGIS-20-0001-0003",
+    "federal_register_number": "2021-19034",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.4",
+      "1.9"
+    ],
+    "posted": "2021-04-01T04:00Z",
+    "reason": "The preamble discusses timing and the adopted policy, but attribution to the specific publication request is unclear.",
+    "received": "2021-04-01T04:00Z"
+  },
+  {
+    "audit_id": "AMS-FGIS-20-0001/2",
+    "claim_id": "ams_2021_2022::AMS-FGIS-20-0001-0002__4",
+    "cluster_key": "ams_2021_2022::AMS-FGIS-20-0001::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-FGIS-20-0001",
+    "document_id": "AMS-FGIS-20-0001-0002",
+    "federal_register_number": "2021-19034",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.4",
+      "1.9"
+    ],
+    "posted": "2021-03-23T04:00Z",
+    "reason": "The agency connects support for predictable intervals to the annual adjustment procedure it adopts.",
+    "received": "2021-03-22T04:00Z"
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/1",
+    "claim_id": "ams_2022_2023::AMS-FTPP-21-0015-0004__0",
+    "cluster_key": "ams_2022_2023::AMS-FTPP-21-0015::2",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-FTPP-21-0015",
+    "document_id": "AMS-FTPP-21-0015-0004",
+    "federal_register_number": "2023-13418",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.8",
+      "1.37",
+      "1.41"
+    ],
+    "posted": "2022-06-06T04:00Z",
+    "reason": "The preamble summarizes general support but does not respond to the specific clarity and consistency argument.",
+    "received": "2022-06-06T04:00Z"
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/2",
+    "claim_id": "ams_2022_2023::AMS-FTPP-21-0015-0003__1",
+    "cluster_key": "ams_2022_2023::AMS-FTPP-21-0015::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-FTPP-21-0015",
+    "document_id": "AMS-FTPP-21-0015-0003",
+    "federal_register_number": "2023-13418",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.41",
+      "1.45"
+    ],
+    "posted": "2022-06-06T04:00Z",
+    "reason": "AMS explains cash sellers' statutory payment protection and addresses competitive parity.",
+    "received": "2022-06-06T04:00Z"
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/3",
+    "claim_id": "ams_2022_2023::AMS-FTPP-21-0015-0002__7",
+    "cluster_key": "ams_2022_2023::AMS-FTPP-21-0015::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-FTPP-21-0015",
+    "document_id": "AMS-FTPP-21-0015-0002",
+    "federal_register_number": "2023-13418",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.8",
+      "1.49"
+    ],
+    "posted": "2022-06-06T04:00Z",
+    "reason": "The record discusses outreach and implementation but does not clearly adjudicate the request to require outreach in the regulation.",
+    "received": "2022-06-06T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/1",
+    "claim_id": "ams_2019_2020::AMS-LP-18-0095-0003__5",
+    "cluster_key": "ams_2019_2020::AMS-LP-18-0095::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-18-0095",
+    "document_id": "AMS-LP-18-0095-0003",
+    "federal_register_number": "2019-20123",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.83",
+      "1.84"
+    ],
+    "posted": "2019-05-20T04:00Z",
+    "reason": "AMS reviews the state cooperative-rate objections and retains the proposal.",
+    "received": "2019-05-17T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/2",
+    "claim_id": "ams_2019_2020::AMS-LP-18-0095-0004__2",
+    "cluster_key": "ams_2019_2020::AMS-LP-18-0095::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-18-0095",
+    "document_id": "AMS-LP-18-0095-0004",
+    "federal_register_number": "2019-20123",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.83",
+      "1.84"
+    ],
+    "posted": "2019-05-23T04:00Z",
+    "reason": "The summary identifies the phase-in request and the agency explicitly declines to change the proposal.",
+    "received": "2019-05-20T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/3",
+    "claim_id": "ams_2019_2020::AMS-LP-18-0095-0002__1",
+    "cluster_key": "ams_2019_2020::AMS-LP-18-0095::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-18-0095",
+    "document_id": "AMS-LP-18-0095-0002",
+    "federal_register_number": "2019-20123",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.82",
+      "1.83",
+      "1.84"
+    ],
+    "posted": "2019-03-26T04:00Z",
+    "reason": "The discussion does not evaluate the slaughterhouse speed or welfare allegations.",
+    "received": "2019-03-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/1",
+    "claim_id": "ams_2020_2021::AMS-LP-19-0113-0003__2",
+    "cluster_key": "ams_2020_2021::AMS-LP-19-0113::1",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-19-0113",
+    "document_id": "AMS-LP-19-0113-0003",
+    "federal_register_number": "2020-19431",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2020-05-20T04:00Z",
+    "reason": "Comment inventory covers the welfare concern only as unclassified material and gives no issue-specific disposition.",
+    "received": "2020-05-07T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/2",
+    "claim_id": "ams_2020_2021::AMS-LP-19-0113-0002__3",
+    "cluster_key": "ams_2020_2021::AMS-LP-19-0113::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-19-0113",
+    "document_id": "AMS-LP-19-0113-0002",
+    "federal_register_number": "2020-19431",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2020-05-20T04:00Z",
+    "reason": "The agency groups industry support without addressing United Egg Producers' experience.",
+    "received": "2020-05-12T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/3",
+    "claim_id": "ams_2020_2021::AMS-LP-19-0113-0004__1",
+    "cluster_key": "ams_2020_2021::AMS-LP-19-0113::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-19-0113",
+    "document_id": "AMS-LP-19-0113-0004",
+    "federal_register_number": "2020-19431",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2020-06-05T04:00Z",
+    "reason": "AMS answers the small-area representation concern using the proposed distribution.",
+    "received": "2020-05-21T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/4",
+    "claim_id": "ams_2020_2021::AMS-LP-19-0113-0005__0",
+    "cluster_key": "ams_2020_2021::AMS-LP-19-0113::3",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-19-0113",
+    "document_id": "AMS-LP-19-0113-0005",
+    "federal_register_number": "2020-19431",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2020-06-05T04:00Z",
+    "reason": "AMS acknowledges Oregon's omission and explains the correction.",
+    "received": "2020-05-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/5",
+    "claim_id": "ams_2020_2021::AMS-LP-19-0113-0006__0",
+    "cluster_key": "ams_2020_2021::AMS-LP-19-0113::4",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-19-0113",
+    "document_id": "AMS-LP-19-0113-0006",
+    "federal_register_number": "2020-19431",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2020-06-05T04:00Z",
+    "reason": "The record gives a support tally without responding to this comment's reasoning.",
+    "received": "2020-06-04T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/1",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0006__2",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0006",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "AMS acknowledges climate and production variation and explains the mandated adjusted average.",
+    "received": "2021-06-08T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/2",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0004__4",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0004",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "AMS explains why the formula prevents retaining both Alabama seats.",
+    "received": "2021-06-07T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/3",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0002__0",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0002",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "AMS explicitly addresses the regional representation rationale and retains the statutory allocation.",
+    "received": "2021-06-03T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/4",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0012__0",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::10",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0012",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "The comment excerpt does not distinguish retaining a second seat from claiming no seat at all.",
+    "received": "2021-06-09T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/5",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0003__2",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0003",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "AMS explains which official series and years determined whether production met the threshold.",
+    "received": "2021-06-05T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/6",
+    "claim_id": "ams_2021_2022::AMS-LP-20-0085-0011__2",
+    "cluster_key": "ams_2021_2022::AMS-LP-20-0085::9",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-20-0085",
+    "document_id": "AMS-LP-20-0085-0011",
+    "federal_register_number": "2021-24302",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.23"
+    ],
+    "posted": "2021-06-10T04:00Z",
+    "reason": "The agency explicitly applies the threshold and explains its averaging rule.",
+    "received": "2021-06-08T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/1",
+    "claim_id": "ams_2022_2023::AMS-LP-22-0032-0002__2",
+    "cluster_key": "ams_2022_2023::AMS-LP-22-0032::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-22-0032",
+    "document_id": "AMS-LP-22-0032-0002",
+    "federal_register_number": "2022-23762",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "posted": "2022-08-01T04:00Z",
+    "reason": "The rule reduces assessments and gives no issue-specific answer on increasing hog output.",
+    "received": "2022-07-29T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/2",
+    "claim_id": "ams_2022_2023::AMS-LP-22-0032-0003__1",
+    "cluster_key": "ams_2022_2023::AMS-LP-22-0032::1",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-LP-22-0032",
+    "document_id": "AMS-LP-22-0032-0003",
+    "federal_register_number": "2022-23762",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "posted": "2022-08-15T04:00Z",
+    "reason": "The agency summarizes the plant-based proposal and explains the assessment reduction without addressing the proposed transition.",
+    "received": "2022-08-11T04:00Z"
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/3",
+    "claim_id": "ams_2022_2023::AMS-LP-22-0032-0004__2",
+    "cluster_key": "ams_2022_2023::AMS-LP-22-0032::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-LP-22-0032",
+    "document_id": "AMS-LP-22-0032-0004",
+    "federal_register_number": "2022-23762",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.34",
+      "1.35"
+    ],
+    "posted": "2022-08-19T04:00Z",
+    "reason": "The agency explains the requested date in terms of notice and adjustment costs.",
+    "received": "2022-08-18T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/1",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1130__13",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::654",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-1130",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.81",
+      "1.84"
+    ],
+    "posted": "2020-10-05T04:00Z",
+    "reason": "The long preamble has many specific issue dispositions but the general statewide assertion cannot be matched confidently.",
+    "received": "2020-10-02T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/2",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0922__0",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::513",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-0922",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.81"
+    ],
+    "posted": "2020-10-01T04:00Z",
+    "reason": "The public comment period is described without a verified disposition of this extension request.",
+    "received": "2020-10-01T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/3",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0434__0",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::268",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-0434",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.81"
+    ],
+    "posted": "2020-09-30T04:00Z",
+    "reason": "The timing record does not establish a response to this particular procedural request.",
+    "received": "2020-09-30T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/4",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0719__0",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::404",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-0719",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.81",
+      "1.84"
+    ],
+    "posted": "2020-09-30T04:00Z",
+    "reason": "The chronology does not establish an explicit response to the request for speedy publication.",
+    "received": "2020-09-30T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/5",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0649__0",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::366",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-0649",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.84"
+    ],
+    "posted": "2020-09-30T04:00Z",
+    "reason": "A long traceability analysis exists, but the extracted assertion does not identify a specific disputed requirement.",
+    "received": "2020-09-30T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/6",
+    "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0994__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-17-0065::563",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-17-0065",
+    "document_id": "AMS-NOP-17-0065-0994",
+    "federal_register_number": "2023-00702",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.561",
+      "1.570"
+    ],
+    "posted": "2020-10-05T04:00Z",
+    "reason": "The rule discusses databases, but advocacy of a particular global standards approach has no verified match.",
+    "received": "2020-10-01T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/1",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0005__3",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::3",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0005",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": 0,
+    "paragraphs": [
+      "1.10",
+      "1.73"
+    ],
+    "posted": "2019-04-02T04:00Z",
+    "reason": "The substantive discussion covers sulfur, polyoxin and magnesium chloride, with no potassium acid tartrate disposition.",
+    "received": "2019-02-27T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/2",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0002__0",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0002",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.69",
+      "1.71"
+    ],
+    "posted": "2019-02-19T05:00Z",
+    "reason": "AMS explicitly rejects objections to permitting polyoxin D zinc salt.",
+    "received": "2019-02-16T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/3",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0007__3",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::5",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0007",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "posted": "2019-04-02T04:00Z",
+    "reason": "AMS addresses potential harm to beneficial organisms and the use-as-labeled condition.",
+    "received": "2019-03-08T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/4",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0006__2",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0006",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.68",
+      "1.71"
+    ],
+    "posted": "2019-04-02T04:00Z",
+    "reason": "The record responds on alternative fungicides but the specific copper accumulation rationale is unclear.",
+    "received": "2019-03-01T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/5",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0003__1",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0003",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "posted": "2019-04-02T04:00Z",
+    "reason": "The response addresses risks to farmworkers and allowable use conditions.",
+    "received": "2019-02-24T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/6",
+    "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0004__5",
+    "cluster_key": "ams_2019_2020::AMS-NOP-18-0051::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-18-0051",
+    "document_id": "AMS-NOP-18-0051-0004",
+    "federal_register_number": "2019-23035",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.63",
+      "1.65"
+    ],
+    "posted": "2019-04-02T04:00Z",
+    "reason": "AMS explicitly summarizes fossil sourcing and acidification objections and gives its basis for allowing labeled use.",
+    "received": "2019-02-27T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/1",
+    "claim_id": "ams_2019_2020::AMS-NOP-19-0023-0003__5",
+    "cluster_key": "ams_2019_2020::AMS-NOP-19-0023::3",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0023",
+    "document_id": "AMS-NOP-19-0023-0003",
+    "federal_register_number": "2020-22784",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.58",
+      "1.60",
+      "1.62"
+    ],
+    "posted": "2019-11-26T05:00Z",
+    "reason": "AMS declines finalization and identifies potential further evaluation of information and risks.",
+    "received": "2019-10-23T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/2",
+    "claim_id": "ams_2019_2020::AMS-NOP-19-0023-0002__0",
+    "cluster_key": "ams_2019_2020::AMS-NOP-19-0023::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0023",
+    "document_id": "AMS-NOP-19-0023-0002",
+    "federal_register_number": "2020-22784",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.46",
+      "1.58",
+      "1.62"
+    ],
+    "posted": "2019-11-26T05:00Z",
+    "reason": "The preamble covers sourcing of blood meal and defers the proposal, but a distinct disposition on sourcing sodium citrate is unclear.",
+    "received": "2019-10-27T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/3",
+    "claim_id": "ams_2019_2020::AMS-NOP-19-0023-0007__1",
+    "cluster_key": "ams_2019_2020::AMS-NOP-19-0023::6",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0023",
+    "document_id": "AMS-NOP-19-0023-0007",
+    "federal_register_number": "2020-22784",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.55",
+      "1.56",
+      "1.59",
+      "1.60"
+    ],
+    "posted": "2019-11-26T05:00Z",
+    "reason": "AMS specifically addresses sodium citrate classification and implications of the processing-aid precedent.",
+    "received": "2019-10-18T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/4",
+    "claim_id": "ams_2019_2020::AMS-NOP-19-0023-0012__3",
+    "cluster_key": "ams_2019_2020::AMS-NOP-19-0023::11",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0023",
+    "document_id": "AMS-NOP-19-0023-0012",
+    "federal_register_number": "2020-22784",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.58",
+      "1.61",
+      "1.64"
+    ],
+    "posted": "2019-11-26T05:00Z",
+    "reason": "The published response addresses the substance-specific suitability objections and distinguishes the three actions.",
+    "received": "2019-11-08T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/5",
+    "claim_id": "ams_2019_2020::AMS-NOP-19-0023-0011__0",
+    "cluster_key": "ams_2019_2020::AMS-NOP-19-0023::10",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0023",
+    "document_id": "AMS-NOP-19-0023-0011",
+    "federal_register_number": "2020-22784",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.49",
+      "1.61"
+    ],
+    "posted": "2019-11-26T05:00Z",
+    "reason": "Resistance is discussed in the context of natamycin, but the extracted claim alone lacks a connection to this rule.",
+    "received": "2019-11-02T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/1",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0009__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::7",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0009",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.49",
+      "1.51",
+      "1.55"
+    ],
+    "posted": "2020-07-07T04:00Z",
+    "reason": "AMS discusses alternative methods and whether pullulan manufactured with organic inputs can be certified.",
+    "received": "2020-07-07T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/2",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0006__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0006",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.72",
+      "1.88"
+    ],
+    "posted": "2020-07-02T04:00Z",
+    "reason": "The text describes an edible casing and ingredient disclosure, but a separate reply on consumer awareness is unclear.",
+    "received": "2020-06-11T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/3",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0008__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::6",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0008",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.57",
+      "1.58"
+    ],
+    "posted": "2020-07-02T04:00Z",
+    "reason": "AMS responds to the GMO objection with the governing excluded-methods prohibition.",
+    "received": "2020-06-17T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/4",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0010__0",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::8",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0010",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.29",
+      "1.60",
+      "1.88"
+    ],
+    "posted": "2020-08-03T04:00Z",
+    "reason": "AMS directly responds to categorical opposition to synthetic or nonorganic substances.",
+    "received": "2020-07-30T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/5",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0007__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::5",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0007",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.29",
+      "1.60"
+    ],
+    "posted": "2020-07-02T04:00Z",
+    "reason": "The extracted claim contains a general preference without an identifiable substantive request.",
+    "received": "2020-06-14T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/6",
+    "claim_id": "ams_2020_2021::AMS-NOP-19-0053-0004__1",
+    "cluster_key": "ams_2020_2021::AMS-NOP-19-0053::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0053",
+    "document_id": "AMS-NOP-19-0053-0004",
+    "federal_register_number": "2021-13323",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.61",
+      "1.62"
+    ],
+    "posted": "2020-07-02T04:00Z",
+    "reason": "AMS explicitly engages the vegetarian capsule rationale and decides to add pullulan.",
+    "received": "2020-06-09T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0102/1",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0102-0002__2",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0102::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-NOP-19-0102",
+    "document_id": "AMS-NOP-19-0102-0002",
+    "federal_register_number": "2022-05870",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.21",
+      "1.42",
+      "1.60"
+    ],
+    "posted": "2021-03-26T04:00Z",
+    "reason": "The substantive discussions cover irrigation chemicals, sucker control and dairy cultures without addressing sewage application.",
+    "received": "2021-03-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0102/2",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0102-0003__1",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0102::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0102",
+    "document_id": "AMS-NOP-19-0102-0003",
+    "federal_register_number": "2022-05870",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.23",
+      "1.24"
+    ],
+    "posted": "2021-05-24T04:00Z",
+    "reason": "The fragment lacks a subject in the extracted claim.",
+    "received": "2021-05-21T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/1",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0015__1",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::13",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0015",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.34",
+      "1.37"
+    ],
+    "posted": "2021-10-15T04:00Z",
+    "reason": "AMS identifies benefits for crop-friendly insects and retains the listing after comment.",
+    "received": "2021-10-14T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/2",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0034__0",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::32",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0034",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34",
+      "1.37"
+    ],
+    "posted": "2021-10-20T04:00Z",
+    "reason": "The agency discusses lack of alternatives, environmental characteristics, and legally approved integrated pest management uses.",
+    "received": "2021-10-15T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/3",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0048__0",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::46",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0048",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.57",
+      "1.61",
+      "1.65"
+    ],
+    "posted": "2021-10-25T04:00Z",
+    "reason": "The agency cites the specific therapeutic uses and retains oxytocin subject to limits.",
+    "received": "2021-10-21T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/4",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0017__3",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::15",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0017",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": null,
+    "paragraphs": [
+      "1.34",
+      "1.37"
+    ],
+    "posted": "2021-10-15T04:00Z",
+    "reason": "The rule discusses biodegradation generally without clearly connecting the runoff claim to its answer.",
+    "received": "2021-10-14T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/5",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0006__0",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::4",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0006",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.24",
+      "1.49"
+    ],
+    "posted": "2021-09-16T04:00Z",
+    "reason": "The public dispositions concern particular substances and make no issue-specific decision on a categorical purge.",
+    "received": "2021-09-16T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/6",
+    "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0045__2",
+    "cluster_key": "ams_2021_2022::AMS-NOP-19-0106::43",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-19-0106",
+    "document_id": "AMS-NOP-19-0106-0045",
+    "federal_register_number": "2022-03851",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34",
+      "1.37"
+    ],
+    "posted": "2021-10-20T04:00Z",
+    "reason": "The response discusses the effectiveness and environmental case before retaining the substance.",
+    "received": "2021-10-19T04:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/1",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0021__1",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::19",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0021",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.39",
+      "1.52",
+      "1.57"
+    ],
+    "posted": "2022-02-22T05:00Z",
+    "reason": "AMS discusses the efficiency for small farms and addresses regulatory obstacles to transplanting.",
+    "received": "2022-02-18T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/2",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0023__0",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::21",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0023",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.52",
+      "1.72"
+    ],
+    "posted": "2022-02-25T05:00Z",
+    "reason": "The extracted statement asserts broad compatibility and leaves an uncertain issue-level match.",
+    "received": "2022-02-22T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/3",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0013__1",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::11",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0013",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.39",
+      "1.52"
+    ],
+    "posted": "2022-02-10T05:00Z",
+    "reason": "The agency reviews planting alternatives but a direct response to substitution for plastic is unclear.",
+    "received": "2022-02-10T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/4",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0033__2",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::31",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0033",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.39",
+      "1.52",
+      "1.57"
+    ],
+    "posted": "2022-03-02T05:00Z",
+    "reason": "The agency cites labor and planting efficiency and adopts the planting aid.",
+    "received": "2022-03-01T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/5",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0022__1",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::20",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0022",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": 0,
+    "paragraphs": [
+      "1.8",
+      "1.23",
+      "1.30"
+    ],
+    "posted": "2022-02-25T05:00Z",
+    "reason": "Gellan gum meets the product-use description, but this general product fact has no issue-specific response.",
+    "received": "2022-02-23T05:00Z"
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/6",
+    "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0019__2",
+    "cluster_key": "ams_2022_2023::AMS-NOP-21-0060::17",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-NOP-21-0060",
+    "document_id": "AMS-NOP-21-0060-0019",
+    "federal_register_number": "2022-24111",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.68",
+      "1.72"
+    ],
+    "posted": "2022-02-22T05:00Z",
+    "reason": "The agency discusses degradation and safety broadly without a verified response to the specific supplier's analyses.",
+    "received": "2022-02-21T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/1",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0005__2",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::3",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0005",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "posted": "2019-03-11T04:00Z",
+    "reason": "AMS explains why the two-year stagger proposal is rejected.",
+    "received": "2019-03-07T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/2",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0009__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::7",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0009",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.38"
+    ],
+    "posted": "2019-03-12T04:00Z",
+    "reason": "The response addresses producer diversity, production methods and the geographic representation constraint.",
+    "received": "2019-03-12T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/3",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0008__0",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::6",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0008",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "posted": "2019-03-12T04:00Z",
+    "reason": "AMS specifically describes the proposed seat changes and retains the reallocation.",
+    "received": "2019-03-12T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/4",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0006__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0006",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "posted": "2019-03-11T04:00Z",
+    "reason": "The published disposition keeps the named transfer of a seat between regions.",
+    "received": "2019-03-08T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/5",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0007__0",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::5",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0007",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.39"
+    ],
+    "posted": "2019-03-11T04:00Z",
+    "reason": "The agency addresses the same precise regional reallocation advanced by the comment.",
+    "received": "2019-03-07T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/6",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0009-0002__0",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0009::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-18-0009",
+    "document_id": "AMS-SC-18-0009-0002",
+    "federal_register_number": "2019-08177",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.36",
+      "1.38"
+    ],
+    "posted": "2019-02-27T05:00Z",
+    "reason": "The agency counts out-of-scope submissions and gives no disposition on insulation.",
+    "received": "2019-02-26T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0062/1",
+    "claim_id": "ams_2020_2021::AMS-SC-18-0062-0002__3",
+    "cluster_key": "ams_2020_2021::AMS-SC-18-0062::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-18-0062",
+    "document_id": "AMS-SC-18-0062-0002",
+    "federal_register_number": "2020-19655",
+    "fold": 1,
+    "label": 0,
+    "paragraphs": [
+      "1.43",
+      "1.44",
+      "1.45"
+    ],
+    "posted": "2020-03-26T04:00Z",
+    "reason": "The preamble responds to third-party authority, safety terminology and a refinancing request, without addressing the stated audit-standard claim.",
+    "received": "2020-03-06T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/1",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0072-0005__3",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0072::3",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0072",
+    "document_id": "AMS-SC-18-0072-0005",
+    "federal_register_number": "2019-13923",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "posted": "2019-05-06T04:00Z",
+    "reason": "AMS discusses the named membership redesign and gives a specific transition disposition.",
+    "received": "2019-05-02T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/2",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0072-0006__5",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0072::4",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-18-0072",
+    "document_id": "AMS-SC-18-0072-0006",
+    "federal_register_number": "2019-13923",
+    "fold": 3,
+    "label": 0,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "posted": "2019-05-13T04:00Z",
+    "reason": "The agency addresses region counts and the phasing schedule without responding to this generic assertion about the Board's role.",
+    "received": "2019-05-10T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/3",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0072-0004__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0072::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0072",
+    "document_id": "AMS-SC-18-0072-0004",
+    "federal_register_number": "2019-13923",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "posted": "2019-04-25T04:00Z",
+    "reason": "The agency explicitly addresses the five-to-two region change and its implementation.",
+    "received": "2019-04-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/4",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0072-0003__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0072::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0072",
+    "document_id": "AMS-SC-18-0072-0003",
+    "federal_register_number": "2019-13923",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "posted": "2019-04-16T04:00Z",
+    "reason": "The published comments analysis adopts the same specific region reduction with phased implementation.",
+    "received": "2019-04-16T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/5",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0072-0002__4",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0072::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0072",
+    "document_id": "AMS-SC-18-0072-0002",
+    "federal_register_number": "2019-13923",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.42",
+      "1.43"
+    ],
+    "posted": "2019-04-16T04:00Z",
+    "reason": "AMS explains how the transitional approach limits disruption and spells out the schedule.",
+    "received": "2019-04-15T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/1",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0075-0003__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0075::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0075",
+    "document_id": "AMS-SC-18-0075-0003",
+    "federal_register_number": "2019-21015",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2019-04-25T04:00Z",
+    "reason": "Original distinction between inspection generally and weight certification needs verification.",
+    "received": "2019-04-17T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/2",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0075-0002__1",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0075::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0075",
+    "document_id": "AMS-SC-18-0075-0002",
+    "federal_register_number": "2019-21015",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2019-04-25T04:00Z",
+    "reason": "The agency explains the retained and optional inspections in response to concerns about quality assurance.",
+    "received": "2019-04-16T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/3",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0075-0006__3",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0075::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0075",
+    "document_id": "AMS-SC-18-0075-0006",
+    "federal_register_number": "2019-21015",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2019-05-07T04:00Z",
+    "reason": "The agency addresses how producers can maintain consistent quality assurance with optional certification.",
+    "received": "2019-05-03T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/4",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0075-0005__0",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0075::3",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-18-0075",
+    "document_id": "AMS-SC-18-0075-0005",
+    "federal_register_number": "2019-21015",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.38",
+      "1.39",
+      "1.41"
+    ],
+    "posted": "2019-04-25T04:00Z",
+    "reason": "The analysis does not answer the question about the lower net-weight tolerance.",
+    "received": "2019-04-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/5",
+    "claim_id": "ams_2019_2020::AMS-SC-18-0075-0004__2",
+    "cluster_key": "ams_2019_2020::AMS-SC-18-0075::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-18-0075",
+    "document_id": "AMS-SC-18-0075-0004",
+    "federal_register_number": "2019-21015",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.40"
+    ],
+    "posted": "2019-04-25T04:00Z",
+    "reason": "AMS specifically answers the labor-force concern and gives its efficiency rationale.",
+    "received": "2019-04-18T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0026/1",
+    "claim_id": "ams_2019_2020::AMS-SC-19-0026-0002__2",
+    "cluster_key": "ams_2019_2020::AMS-SC-19-0026::0",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-19-0026",
+    "document_id": "AMS-SC-19-0026-0002",
+    "federal_register_number": "2019-17618",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.33"
+    ],
+    "posted": "2019-06-25T04:00Z",
+    "reason": "The agency counts one supporting comment and does not respond to its cooperative-action claim.",
+    "received": "2019-06-21T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/1",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0073-0005__2",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0073::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0073",
+    "document_id": "AMS-SC-19-0073-0005",
+    "federal_register_number": "2020-05224",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.38"
+    ],
+    "posted": "2020-01-02T05:00Z",
+    "reason": "The published discussion explicitly explains producer benefits and agricultural research.",
+    "received": "2020-01-01T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/2",
+    "claim_id": "ams_2019_2020::AMS-SC-19-0073-0002__3",
+    "cluster_key": "ams_2019_2020::AMS-SC-19-0073::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0073",
+    "document_id": "AMS-SC-19-0073-0002",
+    "federal_register_number": "2020-05224",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2019-12-02T05:00Z",
+    "reason": "The agency answers the premise about taxpayer funding and explains producer assessments.",
+    "received": "2019-12-02T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/3",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0073-0004__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0073::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0073",
+    "document_id": "AMS-SC-19-0073-0004",
+    "federal_register_number": "2020-05224",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2020-01-02T05:00Z",
+    "reason": "The response states the program receives no taxpayer funding.",
+    "received": "2019-12-31T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/4",
+    "claim_id": "ams_2019_2020::AMS-SC-19-0073-0003__3",
+    "cluster_key": "ams_2019_2020::AMS-SC-19-0073::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0073",
+    "document_id": "AMS-SC-19-0073-0003",
+    "federal_register_number": "2020-05224",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.39"
+    ],
+    "posted": "2019-12-23T05:00Z",
+    "reason": "The response explicitly confirms AMS administrative oversight is charged to the Board.",
+    "received": "2019-12-22T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/1",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0003__2",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0003",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.73",
+      "1.74"
+    ],
+    "posted": "2020-04-28T04:00Z",
+    "reason": "AMS explains the consolidation and resultant candidate shortage.",
+    "received": "2020-04-28T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/2",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0004__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::2",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0004",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.71",
+      "1.72",
+      "1.74"
+    ],
+    "posted": "2020-05-04T04:00Z",
+    "reason": "The rule supplies context about Board recommendations but no issue-specific disposition of the unanimity claim.",
+    "received": "2020-05-01T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/3",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0006__2",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0006",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.73",
+      "1.75"
+    ],
+    "posted": "2020-05-05T04:00Z",
+    "reason": "The agency explains why consolidation helps fill vacancies and keeps the realignment.",
+    "received": "2020-05-05T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/4",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0009__1",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::7",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0009",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.74"
+    ],
+    "posted": "2020-05-26T04:00Z",
+    "reason": "AMS specifically acknowledges quorum difficulties as a rationale for the reorganization.",
+    "received": "2020-05-20T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/5",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0005__1",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::3",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0005",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.74"
+    ],
+    "posted": "2020-05-04T04:00Z",
+    "reason": "The response identifies the additional factors considered by the Board.",
+    "received": "2020-05-01T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/6",
+    "claim_id": "ams_2020_2021::AMS-SC-19-0109-0008__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-19-0109::6",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-19-0109",
+    "document_id": "AMS-SC-19-0109-0008",
+    "federal_register_number": "2020-17581",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.73",
+      "1.74"
+    ],
+    "posted": "2020-05-13T04:00Z",
+    "reason": "The rule uses production data but provides no responsively argued disposition about the claimed three-year duration.",
+    "received": "2020-05-12T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/1",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0046__2",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::45",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0046",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.198",
+      "1.204"
+    ],
+    "posted": "2020-11-20T05:00Z",
+    "reason": "The final rule addresses import assessments and explains its authority over labeling claims.",
+    "received": "2020-11-20T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/2",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0004__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::3",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0004",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.186",
+      "1.189"
+    ],
+    "posted": "2020-10-05T04:00Z",
+    "reason": "This is general support for the proposal without a distinct issue for the agency to address.",
+    "received": "2020-10-02T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/3",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0016__3",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::15",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0016",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": 0,
+    "paragraphs": [
+      "1.198",
+      "1.204"
+    ],
+    "posted": "2020-10-09T04:00Z",
+    "reason": "Import assessments and customs codes are considered without answering the claim about tariff retaliation.",
+    "received": "2020-10-09T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/4",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0038__3",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::37",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0038",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": 1,
+    "paragraphs": [
+      "1.191",
+      "1.192"
+    ],
+    "posted": "2020-11-10T05:00Z",
+    "reason": "AMS addresses the argument that growers already pay a promotional assessment and the burden of adding another.",
+    "received": "2020-11-10T05:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/5",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0033__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::32",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0033",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.191",
+      "1.192"
+    ],
+    "posted": "2020-11-02T05:00Z",
+    "reason": "The agency discusses regional grower economics but a response to the specific local production history is unverified.",
+    "received": "2020-10-31T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/6",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0013-0020__10",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0013::19",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0013",
+    "document_id": "AMS-SC-20-0013-0020",
+    "federal_register_number": "2021-00328",
+    "fold": 2,
+    "label": null,
+    "paragraphs": [
+      "1.185"
+    ],
+    "posted": "2020-10-19T04:00Z",
+    "reason": "The standalone number lacks a sufficiently specified substantive issue.",
+    "received": "2020-10-16T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/1",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0026__2",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::24",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0026",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "posted": "2020-10-13T04:00Z",
+    "reason": "AMS analyzes the funding and proposed increase against anticipated promotion and revenue benefits.",
+    "received": "2020-10-09T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/2",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0012__6",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::10",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0012",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": 0,
+    "paragraphs": [
+      "1.39",
+      "1.40",
+      "1.41"
+    ],
+    "posted": "2020-09-11T04:00Z",
+    "reason": "The disposition addresses rates and market promotion without evaluating the named education platform.",
+    "received": "2020-09-11T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/3",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0004__1",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0004",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "posted": "2020-08-19T04:00Z",
+    "reason": "AMS responds to opposition about assessment and sawmill costs while retaining the increase.",
+    "received": "2020-08-18T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/4",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0006__1",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0006",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.40"
+    ],
+    "posted": "2020-08-20T04:00Z",
+    "reason": "The discussion of industry market benefits may overlap the comment, but the environmental rationale is not clearly addressed.",
+    "received": "2020-08-20T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/5",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0021__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::19",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0021",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": 1,
+    "paragraphs": [
+      "1.40",
+      "1.41"
+    ],
+    "posted": "2020-09-25T04:00Z",
+    "reason": "The agency engages market-share and new-use rationale while deciding to adopt the funding increase.",
+    "received": "2020-09-25T04:00Z"
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/6",
+    "claim_id": "ams_2020_2021::AMS-SC-20-0014-0009__0",
+    "cluster_key": "ams_2020_2021::AMS-SC-20-0014::7",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-SC-20-0014",
+    "document_id": "AMS-SC-20-0014-0009",
+    "federal_register_number": "2021-03467",
+    "fold": 1,
+    "label": null,
+    "paragraphs": [
+      "1.40"
+    ],
+    "posted": "2020-08-24T04:00Z",
+    "reason": "Competition is discussed, but label linkage to the specific code-acceptance and materials claims is unclear.",
+    "received": "2020-08-24T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/1",
+    "claim_id": "ams_2019_2020::AMS-ST-19-0004-0002__2",
+    "cluster_key": "ams_2019_2020::AMS-ST-19-0004::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0004",
+    "document_id": "AMS-ST-19-0004-0002",
+    "federal_register_number": "2019-27636",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.35",
+      "1.36"
+    ],
+    "posted": "2019-07-30T04:00Z",
+    "reason": "The agency responds with the history and authority of varietal deposits and deposit fees.",
+    "received": "2019-07-12T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/2",
+    "claim_id": "ams_2019_2020::AMS-ST-19-0004-0004__2",
+    "cluster_key": "ams_2019_2020::AMS-ST-19-0004::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0004",
+    "document_id": "AMS-ST-19-0004-0004",
+    "federal_register_number": "2019-27636",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.33",
+      "1.34"
+    ],
+    "posted": "2019-08-14T04:00Z",
+    "reason": "The agency addresses keeping material at an alternate site instead of requiring a repository deposit.",
+    "received": "2019-08-08T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/3",
+    "claim_id": "ams_2019_2020::AMS-ST-19-0004-0006__1",
+    "cluster_key": "ams_2019_2020::AMS-ST-19-0004::4",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0004",
+    "document_id": "AMS-ST-19-0004-0006",
+    "federal_register_number": "2019-27636",
+    "fold": 3,
+    "label": 1,
+    "paragraphs": [
+      "1.22",
+      "1.23"
+    ],
+    "posted": "2019-09-10T04:00Z",
+    "reason": "The final rule explicitly addresses the deposit's public availability and use in disputes.",
+    "received": "2019-09-09T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/4",
+    "claim_id": "ams_2019_2020::AMS-ST-19-0004-0003__1",
+    "cluster_key": "ams_2019_2020::AMS-ST-19-0004::1",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0004",
+    "document_id": "AMS-ST-19-0004-0003",
+    "federal_register_number": "2019-27636",
+    "fold": 3,
+    "label": null,
+    "paragraphs": [
+      "1.61",
+      "1.62"
+    ],
+    "posted": "2019-07-30T04:00Z",
+    "reason": "AMS discusses proposed labeling, but the narrower information-benefit argument is not clearly addressed.",
+    "received": "2019-07-14T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/1",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0008__0",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::6",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0008",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": null,
+    "paragraphs": [
+      "1.50"
+    ],
+    "posted": "2020-03-26T04:00Z",
+    "reason": "The isolated statutory heading is insufficient to define a claim.",
+    "received": "2020-03-26T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/2",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0004__0",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::2",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0004",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.37",
+      "1.62",
+      "1.63"
+    ],
+    "posted": "2020-02-05T05:00Z",
+    "reason": "The comments analysis directly addresses scientific updates and additions to recognized seed kinds.",
+    "received": "2020-02-04T05:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/3",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0002__0",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::0",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0002",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "posted": "2020-01-28T05:00Z",
+    "reason": "The preamble explicitly identifies the tariff and trade request and places it outside the scope of this action.",
+    "received": "2020-01-27T05:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/4",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0009__2",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::7",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0009",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.64",
+      "1.65"
+    ],
+    "posted": "2020-03-26T04:00Z",
+    "reason": "AMS explicitly responds to the hybrid alfalfa pollen standard and adopts the proposal.",
+    "received": "2020-03-26T04:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/5",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0007__2",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::5",
+    "complete_preamble_review": false,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0007",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": 1,
+    "paragraphs": [
+      "1.37"
+    ],
+    "posted": "2020-03-05T05:00Z",
+    "reason": "The preamble specifically identifies the aloe vera proposal and explains that the topic is outside the action's scope.",
+    "received": "2020-03-03T05:00Z"
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/6",
+    "claim_id": "ams_2020_2021::AMS-ST-19-0039-0006__1",
+    "cluster_key": "ams_2020_2021::AMS-ST-19-0039::4",
+    "complete_preamble_review": true,
+    "docket_id": "AMS-ST-19-0039",
+    "document_id": "AMS-ST-19-0039-0006",
+    "federal_register_number": "2020-12920",
+    "fold": 0,
+    "label": 0,
+    "paragraphs": [
+      "1.37",
+      "1.64",
+      "1.65"
+    ],
+    "posted": "2020-03-05T05:00Z",
+    "reason": "The complete published comments analysis gives no issue-specific reply to the named gel treatment or its yield.",
+    "received": "2020-03-03T05:00Z"
+  }
+]
