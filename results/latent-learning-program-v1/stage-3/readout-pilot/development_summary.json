@@ -1,0 +1,94 @@
+{
+  "coherent_minus_disrupted_familiar": [
+    0.9791666666666666,
+    0.9458333333333333
+  ],
+  "contrasts": [
+    {
+      "budget_groups": 32,
+      "estimate": 0.9624999999999999,
+      "high_95": 1.1742700789362448,
+      "left": "coherent",
+      "left_accuracy": 1,
+      "low_95": 0.750729921063755,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "disrupted",
+      "right_accuracy": 0.0375,
+      "seed_count": 2,
+      "wording": "familiar"
+    },
+    {
+      "budget_groups": 32,
+      "estimate": 0.7291666666666667,
+      "high_95": 0.9409367456029116,
+      "left": "coherent",
+      "left_accuracy": 1,
+      "low_95": 0.5173965877304219,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "remapped",
+      "right_accuracy": 0.2708333333333333,
+      "seed_count": 2,
+      "wording": "familiar"
+    },
+    {
+      "budget_groups": 32,
+      "estimate": 1,
+      "high_95": 1.0,
+      "left": "coherent",
+      "left_accuracy": 1,
+      "low_95": 1.0,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "untrained",
+      "right_accuracy": 0,
+      "seed_count": 2,
+      "wording": "familiar"
+    },
+    {
+      "budget_groups": 32,
+      "estimate": 0.004166666666666666,
+      "high_95": 0.004166666666666666,
+      "left": "coherent",
+      "left_accuracy": 0.020833333333333332,
+      "low_95": 0.004166666666666666,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "disrupted",
+      "right_accuracy": 0.016666666666666666,
+      "seed_count": 2,
+      "wording": "unfamiliar"
+    },
+    {
+      "budget_groups": 32,
+      "estimate": 0.004166666666666666,
+      "high_95": 0.004166666666666666,
+      "left": "coherent",
+      "left_accuracy": 0.020833333333333332,
+      "low_95": 0.004166666666666666,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "remapped",
+      "right_accuracy": 0.016666666666666666,
+      "seed_count": 2,
+      "wording": "unfamiliar"
+    },
+    {
+      "budget_groups": 32,
+      "estimate": 0.020833333333333332,
+      "high_95": 0.020833333333333332,
+      "left": "coherent",
+      "left_accuracy": 0.020833333333333332,
+      "low_95": 0.020833333333333332,
+      "objective": "diagnosis",
+      "panel": "pilot",
+      "right": "untrained",
+      "right_accuracy": 0,
+      "seed_count": 2,
+      "wording": "unfamiliar"
+    }
+  ],
+  "protocol_sha256": "60a03bb3cec0f62a9cd82025aa48c999eb3eb419e7b5c8405c41ac7cda23462a",
+  "reference_exact": true
+}
