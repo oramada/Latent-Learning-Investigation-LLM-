@@ -72,7 +72,7 @@
       "task": "avoid_region"
     }
   ],
-  "deviation": "The first region-mask extension encountered an unreachable goal set. This extension resamples only masks with no eligible goal, using the original seeds and frozen pre-reward snapshots. The scored reach-goal cohorts retain their original protocol.",
+  "deviation": "The first region-mask extension encountered an unreachable goal set. This extension resamples only masks with no eligible goal, using the original seeds and frozen pre-reward snapshots. The scored reach-goal cohorts retain their original protocol. The separate Modal app prevents reuse of the stale worker that rejected the corrected source.",
   "feedback_steps": [
     0,
     24,
@@ -87,7 +87,7 @@
   "sources": {
     "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
     "latent_maze.py": "5137114c05f827776a64db018b7a3c6c6987be10d273231d5821d82afbb4b558",
-    "latent_maze_modal.py": "4a59d1552091db492b80e1c197dbb8ef691b6e1f03e4ac09cde6bea286d7fc52"
+    "latent_maze_extension_modal.py": "2503f4f11d936a79574943f309e143d974ad504b3e820fde2f94c21cab06b142"
   },
   "starts_per_maze": 4,
   "structural_secondary": "coherent_map minus disrupted_map at identical exposure counts",
