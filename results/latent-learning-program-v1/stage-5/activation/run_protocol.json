@@ -1,0 +1,23 @@
+{
+  "candidate_cases": 194,
+  "cases_sha256": "d799997a52e973ebeae53595d112e31079d4b66de344ed63f69ad8485c5598e6",
+  "checkpoint_gate": "Prior familiar-wording held-out strict pair accuracy >= 25%. Current natural receiver/donor predictions must all be correct for case inclusion.",
+  "checkpoints": {
+    "439727": "60c44496c842bbba97f78c16e50c6e8b9d7f43d821130d27ff195b025637a8f1",
+    "806951": "a75dda42801b213e62421b68234cf2739bd83dbf87f9546989d21595c196e5cf",
+    "943994": "061aa88413750420a31fe51a9a5ca59858d6bcb576c385e9f971b0593ad3afa1",
+    "945334": "3376c2a2424a3ba8f6fa00a99607def3ee93058617073835c5ed70e5c4d7ae5d"
+  },
+  "controls": [
+    "same-value donor at the child wiring boundary",
+    "changed donor at unchanged root operand",
+    "receiver-to-self sham at the child wiring boundary"
+  ],
+  "excluded_prior_intervention_configurations": 798,
+  "layer_index": 10,
+  "locked_at": "2026-11-30T07:54:34.627979+00:00",
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "primary": "Fraction of eligible receivers that switch to the reference counterfactual at the child wiring boundary.",
+  "prior_intervention_sha256": "4e861afa7549a60885073b610c8fe7dcf3170521067197f7933ad3081afc07d9",
+  "source_sha256": "e720317c42f285074cb4ade448f851307277858e6c0973aa8f1b636775c9da64"
+}
