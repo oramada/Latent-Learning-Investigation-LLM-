@@ -1,0 +1,74 @@
+{
+  "synthetic/25m/A/338151": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "0359dbb133a11ce6e5cf91364f972b6f843a8727d110b39325dfeebbefc330e3"
+  },
+  "synthetic/25m/A/439727": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "61acbaf14e2a9b880a70d05f90f80f9f806b583d3b904e1d23498b41ca6c4840"
+  },
+  "synthetic/25m/A/806951": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "1ed9f592bb4410cd2791c398cc6c26f3fb9d991e68f29a191c672abc8ca82459"
+  },
+  "synthetic/25m/A/891319": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "a4c1339b42a546e208b37d3ec222a89eed7045489e7a1b35464c09d44c9797c0"
+  },
+  "synthetic/25m/A/943994": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "5c2cfb87df6e01ef4f05e8a7fec7c9e0d05c6eb6b687fdcc8d8e5348c0f144b9"
+  },
+  "synthetic/25m/A/945334": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "a414895bb5715cee649c06c477fe8f69b48f810ab0e8a7fddab9136260ec0945"
+  },
+  "synthetic/25m/C/338151": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "3920fcc828da55d0fde9ed4957c2ec47b1504b3792c75deff8db07edf719a9a2"
+  },
+  "synthetic/25m/C/439727": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "3c1de8b34f9a987596cbe0361786ae900c59ff0f200f920fe9497c640e5e52bb"
+  },
+  "synthetic/25m/C/806951": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "7a2c162783078e8a534ec52f1b12c166faf1f0d58f0e920098a28e054e4e5938"
+  },
+  "synthetic/25m/C/891319": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "14ea7b1c4b5ca8e7e2626af5c3c419fc5c210de3903f918a270848994ed472d4"
+  },
+  "synthetic/25m/C/943994": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "102e0622e5eded09a0098bd79f6ce34642bb86e458be59d4eb74a465e713ca92"
+  },
+  "synthetic/25m/C/945334": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "3515574039a59cc6f836e43bc2c980c5c1e6d39470031b262be7b0f266d71288"
+  },
+  "synthetic/25m/E/338151": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e"
+  },
+  "synthetic/25m/E/439727": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb"
+  },
+  "synthetic/25m/E/806951": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f"
+  },
+  "synthetic/25m/E/891319": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c"
+  },
+  "synthetic/25m/E/943994": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150"
+  },
+  "synthetic/25m/E/945334": {
+    "bytes": 101771075,
+    "checkpoint_sha256": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e"
+  }
+}

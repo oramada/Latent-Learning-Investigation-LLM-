@@ -1,0 +1,97 @@
+{
+  "pinned_revision": "96904485f20fd7a22b1c798448cdb449ce8a7db2",
+  "files": [
+    {
+      "artifact": "benchmark_dockets_558.jsonl",
+      "source": "https://huggingface.co/datasets/docket-dataset-bench/docket-bench/resolve/96904485f20fd7a22b1c798448cdb449ce8a7db2/benchmark/benchmark_dockets_558.jsonl",
+      "sha256": "9e0b8d0b8bfc70b668f930aa65bf08ceda44a3dd1dcefc682d7e9f4316e412d2",
+      "rows": 558,
+      "populated_fields": {
+        "docket_id": 558,
+        "n_units": 558
+      },
+      "field_types": {
+        "docket_id": "str",
+        "n_units": "int"
+      }
+    },
+    {
+      "artifact": "proposed_rule_provisions_558.jsonl",
+      "source": "https://huggingface.co/datasets/docket-dataset-bench/docket-bench/resolve/96904485f20fd7a22b1c798448cdb449ce8a7db2/benchmark/proposed_rule_provisions_558.jsonl",
+      "sha256": "ecf8152ea5658178da6470f548c7063468f5ed3ceb3b44580f7c971b0d03d02c",
+      "rows": 876,
+      "populated_fields": {
+        "doc_id": 876,
+        "docket_id": 876,
+        "agency": 876,
+        "title": 876,
+        "n_units": 876,
+        "units": 876,
+        "input_tokens": 876,
+        "output_tokens": 876,
+        "source": 136,
+        "fr_number": 26,
+        "canonical_text": 26,
+        "error": 26
+      },
+      "field_types": {
+        "doc_id": "str",
+        "docket_id": "str",
+        "agency": "str",
+        "title": "str",
+        "n_units": "int",
+        "units": "list",
+        "input_tokens": "int",
+        "output_tokens": "int",
+        "source": "str",
+        "fr_number": "str",
+        "canonical_text": "str",
+        "error": "str"
+      }
+    },
+    {
+      "artifact": "real_claims_matched_to_provisions_558.jsonl.gz",
+      "source": "https://huggingface.co/datasets/docket-dataset-bench/docket-bench/resolve/96904485f20fd7a22b1c798448cdb449ce8a7db2/benchmark/real_claims_matched_to_provisions_558.jsonl.gz",
+      "sha256": "fda1026acfe2fbbf7004ce1f96f81a0004ace5466795d863f76ea564019f4349",
+      "rows": 223535,
+      "populated_fields": {
+        "docket_id": 223535,
+        "claim_id": 223535,
+        "cluster_uid": 223535,
+        "unit_id": 223535,
+        "unit_section": 219251,
+        "unit_type": 223535,
+        "unit_summary": 223535,
+        "claim_text": 223535,
+        "llm_label": 223535
+      },
+      "field_types": {
+        "docket_id": "str",
+        "claim_id": "str",
+        "cluster_uid": "str",
+        "unit_id": "str",
+        "unit_section": "str",
+        "unit_type": "str",
+        "unit_summary": "str",
+        "claim_text": "str",
+        "llm_label": "int"
+      }
+    },
+    {
+      "artifact": "real_claim_primary_frames_558.jsonl",
+      "source": "https://huggingface.co/datasets/docket-dataset-bench/docket-bench/resolve/96904485f20fd7a22b1c798448cdb449ce8a7db2/benchmark/real_claim_primary_frames_558.jsonl",
+      "sha256": "8a3ee33a5aacad1f0a47b05ddddbc6652dd98ea3d8c41085ffad108108493b77",
+      "rows": 43371,
+      "populated_fields": {
+        "claim_id": 43371,
+        "docket_id": 43371,
+        "frame": 43371
+      },
+      "field_types": {
+        "claim_id": "str",
+        "docket_id": "str",
+        "frame": "str"
+      }
+    }
+  ]
+}

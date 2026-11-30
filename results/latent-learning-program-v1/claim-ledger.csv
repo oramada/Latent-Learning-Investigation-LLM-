@@ -1,0 +1,7 @@
+claim,experiment_id,contrast,principal_failure_mode,status
+recoverable structure,through-stage-1,pinned rule and execution replay,presentation confounds execution,registered execution reproduced
+later diagnosis,latent-diagnosis-v1,faded features vs selected full input on unfamiliar wiring and wording,shortcut or poor wording transfer,primary advantage unestablished on unfamiliar wording; familiar wording supported
+causal effect of exposure,latent-matched-exposure-v1,coherent vs disrupted matched training,optimization difficulty or label noise,planned
+learning before reward,latent-maze-v1,coherent exploration vs no exposure before feedback,coverage or adaptation after reveal,planned
+storage and unlocking,latent-storage-v1,verified retrieval or activation change vs controls,probe or rescue does not identify the internal mechanism,planned
+late objective retention,latent-docket-v1,fixed budget selectors across time-valid late outcomes,selection leakage or sparse validated labels,inventory

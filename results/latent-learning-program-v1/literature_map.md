@@ -1,0 +1,12 @@
+# Literature map
+
+| Work | Implication for this study |
+| --- | --- |
+| Tolman | Separate exploration from the signal revealing learning. Evaluate a novel start and contrast with familiar-route replay. [Cognitive Maps in Rats and Men](https://psychclassics.yorku.ca/Tolman/Maps/maps.htm) |
+| Modern spatial learning | Score shortcuts and novel start–goal combinations. Treat the mechanism and amount of pre-goal experience as empirical questions. The Zheng study is a preprint. [Shortcutting from self-motion signals in mice](https://pmc.ncbi.nlm.nih.gov/articles/PMC11554306/) · [Zheng et al.](https://pubmed.ncbi.nlm.nih.gov/42856237/) |
+| Predictive maps and successor features | Compare future-state occupancy and reward transfer against learned dynamics followed by planning. [Stachenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/28967910/) · [Barreto et al.](https://proceedings.neurips.cc/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html) |
+| Latent learning and episodic memory | The codebook and gridworld studies motivate measuring what retrieval supplies beyond frozen weights. [Lampinen et al.](https://openreview.net/pdf/82ef7814340dc9798e50004de0f4cb61e0f7279d.pdf) |
+| Reward-free and unsupervised exploration | Equalize downstream feedback budgets. Identify intrinsic exploration separately and measure visited transitions. [Jin et al.](https://proceedings.mlr.press/v119/jin20d.html) · [Laskin et al.](https://arxiv.org/abs/2110.15191) |
+| Goal conditioning and learned dynamics | Goal relabeling is a named baseline. A learned world model and an episodic store can use the late goal through different pathways. [Hindsight Experience Replay](https://proceedings.neurips.cc/paper_files/paper/2017/hash/453fadbd8a1a3af50a9df4df899537b5-Abstract.html) · [World Models](https://arxiv.org/abs/1803.10122) |
+| Behavioral tests and prompt sensitivity | Pair cases whose answers must change and renderings whose answers must stay fixed. Report template-family sensitivity separately from fixed-case uncertainty. [CheckList](https://aclanthology.org/2020.acl-main.442/) · [Paraphrase and Solve](https://aclanthology.org/2024.naacl-long.153/) |
+| Rulemaking data | Verify time-valid comment claims and proposed provisions before using response or final-change targets. [DOCKET](https://arxiv.org/abs/2611.17914) · [DOCKETBench](https://huggingface.co/datasets/docket-dataset-bench/docket-bench) · [PolicyFeedbackBench](https://github.com/alex2awesome/policy-feedback-bench/blob/main/README.md#axis-d--substantivity) |

@@ -1,0 +1,56 @@
+{
+  "pilot/E/338151": {
+    "call_id": "fc-01M8NPMFTFC5RQMQG03FH3BG4M",
+    "checkpoint_sha256": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "key": "pilot/E/338151",
+    "predictions_sha256": "4d8eadcae28f0b5d7c609e680216b95c6d49665401ec819a3a2d6327ac95e2c9",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  },
+  "pilot/E/439727": {
+    "call_id": "fc-01M8NPMFB56V9RBA0DBVTYB3SV",
+    "checkpoint_sha256": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "key": "pilot/E/439727",
+    "predictions_sha256": "721242f2a63286d1bda4253508f899cf57466d3fd269221f648f81c462b78d09",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  },
+  "pilot/E/806951": {
+    "call_id": "fc-01M8NPMFFA6HD69B8MP1WBBP2B",
+    "checkpoint_sha256": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "key": "pilot/E/806951",
+    "predictions_sha256": "5680f29222cee4317c579a786833cd73da30945becca2c073fc09f2d35419b2e",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  },
+  "pilot/E/891319": {
+    "call_id": "fc-01M8NPMFMPGSBVA1GXCQYSNYJQ",
+    "checkpoint_sha256": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "key": "pilot/E/891319",
+    "predictions_sha256": "799c82c73e99fca1149b03805f1338644236327f25d4492cfa035db402347f1b",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  },
+  "pilot/E/943994": {
+    "call_id": "fc-01M8NPMG3E8QFVAP43HWZW12NG",
+    "checkpoint_sha256": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "key": "pilot/E/943994",
+    "predictions_sha256": "e74cbe4b51e0d275a6b5b15afd921620286af1c8687576b5e4c90bfdcbd05740",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  },
+  "pilot/E/945334": {
+    "call_id": "fc-01M8NPMFYKSNZAFT7K7K898AQV",
+    "checkpoint_sha256": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e",
+    "key": "pilot/E/945334",
+    "predictions_sha256": "444f95e2970dcd76d1212afaf3fa756e8b4e78e8b35e2bbbd29da5cf57367754",
+    "protocol_sha256": "fc1c9da3b8741c4f04bcc95c3aef195fe1436024e560259414b5bc5d24ea3409",
+    "rows": 9600,
+    "state": "scored"
+  }
+}

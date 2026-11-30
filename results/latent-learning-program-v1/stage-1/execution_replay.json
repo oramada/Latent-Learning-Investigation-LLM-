@@ -1,0 +1,245 @@
+{
+  "breakout": "exploratory variation across template pairing and assigned cases; same devices across wordings within each row pair",
+  "connection_recovery": "Exact crossed prompts and graph edges exist. A connection-query prediction panel was not archived.",
+  "discrepancy": null,
+  "invocation": "uv run --no-project --with scipy python -m research.latent_execution_replay results/latent-learning-program-v1/stage-1",
+  "ordered_arm": "Stored checkpoint and old registered predictions exist. The exact final crossed panel was scored only by A and E.",
+  "pinned_commit": "4c96e62acaba8a099c7b551cc42e7f5b3ee7f095",
+  "reference": "Original replay had no shuffle outputs. Two exploratory references use 100 deterministic whole-reference-pair shuffles per row, within the row and also within its motifs.",
+  "registered_result": {
+    "conditions": {
+      "authored-text/100m": {
+        "cells": {
+          "familiar/familiar": {
+            "A": 0.2890625,
+            "E": 0.19062500000000002,
+            "E_minus_A": -0.09843749999999998
+          },
+          "familiar/unfamiliar": {
+            "A": 0.0020833333333333333,
+            "E": 0.0036458333333333334,
+            "E_minus_A": 0.0015625
+          },
+          "unfamiliar/familiar": {
+            "A": 0.29062499999999997,
+            "E": 0.1796875,
+            "E_minus_A": -0.11093749999999997
+          },
+          "unfamiliar/unfamiliar": {
+            "A": 0.003125,
+            "E": 0.004166666666666667,
+            "E_minus_A": 0.0010416666666666664
+          }
+        },
+        "contrasts": {
+          "change_under_unfamiliar_wording": {
+            "by_seed": {
+              "338151": 0.056249999999999994,
+              "439727": -0.09531250000000002,
+              "806951": 0.30312500000000003,
+              "891319": 0.0828125,
+              "943994": 0.1859375,
+              "945334": 0.103125
+            },
+            "estimate": 0.10598958333333333,
+            "interval": [
+              -0.03386202296641347,
+              0.24584118963308013
+            ]
+          },
+          "familiar_wording_gain": {
+            "by_seed": {
+              "338151": -0.048437499999999994,
+              "439727": 0.09531250000000002,
+              "806951": -0.3015625,
+              "891319": -0.0875,
+              "943994": -0.1875,
+              "945334": -0.0984375
+            },
+            "estimate": -0.10468749999999999,
+            "interval": [
+              -0.24479105763559939,
+              0.03541605763559941
+            ]
+          }
+        }
+      },
+      "authored-text/25m": {
+        "cells": {
+          "familiar/familiar": {
+            "A": 0.3979166666666667,
+            "E": 0.4786458333333333,
+            "E_minus_A": 0.08072916666666663
+          },
+          "familiar/unfamiliar": {
+            "A": 0.005729166666666667,
+            "E": 0.003125,
+            "E_minus_A": -0.002604166666666667
+          },
+          "unfamiliar/familiar": {
+            "A": 0.40260416666666665,
+            "E": 0.46927083333333336,
+            "E_minus_A": 0.06666666666666671
+          },
+          "unfamiliar/unfamiliar": {
+            "A": 0.005208333333333334,
+            "E": 0.0020833333333333333,
+            "E_minus_A": -0.0031250000000000006
+          }
+        },
+        "contrasts": {
+          "change_under_unfamiliar_wording": {
+            "by_seed": {
+              "338151": -0.10625000000000001,
+              "439727": -0.15625,
+              "806951": -0.15781250000000002,
+              "891319": -0.009375000000000012,
+              "943994": 0.006249999999999994,
+              "945334": -0.03593749999999999
+            },
+            "estimate": -0.0765625,
+            "interval": [
+              -0.153473272879508,
+              0.00034827287950797703
+            ]
+          },
+          "familiar_wording_gain": {
+            "by_seed": {
+              "338151": 0.1078125,
+              "439727": 0.1484375,
+              "806951": 0.15625000000000003,
+              "891319": 0.012500000000000011,
+              "943994": -0.009374999999999994,
+              "945334": 0.02656249999999999
+            },
+            "estimate": 0.07369791666666667,
+            "interval": [
+              -0.0026050737238769717,
+              0.1500009070572103
+            ]
+          }
+        }
+      },
+      "synthetic/100m": {
+        "cells": {
+          "familiar/familiar": {
+            "A": 0.06875,
+            "E": 0.6807291666666666,
+            "E_minus_A": 0.6119791666666666
+          },
+          "familiar/unfamiliar": {
+            "A": 0.019791666666666666,
+            "E": 0.016145833333333335,
+            "E_minus_A": -0.003645833333333331
+          },
+          "unfamiliar/familiar": {
+            "A": 0.06510416666666667,
+            "E": 0.6760416666666667,
+            "E_minus_A": 0.6109375
+          },
+          "unfamiliar/unfamiliar": {
+            "A": 0.021875,
+            "E": 0.0140625,
+            "E_minus_A": -0.007812499999999998
+          }
+        },
+        "contrasts": {
+          "change_under_unfamiliar_wording": {
+            "by_seed": {
+              "338151": -0.13906249999999998,
+              "439727": -0.9765625,
+              "806951": -0.7671875,
+              "891319": 0.03125000000000001,
+              "943994": -0.9671875,
+              "945334": -0.884375
+            },
+            "estimate": -0.6171875,
+            "interval": [
+              -1.0852438561693503,
+              -0.14913114383064963
+            ]
+          },
+          "familiar_wording_gain": {
+            "by_seed": {
+              "338151": 0.12343749999999998,
+              "439727": 0.971875,
+              "806951": 0.75625,
+              "891319": -0.029687500000000006,
+              "943994": 0.9609375,
+              "945334": 0.8859375
+            },
+            "estimate": 0.6114583333333333,
+            "interval": [
+              0.14270664115406234,
+              1.0802100255126044
+            ]
+          }
+        }
+      },
+      "synthetic/25m": {
+        "cells": {
+          "familiar/familiar": {
+            "A": 0.6255208333333333,
+            "E": 1,
+            "E_minus_A": 0.3744791666666667
+          },
+          "familiar/unfamiliar": {
+            "A": 0.0140625,
+            "E": 0.0036458333333333334,
+            "E_minus_A": -0.010416666666666668
+          },
+          "unfamiliar/familiar": {
+            "A": 0.6265625,
+            "E": 1,
+            "E_minus_A": 0.3734375
+          },
+          "unfamiliar/unfamiliar": {
+            "A": 0.013541666666666667,
+            "E": 0.0067708333333333336,
+            "E_minus_A": -0.0067708333333333336
+          }
+        },
+        "contrasts": {
+          "change_under_unfamiliar_wording": {
+            "by_seed": {
+              "338151": -0.61875,
+              "439727": -0.47343749999999996,
+              "806951": -0.4703125,
+              "891319": -0.3890625,
+              "943994": 0.014062499999999978,
+              "945334": -0.35781250000000003
+            },
+            "estimate": -0.38255208333333335,
+            "interval": [
+              -0.6074885530443515,
+              -0.1576156136223152
+            ]
+          },
+          "familiar_wording_gain": {
+            "by_seed": {
+              "338151": 0.6046875,
+              "439727": 0.459375,
+              "806951": 0.4546875,
+              "891319": 0.378125,
+              "943994": 0.0015625000000000222,
+              "945334": 0.3453125
+            },
+            "estimate": 0.37395833333333334,
+            "interval": [
+              0.1606538569529438,
+              0.5872628097137229
+            ]
+          }
+        }
+      }
+    },
+    "protocol_sha256": "f5c562f54925c83baf69d7ffcbbb04e561c1a3a62c3e20e3a11c6a14dda0361e"
+  },
+  "scorer": "research.final_crossed_report",
+  "verified": {
+    "README.md": "6dd23fcd539a6b53ebfd1a92ba04ad989084c4ada7908dc413e68f6fc4786f21",
+    "protocol.json": "f5c562f54925c83baf69d7ffcbbb04e561c1a3a62c3e20e3a11c6a14dda0361e",
+    "results.json": "3b1a3423e0ae27f3a0bf6895d52e5aeb6ebf8de69d545ad9651eb291eb1b7273",
+    "run-ledger.json": "1537a06365136ab4d74e37c5f5ac12cee104020c0c84ecfb63eac13b4d83e7b7"
+  }
+}

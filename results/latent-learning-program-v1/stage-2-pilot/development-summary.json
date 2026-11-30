@@ -1,0 +1,25 @@
+{
+  "candidate_only_strict_max": 0.0,
+  "development_difference_mean": -0.027777777777777783,
+  "development_full_inputs": {
+    "input_graph": 0.04583333333333334,
+    "input_tokens": 0.0
+  },
+  "development_gate_pass": true,
+  "development_interval": [
+    -0.035919206214441,
+    -0.019636349341114565
+  ],
+  "nominal_halfwidth": 0.008141428436663219,
+  "oracle_strict": 1.0,
+  "paired_sd": 0.007757911135427191,
+  "per_seed_difference": {
+    "338151": -0.020833333333333336,
+    "439727": -0.025000000000000005,
+    "806951": -0.025,
+    "891319": -0.037500000000000006,
+    "943994": -0.020833333333333336,
+    "945334": -0.037500000000000006
+  },
+  "selected_full_input": "input_graph"
+}
