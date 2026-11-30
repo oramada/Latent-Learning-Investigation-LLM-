@@ -1,0 +1,13 @@
+# Source-adjudicated forecast of published responses
+
+The source audit sampled 109 claims in 24 Agricultural Marketing Service dockets from distinct, cutoff-eligible comment clusters. One AI reviewer assessed the official final-rule text with the earlier machine-link decisions and forecasts withheld. The audit assigned **61 positive**, **22 negative**, and **26 unknown** labels. The scored set covered **83 claims in 23 dockets**. The remaining docket's six claims were unknown. All 109 original docket comment documents were recovered. The archive retains their hashes and source locations along with the official XML hashes, paragraph IDs, decisions, and reasons. Lexical source witnesses help locate material for review. Inter-rater reliability and validation by an independent human reviewer remain unmeasured.
+
+The target is an issue-specific public agency disposition in the final-rule preamble. A published disposition can reject or explain that a claim is out of scope. A negative denotes the absence of a qualifying disposition in the reviewed public document. The target concerns a published response and provides no evidence of what the agency considered internally.
+
+Each fold held out whole dockets and used a separate calibration fold. Across the four folds, fitting used 34 to 49 claims and calibration used 16 to 25. Five fixed-budget menus retain their previously frozen **256 lexical-token** ceilings. Each readout receives the same audited claim as its query. The proposal-only and training-prevalence baselines share the held-out target set.
+
+Docket-macro Brier was **0.23629** for coverage versus **0.23741** for frequency. The primary difference was **−0.00111** with a 95% docket bootstrap interval of **−0.00644 to +0.00369**. The fitting-prevalence baseline scored **0.22819**. Coverage's loss relative to that baseline was **+0.00810** [−0.00804, +0.02454]. Lower loss is better. The scores establish feasibility for the source-audited endpoint in this cohort, with no reliable gain over the simple prevalence reference.
+
+The rollout gate stayed closed. The audited forecast failed to improve reliably over prevalence, and the prior provision-change evaluation and other downstream stages lack the linked evidence needed for a rollout. The present data do not support estimating the effect of different summaries on agency behavior.
+
+[Locked protocol](protocol.md) · [Official source manifest](sources.json) · [Adjudicated labels](verified_labels.json) · [Paired Brier contrasts](primary_contrasts.csv) · [Reliability bins](reliability.csv) · [Rollout gate](summary.json)

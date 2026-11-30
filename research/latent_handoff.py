@@ -52,6 +52,13 @@ def contrasts(stages):
                       'diagnosis','primary','familiar','disrupted') else 'secondary'
             result.append(record(3,role,f"strict group accuracy / {r['objective']} / {r['panel']} / {r['wording']}",
                           r['left'],r['right'],r['estimate'],r['low_95'],r['high_95'],'training seed',r['seed_count']))
+    scale=ROOT/'stage-3/replication-100m/readout/primary_contrasts.csv'
+    if 3 in stages and scale.exists():
+        for r in read_csv(scale):
+            if r['budget_groups']=='32' and r['right']=='disrupted':
+                role='registered cross-scale primary' if (r['objective'],r['wording'])==('diagnosis','familiar') else 'cross-scale secondary'
+                result.append(record('3-100m',role,f"strict group accuracy / {r['objective']} / {r['wording']}",
+                              r['left'],r['right'],r['estimate'],r['low_95'],r['high_95'],'training seed',r['seed_count']))
     if 4 in stages:
         for label in ('primary','replication','extension-v2'):
             for r in read_csv(ROOT/f'stage-4/{label}/primary_contrasts.csv'):
@@ -73,6 +80,12 @@ def contrasts(stages):
             if r['analysis']=='feasibility_primary' or r['endpoint']=='response_positive_recall':
                 result.append(record(6,r['analysis'],r['endpoint'],r['method'],r['comparator'],
                               r['estimate'],r['low_95'],r['high_95'],'docket component',r['docket_components']))
+    response=ROOT/'stage-6/response-audit-v1/primary_contrasts.csv'
+    if 6 in stages and response.exists():
+        for r in read_csv(response):
+            left,right=r['comparison'].split(' minus ')
+            result.append(record('6-response',r['role'],'published-response Brier',left,right,
+                          r['estimate'],r['low_95'],r['high_95'],'docket component',r['docket_components']))
     return result
 
 
@@ -121,9 +134,9 @@ def source_files(stages):
             relative=path.relative_to(ROOT)
             if path.suffix=='.pdf':
                 destination=Path('figures')/relative
-            elif any(s in path.name for s in ('prediction','episode','trajector','batch-','menu_selections')):
+            elif 'predictions' in relative.parts or any(s in path.name for s in ('prediction','episode','trajector','batch-','menu_selections')):
                 destination=Path('predictions')/relative
-            elif any(s in path.name for s in ('split','cases.json','panel.jsonl','reveal_manifest')):
+            elif 'splits' in relative.parts or any(s in path.name for s in ('split','cases.json','panel.jsonl','reveal_manifest')):
                 destination=Path('splits')/relative
             elif path.suffix=='.csv':
                 destination=Path('metrics')/relative

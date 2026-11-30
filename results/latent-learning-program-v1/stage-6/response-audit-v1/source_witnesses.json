@@ -1,0 +1,3649 @@
+[
+  {
+    "audit_id": "AMS-FGIS-20-0001/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "2ae746341a16d6237dc8853457413d8c90bdfce5d7756d7485abe3b7f31d275b",
+    "comment_url": "https://www.regulations.gov/comment/AMS-FGIS-20-0001-0003",
+    "official_paragraph_count_searched": 61,
+    "official_preamble_search": [
+      {
+        "locator": "1.56",
+        "query_term_overlap": 0.36898
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.25885
+      },
+      {
+        "locator": "1.42",
+        "query_term_overlap": 0.16985
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 864,
+        "query_term_overlap": 0.72861
+      },
+      {
+        "locator": 816,
+        "query_term_overlap": 0.72711
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.40082
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-FGIS-20-0001/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "c3e353237df7428b6aeb6a8b724cc474225f034e05d2e3c91b860b84c9b99044",
+    "comment_url": "https://www.regulations.gov/comment/AMS-FGIS-20-0001-0002",
+    "official_paragraph_count_searched": 61,
+    "official_preamble_search": [
+      {
+        "locator": "1.26",
+        "query_term_overlap": 0.34651
+      },
+      {
+        "locator": "1.56",
+        "query_term_overlap": 0.3441
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.32053
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 192,
+        "query_term_overlap": 0.74658
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.52327
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.39255
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "10e2da891d7438255137951c1cb9efbc7f4c86ea016431dfbb28321baf1163e6",
+    "comment_url": "https://www.regulations.gov/comment/AMS-FTPP-21-0015-0004",
+    "official_paragraph_count_searched": 131,
+    "official_preamble_search": [
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.39483
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.39483
+      },
+      {
+        "locator": "1.126",
+        "query_term_overlap": 0.36228
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.5088
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.47844
+      },
+      {
+        "locator": 816,
+        "query_term_overlap": 0.24734
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "1d2692645b075e7c52b5e8e122f792c62867edc5d4fc7b7ed2a5b2515008cb94",
+    "comment_url": "https://www.regulations.gov/comment/AMS-FTPP-21-0015-0003",
+    "official_paragraph_count_searched": 131,
+    "official_preamble_search": [
+      {
+        "locator": "1.45",
+        "query_term_overlap": 0.55845
+      },
+      {
+        "locator": "1.97",
+        "query_term_overlap": 0.34884
+      },
+      {
+        "locator": "1.96",
+        "query_term_overlap": 0.34884
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 480,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 432,
+        "query_term_overlap": 0.91369
+      },
+      {
+        "locator": 672,
+        "query_term_overlap": 0.35608
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-FTPP-21-0015/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "c8a3870040a115dc501c34e3a0b2fcec687fd90aece0e96befed4847d6fdfa8c",
+    "comment_url": "https://www.regulations.gov/comment/AMS-FTPP-21-0015-0002",
+    "official_paragraph_count_searched": 131,
+    "official_preamble_search": [
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.47315
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.38779
+      },
+      {
+        "locator": "1.8",
+        "query_term_overlap": 0.32052
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 1632,
+        "query_term_overlap": 0.29152
+      },
+      {
+        "locator": 1440,
+        "query_term_overlap": 0.28294
+      },
+      {
+        "locator": 1968,
+        "query_term_overlap": 0.28172
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "e47180cbf3290fb948afee5bca7f260c6b214d80843f0c64224c19d0064d8031",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-18-0095-0003",
+    "official_paragraph_count_searched": 125,
+    "official_preamble_search": [
+      {
+        "locator": "1.83",
+        "query_term_overlap": 0.16206
+      },
+      {
+        "locator": "1.120",
+        "query_term_overlap": 0.12041
+      },
+      {
+        "locator": "1.102",
+        "query_term_overlap": 0.12041
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 240,
+        "query_term_overlap": 0.73352
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.54814
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.29603
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "26cc995e217b5765cf86219bdff4e022b83f7dc2ce10660a80849652c28282b9",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-18-0095-0004",
+    "official_paragraph_count_searched": 125,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.22457
+      },
+      {
+        "locator": "1.120",
+        "query_term_overlap": 0.22258
+      },
+      {
+        "locator": "1.102",
+        "query_term_overlap": 0.22258
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 480,
+        "query_term_overlap": 0.77693
+      },
+      {
+        "locator": 432,
+        "query_term_overlap": 0.56957
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.28166
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-18-0095/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "bb376322253a1d4aa0342413b481568bed5ef38b45f157cbc1019b50f01128cb",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-18-0095-0002",
+    "official_paragraph_count_searched": 125,
+    "official_preamble_search": [
+      {
+        "locator": "1.97",
+        "query_term_overlap": 0.10797
+      },
+      {
+        "locator": "1.90",
+        "query_term_overlap": 0.10797
+      },
+      {
+        "locator": "1.111",
+        "query_term_overlap": 0.10797
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.40474
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.19997
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.07479
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "7edf29affaf03e57757e2ee64c1944be7deac07f979069226d3c76426be60774",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-19-0113-0003",
+    "official_paragraph_count_searched": 49,
+    "official_preamble_search": [
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.11498
+      },
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.11498
+      },
+      {
+        "locator": "1.34",
+        "query_term_overlap": 0.10676
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.3016
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.23365
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.05487
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "68208238f25523342d2f637a89e44d4d380c27d67e1866c2d7ca80e4b5e516d3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-19-0113-0002",
+    "official_paragraph_count_searched": 49,
+    "official_preamble_search": [
+      {
+        "locator": "1.4",
+        "query_term_overlap": 0.27503
+      },
+      {
+        "locator": "1.10",
+        "query_term_overlap": 0.22911
+      },
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.22718
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 240,
+        "query_term_overlap": 0.66033
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.49533
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.16703
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "dc7d1288c5e7591faeda27ac21841bc78e826aedf01ee1ecc2b4b33b0d92ee63",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-19-0113-0004",
+    "official_paragraph_count_searched": 49,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.29798
+      },
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.2756
+      },
+      {
+        "locator": "1.12",
+        "query_term_overlap": 0.22699
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.60066
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.47353
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.41306
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "643d87e2767a5b2876e53aab1741c59ac720f94af2734c201aec81220d3955b6",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-19-0113-0005",
+    "official_paragraph_count_searched": 49,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.72987
+      },
+      {
+        "locator": "1.6",
+        "query_term_overlap": 0.42385
+      },
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.35716
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.55577
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-19-0113/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "09425a1d1032b994cf0c00d3b19c7980b0e7e0253af1a949a4fda4dcc283cf25",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-19-0113-0006",
+    "official_paragraph_count_searched": 49,
+    "official_preamble_search": [
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.22756
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.19035
+      },
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.16754
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.80751
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.59979
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.12639
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "ad2c188cb830421f41928321cf7206504240eead6459ce0d4c238de53add6b3f",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0006",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.40253
+      },
+      {
+        "locator": "1.15",
+        "query_term_overlap": 0.22967
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.21637
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.57143
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.55508
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.45529
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "cb4bfc7ed05983ef6f6b16ef85eaab95b75afb4ab60da5548c4d163715f00a0e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0004",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.30296
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.19668
+      },
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.12569
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 384,
+        "query_term_overlap": 0.46122
+      },
+      {
+        "locator": 432,
+        "query_term_overlap": 0.4487
+      },
+      {
+        "locator": 480,
+        "query_term_overlap": 0.29534
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "42524d66cb93eb4e062f9903f79a59546852246322b4f1b196ca32a5f92e2949",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0002",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.67289
+      },
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.15564
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.14955
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.51975
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.23938
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.07547
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "cf89cbbb8a58896187a93eab6fba719931c5d499c67d37cc752dd7a4ccd6a851",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0012",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.27152
+      },
+      {
+        "locator": "1.26",
+        "query_term_overlap": 0.21655
+      },
+      {
+        "locator": "1.27",
+        "query_term_overlap": 0.14768
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.43827
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.31409
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.09841
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "c16bf62e6e08c4aec1c2400c4a5e461f9ee69c92d69a8c5892a54314d088bec3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0003",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.32364
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.28314
+      },
+      {
+        "locator": "1.15",
+        "query_term_overlap": 0.2389
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 192,
+        "query_term_overlap": 0.46996
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.40988
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.26649
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-20-0085/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "8ce7d6602d375f626962a6675438c44ba3aa74de94376c4415794f4d11808926",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-20-0085-0011",
+    "official_paragraph_count_searched": 41,
+    "official_preamble_search": [
+      {
+        "locator": "1.25",
+        "query_term_overlap": 0.13278
+      },
+      {
+        "locator": "1.26",
+        "query_term_overlap": 0.12891
+      },
+      {
+        "locator": "1.23",
+        "query_term_overlap": 0.11635
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.16555
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "823561e8c053a28514107c3cf53f609db0637c1b84fdde730f4928a84765ab4c",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-22-0032-0002",
+    "official_paragraph_count_searched": 46,
+    "official_preamble_search": [
+      {
+        "locator": "1.32",
+        "query_term_overlap": 0.31243
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.31243
+      },
+      {
+        "locator": "1.30",
+        "query_term_overlap": 0.18512
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.7569
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "d889186419de9ee7faf3556c4ccf721e4d21fb3e03f6c79b10039a5e700fa84b",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-22-0032-0003",
+    "official_paragraph_count_searched": 46,
+    "official_preamble_search": [
+      {
+        "locator": "1.34",
+        "query_term_overlap": 0.19091
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.18277
+      },
+      {
+        "locator": "1.30",
+        "query_term_overlap": 0.07157
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.82102
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-LP-22-0032/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "1108057fb978aef53e2a98d92919e7b4743bffab15f94ab0a7422c909791e0c6",
+    "comment_url": "https://www.regulations.gov/comment/AMS-LP-22-0032-0004",
+    "official_paragraph_count_searched": 46,
+    "official_preamble_search": [
+      {
+        "locator": "1.34",
+        "query_term_overlap": 0.52424
+      },
+      {
+        "locator": "1.35",
+        "query_term_overlap": 0.3674
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.30393
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 336,
+        "query_term_overlap": 0.87794
+      },
+      {
+        "locator": 384,
+        "query_term_overlap": 0.78739
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.50495
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "c279a5ca79f2e4105dd71d4794d51c491214d7e132c1cc3fd1927224d3ad04f4",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-1130",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "1.66",
+        "query_term_overlap": 0.30645
+      },
+      {
+        "locator": "1.1410",
+        "query_term_overlap": 0.27464
+      },
+      {
+        "locator": "1.819",
+        "query_term_overlap": 0.25095
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 432,
+        "query_term_overlap": 0.55569
+      },
+      {
+        "locator": 480,
+        "query_term_overlap": 0.54303
+      },
+      {
+        "locator": 3216,
+        "query_term_overlap": 0.45728
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "3a4453d2c37e3aa1ae2d5c4c51eaa627ad020abcf7c0ddc5f86ebb2825d13878",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-0922",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "1.1375",
+        "query_term_overlap": 0.45323
+      },
+      {
+        "locator": "1.81",
+        "query_term_overlap": 0.42747
+      },
+      {
+        "locator": "1.1191",
+        "query_term_overlap": 0.33423
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.67086
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.5128
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.07326
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "80e3435e9d8c33a3e689b948a6eb28d71cd449899de1cc0ee1423c5ad6647eea",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-0434",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "1.1375",
+        "query_term_overlap": 0.48746
+      },
+      {
+        "locator": "1.81",
+        "query_term_overlap": 0.45976
+      },
+      {
+        "locator": "1.1191",
+        "query_term_overlap": 0.35948
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.67487
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "8efbbe8039100ed6af0e223d5e99ef4cef7d69f97da9c995861a1a4a28878540",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-0719",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.49038
+      },
+      {
+        "locator": "1.81",
+        "query_term_overlap": 0.37981
+      },
+      {
+        "locator": "1.71",
+        "query_term_overlap": 0.37981
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.83345
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "a2191da04a61963ded613e1119a4a8bffb927f75baa0918a2860f2bea0a58c83",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-0649",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "1.1390",
+        "query_term_overlap": 0.48353
+      },
+      {
+        "locator": "1.1055",
+        "query_term_overlap": 0.35155
+      },
+      {
+        "locator": "1.593",
+        "query_term_overlap": 0.25337
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.80407
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.41588
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-17-0065/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "1127c35cb7baf012a049b9decbccb103fd093cada32809098e96b5feecd07b95",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-17-0065-0994",
+    "official_paragraph_count_searched": 1419,
+    "official_preamble_search": [
+      {
+        "locator": "1.1390",
+        "query_term_overlap": 0.25353
+      },
+      {
+        "locator": "1.379",
+        "query_term_overlap": 0.25238
+      },
+      {
+        "locator": "1.1410",
+        "query_term_overlap": 0.22883
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 384,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.81707
+      },
+      {
+        "locator": 960,
+        "query_term_overlap": 0.24754
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "87f1d2e8d09780777b42c7ba8668b438c77192393c37581a8ca04003111161c3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0005",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.75",
+        "query_term_overlap": 0.12699
+      },
+      {
+        "locator": "1.63",
+        "query_term_overlap": 0.12699
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.80126
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.80126
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "c44fdb3e4843dd0788d8d754669d56910e00b0c4ddbc85071eb602d3049f1298",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0002",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.27",
+        "query_term_overlap": 0.40415
+      },
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.35351
+      },
+      {
+        "locator": "1.65",
+        "query_term_overlap": 0.27194
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.44996
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.21111
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "29ffca253b6b3b3abc7ac617e35315c66ddd9b784d9300f539a8b0bbd11875a3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0007",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.65",
+        "query_term_overlap": 0.2441
+      },
+      {
+        "locator": "1.63",
+        "query_term_overlap": 0.17532
+      },
+      {
+        "locator": "1.75",
+        "query_term_overlap": 0.14377
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 432,
+        "query_term_overlap": 0.88781
+      },
+      {
+        "locator": 384,
+        "query_term_overlap": 0.78345
+      },
+      {
+        "locator": 480,
+        "query_term_overlap": 0.18192
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "c1b05e590ff124f47f260fda9795527864d0baf1b8cd15a9c1ece1094d0a2457",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0006",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.32",
+        "query_term_overlap": 0.3474
+      },
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.33059
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.29912
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 384,
+        "query_term_overlap": 0.6618
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.6618
+      },
+      {
+        "locator": 576,
+        "query_term_overlap": 0.38257
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "4f613da39977757a98b94555b6fdc61856deb9a9635f280d47579ac333aae1c4",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0003",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.65",
+        "query_term_overlap": 0.16912
+      },
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.16272
+      },
+      {
+        "locator": "1.62",
+        "query_term_overlap": 0.13878
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 384,
+        "query_term_overlap": 0.53639
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.47027
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.26971
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-18-0051/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "43dcaf73a40e09ab57de6dcdf7a777c9c2d454e670347832ec42c5f4f80836c4",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-18-0051-0004",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.65",
+        "query_term_overlap": 0.25525
+      },
+      {
+        "locator": "1.63",
+        "query_term_overlap": 0.23082
+      },
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.20703
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 336,
+        "query_term_overlap": 0.45184
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.3617
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.2071
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "68cfdde9ebe0e50cbe07d7bba59f4bc489facdbcea95184fa6387211cafc4b4f",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0023-0003",
+    "official_paragraph_count_searched": 76,
+    "official_preamble_search": [
+      {
+        "locator": "1.60",
+        "query_term_overlap": 0.43296
+      },
+      {
+        "locator": "1.62",
+        "query_term_overlap": 0.42365
+      },
+      {
+        "locator": "1.64",
+        "query_term_overlap": 0.36418
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 240,
+        "query_term_overlap": 0.50953
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.27049
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.22776
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "879ea27bc37aad4e1b66fdb1eb75b5f63146ba9008a9d16a6643a93b8ce7b682",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0023-0002",
+    "official_paragraph_count_searched": 76,
+    "official_preamble_search": [
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.44367
+      },
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.35461
+      },
+      {
+        "locator": "1.59",
+        "query_term_overlap": 0.32713
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.85542
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.67462
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.59231
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "66a91e917cac96fe986007f5fc4f9d4dce339840abf1458b17cc2845f0c79243",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0023-0007",
+    "official_paragraph_count_searched": 76,
+    "official_preamble_search": [
+      {
+        "locator": "1.56",
+        "query_term_overlap": 0.32286
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.28459
+      },
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.24919
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 576,
+        "query_term_overlap": 0.43342
+      },
+      {
+        "locator": 624,
+        "query_term_overlap": 0.38565
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.30235
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "e5f11be12a10c3dc08cc1cea8af6a146143bd258aac5c92d1283f1195099bd25",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0023-0012",
+    "official_paragraph_count_searched": 76,
+    "official_preamble_search": [
+      {
+        "locator": "1.8",
+        "query_term_overlap": 0.63363
+      },
+      {
+        "locator": "1.6",
+        "query_term_overlap": 0.59421
+      },
+      {
+        "locator": "1.16",
+        "query_term_overlap": 0.59421
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.82781
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.51228
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.16517
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0023/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "8b2775af4cbdbbd1d9cc3f1cb41b13a14338b1126ccbec8e4815988dad9c712f",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0023-0011",
+    "official_paragraph_count_searched": 76,
+    "official_preamble_search": [
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.10813
+      },
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.10813
+      },
+      {
+        "locator": "1.31",
+        "query_term_overlap": 0.08536
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.55551
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.20953
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.20953
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "1ff95a293b1ca46ccb64792946fb9446dab957a6737abe6bd673df92ab62ea07",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0009",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.19033
+      },
+      {
+        "locator": "1.51",
+        "query_term_overlap": 0.16182
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.147
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 336,
+        "query_term_overlap": 0.63698
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.28713
+      },
+      {
+        "locator": 384,
+        "query_term_overlap": 0.26319
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "8014f0194ed5118a1d296e0b9328a11e934b5da700e6783a784a7700ce304e62",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0006",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.79",
+        "query_term_overlap": 0.25802
+      },
+      {
+        "locator": "1.99",
+        "query_term_overlap": 0.23991
+      },
+      {
+        "locator": "1.89",
+        "query_term_overlap": 0.23261
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.23485
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "b0b3f1ab0a64b37ec5cca53d4ad149155e34624637467522a9b2372d79d6c7c9",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0008",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.81",
+        "query_term_overlap": 0.34733
+      },
+      {
+        "locator": "1.55",
+        "query_term_overlap": 0.33088
+      },
+      {
+        "locator": "1.85",
+        "query_term_overlap": 0.27793
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.72243
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.49439
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.10654
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "a9680f68375dbb9d77b9156992ebd15f6e3ed36417678cf34b71f38da9ecc6b9",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0010",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.89",
+        "query_term_overlap": 0.40186
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.38869
+      },
+      {
+        "locator": "1.2",
+        "query_term_overlap": 0.32851
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.84423
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.16531
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "5880a7fd1fe87037061267df7f1009f22e40e9f07217f28beb059542916f65dc",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0007",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.93",
+        "query_term_overlap": 0.23996
+      },
+      {
+        "locator": "1.103",
+        "query_term_overlap": 0.21339
+      },
+      {
+        "locator": "1.79",
+        "query_term_overlap": 0.155
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.48408
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0053/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "0d7e252eb256a2920827a2acce9168c91c6dde7b47b0f87ab439af550509d45b",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0053-0004",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.89",
+        "query_term_overlap": 0.45074
+      },
+      {
+        "locator": "1.61",
+        "query_term_overlap": 0.40912
+      },
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.31039
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.76805
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.49233
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0102/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "cc5ce2fc3b01e2abcbe0d515e3bc258f90ce198d193841d4d6650ff27d1c6ba2",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0102-0002",
+    "official_paragraph_count_searched": 104,
+    "official_preamble_search": [
+      {
+        "locator": "1.88",
+        "query_term_overlap": 0.09345
+      },
+      {
+        "locator": "1.18",
+        "query_term_overlap": 0.09345
+      },
+      {
+        "locator": "1.94",
+        "query_term_overlap": 0.08438
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.78124
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0102/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "23bcebc009b8e8a3bad0f7d3dee9e3758a628422a969ede06287e325782bd550",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0102-0003",
+    "official_paragraph_count_searched": 104,
+    "official_preamble_search": [
+      {
+        "locator": "1.98",
+        "query_term_overlap": 0.45081
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.32807
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.21719
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 3072,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 768,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 720,
+        "query_term_overlap": 1.0
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "af952474b9990a9f4cc20b18b201aaceb705ed76fc572423158f87490ef0685d",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0015",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.34",
+        "query_term_overlap": 0.31957
+      },
+      {
+        "locator": "1.25",
+        "query_term_overlap": 0.28842
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.28727
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.72814
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "e31de60901a0671c8d54e973b9c1933af8e44f50b9134de7b035bbbc562f632e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0034",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.33",
+        "query_term_overlap": 0.51992
+      },
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.1718
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.14595
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.80042
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.18803
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.13236
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "f04cd3cb12262bdfa776c46ef0dc862558cb24bb568b3606faf15bd8e3b52967",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0048",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.58",
+        "query_term_overlap": 0.48368
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.15851
+      },
+      {
+        "locator": "1.130",
+        "query_term_overlap": 0.14065
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.35495
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.3508
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.19673
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "ccccd44b2bf83764f1c432607485c328dad33baf4e9538faa2a47567f6e6c7c6",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0017",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.33",
+        "query_term_overlap": 0.22718
+      },
+      {
+        "locator": "1.198",
+        "query_term_overlap": 0.17174
+      },
+      {
+        "locator": "1.105",
+        "query_term_overlap": 0.17174
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.63659
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.41532
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "badf686394abd8d889592bc28b3cf8535ab2363a6b8a108efe19e649aa1de525",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0006",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.114",
+        "query_term_overlap": 0.50925
+      },
+      {
+        "locator": "1.105",
+        "query_term_overlap": 0.41863
+      },
+      {
+        "locator": "1.134",
+        "query_term_overlap": 0.3936
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.86789
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.37932
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.28277
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-19-0106/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "1d616f7cae2fc3ebbf6bda77db81c9fdb6c33370e22c58ff8d0615284ad2a2d5",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-19-0106-0045",
+    "official_paragraph_count_searched": 203,
+    "official_preamble_search": [
+      {
+        "locator": "1.58",
+        "query_term_overlap": 0.44875
+      },
+      {
+        "locator": "1.29",
+        "query_term_overlap": 0.39561
+      },
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.30546
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.41435
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.41435
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "25dbb318828111000e91b4a7ddb2fcfd2d61a267df661a63cae0d4e66c57a3bd",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0021",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.15961
+      },
+      {
+        "locator": "1.57",
+        "query_term_overlap": 0.15781
+      },
+      {
+        "locator": "1.92",
+        "query_term_overlap": 0.1434
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.30779
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.15951
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.14828
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "b633050698b629ae0551f41e056ad6aa41eaca39c966356d82b83b0dd2660784",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0023",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.29867
+      },
+      {
+        "locator": "1.65",
+        "query_term_overlap": 0.26895
+      },
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.26539
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.85701
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.34161
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.29281
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "2fc53592d4ebb0d7203a32c484dafbcd4dab4888d42a9fd466e6881b8d9c03f6",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0013",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.60383
+      },
+      {
+        "locator": "1.52",
+        "query_term_overlap": 0.47455
+      },
+      {
+        "locator": "1.57",
+        "query_term_overlap": 0.42906
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.88493
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.08546
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "66717ebf04a6529e0b7e26b135b31c68381bd1f6334a1dfef1858541963873fe",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0033",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.91",
+        "query_term_overlap": 0.17044
+      },
+      {
+        "locator": "1.52",
+        "query_term_overlap": 0.1437
+      },
+      {
+        "locator": "1.102",
+        "query_term_overlap": 0.13323
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.64352
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.64352
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.05398
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "7ebab208d136dd8050f989b9e4f48e95cfbbf3edba8be91afeecd891d850bae1",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0022",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.29",
+        "query_term_overlap": 0.34035
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.30341
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.27884
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.59176
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.41969
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.19673
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-NOP-21-0060/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "3e7ad8e3479314d2a650b711485e4d5fb321e38e75f6e8d429adcf618fc6365e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-NOP-21-0060-0019",
+    "official_paragraph_count_searched": 128,
+    "official_preamble_search": [
+      {
+        "locator": "1.72",
+        "query_term_overlap": 0.19481
+      },
+      {
+        "locator": "1.121",
+        "query_term_overlap": 0.18409
+      },
+      {
+        "locator": "1.57",
+        "query_term_overlap": 0.14851
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 336,
+        "query_term_overlap": 0.41534
+      },
+      {
+        "locator": 384,
+        "query_term_overlap": 0.27819
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.26885
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "4da87ec8823cf7f48ee643cd8564c0a6883c34c81819d7efbdc52461b9fa9a05",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0005",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.26333
+      },
+      {
+        "locator": "1.19",
+        "query_term_overlap": 0.11323
+      },
+      {
+        "locator": "1.16",
+        "query_term_overlap": 0.11323
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 288,
+        "query_term_overlap": 0.80299
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.74955
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.65667
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "51874676cbd8339a5c9a9b6e79f5d9dc5b408a26ee82693c1d570ca53c4f50cf",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0009",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.38",
+        "query_term_overlap": 0.49605
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.1619
+      },
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.13099
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.51033
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.42176
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.06537
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "dc131eb62ddbc57a018b26d2cefd7a22e040e34455a3a8ddacc0c124c7adecb3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0008",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.77723
+      },
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.47823
+      },
+      {
+        "locator": "1.22",
+        "query_term_overlap": 0.38677
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.76921
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.32978
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.21422
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "05b81466a444804ad095bf56fd88a97ba533ce1d15206730d77894bd5b690dd1",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0006",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.10",
+        "query_term_overlap": 0.50059
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.50059
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.39146
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.73704
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.5715
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.4207
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "40628d113aa791e7c168f029e35983a8c8701d08021b4d2459c2035f3416145b",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0007",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.71372
+      },
+      {
+        "locator": "1.36",
+        "query_term_overlap": 0.40575
+      },
+      {
+        "locator": "1.22",
+        "query_term_overlap": 0.32232
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.77104
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.61813
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.18192
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0009/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "0dd4c5f541fa1214c8ead2c5c19e4c90ea1cd14cdf7e070e0a176ff5198f158d",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0009-0002",
+    "official_paragraph_count_searched": 50,
+    "official_preamble_search": [
+      {
+        "locator": "1.38",
+        "query_term_overlap": 0.25802
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.25802
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.14692
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.31526
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0062/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "bc4c0fe31976c8529588abc12da2ddaef8c4a30fc2b7d2f08325178e0a508fda",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0062-0002",
+    "official_paragraph_count_searched": 73,
+    "official_preamble_search": [
+      {
+        "locator": "1.56",
+        "query_term_overlap": 0.35885
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.24304
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.17577
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 192,
+        "query_term_overlap": 0.79739
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.67577
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.57813
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "f0b2644be23fbca2d026e622642b7bd04d0fa7b6870f2ab4ce13cac7af78d406",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0072-0005",
+    "official_paragraph_count_searched": 57,
+    "official_preamble_search": [
+      {
+        "locator": "1.49",
+        "query_term_overlap": 0.62418
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.56603
+      },
+      {
+        "locator": "1.10",
+        "query_term_overlap": 0.5311
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 240,
+        "query_term_overlap": 0.50603
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.39642
+      },
+      {
+        "locator": 768,
+        "query_term_overlap": 0.37587
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "86a5276b18a7a369d70cc4e4bb785bb1e5ca65aa84d304a178171f4ab64c16f2",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0072-0006",
+    "official_paragraph_count_searched": 57,
+    "official_preamble_search": [
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.18893
+      },
+      {
+        "locator": "1.50",
+        "query_term_overlap": 0.14765
+      },
+      {
+        "locator": "1.12",
+        "query_term_overlap": 0.14765
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 144,
+        "query_term_overlap": 0.27618
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.2134
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.15942
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "c46809855905acc50b034735bef28a1ee89ef245f481f8365bffc1c5d9718444",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0072-0004",
+    "official_paragraph_count_searched": 57,
+    "official_preamble_search": [
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.41791
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.30169
+      },
+      {
+        "locator": "1.42",
+        "query_term_overlap": 0.28523
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.78326
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.66235
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.22433
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "d7af5ebac70b1804b22f7fb52b3c68a0d7b7627a0db3b1dc3f572f99be4ed96a",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0072-0003",
+    "official_paragraph_count_searched": 57,
+    "official_preamble_search": [
+      {
+        "locator": "1.16",
+        "query_term_overlap": 0.36601
+      },
+      {
+        "locator": "1.50",
+        "query_term_overlap": 0.32919
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.31752
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.63792
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.56516
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.34689
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0072/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "aa302134093b17dd8e63ed70a886cfa47af6c12a00e2879b9d3a36996ec19d3e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0072-0002",
+    "official_paragraph_count_searched": 57,
+    "official_preamble_search": [
+      {
+        "locator": "1.42",
+        "query_term_overlap": 0.16649
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.16555
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.16436
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 288,
+        "query_term_overlap": 0.55574
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.1898
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.14604
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "a53d4f3501e77764fda738c141cf2adb1b34421613ffd443a2b757d6d6633112",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0075-0003",
+    "official_paragraph_count_searched": 56,
+    "official_preamble_search": [
+      {
+        "locator": "1.31",
+        "query_term_overlap": 0.43978
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.32863
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.30382
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.85714
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.4043
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "aefce30325a2b97eaf3b834f95d03c23212a5c039c27894d55ba469a536ff92c",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0075-0002",
+    "official_paragraph_count_searched": 56,
+    "official_preamble_search": [
+      {
+        "locator": "1.26",
+        "query_term_overlap": 0.12431
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.11961
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.10867
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.55562
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.39183
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.13227
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "8358fed5fc4528204c433feafc21151bca6fc18d56da4f8d6ff1c67c8d8e6800",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0075-0006",
+    "official_paragraph_count_searched": 56,
+    "official_preamble_search": [
+      {
+        "locator": "1.26",
+        "query_term_overlap": 0.16868
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.16796
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.14577
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 144,
+        "query_term_overlap": 0.73765
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.574
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.45478
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "a00267f9cdbe6d5a8e8721823f4e18059746c30b764ceeda3191d90880217d83",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0075-0005",
+    "official_paragraph_count_searched": 56,
+    "official_preamble_search": [
+      {
+        "locator": "1.51",
+        "query_term_overlap": 0.63733
+      },
+      {
+        "locator": "1.18",
+        "query_term_overlap": 0.57408
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.51084
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.70585
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.64083
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.55254
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-18-0075/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "88d7c66ce34e980276f950fa594ab46d352ddf5348746d247714e721f0d9dd22",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-18-0075-0004",
+    "official_paragraph_count_searched": 56,
+    "official_preamble_search": [
+      {
+        "locator": "1.15",
+        "query_term_overlap": 0.31389
+      },
+      {
+        "locator": "1.12",
+        "query_term_overlap": 0.30021
+      },
+      {
+        "locator": "1.31",
+        "query_term_overlap": 0.28372
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.40091
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.40091
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0026/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "9b99a08f8ae0265e2c6bab3ff7e03f6aace2e7398022ad4c00e3039b96b3ecaf",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0026-0002",
+    "official_paragraph_count_searched": 45,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.50794
+      },
+      {
+        "locator": "1.1",
+        "query_term_overlap": 0.48398
+      },
+      {
+        "locator": "1.33",
+        "query_term_overlap": 0.3937
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.9241
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.48711
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.48711
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "3b2c3f94a607dbec4685ba877d5574d5a8b1fd1e9be692c272ca2e52a83a3f78",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0073-0005",
+    "official_paragraph_count_searched": 53,
+    "official_preamble_search": [
+      {
+        "locator": "1.38",
+        "query_term_overlap": 0.25097
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.24317
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.21897
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.66978
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.23363
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "5004cb1d67263da8e3ebc791740e453314906c49506411edcaee3146f16fef4d",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0073-0002",
+    "official_paragraph_count_searched": 53,
+    "official_preamble_search": [
+      {
+        "locator": "1.38",
+        "query_term_overlap": 0.18528
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.17886
+      },
+      {
+        "locator": "1.13",
+        "query_term_overlap": 0.1007
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.60796
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.50557
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.26627
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "67ebad983f0f86eebd5b3262b5e8be1ec7708a6f66dc2b5ddd5b5dd448c79643",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0073-0004",
+    "official_paragraph_count_searched": 53,
+    "official_preamble_search": [
+      {
+        "locator": "1.33",
+        "query_term_overlap": 0.40367
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.32492
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.2909
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.71446
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0073/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "a26ec95f0be870c7ea9d4f90ea1090e04451ad69ea3e9d02fcd9d8ba2b224be8",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0073-0003",
+    "official_paragraph_count_searched": 53,
+    "official_preamble_search": [
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.52117
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.41398
+      },
+      {
+        "locator": "1.48",
+        "query_term_overlap": 0.27963
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.71842
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.11033
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "d37931d34595a05bbc90b1ac8f0f0e03fe05a498e9962179826ad45de497c031",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0003",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.74",
+        "query_term_overlap": 0.51048
+      },
+      {
+        "locator": "1.73",
+        "query_term_overlap": 0.28085
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.26654
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.57292
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.30216
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "5c62f309df494eaa0871712bf9866f97afe9c23fe6d15fb388374348a655685d",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0004",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.49943
+      },
+      {
+        "locator": "1.52",
+        "query_term_overlap": 0.32491
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.32491
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.74999
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.67113
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.53075
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "a47181a75858c65bfe63c1750d653870fb574c1e3342f86dcacc6428318d660c",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0006",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.74",
+        "query_term_overlap": 0.35135
+      },
+      {
+        "locator": "1.73",
+        "query_term_overlap": 0.34877
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.26472
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.73931
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.43161
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.13369
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "bcee5233c9661bd8b93891269186d63088658fb48eec54cd2b9c9214abcac2d3",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0009",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.58",
+        "query_term_overlap": 0.38465
+      },
+      {
+        "locator": "1.74",
+        "query_term_overlap": 0.29496
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.2057
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.3216
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.11999
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "c4744ba48ea196f1455302c494230f82643aa6f59c7cc48c4c500897f8065e3e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0005",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.74",
+        "query_term_overlap": 0.33145
+      },
+      {
+        "locator": "1.15",
+        "query_term_overlap": 0.28363
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.25687
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.69929
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.56967
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.48758
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-19-0109/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "4686f92034f881d4a137f83e1cc361fa15329dc65c7d06e11fdcc71a3651155a",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-19-0109-0008",
+    "official_paragraph_count_searched": 89,
+    "official_preamble_search": [
+      {
+        "locator": "1.15",
+        "query_term_overlap": 0.54259
+      },
+      {
+        "locator": "1.74",
+        "query_term_overlap": 0.52238
+      },
+      {
+        "locator": "1.39",
+        "query_term_overlap": 0.35314
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "0894a3fbe201f36bab490bc5c58d8340aabb425ef332ee52378cd3e078336638",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0046",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "1.208",
+        "query_term_overlap": 0.51103
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.3215
+      },
+      {
+        "locator": "1.47",
+        "query_term_overlap": 0.30748
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.42948
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.2065
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.2065
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "32f7592011e4e7f905e22de0d89450c4e6ea95808983deb68e8555b6da4e74ff",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0004",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.50377
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.42483
+      },
+      {
+        "locator": "1.208",
+        "query_term_overlap": 0.37123
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.7112
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.57942
+      },
+      {
+        "locator": 144,
+        "query_term_overlap": 0.57026
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "fac94b4121e5c95ed31ca6ddb43ee3f329a29d18bafb8892db50437749cac745",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0016",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "1.208",
+        "query_term_overlap": 0.47855
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.21814
+      },
+      {
+        "locator": "1.191",
+        "query_term_overlap": 0.20382
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.58506
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.34283
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.1304
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "175ee646fbd5984aad5884fb690a51643bc6029b385339380e034e9ae4d00d76",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0038",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "1.208",
+        "query_term_overlap": 0.46315
+      },
+      {
+        "locator": "1.11",
+        "query_term_overlap": 0.31722
+      },
+      {
+        "locator": "1.182",
+        "query_term_overlap": 0.2892
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.6
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.28301
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "35e39c3f25f7d30806014cc65f01cbd2e330ce490c84a21ad201e955f208233d",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0033",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "1.208",
+        "query_term_overlap": 0.24347
+      },
+      {
+        "locator": "1.68",
+        "query_term_overlap": 0.16468
+      },
+      {
+        "locator": "1.46",
+        "query_term_overlap": 0.16468
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.48362
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0013/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "60a4a931c6f4026bb80e8bf386e95d6292f49af31d8c1bcedd83cf1c47b449e4",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0013-0020",
+    "official_paragraph_count_searched": 212,
+    "official_preamble_search": [
+      {
+        "locator": "1.185",
+        "query_term_overlap": 0.33243
+      },
+      {
+        "locator": "1.180",
+        "query_term_overlap": 0.33243
+      },
+      {
+        "locator": "1.178",
+        "query_term_overlap": 0.33243
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 1632,
+        "query_term_overlap": 0.33069
+      },
+      {
+        "locator": 1584,
+        "query_term_overlap": 0.33069
+      },
+      {
+        "locator": 1536,
+        "query_term_overlap": 0.33069
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "a1062fce159994cf198d96cb3cf29d5abeb4ce0e7483e4a2c09cd48cb0971fbf",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0026",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.41",
+        "query_term_overlap": 0.30614
+      },
+      {
+        "locator": "1.30",
+        "query_term_overlap": 0.29692
+      },
+      {
+        "locator": "1.32",
+        "query_term_overlap": 0.27643
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.66764
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "d36f218bb02ededd8a04f3e94eed400f3300f6e608bb574001ef56177be444b5",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0012",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.41259
+      },
+      {
+        "locator": "1.14",
+        "query_term_overlap": 0.34015
+      },
+      {
+        "locator": "1.19",
+        "query_term_overlap": 0.30952
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 288,
+        "query_term_overlap": 0.39858
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.35623
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.32565
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "c491dfe0246991aa0c7db7a19a02c1734225aef8e34bceee3f0c261b7cba9023",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0004",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.41",
+        "query_term_overlap": 0.30958
+      },
+      {
+        "locator": "1.18",
+        "query_term_overlap": 0.30958
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.24417
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.57164
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "488ba5f524089f7d748d0f05723d0da8ffd2bc442441a2f4b08704ae2458e2f1",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0006",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.3",
+        "query_term_overlap": 0.22406
+      },
+      {
+        "locator": "1.19",
+        "query_term_overlap": 0.18023
+      },
+      {
+        "locator": "1.31",
+        "query_term_overlap": 0.17499
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 96,
+        "query_term_overlap": 0.56087
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.34476
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.33312
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "e1f85425beb3d6d4812a9c15636099ca700b892138b9a06f3e0ca9f35ca216cf",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0021",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.18",
+        "query_term_overlap": 0.33759
+      },
+      {
+        "locator": "1.41",
+        "query_term_overlap": 0.26294
+      },
+      {
+        "locator": "1.40",
+        "query_term_overlap": 0.22937
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.76938
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-SC-20-0014/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "6260eba19745fb37fb34345cf9e8b912397cb580507e86d0cdb5aa87e30db89e",
+    "comment_url": "https://www.regulations.gov/comment/AMS-SC-20-0014-0009",
+    "official_paragraph_count_searched": 52,
+    "official_preamble_search": [
+      {
+        "locator": "1.19",
+        "query_term_overlap": 0.17122
+      },
+      {
+        "locator": "1.32",
+        "query_term_overlap": 0.09375
+      },
+      {
+        "locator": "1.10",
+        "query_term_overlap": 0.09375
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.62333
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.24213
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.236
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "2a851535691ce603ce5a614fab6ffd017a484eabcbff1daad45aeba3683d58e5",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0004-0002",
+    "official_paragraph_count_searched": 138,
+    "official_preamble_search": [
+      {
+        "locator": "1.35",
+        "query_term_overlap": 0.54486
+      },
+      {
+        "locator": "1.127",
+        "query_term_overlap": 0.32063
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.2652
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.52466
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.33631
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "827c36cc22faeb2dbbd9fdfb96e689675101abb51bfb06b9e1fb8ed9cfac3727",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0004-0004",
+    "official_paragraph_count_searched": 138,
+    "official_preamble_search": [
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.21918
+      },
+      {
+        "locator": "1.127",
+        "query_term_overlap": 0.19932
+      },
+      {
+        "locator": "1.115",
+        "query_term_overlap": 0.18145
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 144,
+        "query_term_overlap": 0.47872
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.34735
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.21093
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "acbf4960752803f4ab6f8aeaa6ff6187d53754aa4be1056a3ac447f87f5d8a74",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0004-0006",
+    "official_paragraph_count_searched": 138,
+    "official_preamble_search": [
+      {
+        "locator": "1.22",
+        "query_term_overlap": 0.42976
+      },
+      {
+        "locator": "1.43",
+        "query_term_overlap": 0.3738
+      },
+      {
+        "locator": "1.24",
+        "query_term_overlap": 0.27373
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 336,
+        "query_term_overlap": 0.95616
+      },
+      {
+        "locator": 288,
+        "query_term_overlap": 0.45409
+      },
+      {
+        "locator": 240,
+        "query_term_overlap": 0.25961
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0004/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "653bdbda7b875acec6ad4f4d101de474648675d9a5d9d1f48d0b7762ec3cf6c5",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0004-0003",
+    "official_paragraph_count_searched": 138,
+    "official_preamble_search": [
+      {
+        "locator": "1.7",
+        "query_term_overlap": 0.19103
+      },
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.18667
+      },
+      {
+        "locator": "1.12",
+        "query_term_overlap": 0.15754
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.90696
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.76212
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/1",
+    "comment_source_available": true,
+    "comment_text_sha256": "87ce9a43144204ade50a0d5693a9ab49a2b85e92d66dd3e677c33df280e04eee",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0008",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "1.58",
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": "1.164",
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": "1.16",
+        "query_term_overlap": 1.0
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 2112,
+        "query_term_overlap": 1.0
+      },
+      {
+        "locator": 2208,
+        "query_term_overlap": 0.29067
+      },
+      {
+        "locator": 2064,
+        "query_term_overlap": 0.29067
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/2",
+    "comment_source_available": true,
+    "comment_text_sha256": "ea9ed62b3ef0e7eb79a0279fae814304f1c1e317da154553c9706dd2f04fd55c",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0004",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "0.0",
+        "query_term_overlap": 0.81241
+      },
+      {
+        "locator": "1.35",
+        "query_term_overlap": 0.57813
+      },
+      {
+        "locator": "1.4",
+        "query_term_overlap": 0.4854
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.87574
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.08792
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/3",
+    "comment_source_available": true,
+    "comment_text_sha256": "5a93e9a7a9a4de10e3a9f91e4bd6aad9ca61deb4f10b19cec063d7931b2b74e2",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0002",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.22883
+      },
+      {
+        "locator": "1.19",
+        "query_term_overlap": 0.14442
+      },
+      {
+        "locator": "1.54",
+        "query_term_overlap": 0.12941
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 48,
+        "query_term_overlap": 0.33119
+      },
+      {
+        "locator": 0,
+        "query_term_overlap": 0.19341
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.05563
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/4",
+    "comment_source_available": true,
+    "comment_text_sha256": "3be28c73c03e124c28f477867d1e834308c589aae8626fb61a17596d4fada407",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0009",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "1.33",
+        "query_term_overlap": 0.36861
+      },
+      {
+        "locator": "1.171",
+        "query_term_overlap": 0.3255
+      },
+      {
+        "locator": "1.30",
+        "query_term_overlap": 0.28326
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 384,
+        "query_term_overlap": 0.81064
+      },
+      {
+        "locator": 336,
+        "query_term_overlap": 0.75678
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.55618
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/5",
+    "comment_source_available": true,
+    "comment_text_sha256": "e13b8440c1fb864e8d155bc46319ad150cc6b938f0d07a155ce3d90a17b87d82",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0007",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "1.37",
+        "query_term_overlap": 0.19234
+      },
+      {
+        "locator": "1.89",
+        "query_term_overlap": 0.13304
+      },
+      {
+        "locator": "1.45",
+        "query_term_overlap": 0.08793
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 144,
+        "query_term_overlap": 0.74449
+      },
+      {
+        "locator": 192,
+        "query_term_overlap": 0.32011
+      },
+      {
+        "locator": 96,
+        "query_term_overlap": 0.23494
+      }
+    ]
+  },
+  {
+    "audit_id": "AMS-ST-19-0039/6",
+    "comment_source_available": true,
+    "comment_text_sha256": "764ff0b73a22ce349548c84b3f496ec9cf3a098ff5a7b7fa1cc007f5c76cdeb4",
+    "comment_url": "https://www.regulations.gov/comment/AMS-ST-19-0039-0006",
+    "official_paragraph_count_searched": 181,
+    "official_preamble_search": [
+      {
+        "locator": "1.137",
+        "query_term_overlap": 0.13149
+      },
+      {
+        "locator": "1.9",
+        "query_term_overlap": 0.11198
+      },
+      {
+        "locator": "1.8",
+        "query_term_overlap": 0.11198
+      }
+    ],
+    "original_comment_search": [
+      {
+        "locator": 0,
+        "query_term_overlap": 0.82363
+      },
+      {
+        "locator": 48,
+        "query_term_overlap": 0.12478
+      }
+    ]
+  }
+]

@@ -38,7 +38,7 @@ def official(doc):
             text=' '.join(' '.join(section.itertext()).split())
             if text:
                 paragraphs.append({'paragraph':f'{i}.{j}','tag':section.tag,'text':text})
-    if not paragraphs or not any(p['paragraph'].startswith('1.') or p['tag']=='SUPLINF' for p in paragraphs):
+    if not paragraphs or rule.find('SUPLINF') is None:
         raise ValueError(f'{doc}: unexpected preamble structure')
     (RAW/f'{doc}.xml').write_bytes(source)
     write_json(RAW/f'{doc}.preamble.json',paragraphs)

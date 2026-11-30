@@ -1,0 +1,339 @@
+{
+  "budgets": [
+    8,
+    32,
+    128,
+    256
+  ],
+  "checkpoints": {
+    "coherent-338151": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-338151/model.pt",
+      "seed": 338151,
+      "sha256": "2f6978008ac7237f3f54c71d263c02f368d8a80229448fbbaf70778e47015264"
+    },
+    "coherent-891319": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-891319/model.pt",
+      "seed": 891319,
+      "sha256": "d4e516f061ef3e080eec25a2eb91dc8651727d6c5926eda219053b0da09d500d"
+    },
+    "coherent-943994": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-943994/model.pt",
+      "seed": 943994,
+      "sha256": "c03b3ca951a65d9173d51aacd0725979d5c2de78b9f5d8c4d446d497dda7f625"
+    },
+    "coherent-945334": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-945334/model.pt",
+      "seed": 945334,
+      "sha256": "c3bb0a456e78604333a71712e6f0619d06691ed5db36754130438b0f573d52c2"
+    },
+    "disrupted-338151": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/disrupted-338151/model.pt",
+      "seed": 338151,
+      "sha256": "4844857e63e3b7fc267cdebd5b8419467af3ea8bfc3489c902628857cdac4e38"
+    },
+    "disrupted-891319": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/disrupted-891319/model.pt",
+      "seed": 891319,
+      "sha256": "3d1a626eae6aeb984a6c454fd1736faef242e509a6230075151b359e0eab1be2"
+    },
+    "disrupted-943994": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/disrupted-943994/model.pt",
+      "seed": 943994,
+      "sha256": "55bdf1e19cf658d1f3697e13ba9619f08529136545e1064153bfc944e58fd214"
+    },
+    "disrupted-945334": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/disrupted-945334/model.pt",
+      "seed": 945334,
+      "sha256": "74fb897319977ceed36a36291fb355be23ac27f862e76b5ba8b518893aa8f245"
+    },
+    "remapped-338151": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/remapped-338151/model.pt",
+      "seed": 338151,
+      "sha256": "97e8197f91f8eaa349a24507bf7ce81e83499958679bd0d109b0cab7ea1bec6d"
+    },
+    "remapped-891319": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/remapped-891319/model.pt",
+      "seed": 891319,
+      "sha256": "8f5688c19e067e29686aaec9a3ca0bd656a3ff61ffa163144b0c5b6e09d4ffaa"
+    },
+    "remapped-943994": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/remapped-943994/model.pt",
+      "seed": 943994,
+      "sha256": "ba094c26895ab311bdb4c6737b36e0c4d85e3e59fe0800bfedb58e3648bca403"
+    },
+    "remapped-945334": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/remapped-945334/model.pt",
+      "seed": 945334,
+      "sha256": "f0146a1d0b9d0c76dd86d27dfd7fcba0386a66533b293051347f958bd05c424e"
+    },
+    "untrained-338151": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-338151/model.pt",
+      "seed": 338151,
+      "sha256": "2f6978008ac7237f3f54c71d263c02f368d8a80229448fbbaf70778e47015264",
+      "untrained": true
+    },
+    "untrained-891319": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-891319/model.pt",
+      "seed": 891319,
+      "sha256": "d4e516f061ef3e080eec25a2eb91dc8651727d6c5926eda219053b0da09d500d",
+      "untrained": true
+    },
+    "untrained-943994": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-943994/model.pt",
+      "seed": 943994,
+      "sha256": "c03b3ca951a65d9173d51aacd0725979d5c2de78b9f5d8c4d446d497dda7f625",
+      "untrained": true
+    },
+    "untrained-945334": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "path": "latent-learning-program-v1/exposure-v2/c98c2b8a989f2ac2/runs/coherent-945334/model.pt",
+      "seed": 945334,
+      "sha256": "c3bb0a456e78604333a71712e6f0619d06691ed5db36754130438b0f573d52c2",
+      "untrained": true
+    }
+  },
+  "locked_at": "2026-11-30T18:55:43.067348+00:00",
+  "panels": {
+    "diagnosis-fit": {
+      "cases": 960,
+      "file": "diagnosis-fit.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,0,2": 92,
+        "ports:0,2,1": 79,
+        "ports:0,2,3": 69,
+        "ports:0,3,1": 80
+      },
+      "rows": 320,
+      "sha256": "b99ee9dab077f7a9cecf3fc0c801117eba84b1ac644017c796118600fb6d7c30"
+    },
+    "diagnosis-test": {
+      "cases": 960,
+      "file": "diagnosis-test.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,2,0": 78,
+        "ports:1,1,0": 96,
+        "ports:1,1,2": 73,
+        "ports:1,2,1": 73
+      },
+      "rows": 320,
+      "sha256": "c24ca943b62ed342f7a477248d6e4ab6c1337464dd146f4ea829ef30482a1764"
+    },
+    "diagnosis-validation": {
+      "cases": 240,
+      "file": "diagnosis-validation.jsonl",
+      "groups": 80,
+      "motifs": {
+        "ports:0,0,2": 19,
+        "ports:0,2,1": 25,
+        "ports:0,2,3": 19,
+        "ports:0,3,1": 17
+      },
+      "rows": 80,
+      "sha256": "ee504540d86357ca922001e28849ebc52a9b2d9a6d9e07fd0c3c6e05234d72cd"
+    },
+    "intervention-fit": {
+      "cases": 960,
+      "file": "intervention-fit.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,0,2": 75,
+        "ports:0,2,1": 82,
+        "ports:0,2,3": 90,
+        "ports:0,3,1": 73
+      },
+      "rows": 320,
+      "sha256": "f16fdc02a966bc55fbf5091643846062b1eb988fdb7dcf559fb9183175178270"
+    },
+    "intervention-test": {
+      "cases": 960,
+      "file": "intervention-test.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,2,0": 81,
+        "ports:1,1,0": 84,
+        "ports:1,1,2": 83,
+        "ports:1,2,1": 72
+      },
+      "rows": 320,
+      "sha256": "d1eb348fb78ac8664c93c4478688897240d4f9e424830678524f65452d800a42"
+    },
+    "intervention-validation": {
+      "cases": 240,
+      "file": "intervention-validation.jsonl",
+      "groups": 80,
+      "motifs": {
+        "ports:0,0,2": 25,
+        "ports:0,2,1": 13,
+        "ports:0,2,3": 20,
+        "ports:0,3,1": 22
+      },
+      "rows": 80,
+      "sha256": "3c226dae474a179f4104f921d6855d7a3195837b4d7bfa886d32e915d8462a5f"
+    }
+  },
+  "phase": "cross-scale replication",
+  "primary": {
+    "comparison": [
+      "coherent",
+      "disrupted"
+    ],
+    "decision": "Paired interval excludes zero with at least a five point gain.",
+    "endpoint": "strict group accuracy",
+    "note": "Four scale-specific initializations share seed labels with 25M by design. Do not pool scales.",
+    "objective": "diagnosis",
+    "panel": "primary",
+    "uncertainty": "Paired Student t interval across independent training seeds, conditional on the fixed cases and template families.",
+    "wording": "familiar"
+  },
+  "sources": {
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "latent_diagnosis_modal.py": "85a4d33e135919e1c9c0854790cca51e26d780bf6e241772117b5242c0826ed5",
+    "latent_exposure_readout.py": "537237c8ebbba369551872aee8a2a841f3fa2af3fc7af12055a71cf304b72b62",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  },
+  "tasks": {
+    "diagnosis": {
+      "fit": "diagnosis-fit",
+      "primary": "diagnosis-test",
+      "validation": "diagnosis-validation"
+    },
+    "intervention": {
+      "fit": "intervention-fit",
+      "new_task": "intervention-test",
+      "validation": "intervention-validation"
+    }
+  },
+  "training_protocol_sha256": "c98c2b8a989f2ac2067c741a54a58e2d147d993b1a3d85c1b93ada6eb360a218"
+}

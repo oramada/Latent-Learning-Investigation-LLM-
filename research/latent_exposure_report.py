@@ -22,8 +22,8 @@ def save(path,rows):
         writer.writerows(rows)
 
 
-def report(phase):
-    out=ROOT/phase
+def report(phase,directory=None):
+    out=ROOT/phase if directory is None else directory
     plan=json.loads((out/'run_protocol.json').read_text())
     ledger=json.loads((out/'run-ledger.json').read_text())
     cases=defaultdict(list)

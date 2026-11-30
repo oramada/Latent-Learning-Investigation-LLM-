@@ -1,0 +1,13 @@
+{
+  "arm": "remapped",
+  "checkpoint_sha256": "ba094c26895ab311bdb4c6737b36e0c4d85e3e59fe0800bfedb58e3648bca403",
+  "model": {
+    "context": 384,
+    "heads": 12,
+    "layers": 14,
+    "vocabulary": 113,
+    "width": 768
+  },
+  "seed": 943994,
+  "training_gpu_seconds": 187.40690744899996
+}

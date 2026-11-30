@@ -1,0 +1,38 @@
+[
+  {
+    "calibration": 18,
+    "calibration_positive": 14,
+    "fit_positive": 37,
+    "fitting": 49,
+    "fold": 0,
+    "state": "scored",
+    "test": 16
+  },
+  {
+    "calibration": 24,
+    "calibration_positive": 18,
+    "fit_positive": 29,
+    "fitting": 41,
+    "fold": 1,
+    "state": "scored",
+    "test": 18
+  },
+  {
+    "calibration": 25,
+    "calibration_positive": 19,
+    "fit_positive": 24,
+    "fitting": 34,
+    "fold": 2,
+    "state": "scored",
+    "test": 24
+  },
+  {
+    "calibration": 16,
+    "calibration_positive": 10,
+    "fit_positive": 32,
+    "fitting": 42,
+    "fold": 3,
+    "state": "scored",
+    "test": 25
+  }
+]

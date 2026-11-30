@@ -1,7 +1,7 @@
 claim,experiment_id,contrast,principal_failure_mode,status
 recoverable structure,through-stage-1,pinned rule and execution replay,presentation confounds execution,locked reproduction with large wording sensitivity
 later diagnosis,latent-diagnosis-v1,faded features vs selected full input on unfamiliar wiring and wording,shortcut or poor wording transfer,primary advantage unestablished on unfamiliar wording with familiar-wording transfer supported
-causal effect of exposure,latent-exposure-confirmation-v2,coherent vs disrupted matched training,optimization difficulty or label noise,see paired effects and independent panel with conditional interpretation
+causal effect of exposure,latent-exposure-confirmation-v2,coherent vs disrupted matched training,optimization difficulty or label noise,cross-scale replication and independent panels with conditional interpretation
 learning before reward,latent-maze-v1,coherent exploration vs no exposure before feedback,coverage or adaptation after reveal,consistent positive direction across two independent maze families with modest no-exposure gains
 storage and unlocking,latent-storage-v1,verified retrieval or activation change vs controls,probe or rescue does not identify the internal mechanism,fresh intervention shows causal leverage in three of four competent checkpoints with no clear wording rescue
-late objective retention,latent-docket-menu-cutoff-v2,fixed budget selectors across time-valid late outcomes,selection leakage or sparse validated labels,scoped feasibility shows similar provision Brier with uncertain differences and no verified response negatives
+late objective retention,latent-docket-menu-cutoff-v2,fixed budget selectors across time-valid late outcomes,selection leakage or sparse validated labels,source-adjudicated forecast has no reliable advantage over fitting prevalence; rollout gate closed

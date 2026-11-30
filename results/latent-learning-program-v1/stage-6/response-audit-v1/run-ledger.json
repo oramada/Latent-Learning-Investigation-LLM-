@@ -1,0 +1,9 @@
+{
+  "call_id": "fc-01M8PXA2V3QD550WCSYMC43VY4",
+  "files": {
+    "fold_status.json": "9d5f2b78a168af741eeb0f840e4b70194a05f45c362708bc0bdd769128197b31",
+    "forecast_predictions.json": "a60d44862ea51b8bef0b8981e7a8ebfcfd2bc42ca80c356654402895e9c8f302"
+  },
+  "phase": "scored",
+  "protocol_sha256": "d99cee04fffb4fad55bdd2bb5b3c11d7469372bd8079218e0beb06c2445de94c"
+}

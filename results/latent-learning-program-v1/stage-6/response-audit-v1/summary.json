@@ -1,0 +1,82 @@
+{
+  "labels": {
+    "0": 22,
+    "1": 61,
+    "unknown": 26
+  },
+  "primary": {
+    "comparison": "coverage minus frequency",
+    "docket_components": 23,
+    "dockets": 23,
+    "estimate": -0.0011104113300972837,
+    "high_95": 0.0036854178343962173,
+    "low_95": -0.006441418050291776,
+    "role": "primary"
+  },
+  "results": [
+    {
+      "claims": 83,
+      "docket_brier": 0.23629493642023536,
+      "docket_log_loss": 0.6710803473500191,
+      "dockets": 23,
+      "method": "coverage"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.22819272411545724,
+      "docket_log_loss": 0.6509265178736575,
+      "dockets": 23,
+      "method": "fitting_prevalence"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.23740534775033262,
+      "docket_log_loss": 0.67452275155389,
+      "dockets": 23,
+      "method": "frequency"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.23651427450702897,
+      "docket_log_loss": 0.6716614523424874,
+      "dockets": 23,
+      "method": "full_context"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.2377770524105142,
+      "docket_log_loss": 0.6750303182880333,
+      "dockets": 23,
+      "method": "learned_goal_agnostic"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.23689826619193727,
+      "docket_log_loss": 0.6726883574663878,
+      "dockets": 23,
+      "method": "proposal_only"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.23657945995541702,
+      "docket_log_loss": 0.671891739637445,
+      "dockets": 23,
+      "method": "random"
+    },
+    {
+      "claims": 83,
+      "docket_brier": 0.23704680806357767,
+      "docket_log_loss": 0.6730785246684617,
+      "dockets": 23,
+      "method": "semantic"
+    }
+  ],
+  "rollout_gate": {
+    "decision": "Do not run rollouts. The necessary linked and verified stage coverage is still absent.",
+    "forecast_gate": false,
+    "multi_stage_coverage": "Provision-change signal remains weak. Litigation and social outcomes lack validated linked panels.",
+    "passes": false,
+    "provenance": "Single AI-assisted source adjudication independent of the previous matcher; no inter-rater estimate."
+  },
+  "scored_dockets": 23
+}
