@@ -1,0 +1,22 @@
+{
+  "predictions_sha256": "06e3a97d0845ffb4234327c46481c8a2faba2b70cde6a5d8944969eedcfde901",
+  "primary": {
+    "analysis": "primary",
+    "endpoint": "pair_accuracy",
+    "estimate": -0.0020833333333333333,
+    "high_95": 0.007791497297816068,
+    "left": "trained_canonical",
+    "left_accuracy": 0.011111111111111112,
+    "low_95": -0.011958163964482734,
+    "pairs_per_seed": 240,
+    "right": "trained_canonical_control",
+    "right_accuracy": 0.013194444444444444,
+    "seed_count": 6,
+    "subset": "all",
+    "wiring": "unfamiliar",
+    "wording": "unfamiliar"
+  },
+  "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+  "rows": 161280,
+  "uncertainty": "95% paired t across six saved seeds conditional on shared cases and authored templates"
+}

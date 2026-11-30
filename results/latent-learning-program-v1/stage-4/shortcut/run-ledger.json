@@ -1,0 +1,42 @@
+{
+  "primary/batch-2.json": {
+    "call_id": "fc-01M8NQ2KZVSYH8HBZVRBSZJJZD",
+    "file_sha256": "50b7be7070863d46165fc4aa3db315402bfa97151fdddbd3591aee3e95997baa",
+    "state": "scored"
+  },
+  "primary/batch-3.json": {
+    "call_id": "fc-01M8NQ2MHGT1E4QXQJZCKNV1XS",
+    "file_sha256": "49161dbf50251d73a0dd9fdb09b5ef09ef9f2e817498daf0b7e77f15f89ccf7b",
+    "state": "scored"
+  },
+  "primary/batch-4.json": {
+    "call_id": "fc-01M8NQ2N2A4T7MR271G82WE120",
+    "file_sha256": "1976d4fab70a4c367582eec96d5bce076f083285791c84d381c7b4dabfc3ed81",
+    "state": "scored"
+  },
+  "primary/batch-5.json": {
+    "call_id": "fc-01M8NQ2NGMRS2D32QZVKZKPNZ3",
+    "file_sha256": "c58138a0796a27a9f580bade2ae74c70bb74a01b6e400317cad228a41160d3cd",
+    "state": "scored"
+  },
+  "replication/batch-6.json": {
+    "call_id": "fc-01M8NQ2P489Z91HKW2S9FKJN20",
+    "file_sha256": "3a5ae2de166da1d31f518701ba08253b487c190455bd0a872a3840c274a61da0",
+    "state": "scored"
+  },
+  "replication/batch-7.json": {
+    "call_id": "fc-01M8NQ2PMD1WA8FC5BGM59M5P1",
+    "file_sha256": "516cd18f800c6bb4dafb3766454e061cc988e5a168ad522c6708a92e272d1ce4",
+    "state": "scored"
+  },
+  "replication/batch-8.json": {
+    "call_id": "fc-01M8NQ2Q1N997ADX3Q2P4ZAS59",
+    "file_sha256": "43da6c7878938c5e3fb67cbbbf310f0dc953b94279c813834f4228197fcbed92",
+    "state": "scored"
+  },
+  "replication/batch-9.json": {
+    "call_id": "fc-01M8NQ2QH5NYF5MYPD7J00K08B",
+    "file_sha256": "87da5739f33b08325f18110cfafe482170c3a0390ed1076ec8c5614b391b07c8",
+    "state": "scored"
+  }
+}

@@ -1,0 +1,11 @@
+# Goal reveal after zero-reward exploration
+
+The same held-out starts and late goals are evaluated with coherent exploration, no prior exposure, and action-matched shuffled transition destinations. The first decision and trajectory use a frozen snapshot and zero post-reveal feedback. Every agent sees coordinates and legal local moves.
+
+On 32 depth-first mazes with four held-out starts each, the coherent map improved first-trajectory success by **3.13 percentage points** over no exposure [0.10, 6.15] and **46.09 points** over disrupted exposure [38.13, 54.06]. On 32 independently generated frontier mazes, the gains were **6.25 points** [1.13, 11.37] and **50.00 points** [39.76, 60.24]. Intervals pair by independent maze. A secondary exact paired sign rearrangement gave two-sided p = .125 and .031 for the no-exposure comparison in the primary and replication families, respectively. The near-zero primary t-interval endpoint is sensitive to the uncertainty procedure. The no-exposure agent's compass and visit history give it a strong baseline. Advantages over this baseline shrink with post-reveal interaction.
+
+The separately corrected avoidance-region task estimated **+2.34 points** [−0.33, 5.01] versus no exposure and **+50.00 points** [41.75, 58.25] versus the shuffled map. The first region sampler could block every eligible route. The replacement protocol defined conditional resampling for reachability, preserved the original failed calls, and tracked a subsequent stale deployment separately.
+
+In the separate shortcut condition, announcing newly opened edges increased the probability of using them in both maze families. First-trajectory success gains from the announcement were small and uncertain. The analysis conditions on starts with a late edge that can shorten the oracle route by at least two steps. The covered case counts were 95 depth-first starts and 77 frontier starts. A topology update is a separate problem from navigation under the frozen transition graph.
+
+[Primary results](primary/primary_contrasts.csv) · [Independent family](replication/primary_contrasts.csv) · [Avoidance extension](extension-v2/primary_contrasts.csv) · [New shortcuts](shortcut/primary_contrasts.csv)

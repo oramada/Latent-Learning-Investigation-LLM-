@@ -1,0 +1,19 @@
+{
+  "call_id": "fc-01M8NQC9VEKG3PEET8C71GDBKZ",
+  "files": {
+    "coverage.json": {
+      "rows": 168,
+      "sha256": "adc35d704377332bb19a05ee5dc084775b77b4ed3c6ff88a37a4dccaa91ed62f"
+    },
+    "menu_selections.json": {
+      "rows": 192,
+      "sha256": "75861b63aa16128df089dd422c5826d9b97742f9f667c643c325503fd4095246"
+    },
+    "predictions.json": {
+      "rows": 6863,
+      "sha256": "bb6451217df433ce34083fe88621d35b7de7a6c9cb1fb467921dc8fa4da898b0"
+    }
+  },
+  "protocol_sha256": "7cfb3b5797e0806747decdfef17557f373dd4b1853349cdb21ab5f37f42a4904",
+  "state": "scored"
+}

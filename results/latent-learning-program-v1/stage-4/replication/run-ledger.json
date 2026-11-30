@@ -1,0 +1,22 @@
+{
+  "6": {
+    "call_id": "fc-01M8NPTGTQMVF91CC3W3X904FJ",
+    "output_sha256": "6d94df408c8df9ef568713e9cf0e794abbdd44bc59dc626dbc9d7fc99c4c678f",
+    "state": "scored"
+  },
+  "7": {
+    "call_id": "fc-01M8NPTGZVN4DN8QAB36ZED3NG",
+    "output_sha256": "9379a2c4cea779ce4069604c3fbb55f9e113c3ba3986db2eaeae244b03a134f5",
+    "state": "scored"
+  },
+  "8": {
+    "call_id": "fc-01M8NPTH3ZRPC28NCNAX4M26X4",
+    "output_sha256": "c4c37522bb353130e3c90fe1a15a3b314c3cc143ab8e07a9700142bcdbddf3be",
+    "state": "scored"
+  },
+  "9": {
+    "call_id": "fc-01M8NPTH8TRJDP33K025N5XCTJ",
+    "output_sha256": "643a499bd441aeeb442de1f0f359b6224b39cf74c494d1f7e662349b189b174e",
+    "state": "scored"
+  }
+}

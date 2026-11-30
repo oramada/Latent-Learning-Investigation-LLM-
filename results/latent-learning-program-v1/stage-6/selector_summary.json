@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "dockets": 24,
+    "modified_provisions": 58,
+    "provisions": 661,
+    "response_linked_claims": 225
+  },
+  "docket_macros": {
+    "provision_brier/coverage": {
+      "dockets": 24,
+      "macro": 0.09775361387633096
+    },
+    "provision_brier/frequency": {
+      "dockets": 24,
+      "macro": 0.09779340545341215
+    },
+    "provision_brier/full_context": {
+      "dockets": 24,
+      "macro": 0.09773069771031768
+    },
+    "provision_brier/goal_aware_change": {
+      "dockets": 24,
+      "macro": 0.09773631308041826
+    },
+    "provision_brier/learned_goal_agnostic": {
+      "dockets": 24,
+      "macro": 0.09774988040072863
+    },
+    "provision_brier/proposal_only": {
+      "dockets": 24,
+      "macro": 0.09775601971048367
+    },
+    "provision_brier/random": {
+      "dockets": 24,
+      "macro": 0.09776090894484075
+    },
+    "provision_brier/semantic": {
+      "dockets": 24,
+      "macro": 0.09782019743957208
+    },
+    "response_positive_recall/coverage": {
+      "dockets": 13,
+      "macro": 0.4169464736972023
+    },
+    "response_positive_recall/frequency": {
+      "dockets": 13,
+      "macro": 0.31207155025034045
+    },
+    "response_positive_recall/full_context": {
+      "dockets": 13,
+      "macro": 1.0
+    },
+    "response_positive_recall/learned_goal_agnostic": {
+      "dockets": 13,
+      "macro": 0.40654041471920493
+    },
+    "response_positive_recall/proposal_only": {
+      "dockets": 13,
+      "macro": 0.0
+    },
+    "response_positive_recall/random": {
+      "dockets": 13,
+      "macro": 0.27021644467073597
+    },
+    "response_positive_recall/semantic": {
+      "dockets": 13,
+      "macro": 0.46744648796751337
+    },
+    "response_reciprocal_rank/coverage": {
+      "dockets": 13,
+      "macro": 0.13898283455479843
+    },
+    "response_reciprocal_rank/frequency": {
+      "dockets": 13,
+      "macro": 0.06579280381599395
+    },
+    "response_reciprocal_rank/full_context": {
+      "dockets": 13,
+      "macro": 0.0922021238716906
+    },
+    "response_reciprocal_rank/learned_goal_agnostic": {
+      "dockets": 13,
+      "macro": 0.13024757095461312
+    },
+    "response_reciprocal_rank/proposal_only": {
+      "dockets": 13,
+      "macro": 0
+    },
+    "response_reciprocal_rank/random": {
+      "dockets": 13,
+      "macro": 0.09447011202349334
+    },
+    "response_reciprocal_rank/semantic": {
+      "dockets": 13,
+      "macro": 0.14118194725768798
+    }
+  },
+  "primary": {
+    "analysis": "feasibility_primary",
+    "comparator": "frequency",
+    "comparator_macro": 0.09779340545341215,
+    "docket_components": 24,
+    "dockets": 24,
+    "endpoint": "provision_brier",
+    "estimate": -3.9791577081200025e-05,
+    "high_95": 0.00011339304413615868,
+    "low_95": -0.00019324183813722808,
+    "method": "coverage",
+    "method_macro": 0.09775361387633096
+  },
+  "scope": "Conditional on these docket splits and pipeline outcome links. Unmatched response claims are unknown."
+}

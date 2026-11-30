@@ -1,0 +1,11 @@
+contrast,feedback_steps,mazes,starts_per_maze,estimate,low_95,high_95
+coherent_map minus no_exposure,0,8,4,0.0,0.0,0.0
+coherent_map minus no_exposure,24,8,4,0.03125,-0.0426445078622745,0.1051445078622745
+coherent_map minus no_exposure,72,8,4,0.0,0.0,0.0
+coherent_map minus no_exposure,144,8,4,0.0,0.0,0.0
+coherent_map minus no_exposure,288,8,4,0.0,0.0,0.0
+coherent_map minus disrupted_map,0,8,4,0.4375,0.16960965919319237,0.7053903408068076
+coherent_map minus disrupted_map,24,8,4,0.53125,0.3568303363820867,0.7056696636179133
+coherent_map minus disrupted_map,72,8,4,0.59375,0.345507185376779,0.841992814623221
+coherent_map minus disrupted_map,144,8,4,0.59375,0.2790005342996969,0.9084994657003032
+coherent_map minus disrupted_map,288,8,4,0.53125,0.2265751389308076,0.8359248610691924

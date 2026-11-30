@@ -1,0 +1,22 @@
+{
+  "439727": {
+    "call_id": "fc-01M8NQ69J68A706BCSQ58VSF4V",
+    "predictions_sha256": "f4b61cbc8717bfee6182a6a4bdaebc236e23ea1dd34755b28ee6bd3f544a81f3",
+    "state": "scored"
+  },
+  "806951": {
+    "call_id": "fc-01M8NQ69PXAKAS0NNFKNX9B7KX",
+    "predictions_sha256": "708045334847aee566b0f6555e2a759c124e060cf2b6cd5e940cf9bed563ec6e",
+    "state": "scored"
+  },
+  "943994": {
+    "call_id": "fc-01M8NQ69VS86AAH20KM3S9KRWB",
+    "predictions_sha256": "8e374ced149db2f71479ddd79214e269243376da9ec940f918a1970270b68142",
+    "state": "scored"
+  },
+  "945334": {
+    "call_id": "fc-01M8NQ69ZPHSS6SP9P19VQXKZ7",
+    "predictions_sha256": "9c9c40e5d265e1716d255dc8ac7ffa758843463e13fa52c25c073fac7dbe2135",
+    "state": "scored"
+  }
+}

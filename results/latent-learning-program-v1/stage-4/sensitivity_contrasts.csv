@@ -1,0 +1,7 @@
+phase,treatment,comparator,mazes,starts,paired_positive_mazes,paired_negative_mazes,difference,two_sided_sign_rearrangement_p
+primary,coherent_map,no_exposure,32,128,4,0,0.03125,0.125
+primary,coherent_map,disrupted_map,32,128,31,0,0.4609375,9.313225746154785e-10
+replication,coherent_map,no_exposure,32,128,6,0,0.0625,0.03125
+replication,coherent_map,disrupted_map,32,128,30,0,0.5,1.862645149230957e-09
+extension-v2,coherent_map,no_exposure,32,128,3,0,0.0234375,0.25
+extension-v2,coherent_map,disrupted_map,32,128,30,0,0.5,1.862645149230957e-09

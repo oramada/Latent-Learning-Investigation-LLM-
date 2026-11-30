@@ -1,0 +1,13 @@
+family,method,comparison,endpoint,maze_count,starts,estimate,low_95,high_95
+depth_first,open_announced,open_no_exposure_announced,crossed,32,95,0.06510416666666667,2.015049519066281e-05,0.13018818283814268
+depth_first,open_announced,open_no_exposure_announced,normalized_regret,32,95,-0.04551866319444444,-0.07735103562543884,-0.013686290763450043
+depth_first,open_announced,open_no_exposure_announced,success,32,95,0.018229166666666664,-0.007912572082235197,0.044370905415568526
+depth_first,open_announced,open_unannounced,crossed,32,95,0.17708333333333334,0.08719134545691758,0.2669753212097491
+depth_first,open_announced,open_unannounced,normalized_regret,32,95,-0.025824652777777776,-0.046743306803454295,-0.004905998752101258
+depth_first,open_announced,open_unannounced,success,32,95,0.010416666666666666,-0.010828265066629253,0.03166159839996258
+frontier,open_announced,open_no_exposure_announced,crossed,31,77,0.06720430107526881,-0.030552286640430207,0.16496088879096782
+frontier,open_announced,open_no_exposure_announced,normalized_regret,31,77,-0.0721326164874552,-0.11331966254482503,-0.030945570430085362
+frontier,open_announced,open_no_exposure_announced,success,31,77,0.04838709677419355,0.0005265631602490231,0.09624763038813808
+frontier,open_announced,open_unannounced,crossed,31,77,0.13172043010752688,0.05132143119105022,0.21211942902400355
+frontier,open_announced,open_unannounced,normalized_regret,31,77,-0.016913082437275986,-0.03641998992730364,0.002593825052751672
+frontier,open_announced,open_unannounced,success,31,77,0.016129032258064516,-0.01681084606937481,0.04906891058550384

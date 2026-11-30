@@ -1,0 +1,17 @@
+docket_id,proposed_unit_id,final_unit_id,review_category,review_note,pipeline_label,proposed_fr,final_fr
+AMS-ST-19-0039,AMS-ST-19-0039::AMS-ST-19-0039-0001::12,AMS-ST-19-0039::AMS-ST-19-0039-0011::12,segmentation,Proposed standalone clause is part of one combined final extraction.,modified,2020-00400,2020-12920
+AMS-NOP-17-0065,AMS-NOP-17-0065::AMS-NOP-17-0065-0001::47,AMS-NOP-17-0065::AMS-NOP-17-0065-1535::65,copyedit,Pronoun agreement changes while both requirements are preserved.,modified,2020-14581,2023-00702
+AMS-SC-20-0013,AMS-SC-20-0013::AMS-SC-20-0013-0001::32,AMS-SC-20-0013::AMS-SC-20-0013-0056::83,unchanged,Payment and due-date clause match.,survived,2020-19031,2021-00328
+AMS-ST-19-0039,AMS-ST-19-0039::AMS-ST-19-0039-0001::13,AMS-ST-19-0039::AMS-ST-19-0039-0011::12,segmentation,Second proposed clause appears in same final record as its preceding clause.,modified,2020-00400,2020-12920
+AMS-ST-19-0004,AMS-ST-19-0004::AMS-ST-19-0004-0001::29,AMS-ST-19-0004::AMS-ST-19-0004-0008::35,unchanged,Recorded applicant deadline language matched in the sampled excerpt.,survived,2019-14799,2019-27636
+AMS-LP-18-0095,AMS-LP-18-0095::AMS-LP-18-0095-0001::98,AMS-LP-18-0095::AMS-LP-18-0095-0006::91,unchanged,Business size designation requirement is preserved.,survived,2019-04600,2019-20123
+AMS-SC-20-0013,AMS-SC-20-0013::AMS-SC-20-0013-0001::29,AMS-SC-20-0013::AMS-SC-20-0013-0056::79,segmentation,Proposal spans two subsections and final extraction covers the second.,modified,2020-19031,2021-00328
+AMS-SC-18-0062,AMS-SC-18-0062::AMS-SC-18-0062-0001::7,AMS-SC-18-0062::AMS-SC-18-0062-0006::14,unclear,Ellipsis omits contact details. The extraction alone cannot show the final details.,survived,2020-02952,2020-19655
+AMS-SC-20-0013,AMS-SC-20-0013::AMS-SC-20-0013-0001::20,AMS-SC-20-0013::AMS-SC-20-0013-0056::61,segmentation,Proposal combines two prohibitions and final extraction includes the first.,modified,2020-19031,2021-00328
+AMS-SC-18-0062,AMS-SC-18-0062::AMS-SC-18-0062-0001::50,AMS-SC-18-0062::AMS-SC-18-0062-0006::54,copyedit,Same appeal and administrative procedures with shortened reference phrasing.,survived,2020-02952,2020-19655
+AMS-NOP-17-0065,AMS-NOP-17-0065::AMS-NOP-17-0065-0001::10,AMS-NOP-17-0065::AMS-NOP-17-0065-1535::7,material change,"Final text adds coverage across acquisition, production, sale or transport, and traceability.",modified,2020-14581,2023-00702
+AMS-NOP-17-0065,AMS-NOP-17-0065::AMS-NOP-17-0065-0001::2,AMS-NOP-17-0065::AMS-NOP-17-0065-1535::2,material change,Certification-exempt paragraph range expands.,modified,2020-14581,2023-00702
+AMS-LP-18-0095,AMS-LP-18-0095::AMS-LP-18-0095-0001::32,AMS-LP-18-0095::AMS-LP-18-0095-0006::34,unchanged,The specified payment instruments and recipient are preserved.,modified,2019-04600,2019-20123
+AMS-NOP-17-0065,AMS-NOP-17-0065::AMS-NOP-17-0065-0001::46,AMS-NOP-17-0065::AMS-NOP-17-0065-1535::46,misaligned,Proposal covers inspections by certifying agents; final unit concerns labeling ingredients.,survived,2020-14581,2023-00702
+AMS-LP-20-0085,AMS-LP-20-0085::AMS-LP-20-0085-0001::25,AMS-LP-20-0085::AMS-LP-20-0085-0013::24,copyedit,Table formatting changes; the Alabama seat count remains one.,survived,2021-07721,2021-24302
+AMS-LP-18-0095,AMS-LP-18-0095::AMS-LP-18-0095-0001::130,AMS-LP-18-0095::AMS-LP-18-0095-0006::117,unchanged,The same application timing rule appears in both units.,survived,2019-04600,2019-20123

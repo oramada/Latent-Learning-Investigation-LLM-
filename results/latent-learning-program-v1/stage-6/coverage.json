@@ -1,0 +1,1682 @@
+[
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 0,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "random",
+    "selected_claims": 9,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 4,
+    "method": "random",
+    "selected_claims": 8,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "random",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 15,
+    "method": "frequency",
+    "selected_claims": 13,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 5,
+    "method": "frequency",
+    "selected_claims": 11,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 4,
+    "method": "frequency",
+    "selected_claims": 9,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "frequency",
+    "selected_claims": 14,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 0,
+    "method": "frequency",
+    "selected_claims": 8,
+    "selected_tokens": 244
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "frequency",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 0,
+    "method": "semantic",
+    "selected_claims": 14,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 5,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 4,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 250
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 9,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "semantic",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 8,
+    "method": "coverage",
+    "selected_claims": 20,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "coverage",
+    "selected_claims": 9,
+    "selected_tokens": 248
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "coverage",
+    "selected_claims": 12,
+    "selected_tokens": 247
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 9,
+    "method": "coverage",
+    "selected_claims": 8,
+    "selected_tokens": 244
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "coverage",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 5,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 4,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 4,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 8,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 8,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 9,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 6,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 3575,
+    "docket_id": "AMS-NOP-17-0065",
+    "fold": 0,
+    "linked_provisions": 63,
+    "linked_provisions_covered": 63,
+    "method": "full_context",
+    "selected_claims": 3575,
+    "selected_tokens": 80718
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-NOP-19-0023",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "full_context",
+    "selected_claims": 27,
+    "selected_tokens": 631
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-LP-19-0113",
+    "fold": 0,
+    "linked_provisions": 6,
+    "linked_provisions_covered": 6,
+    "method": "full_context",
+    "selected_claims": 16,
+    "selected_tokens": 424
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-ST-19-0039",
+    "fold": 0,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "full_context",
+    "selected_claims": 27,
+    "selected_tokens": 623
+  },
+  {
+    "available_claims": 29,
+    "docket_id": "AMS-FTPP-21-0015",
+    "fold": 0,
+    "linked_provisions": 12,
+    "linked_provisions_covered": 12,
+    "method": "full_context",
+    "selected_claims": 29,
+    "selected_tokens": 946
+  },
+  {
+    "available_claims": 8,
+    "docket_id": "AMS-NOP-19-0102",
+    "fold": 0,
+    "linked_provisions": 0,
+    "linked_provisions_covered": 0,
+    "method": "full_context",
+    "selected_claims": 8,
+    "selected_tokens": 110
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 1,
+    "method": "random",
+    "selected_claims": 12,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 5,
+    "method": "random",
+    "selected_claims": 6,
+    "selected_tokens": 241
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 11,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 4,
+    "method": "random",
+    "selected_claims": 10,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "random",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 4,
+    "method": "random",
+    "selected_claims": 10,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 3,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 9,
+    "method": "frequency",
+    "selected_claims": 8,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 11,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 4,
+    "method": "frequency",
+    "selected_claims": 10,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "frequency",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 4,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 3,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 8,
+    "method": "semantic",
+    "selected_claims": 7,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 11,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "semantic",
+    "selected_claims": 10,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 3,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 3,
+    "method": "coverage",
+    "selected_claims": 11,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 10,
+    "method": "coverage",
+    "selected_claims": 6,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 9,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "coverage",
+    "selected_claims": 12,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "coverage",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 8,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 1,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 10,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 5,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 5,
+    "selected_tokens": 245
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 1,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 6,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 2,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 5,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 6,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-SC-19-0073",
+    "fold": 1,
+    "linked_provisions": 3,
+    "linked_provisions_covered": 3,
+    "method": "full_context",
+    "selected_claims": 16,
+    "selected_tokens": 345
+  },
+  {
+    "available_claims": 11,
+    "docket_id": "AMS-FGIS-20-0001",
+    "fold": 1,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 10,
+    "method": "full_context",
+    "selected_claims": 11,
+    "selected_tokens": 410
+  },
+  {
+    "available_claims": 100,
+    "docket_id": "AMS-SC-20-0014",
+    "fold": 1,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 13,
+    "method": "full_context",
+    "selected_claims": 100,
+    "selected_tokens": 2677
+  },
+  {
+    "available_claims": 45,
+    "docket_id": "AMS-NOP-18-0051",
+    "fold": 1,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "full_context",
+    "selected_claims": 45,
+    "selected_tokens": 1173
+  },
+  {
+    "available_claims": 9,
+    "docket_id": "AMS-SC-18-0062",
+    "fold": 1,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "full_context",
+    "selected_claims": 9,
+    "selected_tokens": 242
+  },
+  {
+    "available_claims": 163,
+    "docket_id": "AMS-NOP-21-0060",
+    "fold": 1,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 8,
+    "method": "full_context",
+    "selected_claims": 163,
+    "selected_tokens": 4132
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 3,
+    "method": "random",
+    "selected_claims": 9,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 248
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "random",
+    "selected_claims": 13,
+    "selected_tokens": 244
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "random",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 5,
+    "method": "random",
+    "selected_claims": 12,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 4,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 6,
+    "method": "frequency",
+    "selected_claims": 9,
+    "selected_tokens": 247
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 245
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "frequency",
+    "selected_claims": 10,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "frequency",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 2,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 3,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 5,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 247
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "semantic",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 0,
+    "method": "semantic",
+    "selected_claims": 10,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 4,
+    "method": "semantic",
+    "selected_claims": 11,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 10,
+    "method": "coverage",
+    "selected_claims": 9,
+    "selected_tokens": 247
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "coverage",
+    "selected_claims": 11,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "coverage",
+    "selected_claims": 12,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "coverage",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 6,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 4,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 4,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 6,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 11,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 10,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 0,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 3,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 4,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 8,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 37,
+    "docket_id": "AMS-LP-20-0085",
+    "fold": 2,
+    "linked_provisions": 25,
+    "linked_provisions_covered": 25,
+    "method": "full_context",
+    "selected_claims": 37,
+    "selected_tokens": 1047
+  },
+  {
+    "available_claims": 22,
+    "docket_id": "AMS-NOP-19-0053",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "full_context",
+    "selected_claims": 22,
+    "selected_tokens": 490
+  },
+  {
+    "available_claims": 21,
+    "docket_id": "AMS-SC-19-0109",
+    "fold": 2,
+    "linked_provisions": 2,
+    "linked_provisions_covered": 2,
+    "method": "full_context",
+    "selected_claims": 21,
+    "selected_tokens": 452
+  },
+  {
+    "available_claims": 5,
+    "docket_id": "AMS-SC-19-0026",
+    "fold": 2,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "full_context",
+    "selected_claims": 5,
+    "selected_tokens": 135
+  },
+  {
+    "available_claims": 178,
+    "docket_id": "AMS-SC-20-0013",
+    "fold": 2,
+    "linked_provisions": 13,
+    "linked_provisions_covered": 13,
+    "method": "full_context",
+    "selected_claims": 178,
+    "selected_tokens": 4904
+  },
+  {
+    "available_claims": 18,
+    "docket_id": "AMS-SC-18-0075",
+    "fold": 2,
+    "linked_provisions": 4,
+    "linked_provisions_covered": 4,
+    "method": "full_context",
+    "selected_claims": 18,
+    "selected_tokens": 438
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 5,
+    "method": "random",
+    "selected_claims": 8,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "random",
+    "selected_claims": 11,
+    "selected_tokens": 220
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 5,
+    "method": "random",
+    "selected_claims": 8,
+    "selected_tokens": 235
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "random",
+    "selected_claims": 10,
+    "selected_tokens": 252
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 14,
+    "method": "random",
+    "selected_claims": 9,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 1,
+    "method": "random",
+    "selected_claims": 14,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 5,
+    "method": "frequency",
+    "selected_claims": 8,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "frequency",
+    "selected_claims": 11,
+    "selected_tokens": 220
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 5,
+    "method": "frequency",
+    "selected_claims": 9,
+    "selected_tokens": 246
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "frequency",
+    "selected_claims": 12,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 14,
+    "method": "frequency",
+    "selected_claims": 9,
+    "selected_tokens": 238
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 0,
+    "method": "frequency",
+    "selected_claims": 8,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 5,
+    "method": "semantic",
+    "selected_claims": 9,
+    "selected_tokens": 248
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "semantic",
+    "selected_claims": 10,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 5,
+    "method": "semantic",
+    "selected_claims": 8,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 3,
+    "method": "semantic",
+    "selected_claims": 10,
+    "selected_tokens": 254
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 11,
+    "method": "semantic",
+    "selected_claims": 7,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 4,
+    "method": "semantic",
+    "selected_claims": 12,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 7,
+    "method": "coverage",
+    "selected_claims": 9,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 9,
+    "method": "coverage",
+    "selected_claims": 8,
+    "selected_tokens": 251
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 4,
+    "method": "coverage",
+    "selected_claims": 9,
+    "selected_tokens": 253
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 17,
+    "method": "coverage",
+    "selected_claims": 7,
+    "selected_tokens": 247
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 7,
+    "method": "coverage",
+    "selected_claims": 10,
+    "selected_tokens": 256
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 8,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 10,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 6,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 240
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 3,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 249
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 16,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 6,
+    "selected_tokens": 243
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 6,
+    "method": "learned_goal_agnostic",
+    "selected_claims": 7,
+    "selected_tokens": 255
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 0,
+    "method": "proposal_only",
+    "selected_claims": 0,
+    "selected_tokens": 0
+  },
+  {
+    "available_claims": 27,
+    "docket_id": "AMS-SC-18-0072",
+    "fold": 3,
+    "linked_provisions": 8,
+    "linked_provisions_covered": 8,
+    "method": "full_context",
+    "selected_claims": 27,
+    "selected_tokens": 829
+  },
+  {
+    "available_claims": 12,
+    "docket_id": "AMS-LP-22-0032",
+    "fold": 3,
+    "linked_provisions": 1,
+    "linked_provisions_covered": 1,
+    "method": "full_context",
+    "selected_claims": 12,
+    "selected_tokens": 275
+  },
+  {
+    "available_claims": 16,
+    "docket_id": "AMS-ST-19-0004",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 10,
+    "method": "full_context",
+    "selected_claims": 16,
+    "selected_tokens": 498
+  },
+  {
+    "available_claims": 28,
+    "docket_id": "AMS-SC-18-0009",
+    "fold": 3,
+    "linked_provisions": 5,
+    "linked_provisions_covered": 5,
+    "method": "full_context",
+    "selected_claims": 28,
+    "selected_tokens": 832
+  },
+  {
+    "available_claims": 14,
+    "docket_id": "AMS-LP-18-0095",
+    "fold": 3,
+    "linked_provisions": 17,
+    "linked_provisions_covered": 17,
+    "method": "full_context",
+    "selected_claims": 14,
+    "selected_tokens": 452
+  },
+  {
+    "available_claims": 155,
+    "docket_id": "AMS-NOP-19-0106",
+    "fold": 3,
+    "linked_provisions": 10,
+    "linked_provisions_covered": 10,
+    "method": "full_context",
+    "selected_claims": 155,
+    "selected_tokens": 3490
+  }
+]

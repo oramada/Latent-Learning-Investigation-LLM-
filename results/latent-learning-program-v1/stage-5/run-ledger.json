@@ -1,0 +1,56 @@
+{
+  "338151": {
+    "call_id": "fc-01M8NQ23NGCAB9AZDCVXAW0J45",
+    "checkpoint_sha256": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "predictions_sha256": "282a8f5a927823464a5a34604d1b76c0dba3c69804259f248eaf5396e9fc791d",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 338151,
+    "state": "scored"
+  },
+  "439727": {
+    "call_id": "fc-01M8NQ23SQBA6GJAAP4A647KW6",
+    "checkpoint_sha256": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "predictions_sha256": "be9262bd93430e052a1005b5f00134fc472df2b6564b3f5dac2b181df8a61f5e",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 439727,
+    "state": "scored"
+  },
+  "806951": {
+    "call_id": "fc-01M8NQ23Y990R3BAN9WKRQZEY8",
+    "checkpoint_sha256": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "predictions_sha256": "aa2a8120f4f2a4a675156c71487f3ac6ddef9e517463d01d20c602d932d12390",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 806951,
+    "state": "scored"
+  },
+  "891319": {
+    "call_id": "fc-01M8NQ242TM4G5PD4XCSDEB1CC",
+    "checkpoint_sha256": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "predictions_sha256": "42f6f3802b22de29a161169ad29bf0c575a95ce70d201fd4ae13c5a242e708ad",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 891319,
+    "state": "scored"
+  },
+  "943994": {
+    "call_id": "fc-01M8NQ24AXGBFYPP7R8T0JTB3P",
+    "checkpoint_sha256": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "predictions_sha256": "d5181683b32ee0818b2b44b8808be2e01f51be68e98424515821732591ff56d8",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 943994,
+    "state": "scored"
+  },
+  "945334": {
+    "call_id": "fc-01M8NQ24F36QBECDQT71FNTYKN",
+    "checkpoint_sha256": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e",
+    "predictions_sha256": "cd49f5b36fa3a612ef20d60546cfe92c8f8f8db6ca8b217d61558e3e2b1d9cb9",
+    "protocol_sha256": "acb04f2a9f9f7f9633bb05a14afb928b9f7dff1b1c4e7809a8f06217b04c0a8c",
+    "rows": 26880,
+    "seed": 945334,
+    "state": "scored"
+  }
+}

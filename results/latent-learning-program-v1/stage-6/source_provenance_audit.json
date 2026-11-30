@@ -1,0 +1,544 @@
+{
+  "aligned_provisions": [
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-LP-20-0085",
+      "final_after_cutoff": true,
+      "final_fr": "2021-24302",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 1220.201(a)",
+      "final_unit_id": "AMS-LP-20-0085::AMS-LP-20-0085-0013::24",
+      "proposal_raw_fourgram_recall": 0.0,
+      "proposal_section": "\u00a7 1220.201(a)",
+      "proposed_fr": "2021-07721",
+      "proposed_unit_id": "AMS-LP-20-0085::AMS-LP-20-0085-0001::25"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-LP-18-0095",
+      "final_after_cutoff": true,
+      "final_fr": "2019-20123",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 70.30(a)(1)(vi)",
+      "final_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0006::91",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 70.30(a)(1)(vi)",
+      "proposed_fr": "2019-04600",
+      "proposed_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0001::98"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-ST-19-0004",
+      "final_after_cutoff": true,
+      "final_fr": "2019-27636",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 97.20(a)",
+      "final_unit_id": "AMS-ST-19-0004::AMS-ST-19-0004-0008::35",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 97.20(a)",
+      "proposed_fr": "2019-14799",
+      "proposed_unit_id": "AMS-ST-19-0004::AMS-ST-19-0004-0001::29"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-LP-18-0095",
+      "final_after_cutoff": true,
+      "final_fr": "2019-20123",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 70.77(a)(1)",
+      "final_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0006::117",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 70.77(a)(1)",
+      "proposed_fr": "2019-04600",
+      "proposed_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0001::130"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-SC-20-0013",
+      "final_after_cutoff": true,
+      "final_fr": "2021-00328",
+      "final_raw_fourgram_recall": 0.8365384615384616,
+      "final_section": "\u00a7 1223.52(d)",
+      "final_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0056::83",
+      "proposal_raw_fourgram_recall": 0.897196261682243,
+      "proposal_section": "\u00a7 1223.52(d)",
+      "proposed_fr": "2020-19031",
+      "proposed_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0001::32"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-SC-18-0062",
+      "final_after_cutoff": true,
+      "final_fr": "2020-19655",
+      "final_raw_fourgram_recall": 0.8823529411764706,
+      "final_section": "\u00a7 62.211(b)",
+      "final_unit_id": "AMS-SC-18-0062::AMS-SC-18-0062-0006::54",
+      "proposal_raw_fourgram_recall": 0.8928571428571429,
+      "proposal_section": "\u00a7 62.211(b)",
+      "proposed_fr": "2020-02952",
+      "proposed_unit_id": "AMS-SC-18-0062::AMS-SC-18-0062-0001::50"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-SC-18-0062",
+      "final_after_cutoff": true,
+      "final_fr": "2020-19655",
+      "final_raw_fourgram_recall": 0.8125,
+      "final_section": "\u00a7 62.202",
+      "final_unit_id": "AMS-SC-18-0062::AMS-SC-18-0062-0006::14",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 62.202",
+      "proposed_fr": "2020-02952",
+      "proposed_unit_id": "AMS-SC-18-0062::AMS-SC-18-0062-0001::7"
+    },
+    {
+      "corpus_alignment": "survived",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "final_raw_fourgram_recall": 0.6666666666666666,
+      "final_section": "\u00a7 205.310(b) (child)",
+      "final_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-1535::46",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 205.403(b)(1)",
+      "proposed_fr": "2020-14581",
+      "proposed_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-0001::46"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-ST-19-0039",
+      "final_after_cutoff": true,
+      "final_fr": "2020-12920",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 201.26a",
+      "final_unit_id": "AMS-ST-19-0039::AMS-ST-19-0039-0011::12",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 201.26a",
+      "proposed_fr": "2020-00400",
+      "proposed_unit_id": "AMS-ST-19-0039::AMS-ST-19-0039-0001::13"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 205.101 (intro)",
+      "final_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-1535::2",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 205.101 (intro)",
+      "proposed_fr": "2020-14581",
+      "proposed_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-0001::2"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "final_raw_fourgram_recall": 0.9782608695652174,
+      "final_section": "\u00a7 205.103(b)(2)",
+      "final_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-1535::7",
+      "proposal_raw_fourgram_recall": 0.6727272727272727,
+      "proposal_section": "\u00a7 205.103(b)(2)",
+      "proposed_fr": "2020-14581",
+      "proposed_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-0001::10"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-LP-18-0095",
+      "final_after_cutoff": true,
+      "final_fr": "2019-20123",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 54.28",
+      "final_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0006::34",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 54.28",
+      "proposed_fr": "2019-04600",
+      "proposed_unit_id": "AMS-LP-18-0095::AMS-LP-18-0095-0001::32"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-SC-20-0013",
+      "final_after_cutoff": true,
+      "final_fr": "2021-00328",
+      "final_raw_fourgram_recall": 0.8928571428571429,
+      "final_section": "\u00a7 1223.47(a)",
+      "final_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0056::61",
+      "proposal_raw_fourgram_recall": 0.9166666666666666,
+      "proposal_section": "\u00a7 1223.47(a)-(b)",
+      "proposed_fr": "2020-19031",
+      "proposed_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0001::20"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 205.403(b)(2)",
+      "final_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-1535::65",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 205.403(b)(2)",
+      "proposed_fr": "2020-14581",
+      "proposed_unit_id": "AMS-NOP-17-0065::AMS-NOP-17-0065-0001::47"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-ST-19-0039",
+      "final_after_cutoff": true,
+      "final_fr": "2020-12920",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 201.26a",
+      "final_unit_id": "AMS-ST-19-0039::AMS-ST-19-0039-0011::12",
+      "proposal_raw_fourgram_recall": 1.0,
+      "proposal_section": "\u00a7 201.26a",
+      "proposed_fr": "2020-00400",
+      "proposed_unit_id": "AMS-ST-19-0039::AMS-ST-19-0039-0001::12"
+    },
+    {
+      "corpus_alignment": "modified",
+      "docket_id": "AMS-SC-20-0013",
+      "final_after_cutoff": true,
+      "final_fr": "2021-00328",
+      "final_raw_fourgram_recall": 1.0,
+      "final_section": "\u00a7 1223.52(b)",
+      "final_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0056::79",
+      "proposal_raw_fourgram_recall": 0.9052631578947369,
+      "proposal_section": "\u00a7 1223.52(a)-(b)",
+      "proposed_fr": "2020-19031",
+      "proposed_unit_id": "AMS-SC-20-0013::AMS-SC-20-0013-0001::29"
+    }
+  ],
+  "blind_mask_claims": [
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0951__0",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0951",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.5625
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1380__21",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1380",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 1.0
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2019_2020::AMS-NOP-18-0051-0006__7",
+      "docket_id": "AMS-NOP-18-0051",
+      "document_id": "AMS-NOP-18-0051-0006",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.0
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0010__1",
+      "docket_id": "AMS-NOP-19-0106",
+      "document_id": "AMS-NOP-19-0106-0010",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.14814814814814814
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0075__0",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0075",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.3333333333333333
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0912__5",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0912",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.25
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0299__0",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0299",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.23333333333333334
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0436__2",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0436",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.30434782608695654
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-SC-19-0109-0003__1",
+      "docket_id": "AMS-SC-19-0109",
+      "document_id": "AMS-SC-19-0109-0003",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.0
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-SC-20-0014-0005__1",
+      "docket_id": "AMS-SC-20-0014",
+      "document_id": "AMS-SC-20-0014-0005",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.09523809523809523
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1118__1",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1118",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.34782608695652173
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1211__16",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1211",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.0
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2019_2020::AMS-SC-18-0009-0009__4",
+      "docket_id": "AMS-SC-18-0009",
+      "document_id": "AMS-SC-18-0009-0009",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.2
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0825__2",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0825",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.4827586206896552
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1371__1",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1371",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.1
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2022_2023::AMS-LP-22-0032-0004__3",
+      "docket_id": "AMS-LP-22-0032",
+      "document_id": "AMS-LP-22-0032-0004",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.5652173913043478
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1340__0",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1340",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.10526315789473684
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1147__3",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-1147",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.25
+    },
+    {
+      "both_dates_before_cutoff": true,
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0084__1",
+      "docket_id": "AMS-NOP-17-0065",
+      "document_id": "AMS-NOP-17-0065-0084",
+      "parent_matches": true,
+      "raw_text_fourgram_recall": 0.2
+    }
+  ],
+  "description": "Phrase overlap is retained as provenance evidence. It cannot adjudicate final change or whether the agency response addresses a given claim.",
+  "mask_key": {
+    "ams_2019_2020::AMS-NOP-18-0051-0006__7": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    },
+    "ams_2019_2020::AMS-SC-18-0009-0009__4": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0075__0": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0084__1": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0299__0": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0436__2": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0825__2": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0912__5": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-0951__0": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1118__1": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1147__3": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1211__16": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": false
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1340__0": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1371__1": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-NOP-17-0065-1380__21": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-SC-19-0109-0003__1": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    },
+    "ams_2020_2021::AMS-SC-20-0014-0005__1": {
+      "selected_by_coverage": false,
+      "single_comment_cluster": true
+    },
+    "ams_2021_2022::AMS-NOP-19-0106-0010__1": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    },
+    "ams_2022_2023::AMS-LP-22-0032-0004__3": {
+      "selected_by_coverage": true,
+      "single_comment_cluster": true
+    }
+  },
+  "method": "Exact ID and cutoff checks, with fourgram coverage as a diagnostic for copied vs paraphrased text.",
+  "response_passages": [
+    {
+      "claim_id": "ams_2020_2021::AMS-SC-20-0014-0025__0",
+      "docket_id": "AMS-SC-20-0014",
+      "final_after_cutoff": true,
+      "final_fr": "2021-03467",
+      "response_key": "AMS|AMS-SC-20-0014|Twenty-two comments supported the proposed assessment increase, expressing the need for increased investment in the softwood lumber program to develop new markets and uses, continue work on wood stand",
+      "response_paraphrase_raw_fourgram_recall": 0.13636363636363635
+    },
+    {
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-0065__1",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "response_key": "AMS|AMS-NOP-17-0065|(Comment) Several commenters noted that proposed \u00a7 205.273(d) states that the organic importer of record must ensure that the shipment is accompanied by a verified NOP Import Certificate... the preamb",
+      "response_paraphrase_raw_fourgram_recall": 0.3181818181818182
+    },
+    {
+      "claim_id": "ams_2022_2023::AMS-FTPP-21-0015-0002__1",
+      "docket_id": "AMS-FTPP-21-0015",
+      "final_after_cutoff": true,
+      "final_fr": "2023-13418",
+      "response_key": "AMS|AMS-FTPP-21-0015|In connection with the list of registered dealers on PSD\u2019s website, two commenters suggested PSD also should be required to report trust claim notifications against dealers so all industry participant",
+      "response_paraphrase_raw_fourgram_recall": 0.07142857142857142
+    },
+    {
+      "claim_id": "ams_2020_2021::AMS-SC-20-0013-0023__0",
+      "docket_id": "AMS-SC-20-0013",
+      "final_after_cutoff": true,
+      "final_fr": "2021-00328",
+      "response_key": "AMS|AMS-SC-20-0013|One commenter expressed concerns regarding the proposed assessment\u2019s impact on small growers in Mexico. The commenter stated that while importers of record will be obligated to pay the assessment, the",
+      "response_paraphrase_raw_fourgram_recall": 0.21951219512195122
+    },
+    {
+      "claim_id": "ams_2021_2022::AMS-FGIS-20-0001-0002__1",
+      "docket_id": "AMS-FGIS-20-0001",
+      "final_after_cutoff": true,
+      "final_fr": "2021-19034",
+      "response_key": "AMS|AMS-FGIS-20-0001|AMS invited comments on the proposed rule identifying changes to the methodology for establishing FGIS user fees for supervision of official inspection and weighing services performed by delegated age",
+      "response_paraphrase_raw_fourgram_recall": 0.14814814814814814
+    },
+    {
+      "claim_id": "ams_2021_2022::AMS-LP-20-0085-0003__3",
+      "docket_id": "AMS-LP-20-0085",
+      "final_after_cutoff": true,
+      "final_fr": "2021-24302",
+      "response_key": "AMS|AMS-LP-20-0085|The comments communicated displeasure for Alabama's decreased number from two seats to one seat. The commenters contend that due to Alabama's lower production levels, compared to the Midwest, the prod",
+      "response_paraphrase_raw_fourgram_recall": 0.9254658385093167
+    },
+    {
+      "claim_id": "ams_2021_2022::AMS-LP-20-0085-0003__3",
+      "docket_id": "AMS-LP-20-0085",
+      "final_after_cutoff": true,
+      "final_fr": "2021-24302",
+      "response_key": "AMS|AMS-LP-20-0085|USDA received 10 comments. The comments communicated displeasure for Alabama\u2019s decreased number from two seats to one seat. The commenters contend that due to Alabama\u2019s lower production levels, compar",
+      "response_paraphrase_raw_fourgram_recall": 0.061224489795918366
+    },
+    {
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1114__6",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "response_key": "AMS|AMS-NOP-17-0065|(Comment) AMS received many comments concerning the 30-day time frame for certifying agents to review and issue NOP Import Certificates... commenters stated it conflicts with the existing 10-day requi",
+      "response_paraphrase_raw_fourgram_recall": 0.0
+    },
+    {
+      "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0005__4",
+      "docket_id": "AMS-NOP-19-0106",
+      "final_after_cutoff": true,
+      "final_fr": "2022-03851",
+      "response_key": "AMS|AMS-NOP-19-0106|Environmentally friendly pesticide. Commenters noted that the use of sucrose octanoate esters benefits crop-friendly insects such as pollinators, biodegrades rapidly after use, and does not negatively",
+      "response_paraphrase_raw_fourgram_recall": 0.8627450980392157
+    },
+    {
+      "claim_id": "ams_2021_2022::AMS-NOP-19-0106-0005__4",
+      "docket_id": "AMS-NOP-19-0106",
+      "final_after_cutoff": true,
+      "final_fr": "2022-03851",
+      "response_key": "AMS|AMS-NOP-19-0106|Lack of approved alternatives. Most comments supported keeping sucrose octanoate esters on the National List. Commenters stated that removing this substance would have a negative impact on organic far",
+      "response_paraphrase_raw_fourgram_recall": 0.06666666666666667
+    },
+    {
+      "claim_id": "ams_2020_2021::AMS-NOP-17-0065-1196__3",
+      "docket_id": "AMS-NOP-17-0065",
+      "final_after_cutoff": true,
+      "final_fr": "2023-00702",
+      "response_key": "AMS|AMS-NOP-17-0065|(Comment) Commenters requested the name and contact information of the certified operation be a mandatory field on all nonretail container labels... Others requested the operation\u2019s address or the NOP",
+      "response_paraphrase_raw_fourgram_recall": 0.07142857142857142
+    },
+    {
+      "claim_id": "ams_2022_2023::AMS-NOP-21-0060-0007__3",
+      "docket_id": "AMS-NOP-21-0060",
+      "final_after_cutoff": true,
+      "final_fr": "2022-24111",
+      "response_key": "AMS|AMS-NOP-21-0060|One commenter expressed concern with specific reference to only synthetic substances allowed as plant or soil amendments\u2014on the National List at \u00a7 205.601(j))\u2014in the definition of \"paper-based crop pl",
+      "response_paraphrase_raw_fourgram_recall": 0.24390243902439024
+    }
+  ]
+}

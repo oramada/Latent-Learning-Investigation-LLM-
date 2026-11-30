@@ -1,0 +1,13 @@
+# Fixed-budget evidence menus on public rulemaking records
+
+This feasibility study holds out whole dockets and freezes the comment passage menu before using later targets. Five selectors share a ceiling of **256 lexical tokens**. The goal-agnostic trained selector fits pre-cutoff provision linkage on training dockets. The goal-aware reference can use training-docket change labels and receives separate treatment. Provision readouts use the same labeled rows, capacity, and disjoint calibration split within each fold.
+
+The authoritative cutoff and scope audits yielded **24 AMS dockets**, **661 aligned provision outcomes**, and **225 machine-linked positive response claims across 13 dockets**. The primary provision-change contrast compared the coverage selector with frequency ranking. Docket-macro Brier scores were **0.09775** and **0.09779**. The paired difference was **−0.000040**, with a docket bootstrap interval of **−0.000193 to +0.000113**. The proposal-only and full-context readouts had comparable Brier scores. These results place little observed value on any menu under this readout and target definition.
+
+For the separately held-out response retrieval objective, selection recalled **41.7%** of linked positives under coverage, **31.2%** under frequency, **46.7%** under semantic retrieval, and **27.0%** under random selection, macro-averaged over eligible dockets. Coverage's difference versus frequency was **+10.5 points** [−9.1, +32.3]. Full context includes every linked positive by construction. The result estimates retention of the released positive link candidates. A calibrated agency-response forecast would require adjudicated negatives and more reliable independent labels.
+
+The source audit found a mismatched final alignment and a mismatched claim-to-provision link, as well as segmentation and copyediting differences. The change scores use the corpus proxy labels. The case notes and source IDs retain those limitations. Stakeholder coverage and agency-held-out sensitivity remain unestablished because the scoped eligible cohort contains one agency and lacks verified stakeholder assignments. The measured coverage and label quality did not qualify downstream rollout modeling. Litigation and social endpoints remain in the source inventory.
+
+An unallocated L4 call and one subsequently superseded CPU attempt were recorded. No outcome scores from either attempt were used. The final cut recomputed campaign counts from fully eligible observed membership before scoring.
+
+[Locked selector protocol](selector_protocol.json) · [Primary and secondary contrasts](docket_contrasts.csv) · [Calibration and coverage plots](calibration_and_coverage.pdf) · [Provenance and cutoff policy](data_dictionary_and_cutoff.md)

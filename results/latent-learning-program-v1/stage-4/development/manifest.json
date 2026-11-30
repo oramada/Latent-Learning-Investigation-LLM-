@@ -1,0 +1,25 @@
+{
+  "evaluation_episodes": 1440,
+  "logged_exposure_records": 13824,
+  "phase": "development",
+  "primary": {
+    "contrast": "coherent_map minus no_exposure",
+    "estimate": 0.0,
+    "feedback_steps": 0,
+    "high_95": 0.0,
+    "low_95": 0.0,
+    "mazes": 8,
+    "starts_per_maze": 4
+  },
+  "protocol_sha256": "0c4443ce1058660784ede0c84fb241302e5366bf3c2aec6bc3c6201946f1285a",
+  "seeds": [
+    74517,
+    149316,
+    151934,
+    295035,
+    315140,
+    616369,
+    617500,
+    782356
+  ]
+}
