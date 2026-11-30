@@ -1,0 +1,1259 @@
+{
+  "agency_response_labels": "Machine-matched positive candidates. Unmatched claims remain unknown.",
+  "bundled_dockets": 24,
+  "change_labels": "Machine alignments between observed post-cutoff final units and specific proposed units. Ambiguous or missing alignments remain unknown.",
+  "dockets": [
+    {
+      "agency": "ams",
+      "docket_id": "AMS-AMS-15-0044",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2016-04-20",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-AMS-15-0044-0001",
+      "proposed_fr": "2016-09139",
+      "provisional_cutoff": "2016-06-21"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-DA-22-0064",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 8,
+      "posted": "2023-08-15",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-DA-22-0064-0001",
+      "proposed_fr": "2023-17052",
+      "provisional_cutoff": "2023-10-17"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 15,
+      "aligned_units_with_a_link": 10,
+      "comment_counts": {
+        "eligible": 2
+      },
+      "cutoff_document": "2021-03537",
+      "docket_id": "AMS-FGIS-20-0001",
+      "eligible_claims": 11,
+      "eligible_final_documents": [
+        "AMS-FGIS-20-0001-0004"
+      ],
+      "official_cutoff": "2021-04-01",
+      "pipeline_comment_count": 2,
+      "posted": "2021-03-02",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-FGIS-20-0001-0001",
+      "proposed_fr": "2021-03537",
+      "provisional_cutoff": "2021-04-02",
+      "units_with_a_link": 10,
+      "verified_candidate_response_links": 7
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-FTPP-18-0101",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2349,
+      "posted": "2020-01-13",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-FTPP-18-0101-0001",
+      "proposed_fr": "2020-00152",
+      "provisional_cutoff": "2020-03-14"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 18,
+      "aligned_units_with_a_link": 10,
+      "comment_counts": {
+        "eligible": 3,
+        "outside cutoff interval": 3
+      },
+      "cutoff_document": "2022-09485",
+      "docket_id": "AMS-FTPP-21-0015",
+      "eligible_claims": 29,
+      "eligible_final_documents": [
+        "AMS-FTPP-21-0015-0008"
+      ],
+      "official_cutoff": "2022-06-06",
+      "pipeline_comment_count": 6,
+      "posted": "2022-05-05",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-FTPP-21-0015-0001",
+      "proposed_fr": "2022-09485",
+      "provisional_cutoff": "2022-07-06",
+      "units_with_a_link": 12,
+      "verified_candidate_response_links": 14
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-FV-15-0066",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 15,
+      "posted": "2016-01-19",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-FV-15-0066-0001",
+      "proposed_fr": "2016-00843",
+      "provisional_cutoff": "2016-03-22"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 123,
+      "aligned_units_with_a_link": 14,
+      "comment_counts": {
+        "eligible": 3,
+        "outside cutoff interval": 1
+      },
+      "cutoff_document": "2019-04600",
+      "docket_id": "AMS-LP-18-0095",
+      "eligible_claims": 14,
+      "eligible_final_documents": [
+        "AMS-LP-18-0095-0006"
+      ],
+      "official_cutoff": "2019-05-24",
+      "pipeline_comment_count": 4,
+      "posted": "2019-03-25",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-18-0095-0001",
+      "proposed_fr": "2019-04600",
+      "provisional_cutoff": "2019-05-25",
+      "units_with_a_link": 17,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-LP-19-0012",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 3,
+      "posted": "2019-12-30",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-19-0012-0001",
+      "proposed_fr": "2019-28057",
+      "provisional_cutoff": "2020-02-29"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 7,
+      "aligned_units_with_a_link": 6,
+      "comment_counts": {
+        "eligible": 5
+      },
+      "cutoff_document": "2020-09010",
+      "docket_id": "AMS-LP-19-0113",
+      "eligible_claims": 16,
+      "eligible_final_documents": [
+        "AMS-LP-19-0113-0007"
+      ],
+      "official_cutoff": "2020-06-08",
+      "pipeline_comment_count": 5,
+      "posted": "2020-05-07",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-19-0113-0001",
+      "proposed_fr": "2020-09010",
+      "provisional_cutoff": "2020-06-09",
+      "units_with_a_link": 6,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 33,
+      "aligned_units_with_a_link": 25,
+      "comment_counts": {
+        "eligible": 11
+      },
+      "cutoff_document": "2021-07721",
+      "docket_id": "AMS-LP-20-0085",
+      "eligible_claims": 37,
+      "eligible_final_documents": [
+        "AMS-LP-20-0085-0013"
+      ],
+      "official_cutoff": "2021-06-14",
+      "pipeline_comment_count": 11,
+      "posted": "2021-04-15",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-LP-20-0085-0001",
+      "proposed_fr": "2021-07721",
+      "provisional_cutoff": "2021-06-15",
+      "units_with_a_link": 25,
+      "verified_candidate_response_links": 17
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-LP-22-0002",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 12,
+      "posted": "2023-05-02",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-22-0002-0002",
+      "proposed_fr": "2023-08956",
+      "provisional_cutoff": "2023-06-02"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 42,
+      "aligned_units_with_a_link": 1,
+      "comment_counts": {
+        "eligible": 3
+      },
+      "cutoff_document": "2022-15266",
+      "docket_id": "AMS-LP-22-0032",
+      "eligible_claims": 12,
+      "eligible_final_documents": [
+        "AMS-LP-22-0032-0005"
+      ],
+      "official_cutoff": "2022-08-19",
+      "pipeline_comment_count": 3,
+      "posted": "2022-07-20",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-22-0032-0001",
+      "proposed_fr": "2022-15266",
+      "provisional_cutoff": "2022-08-20",
+      "units_with_a_link": 1,
+      "verified_candidate_response_links": 1
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-LP-23-0079",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 3,
+      "posted": "2024-06-17",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-LP-23-0079-0001",
+      "proposed_fr": "2024-13225",
+      "provisional_cutoff": "2024-07-18"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-LPS-13-0083",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 14,
+      "posted": "2016-07-15",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-LPS-13-0083-0001",
+      "proposed_fr": "2016-16698",
+      "provisional_cutoff": "2016-09-14"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-LPS-15-0070",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 11,
+      "posted": "2016-02-29",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-LPS-15-0070-0001",
+      "proposed_fr": "2016-03956",
+      "provisional_cutoff": "2016-04-30"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 70,
+      "aligned_units_with_a_link": 58,
+      "comment_counts": {
+        "eligible": 1380,
+        "outside cutoff interval": 142,
+        "withdrawn": 3
+      },
+      "cutoff_document": "2020-14581",
+      "docket_id": "AMS-NOP-17-0065",
+      "eligible_claims": 3595,
+      "eligible_final_documents": [
+        "AMS-NOP-17-0065-1535"
+      ],
+      "official_cutoff": "2020-10-05",
+      "pipeline_comment_count": 1525,
+      "posted": "2020-08-05",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-17-0065-0001",
+      "proposed_fr": "2020-14581",
+      "provisional_cutoff": "2020-10-06",
+      "units_with_a_link": 63,
+      "verified_candidate_response_links": 41
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-NOP-17-0080",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 5,
+      "posted": "2018-04-30",
+      "proposal_type": "Amendment",
+      "proposed_document_id": "AMS-NOP-17-0080-0001",
+      "proposed_fr": "2018-08991",
+      "provisional_cutoff": "2018-06-30"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 6,
+      "aligned_units_with_a_link": 5,
+      "comment_counts": {
+        "eligible": 7,
+        "outside cutoff interval": 6
+      },
+      "cutoff_document": "2019-02518",
+      "docket_id": "AMS-NOP-18-0051",
+      "eligible_claims": 45,
+      "eligible_final_documents": [
+        "AMS-NOP-18-0051-0015"
+      ],
+      "official_cutoff": "2019-04-16",
+      "pipeline_comment_count": 13,
+      "posted": "2019-02-15",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-18-0051-0001",
+      "proposed_fr": "2019-02518",
+      "provisional_cutoff": "2019-04-17",
+      "units_with_a_link": 5,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 2,
+      "aligned_units_with_a_link": 2,
+      "comment_counts": {
+        "eligible": 8,
+        "outside cutoff interval": 36
+      },
+      "cutoff_document": "2019-22639",
+      "docket_id": "AMS-NOP-19-0023",
+      "eligible_claims": 27,
+      "eligible_final_documents": [
+        "AMS-NOP-19-0023-0046"
+      ],
+      "official_cutoff": "2019-12-17",
+      "pipeline_comment_count": 44,
+      "posted": "2019-10-18",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-19-0023-0001",
+      "proposed_fr": "2019-22639",
+      "provisional_cutoff": "2019-12-18",
+      "units_with_a_link": 6,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 3,
+      "aligned_units_with_a_link": 2,
+      "comment_counts": {
+        "eligible": 9,
+        "outside cutoff interval": 11
+      },
+      "cutoff_document": "2020-11840",
+      "docket_id": "AMS-NOP-19-0053",
+      "eligible_claims": 22,
+      "eligible_final_documents": [
+        "AMS-NOP-19-0053-0022"
+      ],
+      "official_cutoff": "2020-08-07",
+      "pipeline_comment_count": 20,
+      "posted": "2020-06-08",
+      "proposal_type": null,
+      "proposed_document_id": "AMS-NOP-19-0053-0001",
+      "proposed_fr": "2020-11840",
+      "provisional_cutoff": "2020-08-08",
+      "units_with_a_link": 2,
+      "verified_candidate_response_links": 6
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 5,
+      "aligned_units_with_a_link": 0,
+      "comment_counts": {
+        "eligible": 3,
+        "outside cutoff interval": 3
+      },
+      "cutoff_document": "2021-05700",
+      "docket_id": "AMS-NOP-19-0102",
+      "eligible_claims": 8,
+      "eligible_final_documents": [
+        "AMS-NOP-19-0102-0008"
+      ],
+      "official_cutoff": "2021-05-24",
+      "pipeline_comment_count": 6,
+      "posted": "2021-03-25",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-19-0102-0001",
+      "proposed_fr": "2021-05700",
+      "provisional_cutoff": "2021-05-25",
+      "units_with_a_link": 0,
+      "verified_candidate_response_links": 3
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 30,
+      "aligned_units_with_a_link": 7,
+      "comment_counts": {
+        "eligible": 53,
+        "outside cutoff interval": 7
+      },
+      "cutoff_document": "2021-17835",
+      "docket_id": "AMS-NOP-19-0106",
+      "eligible_claims": 155,
+      "eligible_final_documents": [
+        "AMS-NOP-19-0106-0062"
+      ],
+      "official_cutoff": "2021-10-25",
+      "pipeline_comment_count": 60,
+      "posted": "2021-08-24",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-19-0106-0001",
+      "proposed_fr": "2021-17835",
+      "provisional_cutoff": "2021-10-26",
+      "units_with_a_link": 10,
+      "verified_candidate_response_links": 25
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-NOP-20-0037",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 551,
+      "posted": "2020-04-23",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-NOP-20-0037-0001",
+      "proposed_fr": "2020-08548",
+      "provisional_cutoff": "2020-05-27"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 9,
+      "aligned_units_with_a_link": 7,
+      "comment_counts": {
+        "eligible": 41,
+        "outside cutoff interval": 4
+      },
+      "cutoff_document": "2022-01915",
+      "docket_id": "AMS-NOP-21-0060",
+      "eligible_claims": 163,
+      "eligible_final_documents": [
+        "AMS-NOP-21-0060-0047"
+      ],
+      "official_cutoff": "2022-04-04",
+      "pipeline_comment_count": 45,
+      "posted": "2022-02-01",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-NOP-21-0060-0001",
+      "proposed_fr": "2022-01915",
+      "provisional_cutoff": "2022-04-05",
+      "units_with_a_link": 8,
+      "verified_candidate_response_links": 34
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0065",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2016-09-16",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-16-0065-0001",
+      "proposed_fr": "2016-22270",
+      "provisional_cutoff": "2016-10-18"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0102",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 10,
+      "posted": "2017-05-25",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-16-0102-0001",
+      "proposed_fr": "2017-10680",
+      "provisional_cutoff": "2017-06-27"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0104",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2017-05-25",
+      "proposal_type": "Advance Notice of Proposed Rulemaking (ANPRM)",
+      "proposed_document_id": "AMS-SC-16-0104-0001",
+      "proposed_fr": "2017-10677",
+      "provisional_cutoff": "2017-06-27"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0105",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 13,
+      "posted": "2017-03-21",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-16-0105-0001",
+      "proposed_fr": "2017-05484",
+      "provisional_cutoff": "2017-04-21"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0111",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2017-03-21",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-16-0111-0001",
+      "proposed_fr": "2017-05482",
+      "provisional_cutoff": "2017-04-21"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-16-0115",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 13,
+      "posted": "2018-03-30",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-16-0115-0001",
+      "proposed_fr": "2018-06283",
+      "provisional_cutoff": "2018-05-01"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-17-0032",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2017-07-21",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-17-0032-0001",
+      "proposed_fr": "2017-15305",
+      "provisional_cutoff": "2017-09-20"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-17-0040",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2017-09-19",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-17-0040-0001",
+      "proposed_fr": "2017-19690",
+      "provisional_cutoff": "2017-10-20"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-17-0045",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 3,
+      "posted": "2017-09-18",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-17-0045-0001",
+      "proposed_fr": "2017-19615",
+      "provisional_cutoff": "2017-10-04"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-17-0061",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 175,
+      "posted": "2018-01-02",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-17-0061-0001",
+      "proposed_fr": "2017-28169",
+      "provisional_cutoff": "2018-02-02"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-17-0071",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2018-05-11",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-17-0071-0001",
+      "proposed_fr": "2018-10083",
+      "provisional_cutoff": "2018-06-12"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 5,
+      "aligned_units_with_a_link": 5,
+      "comment_counts": {
+        "eligible": 8
+      },
+      "cutoff_document": "2019-01727",
+      "docket_id": "AMS-SC-18-0009",
+      "eligible_claims": 28,
+      "eligible_final_documents": [
+        "AMS-SC-18-0009-0010"
+      ],
+      "official_cutoff": "2019-03-13",
+      "pipeline_comment_count": 8,
+      "posted": "2019-02-11",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-18-0009-0001",
+      "proposed_fr": "2019-01727",
+      "provisional_cutoff": "2019-03-14",
+      "units_with_a_link": 5,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-18-0012",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 24,
+      "posted": "2018-04-27",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0012-0001",
+      "proposed_fr": "2018-08528",
+      "provisional_cutoff": "2018-05-30"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-18-0046",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 11,
+      "posted": "2018-10-19",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0046-0001",
+      "proposed_fr": "2018-22758",
+      "provisional_cutoff": "2018-11-20"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-18-0048",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2018-08-28",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0048-0001",
+      "proposed_fr": "2018-18552",
+      "provisional_cutoff": "2018-09-28"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-18-0049",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2018-09-12",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0049-0001",
+      "proposed_fr": "2018-19683",
+      "provisional_cutoff": "2018-10-13"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 78,
+      "aligned_units_with_a_link": 2,
+      "comment_counts": {
+        "eligible": 1,
+        "outside cutoff interval": 3
+      },
+      "cutoff_document": "2020-02952",
+      "docket_id": "AMS-SC-18-0062",
+      "eligible_claims": 9,
+      "eligible_final_documents": [
+        "AMS-SC-18-0062-0006"
+      ],
+      "official_cutoff": "2020-04-20",
+      "pipeline_comment_count": 4,
+      "posted": "2020-02-19",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-18-0062-0001",
+      "proposed_fr": "2020-02952",
+      "provisional_cutoff": "2020-04-21",
+      "units_with_a_link": 2,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 21,
+      "aligned_units_with_a_link": 8,
+      "comment_counts": {
+        "eligible": 5
+      },
+      "cutoff_document": "2019-07317",
+      "docket_id": "AMS-SC-18-0072",
+      "eligible_claims": 27,
+      "eligible_final_documents": [
+        "AMS-SC-18-0072-0007"
+      ],
+      "official_cutoff": "2019-05-13",
+      "pipeline_comment_count": 5,
+      "posted": "2019-04-12",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-18-0072-0001",
+      "proposed_fr": "2019-07317",
+      "provisional_cutoff": "2019-05-14",
+      "units_with_a_link": 8,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 5,
+      "aligned_units_with_a_link": 4,
+      "comment_counts": {
+        "eligible": 5,
+        "outside cutoff interval": 1
+      },
+      "cutoff_document": "2019-07530",
+      "docket_id": "AMS-SC-18-0075",
+      "eligible_claims": 18,
+      "eligible_final_documents": [
+        "AMS-SC-18-0075-0007"
+      ],
+      "official_cutoff": "2019-05-16",
+      "pipeline_comment_count": 6,
+      "posted": "2019-04-16",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0075-0001",
+      "proposed_fr": "2019-07530",
+      "provisional_cutoff": "2019-05-17",
+      "units_with_a_link": 4,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-18-0083",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2019-05-08",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-18-0083-0001",
+      "proposed_fr": "2019-09152",
+      "provisional_cutoff": "2019-06-08"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 2,
+      "aligned_units_with_a_link": 1,
+      "comment_counts": {
+        "eligible": 1
+      },
+      "cutoff_document": "2019-11207",
+      "docket_id": "AMS-SC-19-0026",
+      "eligible_claims": 5,
+      "eligible_final_documents": [
+        "AMS-SC-19-0026-0003"
+      ],
+      "official_cutoff": "2019-07-01",
+      "pipeline_comment_count": 1,
+      "posted": "2019-05-30",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-19-0026-0001",
+      "proposed_fr": "2019-11207",
+      "provisional_cutoff": "2019-07-02",
+      "units_with_a_link": 1,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-19-0029",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 5,
+      "posted": "2019-11-20",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-19-0029-0001",
+      "proposed_fr": "2019-25083",
+      "provisional_cutoff": "2019-12-21"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 6,
+      "aligned_units_with_a_link": 3,
+      "comment_counts": {
+        "eligible": 4
+      },
+      "cutoff_document": "2019-25936",
+      "docket_id": "AMS-SC-19-0073",
+      "eligible_claims": 16,
+      "eligible_final_documents": [
+        "AMS-SC-19-0073-0006"
+      ],
+      "official_cutoff": "2020-01-02",
+      "pipeline_comment_count": 4,
+      "posted": "2019-12-02",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-19-0073-0001",
+      "proposed_fr": "2019-25936",
+      "provisional_cutoff": "2020-01-03",
+      "units_with_a_link": 3,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-19-0100",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2020-03-23",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-19-0100-0001",
+      "proposed_fr": "2020-05825",
+      "provisional_cutoff": "2020-04-23"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 12,
+      "aligned_units_with_a_link": 2,
+      "comment_counts": {
+        "eligible": 7,
+        "outside cutoff interval": 3,
+        "withdrawn": 1
+      },
+      "cutoff_document": "2020-08395",
+      "docket_id": "AMS-SC-19-0109",
+      "eligible_claims": 21,
+      "eligible_final_documents": [
+        "AMS-SC-19-0109-0013"
+      ],
+      "official_cutoff": "2020-05-27",
+      "pipeline_comment_count": 11,
+      "posted": "2020-04-27",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-19-0109-0001",
+      "proposed_fr": "2020-08395",
+      "provisional_cutoff": "2020-05-28",
+      "units_with_a_link": 2,
+      "verified_candidate_response_links": 2
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 40,
+      "aligned_units_with_a_link": 13,
+      "comment_counts": {
+        "eligible": 48,
+        "outside cutoff interval": 6
+      },
+      "cutoff_document": "2020-19031",
+      "docket_id": "AMS-SC-20-0013",
+      "eligible_claims": 178,
+      "eligible_final_documents": [
+        "AMS-SC-20-0013-0056"
+      ],
+      "official_cutoff": "2020-11-23",
+      "pipeline_comment_count": 54,
+      "posted": "2020-09-22",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-20-0013-0001",
+      "proposed_fr": "2020-19031",
+      "provisional_cutoff": "2020-11-24",
+      "units_with_a_link": 13,
+      "verified_candidate_response_links": 43
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 10,
+      "aligned_units_with_a_link": 4,
+      "comment_counts": {
+        "eligible": 29
+      },
+      "cutoff_document": "2020-16554",
+      "docket_id": "AMS-SC-20-0014",
+      "eligible_claims": 100,
+      "eligible_final_documents": [
+        "AMS-SC-20-0014-0031"
+      ],
+      "official_cutoff": "2020-10-13",
+      "pipeline_comment_count": 29,
+      "posted": "2020-08-13",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-20-0014-0001",
+      "proposed_fr": "2020-16554",
+      "provisional_cutoff": "2020-10-14",
+      "units_with_a_link": 13,
+      "verified_candidate_response_links": 23
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-20-0053",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 10,
+      "posted": "2020-08-25",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-20-0053-0001",
+      "proposed_fr": "2020-17125",
+      "provisional_cutoff": "2020-09-25"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-20-0100",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 3,
+      "posted": "2021-08-27",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-20-0100-0001",
+      "proposed_fr": "2021-18536",
+      "provisional_cutoff": "2021-09-28"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 12,
+      "aligned_units_with_a_link": 0,
+      "comment_counts": {
+        "outside cutoff interval": 3
+      },
+      "cutoff_document": "2022-13004",
+      "docket_id": "AMS-SC-21-0098",
+      "eligible_claims": 0,
+      "eligible_final_documents": [
+        "AMS-SC-21-0098-0005"
+      ],
+      "exclusion": "no joined cutoff-valid claims or proposed provisions",
+      "official_cutoff": "2022-08-16",
+      "pipeline_comment_count": 3,
+      "posted": "2022-06-17",
+      "proposal_type": "Advance Notice of Proposed Rulemaking (ANPRM)",
+      "proposed_document_id": "AMS-SC-21-0098-0001",
+      "proposed_fr": "2022-13004",
+      "provisional_cutoff": "2022-08-17",
+      "units_with_a_link": 0,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-22-0041",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 14,
+      "posted": "2023-09-05",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-22-0041-0001",
+      "proposed_fr": "2023-19003",
+      "provisional_cutoff": "2023-10-06"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-22-0088",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2024-02-21",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-22-0088-0001",
+      "proposed_fr": "2024-03372",
+      "provisional_cutoff": "2024-03-23"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-23-0009",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2024-06-20",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-23-0009-0001",
+      "proposed_fr": "2024-13371",
+      "provisional_cutoff": "2024-08-20"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-23-0021",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2023-10-12",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-23-0021-0001",
+      "proposed_fr": "2023-22333",
+      "provisional_cutoff": "2023-11-14"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-23-0037",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 1,
+      "posted": "2023-12-01",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-23-0037-0001",
+      "proposed_fr": "2023-26380",
+      "provisional_cutoff": "2024-01-03"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-23-0080",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2024-07-15",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-23-0080-0001",
+      "proposed_fr": "2024-15138",
+      "provisional_cutoff": "2024-08-15"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-24-0020",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 33,
+      "posted": "2024-07-09",
+      "proposal_type": "Request for Comment",
+      "proposed_document_id": "AMS-SC-24-0020-0001",
+      "proposed_fr": "2024-14937",
+      "provisional_cutoff": "2024-08-09"
+    },
+    {
+      "agency": "ams",
+      "docket_id": "AMS-SC-24-0045",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2024-10-24",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-SC-24-0045-0001",
+      "proposed_fr": "2024-24773",
+      "provisional_cutoff": "2024-11-26"
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 63,
+      "aligned_units_with_a_link": 10,
+      "comment_counts": {
+        "eligible": 4,
+        "outside cutoff interval": 2
+      },
+      "cutoff_document": "2019-14799",
+      "docket_id": "AMS-ST-19-0004",
+      "eligible_claims": 16,
+      "eligible_final_documents": [
+        "AMS-ST-19-0004-0008"
+      ],
+      "official_cutoff": "2019-09-10",
+      "pipeline_comment_count": 6,
+      "posted": "2019-07-12",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-ST-19-0004-0001",
+      "proposed_fr": "2019-14799",
+      "provisional_cutoff": "2019-09-11",
+      "units_with_a_link": 10,
+      "verified_candidate_response_links": 0
+    },
+    {
+      "agency": "ams",
+      "aligned_units": 56,
+      "aligned_units_with_a_link": 1,
+      "comment_counts": {
+        "eligible": 8
+      },
+      "cutoff_document": "2020-00400",
+      "docket_id": "AMS-ST-19-0039",
+      "eligible_claims": 27,
+      "eligible_final_documents": [
+        "AMS-ST-19-0039-0011"
+      ],
+      "official_cutoff": "2020-03-27",
+      "pipeline_comment_count": 8,
+      "posted": "2020-01-27",
+      "proposal_type": "Notice of Proposed Rulemaking (NPRM)",
+      "proposed_document_id": "AMS-ST-19-0039-0001",
+      "proposed_fr": "2020-00400",
+      "provisional_cutoff": "2020-03-28",
+      "units_with_a_link": 1,
+      "verified_candidate_response_links": 10
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2005-0015",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 88,
+      "posted": "2018-02-13",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2005-0015-0001",
+      "proposed_fr": "2018-00425",
+      "provisional_cutoff": "2018-06-14"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2016-0017",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 83548,
+      "posted": "2018-02-01",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2016-0017-0001",
+      "proposed_fr": "2018-01256",
+      "provisional_cutoff": "2018-05-03"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2016-0032",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 8,
+      "posted": "2018-07-31",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2016-0032-0001",
+      "proposed_fr": "2018-16339",
+      "provisional_cutoff": "2018-08-31"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2018-0012",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 23,
+      "posted": "2019-04-17",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2018-0012-0001",
+      "proposed_fr": "2019-07634",
+      "provisional_cutoff": "2019-06-18"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2018-0019",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 6,
+      "posted": "2018-07-31",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2018-0019-0001",
+      "proposed_fr": "2018-16345",
+      "provisional_cutoff": "2018-10-02"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2018-0027",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 16,
+      "posted": "2019-04-12",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2018-0027-0001",
+      "proposed_fr": "2019-06915",
+      "provisional_cutoff": "2019-06-12"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2019-0001",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 5,
+      "posted": "2021-07-15",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2019-0001-0001",
+      "proposed_fr": "2021-14947",
+      "provisional_cutoff": "2021-09-14"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2019-0012",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 2,
+      "posted": "2022-03-22",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2019-0012-0001",
+      "proposed_fr": "2022-05745",
+      "provisional_cutoff": "2022-05-24"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2021-0004",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 15,
+      "posted": "2022-03-14",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2021-0004-0001",
+      "proposed_fr": "2022-05294",
+      "provisional_cutoff": "2022-05-14"
+    },
+    {
+      "agency": "fsis",
+      "docket_id": "FSIS-2022-0015",
+      "exclusion": "official cutoff unresolved",
+      "pipeline_comment_count": 3378,
+      "posted": "2023-03-13",
+      "proposal_type": null,
+      "proposed_document_id": "FSIS-2022-0015-0001",
+      "proposed_fr": "2023-04815",
+      "provisional_cutoff": "2023-06-12"
+    }
+  ],
+  "input_sha256": {
+    "agencies.parquet": "97dd84ba1c98ad9a14f90474687408ddef5dbc316acaccda68e365aa46d3c5d9",
+    "claims/agency=ams/ams_2019_2020.parquet": "f327038acefa8b93e1b09e2f46c3435c511d6d5a9390a5c361d37b947af1d557",
+    "claims/agency=ams/ams_2020_2021.parquet": "9ab1a5b25c89ed927b2368795499e78bf163244079b14f99bbc61de0d01ec742",
+    "claims/agency=ams/ams_2021_2022.parquet": "462cac38820f7d282ce426286a5a4610deae172f23ce8c98593774723d7fa79d",
+    "claims/agency=ams/ams_2022_2023.parquet": "5d2dc433b44e5f635a391c04c11ff0773dadfb32d70dd97245847adaa1dbb345",
+    "claims/agency=fsis/fsis_2018_2019.parquet": "8bd692ed4d2aa01a05c7ea510fb61e190a1d15831f2d80ddbea72904ad1cf0af",
+    "claims/agency=fsis/fsis_2019_2020.parquet": "81e4b634e7ad198d725c865f5ad2dec1c1f5badd03a3ba6f956a9c05c9f93d6b",
+    "claims/agency=fsis/fsis_2020_2021.parquet": "c0d56333d3b94ddd6658f96b82a55d8c608fd9631f2edc4e7e4eedc2386e44d0",
+    "claims/agency=fsis/fsis_2021_2022.parquet": "8297e043ff009e9165481ae875ce63fe4623a15222a7185d774fd01495f25bad",
+    "claims/agency=fsis/fsis_2022_2023.parquet": "6731da044280d6b80fcccbbf69df475583283596bc79a16488928024d3877426",
+    "comment_clusters/agency=ams/ams_2019_2020.parquet": "50d5b9b5583271e5a5fb6897756e424b8d23d209f054e72d23bcedda3c94a672",
+    "comment_clusters/agency=ams/ams_2020_2021.parquet": "91fb75502fb1ebf432871c4cc91bd7e81886b90f152586a5a6f3890c854ef621",
+    "comment_clusters/agency=ams/ams_2021_2022.parquet": "a2d267de63c0eb3d7669934ddba8f5003978a74f2158de60a5b0f6ff06614ccd",
+    "comment_clusters/agency=ams/ams_2022_2023.parquet": "363e59a9348e99ef965bd919c022fa00c4822367c605a965dadbfa2f6a58b292",
+    "comment_clusters/agency=fsis/fsis_2018_2019.parquet": "7f2587802b3b43a4c59eea7b33474839dfd076a63c4f7306bf7a80cc14c5237f",
+    "comment_clusters/agency=fsis/fsis_2019_2020.parquet": "0eada19407c44f5df68b6a489673773e40c5e71a95dc3877c3af7e2f08409a44",
+    "comment_clusters/agency=fsis/fsis_2020_2021.parquet": "b0ff64efb16152a2ca63b4a1ca307be87b13e75bc3928b9657a80cc966af9b6b",
+    "comment_clusters/agency=fsis/fsis_2021_2022.parquet": "2e8c3838bc08016e1acf1479f331bf10ad7ceb347dcbdf6f330a9d893e3c6fc0",
+    "comment_clusters/agency=fsis/fsis_2022_2023.parquet": "3ca62cc664ef3503cb8bdfdea80ccc740a521e079cf161bfa95f9bca2a21476e",
+    "comments/agency=ams/ams_2018_2019__000.parquet": "a5cd5c2998d5ac1b7dcd362598bdc0760abcb0c8f69e2bfd3031756619b1d4f0",
+    "comments/agency=ams/ams_2019_2020__000.parquet": "5ce431ef51837a65e54e8a5ca95c6934597bea557863208ad864ab90299789ae",
+    "comments/agency=ams/ams_2020_2021__000.parquet": "20b3c7533824e28ecfbc779797c3d2900b649835c8a19d73fb5894b2e6f93719",
+    "comments/agency=ams/ams_2021_2022__000.parquet": "7a5021a1b634b586b3ab4a11893c0231e11ad6aa02e7824df02f4d5b26899619",
+    "comments/agency=ams/ams_2022_2023__000.parquet": "b84378424083af65716268fbac695dab76e3252af03f2a54abc6a4d3f39a7f84",
+    "comments/agency=fsis/fsis_2017_2018__000.parquet": "4db2a2bc819c73f1457f463f9faaba2a5778f7fd9c1a5dcd6d226510c7408905",
+    "comments/agency=fsis/fsis_2018_2019__000.parquet": "36e022b09a8b1f0c66fc5695f8f6fa067fe45bd0ab60f28ba432a095fa26f025",
+    "comments/agency=fsis/fsis_2019_2020__000.parquet": "c4308d7255ef0da8854d2f55467a9ed244a78ac38a92c2222424c925b7e81d6c",
+    "comments/agency=fsis/fsis_2020_2021__000.parquet": "06ad2483fe59f7ad1a8aca6c597847edfde78cc8f218285123dff9625f38606c",
+    "comments/agency=fsis/fsis_2021_2022__000.parquet": "00c6062739886f0ef1e460f05d208bf9b76faacea2b63110c33f68a6abd8273b",
+    "comments/agency=fsis/fsis_2022_2023__000.parquet": "9a307bb995417ac7561ff3736aaec046ff01302887da0f33a53dba456b35c203",
+    "dockets.parquet": "5240088ed3619ce70cba4daa481b5ba551cc42fde17ad93b304d18b828e69df5",
+    "final_rules/agency=ams/ams_2016_2017.parquet": "9425ae71898e9e39ad400323ac7c827aebe9d3681f63c6abe17c371e78a47ae6",
+    "final_rules/agency=ams/ams_2017_2018.parquet": "a14ac3173a2367fc3216f436021736c82fcd27c552c594c3304ebc3390fc294a",
+    "final_rules/agency=ams/ams_2018_2019.parquet": "eff1468828d61ff9985499db41b6985d70362f87e49c965f9a8b89bb214fad09",
+    "final_rules/agency=ams/ams_2019_2020.parquet": "cbd82a3e2ef6928d0a930dd3767bbb5553f2caf120eaa7a18c7a2bbe9e250242",
+    "final_rules/agency=ams/ams_2020_2021.parquet": "89774143a98f50b2f5e95c55bdd06d64baafe16c907bb014dcc8c24fe99ba05f",
+    "final_rules/agency=ams/ams_2021_2022.parquet": "47a2af5da26c1eb805157021e51db8472f06a48e089e47ffd690486484491d8e",
+    "final_rules/agency=ams/ams_2022_2023.parquet": "2102eaed387170c0351879de1e170ecc9fa8792dd2179f15c8c3ac58280f0a00",
+    "final_rules/agency=ams/ams_2023_2024.parquet": "dcd568bbb470e97793844cbff205a125660b85db9c3d6fff4a1ffb538a16ee6c",
+    "final_rules/agency=ams/ams_2024_2025.parquet": "a6b7b0d6ca8863ebfbe3b4ca26225591c9291bb16711ef7f8a98ccd7457036e4",
+    "final_rules/agency=ams/ams_2025_2026.parquet": "00c8913503702aa1d230457db2dd7f617dd5720502234d59834e0b8f66281f1f",
+    "final_rules/agency=ams/ams_2026_2027.parquet": "1573cd1c1bc70cc8f59f5dbf7e65d66774869e4edff2190e7811088fd594653a",
+    "final_rules/agency=fsis/fsis_2016_2017.parquet": "d593dc187f6a0945615dce9d926c2f7964ea80fe3ff87cf3abc52b9b9e11d7fb",
+    "final_rules/agency=fsis/fsis_2017_2018.parquet": "24951fc1fab19a06f8a0ea23a86cdc7660acc063b1822c728e12570971d67b79",
+    "final_rules/agency=fsis/fsis_2018_2019.parquet": "f57b20f19f42246e4cbd4e208efbd2668affe289bc7a904cf9eb642be1ce958c",
+    "final_rules/agency=fsis/fsis_2019_2020.parquet": "7f79a2445bddfee5b86a3f0311bbc2494e97b8609f5215edc13ab56b2a2da86f",
+    "final_rules/agency=fsis/fsis_2020_2021.parquet": "52c90dcc045c8d9db372deeb9fa5b88e5b15a7339abb7172e2b4358d871ca39e",
+    "final_rules/agency=fsis/fsis_2021_2022.parquet": "ad9effba7c976e75a634f44c78c102366e379149addb64d8c8478153a47849c1",
+    "final_rules/agency=fsis/fsis_2022_2023.parquet": "845118db4d51f9bb072686b10110c0e804371f6f8bde9477f1c0621774924565",
+    "final_rules/agency=fsis/fsis_2023_2024.parquet": "3000308c33ba4eb071e4f6fe7564f20f6f7b41a870c3e7658e2d2da649f419f2",
+    "final_rules/agency=fsis/fsis_2024_2025.parquet": "b4df334b1d582caf0ad5fa8cda0c0bbe58dbe1506781e8e003a7edc72d65acea",
+    "final_rules/agency=fsis/fsis_2025_2026.parquet": "eeafa46f4be19d1568f35147ac447ad7a4a0d220d77ec4dcf31b359df3d0f8db",
+    "links/claim_to_proposed_provision/agency=ams/claim_to_proposed_provision.parquet": "27ce05e18f614ad9e17a31b483f229a97dfe2d28e81211db6501b2aa72cf9ceb",
+    "links/claim_to_proposed_provision/agency=fsis/claim_to_proposed_provision.parquet": "8ba5fc1a211a7d99f17e881875dffa84d205a63e73bee1d091549129a3962651",
+    "links/proposed_to_final_provision/agency=ams/proposed_to_final_provision.parquet": "2413524159f40bd7fcd176ea3bfc0c0f4dd00fe61d5d1eb54e332cdc2d881e76",
+    "links/proposed_to_final_provision/agency=fsis/proposed_to_final_provision.parquet": "2424fb5ea24a9f0f454b5e1159007ab24cc310e493e9ae1cd1507109e43b7fdc",
+    "links/response_to_comment/agency=ams/ams_2016_2017.parquet": "292c14b15b224f84ea5debbf3073d1642d34ad4bc8173e12085ec08e770526d9",
+    "links/response_to_comment/agency=ams/ams_2017_2018.parquet": "da1ca6e152d82217faadf47a0e9a31e5c64bdc1eb893028e532a64e77401341b",
+    "links/response_to_comment/agency=ams/ams_2018_2019.parquet": "93ac9778af7be771104d6f27e7e8b3d6d3e87d3acde531c3c77905c5610485ff",
+    "links/response_to_comment/agency=ams/ams_2020_2021.parquet": "70b9c010892051df7334aec4c734166ef4fc2d3d0a9998d7df4c05a7efddaba0",
+    "links/response_to_comment/agency=ams/ams_2021_2022.parquet": "69ddc03605c65ec24a16fe2b266951ca0f9567d4a3c04a6f86c502e86f8babf5",
+    "links/response_to_comment/agency=ams/ams_2022_2023.parquet": "eaf13d10fdf5387e71ce9f685332cbda4c35c089dd7a5529b800a4a0c6b2c6c2",
+    "links/response_to_comment/agency=ams/ams_2024_2025.parquet": "8b7f224fd4b69fc1e1a303390c49cee6a02d62c9301e144eef2f273f726a79c5",
+    "links/response_to_comment/agency=fsis/fsis_2016_2017.parquet": "f0ac5a88f44edd363fcfc496f5cc119156d95d1c30ac05fb4aedfed2b7e5887b",
+    "links/response_to_comment/agency=fsis/fsis_2017_2018.parquet": "2911115dc7bbdd1115a0aabac566a0051a2f3f2cdf4036cc4dab069d68e04b93",
+    "links/response_to_comment/agency=fsis/fsis_2018_2019.parquet": "b113366ebad7cfc1a2e7fe818cd133fea072dcd35883e331abe5449fa0c99f3d",
+    "links/response_to_comment/agency=fsis/fsis_2019_2020.parquet": "3b3908a26d67d1b8b45f1896f3cbee277bd24fa80132d495bf5696fd46c8d224",
+    "links/response_to_comment/agency=fsis/fsis_2020_2021.parquet": "a2a1ce618bcf9e9e74ff80866237632e4be250f14e46d01728aafe9558d2129c",
+    "links/response_to_comment/agency=fsis/fsis_2021_2022.parquet": "a672af775d6a8df38d5379249d24045d7e8cdb603f2378fc9d5a50441c5e348d",
+    "links/response_to_comment/agency=fsis/fsis_2022_2023.parquet": "ace91d117e44ce158360901d3e3922f38cf4a7c78705f01228707a630ba59033",
+    "links/response_to_comment/agency=fsis/fsis_2023_2024.parquet": "3690d1276bb3f6f7e9870db45328b8d40cbb45ca999c0331ed5350ec55814b30",
+    "links/response_to_comment/agency=fsis/fsis_2024_2025.parquet": "d87a30a99825a176284dbbf53112ca9c6827e61da6d487e3d2d6317662f88df1",
+    "links/response_to_comment/agency=fsis/fsis_2025_2026.parquet": "c9f9784f4cb2d9644c8459c5f17c5c30073fb77e99aa9029cddbe3fc4c277eb7",
+    "proposals/agency=ams/ams_2016_2017.parquet": "4c455bb0973e7393a11fbf381bab962a67848ce70b98237a2c7e21279a585e99",
+    "proposals/agency=ams/ams_2017_2018.parquet": "913e7d848e85cc4912de9540badba31d45531faaac6cf020e15a488d8f61affd",
+    "proposals/agency=ams/ams_2018_2019.parquet": "82c6c4cd4442f00f5f3fd6f478b0f869a9f8acacf95576d9a71f4507fc17eb1a",
+    "proposals/agency=ams/ams_2019_2020.parquet": "131a48888f94b6ba2c544867dcf8a6e20e631b75530d4ddfa04eba3aa8b5ca31",
+    "proposals/agency=ams/ams_2020_2021.parquet": "b308438ec0965f223e9d8a3c08cc4411038d0020d6801d28424fadbbba714983",
+    "proposals/agency=ams/ams_2021_2022.parquet": "26f17448b24a9ee910f4350be45937d9a7522173e6e4f8ec293b23270793af1a",
+    "proposals/agency=ams/ams_2022_2023.parquet": "d449453541ae3a4e33810f4b18c2cc69ebca58a66e5a72e21f7699160535e69f",
+    "proposals/agency=ams/ams_2023_2024.parquet": "9f00074ef075755715f34927a3730979701ac9d7607ce52e39cf5d168654b662",
+    "proposals/agency=ams/ams_2024_2025.parquet": "09e37c185b6842fd22c931399b94cbf459103d3af643e9df9504cd4b6825ecb1",
+    "proposals/agency=ams/ams_2025_2026.parquet": "fbff81ec5f2bbae5a90427e2ef8155283fd27a76751c78d3e5cc2c74ea2929c3",
+    "proposals/agency=ams/ams_2026_2027.parquet": "6a6dfac74ee85c1e37895e307efdb9a0a0d3ecc073d74a9df6411794938e0a63",
+    "proposals/agency=fsis/fsis_2016_2017.parquet": "dd29f97cc1fcd4013b59a683650c3d5cbceab5e211630aa7f74c95ae6b3349c5",
+    "proposals/agency=fsis/fsis_2017_2018.parquet": "8088f7e4a21b51a885d2d6637fad3d96413498f0ae60ef028f03165da13ec02b",
+    "proposals/agency=fsis/fsis_2018_2019.parquet": "ae5318bfad7f74b369d106efc7a67263c9b09a1d269a4e1e53628c02844902df",
+    "proposals/agency=fsis/fsis_2019_2020.parquet": "df253d6253ab7df40dbcb94f483d42875dccece680a0bdbeb2a037e5e18472f9",
+    "proposals/agency=fsis/fsis_2020_2021.parquet": "ac4c64c282e70f35cc5ae3725453a7ffca20b893e0fa14e5279c4edef56765ec",
+    "proposals/agency=fsis/fsis_2021_2022.parquet": "8b39f0c497fd8a6d084d8ffbe6801586e2fcf571ff67c277715050845202630b",
+    "proposals/agency=fsis/fsis_2022_2023.parquet": "e9785e01535af64803051bd2e1fb827e3109a148a617f632f5ed032608ab355e",
+    "proposals/agency=fsis/fsis_2023_2024.parquet": "dc46e454a5f6d44445c81c862270fb2a28b15c25fcb393df4bc4dbd0211aef0a",
+    "proposals/agency=fsis/fsis_2024_2025.parquet": "3f2a2c287852225dd79fd26799c8965676a9b6e75c7bb13d8e10e4b9c50c6fef",
+    "proposals/agency=fsis/fsis_2025_2026.parquet": "b9b76b2b6a6ef94d7654ca7b4dbb95b013249b80512de07da976bf29f2288b40",
+    "proposals/agency=fsis/fsis_2026_2027.parquet": "c0f36b94ed6a09f7090c1192f8bcd50c8d6582d0a5af65ca840e995c372f0439",
+    "provisions/final/agency=ams/units.parquet": "5b43f5f36c8df4aa297f4d15ef7ef241a42f084a10af935af6a01ef9dd99d73f",
+    "provisions/final/agency=fsis/units.parquet": "0208b2fdd7f9abe8bbafa660c0101963433e8fa88519e850a12595e5c2465c58",
+    "provisions/proposed/agency=ams/units.parquet": "dd32c218973766d1897efa04c4bca2881040d6f78fd9410d411bddcc51379aa2",
+    "provisions/proposed/agency=fsis/units.parquet": "6a08d06ab11cd02163e7d32bc1a0b77bba7be81c0ba31ffb7feb97562d786988",
+    "responses/agency=ams/ams_2016_2017.parquet": "23ea44159d96b1fe10ad46075450c28563b1809c4ddd7d7d72c9c16d5cf91592",
+    "responses/agency=ams/ams_2017_2018.parquet": "d9ac0bb0842e409e3623f143477b2ec91fa82f8a1d680bb7da10f1af591ac69e",
+    "responses/agency=ams/ams_2018_2019.parquet": "800854665c0bcd76dd33d4f242c88501e5c779c52c733cd96d14df9164900fbd",
+    "responses/agency=ams/ams_2019_2020.parquet": "d022a88d1439bb189496b17602949df658f6d807d1680964b17a3ff8dc257882",
+    "responses/agency=ams/ams_2020_2021.parquet": "4ba8b70aa8f6e2c50db99b6615962cf440a2699239109941c46284bdf029e041",
+    "responses/agency=ams/ams_2021_2022.parquet": "a99eee81b0c30a9b3d37a457d7e7ec0b792f9972c2bb72ce0ccf1434e3bf72e2",
+    "responses/agency=ams/ams_2022_2023.parquet": "4e6afe110d7b756ac40447b0e8de760e20579864a6398a81961f5e2e8fec817c",
+    "responses/agency=ams/ams_2023_2024.parquet": "d61894ec675dd68f0735a55e42078a098f15dfd3208de682cd2c96f886320f7c",
+    "responses/agency=ams/ams_2024_2025.parquet": "08c6e0a8c055defbaaa79a126aea84b9eb6789015e8461f6805e2b8773f43b1d",
+    "responses/agency=ams/ams_2025_2026.parquet": "3c1f5092b3ab60106296d91b899f713cd4ee37de4d9a6e87f804b564c3a1059b",
+    "responses/agency=fsis/fsis_2016_2017.parquet": "caa66df00bbaa459333a2615b36e67b5ed69733c8b0378f320b5ff3c29f6ae55",
+    "responses/agency=fsis/fsis_2017_2018.parquet": "504c2f51fe6d70bd61addcab082eeed31cf8e411516a1533dff83ec63d181aac",
+    "responses/agency=fsis/fsis_2018_2019.parquet": "c95beff912c11a7e1c04cd14a340765bed64be4a4c42c39c304cb622e0571dd9",
+    "responses/agency=fsis/fsis_2019_2020.parquet": "9933caa9ad68f7da48c81fc3b1b3c6a82b65c396b485b1acbe6947225a5e1988",
+    "responses/agency=fsis/fsis_2020_2021.parquet": "f5f354280cb7ead0ce41f2f07b9d25b2914d24499fb13471bdf40dae165690c0",
+    "responses/agency=fsis/fsis_2021_2022.parquet": "b762bae922700357254b3c0811302a4703e4f5b28319b2564370571af40c4a8f",
+    "responses/agency=fsis/fsis_2022_2023.parquet": "f3c594be37fa12b25b00d7405ed5a695e33be6035c80a5f67d336a96eaba004a",
+    "responses/agency=fsis/fsis_2023_2024.parquet": "cbe97d97a5056392dffb006edc4421382428627716692bdeae35158bb9f40bfe",
+    "responses/agency=fsis/fsis_2024_2025.parquet": "837250baa9a578c391320f53cc8769ce5ea737accfe1d36d4c3ff2dcd20b97aa",
+    "responses/agency=fsis/fsis_2025_2026.parquet": "3dcdee78a7adaf571a109e7e1dac62e7443a81f7b63809fce6b895b3b529e48d"
+  }
+}

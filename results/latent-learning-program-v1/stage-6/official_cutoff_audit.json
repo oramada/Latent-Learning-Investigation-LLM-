@@ -1,0 +1,701 @@
+{
+  "rows": [
+    {
+      "corpus_cutoff": "2021-04-02",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-FGIS-20-0001",
+      "official_close": "2021-04-01",
+      "official_close_source": "2021-03537",
+      "proposal": {
+        "comments_close_on": "2021-04-01",
+        "dates": "Comments must be received on or before April 1, 2021.",
+        "docket_ids": [
+          "Doc. No. AMS-FGIS-20-0001"
+        ],
+        "document_number": "2021-03537",
+        "html_url": "https://www.federalregister.gov/documents/2021/03/02/2021-03537/fees-for-supervision-of-official-inspection-and-weighing-services-performed-by-delegated-states",
+        "publication_date": "2021-03-02",
+        "regulation_id_numbers": [
+          "0581-AD94"
+        ],
+        "title": "Fees for Supervision of Official Inspection and Weighing Services Performed by Delegated States and/or Designated Agencies, Miscellaneous Fees for Other Services, and Removal of Specific Fee References",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2021-03537",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-03-14",
+      "docket_id": "AMS-FTPP-18-0101",
+      "proposal": {
+        "comments_close_on": "2020-03-13",
+        "dates": "Comments on the proposed rule must be received by March 13, 2020.",
+        "docket_ids": [
+          "Document Number AMS-FTTP-18-0101"
+        ],
+        "document_number": "2020-00152",
+        "html_url": "https://www.federalregister.gov/documents/2020/01/13/2020-00152/undue-and-unreasonable-preferences-and-advantages-under-the-packers-and-stockyards-act",
+        "publication_date": "2020-01-13",
+        "regulation_id_numbers": [
+          "0581-AD81"
+        ],
+        "title": "Undue and Unreasonable Preferences and Advantages Under the Packers and Stockyards Act",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-00152",
+      "related_document_count": 1,
+      "status": "unknown: official proposal, docket, or cutoff missing"
+    },
+    {
+      "corpus_cutoff": "2022-07-06",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-FTPP-21-0015",
+      "official_close": "2022-06-06",
+      "official_close_source": "2022-09485",
+      "proposal": {
+        "comments_close_on": "2022-06-06",
+        "dates": "Comments received by June 6, 2022 will be considered prior to issuance of a final rule. Pursuant to the Paperwork Reduction Act (PRA), comments on the information collection burden must be received by July 5, 2022.",
+        "docket_ids": [
+          "Doc. No. AMS-FTPP-21-0015"
+        ],
+        "document_number": "2022-09485",
+        "html_url": "https://www.federalregister.gov/documents/2022/05/05/2022-09485/preserving-trust-benefits-under-the-packers-and-stockyards-act",
+        "publication_date": "2022-05-05",
+        "regulation_id_numbers": [
+          "0581-AE01"
+        ],
+        "title": "Preserving Trust Benefits Under the Packers and Stockyards Act",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2022-09485",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-05-25",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-LP-18-0095",
+      "official_close": "2019-05-24",
+      "official_close_source": "2019-04600",
+      "proposal": {
+        "comments_close_on": "2019-05-24",
+        "dates": "Comments must be received by May 24, 2019.",
+        "docket_ids": [
+          "Doc. #AMS-LP-18-0095"
+        ],
+        "document_number": "2019-04600",
+        "html_url": "https://www.federalregister.gov/documents/2019/03/25/2019-04600/proposed-amendments-to-regulations-governing-voluntary-grading-of-meats-prepared-meats-meat-products",
+        "publication_date": "2019-03-25",
+        "regulation_id_numbers": [],
+        "title": "Proposed Amendments to Regulations Governing Voluntary Grading of Meats, Prepared Meats, Meat Products, Shell Eggs, Poultry Products, and Rabbit Products",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-04600",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-06-09",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-LP-19-0113",
+      "official_close": "2020-06-08",
+      "official_close_source": "2020-09010",
+      "proposal": {
+        "comments_close_on": "2020-06-08",
+        "dates": "Submit comments on or before June 8, 2020.",
+        "docket_ids": [
+          "Document No. AMS-LP-19-0113"
+        ],
+        "document_number": "2020-09010",
+        "html_url": "https://www.federalregister.gov/documents/2020/05/07/2020-09010/egg-research-and-promotion-reapportionment",
+        "publication_date": "2020-05-07",
+        "regulation_id_numbers": [],
+        "title": "Egg Research and Promotion; Reapportionment",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-09010",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2021-06-15",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-LP-20-0085",
+      "official_close": "2021-06-14",
+      "official_close_source": "2021-07721",
+      "proposal": {
+        "comments_close_on": "2021-06-14",
+        "dates": "Submit comments on or before June 14, 2021.",
+        "docket_ids": [
+          "Document No. AMS-LP-20-0085"
+        ],
+        "document_number": "2021-07721",
+        "html_url": "https://www.federalregister.gov/documents/2021/04/15/2021-07721/soybean-promotion-and-research-adjusting-representation-on-the-united-soybean-board",
+        "publication_date": "2021-04-15",
+        "regulation_id_numbers": [],
+        "title": "Soybean Promotion and Research: Adjusting Representation on the United Soybean Board",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2021-07721",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2022-08-20",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-LP-22-0032",
+      "official_close": "2022-08-19",
+      "official_close_source": "2022-15266",
+      "proposal": {
+        "comments_close_on": "2022-08-19",
+        "dates": "Comments must be received by August 19, 2022.",
+        "docket_ids": [
+          "Doc. No. AMS-LP-22-0032"
+        ],
+        "document_number": "2022-15266",
+        "html_url": "https://www.federalregister.gov/documents/2022/07/20/2022-15266/pork-promotion-research-and-consumer-information-order-decrease-in-assessment-rate-and-importer",
+        "publication_date": "2022-07-20",
+        "regulation_id_numbers": [],
+        "title": "Pork Promotion, Research, and Consumer Information Order-Decrease in Assessment Rate and Importer Assessments",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2022-15266",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-10-06",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-17-0065",
+      "official_close": "2020-10-05",
+      "official_close_source": "2020-14581",
+      "proposal": {
+        "comments_close_on": "2020-10-05",
+        "dates": "Send comments on or before October 5, 2020.",
+        "docket_ids": [
+          "Document Number AMS-NOP-17-0065",
+          "NOP-17-02"
+        ],
+        "document_number": "2020-14581",
+        "html_url": "https://www.federalregister.gov/documents/2020/08/05/2020-14581/national-organic-program-strengthening-organic-enforcement",
+        "publication_date": "2020-08-05",
+        "regulation_id_numbers": [
+          "0581-AD09"
+        ],
+        "title": "National Organic Program; Strengthening Organic Enforcement",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-14581",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-04-17",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-18-0051",
+      "official_close": "2019-04-16",
+      "official_close_source": "2019-02518",
+      "proposal": {
+        "comments_close_on": "2019-04-16",
+        "dates": "Comments must be received by April 16, 2019.",
+        "docket_ids": [
+          "Document Number AMS-NOP-18-0051",
+          "NOP-18-02"
+        ],
+        "document_number": "2019-02518",
+        "html_url": "https://www.federalregister.gov/documents/2019/02/15/2019-02518/national-organic-program-proposed-amendments-to-the-national-list-of-allowed-and-prohibited",
+        "publication_date": "2019-02-15",
+        "regulation_id_numbers": [
+          "0581 AD80"
+        ],
+        "title": "National Organic Program; Proposed Amendments to the National List of Allowed and Prohibited Substances for April 2018 NOSB Recommendations (Crops and Handling)",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-02518",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-12-18",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-19-0023",
+      "official_close": "2019-12-17",
+      "official_close_source": "2019-22639",
+      "proposal": {
+        "comments_close_on": "2019-12-17",
+        "dates": "Comments must be received by December 17, 2019.",
+        "docket_ids": [
+          "Document Number AMS-NOP-19-0023",
+          "NOP-19-01"
+        ],
+        "document_number": "2019-22639",
+        "html_url": "https://www.federalregister.gov/documents/2019/10/18/2019-22639/national-organic-program-proposed-amendments-to-the-national-list-of-allowed-and-prohibited",
+        "publication_date": "2019-10-18",
+        "regulation_id_numbers": [
+          "0581 AD83"
+        ],
+        "title": "National Organic Program; Proposed Amendments to the National List of Allowed and Prohibited Substances per October 2018 NOSB Recommendations (Crops and Handling)",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-22639",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-08-08",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-19-0053",
+      "official_close": "2020-08-07",
+      "official_close_source": "2020-11840",
+      "proposal": {
+        "comments_close_on": "2020-08-07",
+        "dates": "Comments must be received by August 7, 2020.",
+        "docket_ids": [
+          "Document Number AMS-NOP-19-0053",
+          "NOP-19-02"
+        ],
+        "document_number": "2020-11840",
+        "html_url": "https://www.federalregister.gov/documents/2020/06/08/2020-11840/national-organic-program-proposed-amendments-to-the-national-list-of-allowed-and-prohibited",
+        "publication_date": "2020-06-08",
+        "regulation_id_numbers": [
+          "0581-AD92"
+        ],
+        "title": "National Organic Program; Proposed Amendments to the National List of Allowed and Prohibited Substances per April 2019 NOSB Recommendations (Livestock and Handling)",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-11840",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2021-05-25",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-19-0102",
+      "official_close": "2021-05-24",
+      "official_close_source": "2021-05700",
+      "proposal": {
+        "comments_close_on": "2021-05-24",
+        "dates": "Comments must be received by May 24, 2021.",
+        "docket_ids": [
+          "Document Number AMS-NOP-19-0102",
+          "NOP-19-05"
+        ],
+        "document_number": "2021-05700",
+        "html_url": "https://www.federalregister.gov/documents/2021/03/25/2021-05700/national-organic-program-national-list-of-allowed-and-prohibited-substances-crops-and-handling-from",
+        "publication_date": "2021-03-25",
+        "regulation_id_numbers": [
+          "0581-AD93"
+        ],
+        "title": "National Organic Program; National List of Allowed and Prohibited Substances-Crops and Handling From October 2019 NOSB",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2021-05700",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2021-10-26",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-19-0106",
+      "official_close": "2021-10-25",
+      "official_close_source": "2021-17835",
+      "proposal": {
+        "comments_close_on": "2021-10-25",
+        "dates": "Send comments on or before October 25, 2021.",
+        "docket_ids": [
+          "Document Number: AMS-NOP-19-0106",
+          "NOP-19-03"
+        ],
+        "document_number": "2021-17835",
+        "html_url": "https://www.federalregister.gov/documents/2021/08/24/2021-17835/national-organic-program-national-list-of-allowed-and-prohibited-substances-2022-sunset",
+        "publication_date": "2021-08-24",
+        "regulation_id_numbers": [
+          "0581-AD98"
+        ],
+        "title": "National Organic Program; National List of Allowed and Prohibited Substances (2022 Sunset)",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2021-17835",
+      "related_document_count": 3,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2022-04-05",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-NOP-21-0060",
+      "official_close": "2022-04-04",
+      "official_close_source": "2022-01915",
+      "proposal": {
+        "comments_close_on": "2022-04-04",
+        "dates": "Send comment on or before April 4, 2022.",
+        "docket_ids": [
+          "Document Number AMS-NOP-21-0060",
+          "NOP-21-02"
+        ],
+        "document_number": "2022-01915",
+        "html_url": "https://www.federalregister.gov/documents/2022/02/01/2022-01915/national-organic-program-proposed-amendments-to-the-national-list-of-allowed-and-prohibited",
+        "publication_date": "2022-02-01",
+        "regulation_id_numbers": [
+          "0581-AE11"
+        ],
+        "title": "National Organic Program; Proposed Amendments to the National List of Allowed and Prohibited Substances per October 2020 and April 2021 NOSB Recommendations (Handling, Crop)",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2022-01915",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-03-14",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-18-0009",
+      "official_close": "2019-03-13",
+      "official_close_source": "2019-01727",
+      "proposal": {
+        "comments_close_on": "2019-03-13",
+        "dates": "Comments must be received by March 13, 2019.",
+        "docket_ids": [
+          "Document Number AMS-SC-18-0009"
+        ],
+        "document_number": "2019-01727",
+        "html_url": "https://www.federalregister.gov/documents/2019/02/11/2019-01727/mushroom-promotion-research-and-consumer-information-order-reallocation-of-council-membership",
+        "publication_date": "2019-02-11",
+        "regulation_id_numbers": [],
+        "title": "Mushroom Promotion, Research, and Consumer Information Order; Reallocation of Council Membership",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-01727",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-04-21",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-18-0062",
+      "official_close": "2020-04-20",
+      "official_close_source": "2020-02952",
+      "proposal": {
+        "comments_close_on": "2020-04-20",
+        "dates": "Comments must be received by April 20, 2020. Pursuant to the Paperwork Reduction Act, comments on the information collection burden that would result from this rulemaking must be received by April 20, 2020.",
+        "docket_ids": [
+          "Doc. #AMS-SC-18-0062",
+          "SC18-062-1 PR"
+        ],
+        "document_number": "2020-02952",
+        "html_url": "https://www.federalregister.gov/documents/2020/02/19/2020-02952/quality-systems-verification-programs",
+        "publication_date": "2020-02-19",
+        "regulation_id_numbers": [],
+        "title": "Quality Systems Verification Programs",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-02952",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-05-14",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-18-0072",
+      "official_close": "2019-05-13",
+      "official_close_source": "2019-07317",
+      "proposal": {
+        "comments_close_on": "2019-05-13",
+        "dates": "Comments must be received by May 13, 2019.",
+        "docket_ids": [
+          "Document Number AMS-SC-18-0072"
+        ],
+        "document_number": "2019-07317",
+        "html_url": "https://www.federalregister.gov/documents/2019/04/12/2019-07317/paper-and-paper-based-packaging-promotion-research-and-information-order-change-in-membership-and",
+        "publication_date": "2019-04-12",
+        "regulation_id_numbers": [],
+        "title": "Paper and Paper-Based Packaging Promotion, Research and Information Order; Change in Membership and Nominations",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-07317",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-05-17",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-18-0075",
+      "official_close": "2019-05-16",
+      "official_close_source": "2019-07530",
+      "proposal": {
+        "comments_close_on": "2019-05-16",
+        "dates": "Comments must be received by May 16, 2019.",
+        "docket_ids": [
+          "Doc. No. AMS-SC-18-0075",
+          "SC19-966-1 PR"
+        ],
+        "document_number": "2019-07530",
+        "html_url": "https://www.federalregister.gov/documents/2019/04/16/2019-07530/tomatoes-grown-in-florida-modification-of-handling-regulations",
+        "publication_date": "2019-04-16",
+        "regulation_id_numbers": [],
+        "title": "Tomatoes Grown in Florida; Modification of Handling Regulations",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-07530",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-07-02",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-19-0026",
+      "official_close": "2019-07-01",
+      "official_close_source": "2019-11207",
+      "proposal": {
+        "comments_close_on": "2019-07-01",
+        "dates": "Comments must be received by July 1, 2019.",
+        "docket_ids": [
+          "Doc. No. AMS-SC-19-0026",
+          "SC19-985-2 PR"
+        ],
+        "document_number": "2019-11207",
+        "html_url": "https://www.federalregister.gov/documents/2019/05/30/2019-11207/marketing-order-regulating-the-handling-of-spearmint-oil-produced-in-the-far-west-increased",
+        "publication_date": "2019-05-30",
+        "regulation_id_numbers": [],
+        "title": "Marketing Order Regulating the Handling of Spearmint Oil Produced in the Far West; Increased Assessment Rate",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-11207",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-12-21",
+      "docket_id": "AMS-SC-19-0029",
+      "proposal": {
+        "comments_close_on": "2019-12-20",
+        "dates": "Comments must be received by December 20, 2019.",
+        "docket_ids": [
+          "Doc. No. AMS-SC19-0029, SC19-986-2 PR"
+        ],
+        "document_number": "2019-25083",
+        "html_url": "https://www.federalregister.gov/documents/2019/11/20/2019-25083/pecans-grown-in-the-states-of-alabama-arkansas-arizona-california-florida-georgia-kansas-louisiana",
+        "publication_date": "2019-11-20",
+        "regulation_id_numbers": [],
+        "title": "Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas; Reporting Requirements",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-25083",
+      "related_document_count": 0,
+      "status": "unknown: source fetch or schema error (KeyError)"
+    },
+    {
+      "corpus_cutoff": "2020-01-03",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-19-0073",
+      "official_close": "2020-01-02",
+      "official_close_source": "2019-25936",
+      "proposal": {
+        "comments_close_on": "2020-01-02",
+        "dates": "Comments must be received by January 2, 2020.",
+        "docket_ids": [
+          "Document Number AMS-SC-19-0073"
+        ],
+        "document_number": "2019-25936",
+        "html_url": "https://www.federalregister.gov/documents/2019/12/02/2019-25936/peanut-promotion-research-and-information-order-amendment-to-primary-peanut-producing-states-and",
+        "publication_date": "2019-12-02",
+        "regulation_id_numbers": [],
+        "title": "Peanut Promotion, Research, and Information Order; Amendment to Primary Peanut-Producing States and Adjustment of Membership",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-25936",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-04-23",
+      "docket_id": "AMS-SC-19-0100",
+      "proposal": {
+        "comments_close_on": "2020-04-22",
+        "dates": "Comments must be received by April 22, 2020.",
+        "docket_ids": [
+          "Doc. No. AMS-SC-19-100",
+          "SC-20-930-1 PR"
+        ],
+        "document_number": "2020-05825",
+        "html_url": "https://www.federalregister.gov/documents/2020/03/23/2020-05825/tart-cherries-grown-in-the-states-of-michigan-et-al-free-and-restricted-percentages-for-the-2019-20",
+        "publication_date": "2020-03-23",
+        "regulation_id_numbers": [],
+        "title": "Tart Cherries Grown in the States of Michigan, et al.; Free and Restricted Percentages for the 2019-20 Crop Year",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-05825",
+      "related_document_count": 1,
+      "status": "unknown: official proposal, docket, or cutoff missing"
+    },
+    {
+      "corpus_cutoff": "2020-05-28",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-19-0109",
+      "official_close": "2020-05-27",
+      "official_close_source": "2020-08395",
+      "proposal": {
+        "comments_close_on": "2020-05-27",
+        "dates": "Comments must be received by May 27, 2020.",
+        "docket_ids": [
+          "Document Number AMS-SC-19-0109"
+        ],
+        "document_number": "2020-08395",
+        "html_url": "https://www.federalregister.gov/documents/2020/04/27/2020-08395/watermelon-research-and-promotion-plan-realignment",
+        "publication_date": "2020-04-27",
+        "regulation_id_numbers": [],
+        "title": "Watermelon Research and Promotion Plan; Realignment",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-08395",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-11-24",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-20-0013",
+      "official_close": "2020-11-23",
+      "official_close_source": "2020-19031",
+      "proposal": {
+        "comments_close_on": "2020-11-23",
+        "dates": "Comments must be received by November 23, 2020. Pursuant to the Paperwork Reduction Act (PRA), comments on the information collection burden that would result from this proposal must be received by November 23, 2020.",
+        "docket_ids": [
+          "Document Number AMS-SC-20-0013",
+          "PR-A1"
+        ],
+        "document_number": "2020-19031",
+        "html_url": "https://www.federalregister.gov/documents/2020/09/22/2020-19031/pecan-research-promotion-and-information-order",
+        "publication_date": "2020-09-22",
+        "regulation_id_numbers": [],
+        "title": "Pecan Research, Promotion, and Information Order",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-19031",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-10-14",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-20-0014",
+      "official_close": "2020-10-13",
+      "official_close_source": "2020-16554",
+      "proposal": {
+        "comments_close_on": "2020-10-13",
+        "dates": "Comments must be received by October 13, 2020.",
+        "docket_ids": [
+          "Document Number AMS-SC-20-0014"
+        ],
+        "document_number": "2020-16554",
+        "html_url": "https://www.federalregister.gov/documents/2020/08/13/2020-16554/softwood-lumber-research-promotion-consumer-education-and-industry-information-order-assessment-rate",
+        "publication_date": "2020-08-13",
+        "regulation_id_numbers": [],
+        "title": "Softwood Lumber Research, Promotion, Consumer Education and Industry Information Order; Assessment Rate Increase",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-16554",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2022-08-17",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-SC-21-0098",
+      "official_close": "2022-08-16",
+      "official_close_source": "2022-13004",
+      "proposal": {
+        "comments_close_on": "2022-08-16",
+        "dates": "Comments must be received by August 16, 2022.",
+        "docket_ids": [
+          "Doc. No. AMS-SC-21-0098",
+          "SC21-920-1 PR"
+        ],
+        "document_number": "2022-13004",
+        "html_url": "https://www.federalregister.gov/documents/2022/06/17/2022-13004/california-and-imported-kiwifruit-handling-regulations",
+        "publication_date": "2022-06-17",
+        "regulation_id_numbers": [],
+        "title": "California and Imported Kiwifruit; Handling Regulations",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2022-13004",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2019-09-11",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-ST-19-0004",
+      "official_close": "2019-09-10",
+      "official_close_source": "2019-14799",
+      "proposal": {
+        "comments_close_on": "2019-09-10",
+        "dates": "Comments on the proposed rule must be received by September 10, 2019.",
+        "docket_ids": [
+          "Document Number AMS-ST-19-0004"
+        ],
+        "document_number": "2019-14799",
+        "html_url": "https://www.federalregister.gov/documents/2019/07/12/2019-14799/regulations-and-procedures-under-the-plant-variety-protection-act",
+        "publication_date": "2019-07-12",
+        "regulation_id_numbers": [
+          "0581-AD86"
+        ],
+        "title": "Regulations and Procedures Under the Plant Variety Protection Act",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2019-14799",
+      "related_document_count": 2,
+      "status": "verified"
+    },
+    {
+      "corpus_cutoff": "2020-03-28",
+      "corpus_matches_official_close": false,
+      "deadline_candidates": [],
+      "docket_id": "AMS-ST-19-0039",
+      "official_close": "2020-03-27",
+      "official_close_source": "2020-00400",
+      "proposal": {
+        "comments_close_on": "2020-03-27",
+        "dates": "Comments must be received by March 27, 2020.",
+        "docket_ids": [
+          "Doc. No. AMS-ST-19-0039"
+        ],
+        "document_number": "2020-00400",
+        "html_url": "https://www.federalregister.gov/documents/2020/01/27/2020-00400/revisions-to-the-federal-seed-act-regulations",
+        "publication_date": "2020-01-27",
+        "regulation_id_numbers": [],
+        "title": "Revisions to the Federal Seed Act Regulations",
+        "type": "Proposed Rule"
+      },
+      "proposed_fr": "2020-00400",
+      "related_document_count": 3,
+      "status": "verified"
+    }
+  ],
+  "source": "https://www.federalregister.gov/developers/documentation/api/v1",
+  "verified": 25
+}

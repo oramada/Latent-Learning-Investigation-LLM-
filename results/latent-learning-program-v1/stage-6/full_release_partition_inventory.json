@@ -1,0 +1,1868 @@
+{
+  "revision": "dc976435239df57b06b8e12553d771afda2d3078",
+  "partitions": {
+    "comments/ams": {
+      "bytes": 94949208,
+      "files": [
+        {
+          "path": "comments/agency=ams/ams_2016_2017__000.parquet",
+          "size": 13285984
+        },
+        {
+          "path": "comments/agency=ams/ams_2017_2018__000.parquet",
+          "size": 14984806
+        },
+        {
+          "path": "comments/agency=ams/ams_2018_2019__000.parquet",
+          "size": 20522935
+        },
+        {
+          "path": "comments/agency=ams/ams_2019_2020__000.parquet",
+          "size": 5673400
+        },
+        {
+          "path": "comments/agency=ams/ams_2020_2021__000.parquet",
+          "size": 9078760
+        },
+        {
+          "path": "comments/agency=ams/ams_2021_2022__000.parquet",
+          "size": 7259029
+        },
+        {
+          "path": "comments/agency=ams/ams_2022_2023__000.parquet",
+          "size": 10866835
+        },
+        {
+          "path": "comments/agency=ams/ams_2023_2024__000.parquet",
+          "size": 2098394
+        },
+        {
+          "path": "comments/agency=ams/ams_2024_2025__000.parquet",
+          "size": 7423529
+        },
+        {
+          "path": "comments/agency=ams/ams_2025_2026__000.parquet",
+          "size": 3683773
+        },
+        {
+          "path": "comments/agency=ams/ams_2026_2027__000.parquet",
+          "size": 71763
+        }
+      ]
+    },
+    "comments/aphis": {
+      "bytes": 167879786,
+      "files": [
+        {
+          "path": "comments/agency=aphis/aphis_2016_2017__000.parquet",
+          "size": 32125041
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2017_2018__000.parquet",
+          "size": 20863686
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2018_2019__000.parquet",
+          "size": 11161611
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2019_2020__000.parquet",
+          "size": 13712819
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2020_2021__000.parquet",
+          "size": 12886031
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2021_2022__000.parquet",
+          "size": 23005275
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2022_2023__000.parquet",
+          "size": 9432201
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2023_2024__000.parquet",
+          "size": 21001926
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2024_2025__000.parquet",
+          "size": 7156550
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2025_2026__000.parquet",
+          "size": 16387820
+        },
+        {
+          "path": "comments/agency=aphis/aphis_2026_2027__000.parquet",
+          "size": 146826
+        }
+      ]
+    },
+    "comments/fsis": {
+      "bytes": 36083797,
+      "files": [
+        {
+          "path": "comments/agency=fsis/fsis_2016_2017__000.parquet",
+          "size": 8590030
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2017_2018__000.parquet",
+          "size": 3028679
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2018_2019__000.parquet",
+          "size": 12024870
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2019_2020__000.parquet",
+          "size": 376938
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2020_2021__000.parquet",
+          "size": 1639928
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2021_2022__000.parquet",
+          "size": 2056804
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2022_2023__000.parquet",
+          "size": 1173915
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2023_2024__000.parquet",
+          "size": 1435898
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2024_2025__000.parquet",
+          "size": 1939426
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2025_2026__000.parquet",
+          "size": 3464769
+        },
+        {
+          "path": "comments/agency=fsis/fsis_2026_2027__000.parquet",
+          "size": 352540
+        }
+      ]
+    },
+    "comments/noaa": {
+      "bytes": 251858215,
+      "files": [
+        {
+          "path": "comments/agency=noaa/noaa_2016_2017__000.parquet",
+          "size": 20224412
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2017_2018__000.parquet",
+          "size": 33153102
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2017_2018__001.parquet",
+          "size": 10767789
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2018_2019__000.parquet",
+          "size": 12545358
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2019_2020__000.parquet",
+          "size": 19824178
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2020_2021__000.parquet",
+          "size": 16082577
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2021_2022__000.parquet",
+          "size": 25368018
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2022_2023__000.parquet",
+          "size": 24241072
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2023_2024__000.parquet",
+          "size": 27917014
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2023_2024__001.parquet",
+          "size": 5080991
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2024_2025__000.parquet",
+          "size": 16230384
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2025_2026__000.parquet",
+          "size": 26216354
+        },
+        {
+          "path": "comments/agency=noaa/noaa_2026_2027__000.parquet",
+          "size": 14206966
+        }
+      ]
+    },
+    "comments/nhtsa": {
+      "bytes": 247626912,
+      "files": [
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2016_2017__000.parquet",
+          "size": 7938371
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2017_2018__000.parquet",
+          "size": 8837870
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2018_2019__000.parquet",
+          "size": 128715148
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2019_2020__000.parquet",
+          "size": 8289624
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2020_2021__000.parquet",
+          "size": 1678145
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2021_2022__000.parquet",
+          "size": 24072788
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2022_2023__000.parquet",
+          "size": 3319571
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2023_2024__000.parquet",
+          "size": 14819639
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2024_2025__000.parquet",
+          "size": 7060675
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2025_2026__000.parquet",
+          "size": 7797907
+        },
+        {
+          "path": "comments/agency=nhtsa/nhtsa_2026_2027__000.parquet",
+          "size": 35097174
+        }
+      ]
+    },
+    "claims/ams": {
+      "bytes": 21318401,
+      "files": [
+        {
+          "path": "claims/agency=ams/ams_2016_2017.parquet",
+          "size": 1366424
+        },
+        {
+          "path": "claims/agency=ams/ams_2017_2018.parquet",
+          "size": 4298260
+        },
+        {
+          "path": "claims/agency=ams/ams_2018_2019.parquet",
+          "size": 5925385
+        },
+        {
+          "path": "claims/agency=ams/ams_2019_2020.parquet",
+          "size": 1380055
+        },
+        {
+          "path": "claims/agency=ams/ams_2020_2021.parquet",
+          "size": 1456555
+        },
+        {
+          "path": "claims/agency=ams/ams_2021_2022.parquet",
+          "size": 800750
+        },
+        {
+          "path": "claims/agency=ams/ams_2022_2023.parquet",
+          "size": 2384032
+        },
+        {
+          "path": "claims/agency=ams/ams_2023_2024.parquet",
+          "size": 455141
+        },
+        {
+          "path": "claims/agency=ams/ams_2024_2025.parquet",
+          "size": 2024689
+        },
+        {
+          "path": "claims/agency=ams/ams_2025_2026.parquet",
+          "size": 1207777
+        },
+        {
+          "path": "claims/agency=ams/ams_2026_2027.parquet",
+          "size": 19333
+        }
+      ]
+    },
+    "claims/aphis": {
+      "bytes": 26654993,
+      "files": [
+        {
+          "path": "claims/agency=aphis/aphis_2016_2017.parquet",
+          "size": 2942958
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2017_2018.parquet",
+          "size": 2558624
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2018_2019.parquet",
+          "size": 1459182
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2019_2020.parquet",
+          "size": 2421967
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2020_2021.parquet",
+          "size": 2055081
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2021_2022.parquet",
+          "size": 2137710
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2022_2023.parquet",
+          "size": 3544742
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2023_2024.parquet",
+          "size": 5612608
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2024_2025.parquet",
+          "size": 2976737
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2025_2026.parquet",
+          "size": 908582
+        },
+        {
+          "path": "claims/agency=aphis/aphis_2026_2027.parquet",
+          "size": 36802
+        }
+      ]
+    },
+    "claims/fsis": {
+      "bytes": 9033469,
+      "files": [
+        {
+          "path": "claims/agency=fsis/fsis_2016_2017.parquet",
+          "size": 536824
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2017_2018.parquet",
+          "size": 1010436
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2018_2019.parquet",
+          "size": 4331983
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2019_2020.parquet",
+          "size": 63328
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2020_2021.parquet",
+          "size": 557098
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2021_2022.parquet",
+          "size": 468380
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2022_2023.parquet",
+          "size": 218061
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2023_2024.parquet",
+          "size": 437236
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2024_2025.parquet",
+          "size": 415325
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2025_2026.parquet",
+          "size": 978625
+        },
+        {
+          "path": "claims/agency=fsis/fsis_2026_2027.parquet",
+          "size": 16173
+        }
+      ]
+    },
+    "claims/noaa": {
+      "bytes": 32438944,
+      "files": [
+        {
+          "path": "claims/agency=noaa/noaa_2016_2017.parquet",
+          "size": 1687941
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2017_2018.parquet",
+          "size": 5097665
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2018_2019.parquet",
+          "size": 926758
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2019_2020.parquet",
+          "size": 3116545
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2020_2021.parquet",
+          "size": 1055636
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2021_2022.parquet",
+          "size": 3516465
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2022_2023.parquet",
+          "size": 3499517
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2023_2024.parquet",
+          "size": 7320567
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2024_2025.parquet",
+          "size": 3926061
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2025_2026.parquet",
+          "size": 1349633
+        },
+        {
+          "path": "claims/agency=noaa/noaa_2026_2027.parquet",
+          "size": 942156
+        }
+      ]
+    },
+    "claims/nhtsa": {
+      "bytes": 9798325,
+      "files": [
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 875875
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 629617
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 797219
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 303217
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 140663
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 631714
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 640672
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 3466028
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 1741476
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 383298
+        },
+        {
+          "path": "claims/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 188546
+        }
+      ]
+    },
+    "comment_clusters/ams": {
+      "bytes": 1848754,
+      "files": [
+        {
+          "path": "comment_clusters/agency=ams/ams_2016_2017.parquet",
+          "size": 101458
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2017_2018.parquet",
+          "size": 409527
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2018_2019.parquet",
+          "size": 701641
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2019_2020.parquet",
+          "size": 63908
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2020_2021.parquet",
+          "size": 69819
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2021_2022.parquet",
+          "size": 36670
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2022_2023.parquet",
+          "size": 240272
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2023_2024.parquet",
+          "size": 21417
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2024_2025.parquet",
+          "size": 81338
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2025_2026.parquet",
+          "size": 116285
+        },
+        {
+          "path": "comment_clusters/agency=ams/ams_2026_2027.parquet",
+          "size": 6419
+        }
+      ]
+    },
+    "comment_clusters/aphis": {
+      "bytes": 1991800,
+      "files": [
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2016_2017.parquet",
+          "size": 225451
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2017_2018.parquet",
+          "size": 259151
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2018_2019.parquet",
+          "size": 295599
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2019_2020.parquet",
+          "size": 292088
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2020_2021.parquet",
+          "size": 83929
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2021_2022.parquet",
+          "size": 100293
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2022_2023.parquet",
+          "size": 240221
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2023_2024.parquet",
+          "size": 417806
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2024_2025.parquet",
+          "size": 40839
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2025_2026.parquet",
+          "size": 29352
+        },
+        {
+          "path": "comment_clusters/agency=aphis/aphis_2026_2027.parquet",
+          "size": 7071
+        }
+      ]
+    },
+    "comment_clusters/fsis": {
+      "bytes": 1161172,
+      "files": [
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2016_2017.parquet",
+          "size": 41380
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2017_2018.parquet",
+          "size": 128032
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2018_2019.parquet",
+          "size": 730466
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2019_2020.parquet",
+          "size": 8451
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2020_2021.parquet",
+          "size": 39432
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2021_2022.parquet",
+          "size": 24607
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2022_2023.parquet",
+          "size": 19145
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2023_2024.parquet",
+          "size": 34244
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2024_2025.parquet",
+          "size": 31655
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2025_2026.parquet",
+          "size": 97568
+        },
+        {
+          "path": "comment_clusters/agency=fsis/fsis_2026_2027.parquet",
+          "size": 6192
+        }
+      ]
+    },
+    "comment_clusters/noaa": {
+      "bytes": 1839898,
+      "files": [
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2016_2017.parquet",
+          "size": 101142
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2017_2018.parquet",
+          "size": 436542
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2018_2019.parquet",
+          "size": 51345
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2019_2020.parquet",
+          "size": 266458
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2020_2021.parquet",
+          "size": 70922
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2021_2022.parquet",
+          "size": 125837
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2022_2023.parquet",
+          "size": 285374
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2023_2024.parquet",
+          "size": 193447
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2024_2025.parquet",
+          "size": 91218
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2025_2026.parquet",
+          "size": 78709
+        },
+        {
+          "path": "comment_clusters/agency=noaa/noaa_2026_2027.parquet",
+          "size": 138904
+        }
+      ]
+    },
+    "comment_clusters/nhtsa": {
+      "bytes": 843970,
+      "files": [
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 41895
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 21157
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 117976
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 18369
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 10586
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 38326
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 36608
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 400899
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 120113
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 22882
+        },
+        {
+          "path": "comment_clusters/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 15159
+        }
+      ]
+    },
+    "proposals/ams": {
+      "bytes": 3361951,
+      "files": [
+        {
+          "path": "proposals/agency=ams/ams_2016_2017.parquet",
+          "size": 23507
+        },
+        {
+          "path": "proposals/agency=ams/ams_2017_2018.parquet",
+          "size": 430381
+        },
+        {
+          "path": "proposals/agency=ams/ams_2018_2019.parquet",
+          "size": 506068
+        },
+        {
+          "path": "proposals/agency=ams/ams_2019_2020.parquet",
+          "size": 216815
+        },
+        {
+          "path": "proposals/agency=ams/ams_2020_2021.parquet",
+          "size": 437413
+        },
+        {
+          "path": "proposals/agency=ams/ams_2021_2022.parquet",
+          "size": 213351
+        },
+        {
+          "path": "proposals/agency=ams/ams_2022_2023.parquet",
+          "size": 454379
+        },
+        {
+          "path": "proposals/agency=ams/ams_2023_2024.parquet",
+          "size": 305888
+        },
+        {
+          "path": "proposals/agency=ams/ams_2024_2025.parquet",
+          "size": 627814
+        },
+        {
+          "path": "proposals/agency=ams/ams_2025_2026.parquet",
+          "size": 110172
+        },
+        {
+          "path": "proposals/agency=ams/ams_2026_2027.parquet",
+          "size": 36163
+        }
+      ]
+    },
+    "proposals/aphis": {
+      "bytes": 1111719,
+      "files": [
+        {
+          "path": "proposals/agency=aphis/aphis_2016_2017.parquet",
+          "size": 26399
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2017_2018.parquet",
+          "size": 157771
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2018_2019.parquet",
+          "size": 97239
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2019_2020.parquet",
+          "size": 175703
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2020_2021.parquet",
+          "size": 81788
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2021_2022.parquet",
+          "size": 62362
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2022_2023.parquet",
+          "size": 141198
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2023_2024.parquet",
+          "size": 229777
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2024_2025.parquet",
+          "size": 91268
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2025_2026.parquet",
+          "size": 24422
+        },
+        {
+          "path": "proposals/agency=aphis/aphis_2026_2027.parquet",
+          "size": 23792
+        }
+      ]
+    },
+    "proposals/fsis": {
+      "bytes": 934295,
+      "files": [
+        {
+          "path": "proposals/agency=fsis/fsis_2016_2017.parquet",
+          "size": 19925
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2017_2018.parquet",
+          "size": 173602
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2018_2019.parquet",
+          "size": 217379
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2019_2020.parquet",
+          "size": 39602
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2020_2021.parquet",
+          "size": 69643
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2021_2022.parquet",
+          "size": 59890
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2022_2023.parquet",
+          "size": 37043
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2023_2024.parquet",
+          "size": 52501
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2024_2025.parquet",
+          "size": 142541
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2025_2026.parquet",
+          "size": 36357
+        },
+        {
+          "path": "proposals/agency=fsis/fsis_2026_2027.parquet",
+          "size": 85812
+        }
+      ]
+    },
+    "proposals/noaa": {
+      "bytes": 3097101,
+      "files": [
+        {
+          "path": "proposals/agency=noaa/noaa_2016_2017.parquet",
+          "size": 316480
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2017_2018.parquet",
+          "size": 119476
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2018_2019.parquet",
+          "size": 93115
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2019_2020.parquet",
+          "size": 500262
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2020_2021.parquet",
+          "size": 389673
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2021_2022.parquet",
+          "size": 97454
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2022_2023.parquet",
+          "size": 517299
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2023_2024.parquet",
+          "size": 492112
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2024_2025.parquet",
+          "size": 348684
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2025_2026.parquet",
+          "size": 177448
+        },
+        {
+          "path": "proposals/agency=noaa/noaa_2026_2027.parquet",
+          "size": 45098
+        }
+      ]
+    },
+    "proposals/nhtsa": {
+      "bytes": 4363100,
+      "files": [
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 20263
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 368020
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 748714
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 242039
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 315250
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 477170
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 313730
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 906820
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 437666
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 510525
+        },
+        {
+          "path": "proposals/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 22903
+        }
+      ]
+    },
+    "final_rules/ams": {
+      "bytes": 3585078,
+      "files": [
+        {
+          "path": "final_rules/agency=ams/ams_2016_2017.parquet",
+          "size": 24347
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2017_2018.parquet",
+          "size": 295206
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2018_2019.parquet",
+          "size": 447531
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2019_2020.parquet",
+          "size": 388740
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2020_2021.parquet",
+          "size": 357403
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2021_2022.parquet",
+          "size": 434463
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2022_2023.parquet",
+          "size": 225338
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2023_2024.parquet",
+          "size": 674082
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2024_2025.parquet",
+          "size": 441257
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2025_2026.parquet",
+          "size": 275473
+        },
+        {
+          "path": "final_rules/agency=ams/ams_2026_2027.parquet",
+          "size": 21238
+        }
+      ]
+    },
+    "final_rules/aphis": {
+      "bytes": 1649579,
+      "files": [
+        {
+          "path": "final_rules/agency=aphis/aphis_2016_2017.parquet",
+          "size": 33169
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2017_2018.parquet",
+          "size": 110075
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2018_2019.parquet",
+          "size": 230449
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2019_2020.parquet",
+          "size": 169263
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2020_2021.parquet",
+          "size": 307679
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2021_2022.parquet",
+          "size": 131514
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2022_2023.parquet",
+          "size": 55628
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2023_2024.parquet",
+          "size": 232818
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2024_2025.parquet",
+          "size": 280692
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2025_2026.parquet",
+          "size": 70468
+        },
+        {
+          "path": "final_rules/agency=aphis/aphis_2026_2027.parquet",
+          "size": 27824
+        }
+      ]
+    },
+    "final_rules/fsis": {
+      "bytes": 744669,
+      "files": [
+        {
+          "path": "final_rules/agency=fsis/fsis_2016_2017.parquet",
+          "size": 24081
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2017_2018.parquet",
+          "size": 42296
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2018_2019.parquet",
+          "size": 140788
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2019_2020.parquet",
+          "size": 156403
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2020_2021.parquet",
+          "size": 107444
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2021_2022.parquet",
+          "size": 39008
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2022_2023.parquet",
+          "size": 57727
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2023_2024.parquet",
+          "size": 60927
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2024_2025.parquet",
+          "size": 87250
+        },
+        {
+          "path": "final_rules/agency=fsis/fsis_2025_2026.parquet",
+          "size": 28745
+        }
+      ]
+    },
+    "final_rules/noaa": {
+      "bytes": 1703574,
+      "files": [
+        {
+          "path": "final_rules/agency=noaa/noaa_2016_2017.parquet",
+          "size": 211038
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2017_2018.parquet",
+          "size": 74789
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2018_2019.parquet",
+          "size": 71370
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2019_2020.parquet",
+          "size": 63343
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2020_2021.parquet",
+          "size": 118786
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2021_2022.parquet",
+          "size": 121379
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2022_2023.parquet",
+          "size": 252245
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2023_2024.parquet",
+          "size": 286048
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2024_2025.parquet",
+          "size": 206163
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2025_2026.parquet",
+          "size": 276189
+        },
+        {
+          "path": "final_rules/agency=noaa/noaa_2026_2027.parquet",
+          "size": 22224
+        }
+      ]
+    },
+    "final_rules/nhtsa": {
+      "bytes": 6444264,
+      "files": [
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 1037865
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 120335
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 205118
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 331757
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 1362159
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 266033
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 1155900
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 351775
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 1145385
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 433418
+        },
+        {
+          "path": "final_rules/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 34519
+        }
+      ]
+    },
+    "responses/ams": {
+      "bytes": 704622,
+      "files": [
+        {
+          "path": "responses/agency=ams/ams_2016_2017.parquet",
+          "size": 65400
+        },
+        {
+          "path": "responses/agency=ams/ams_2017_2018.parquet",
+          "size": 62130
+        },
+        {
+          "path": "responses/agency=ams/ams_2018_2019.parquet",
+          "size": 102702
+        },
+        {
+          "path": "responses/agency=ams/ams_2019_2020.parquet",
+          "size": 69101
+        },
+        {
+          "path": "responses/agency=ams/ams_2020_2021.parquet",
+          "size": 121404
+        },
+        {
+          "path": "responses/agency=ams/ams_2021_2022.parquet",
+          "size": 73729
+        },
+        {
+          "path": "responses/agency=ams/ams_2022_2023.parquet",
+          "size": 83394
+        },
+        {
+          "path": "responses/agency=ams/ams_2023_2024.parquet",
+          "size": 69234
+        },
+        {
+          "path": "responses/agency=ams/ams_2024_2025.parquet",
+          "size": 37357
+        },
+        {
+          "path": "responses/agency=ams/ams_2025_2026.parquet",
+          "size": 20171
+        }
+      ]
+    },
+    "responses/aphis": {
+      "bytes": 952181,
+      "files": [
+        {
+          "path": "responses/agency=aphis/aphis_2016_2017.parquet",
+          "size": 191059
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2017_2018.parquet",
+          "size": 97209
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2018_2019.parquet",
+          "size": 119241
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2019_2020.parquet",
+          "size": 148304
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2020_2021.parquet",
+          "size": 95277
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2021_2022.parquet",
+          "size": 63797
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2022_2023.parquet",
+          "size": 59362
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2023_2024.parquet",
+          "size": 93953
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2024_2025.parquet",
+          "size": 35742
+        },
+        {
+          "path": "responses/agency=aphis/aphis_2025_2026.parquet",
+          "size": 48237
+        }
+      ]
+    },
+    "responses/fsis": {
+      "bytes": 398030,
+      "files": [
+        {
+          "path": "responses/agency=fsis/fsis_2016_2017.parquet",
+          "size": 46238
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2017_2018.parquet",
+          "size": 47083
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2018_2019.parquet",
+          "size": 74364
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2019_2020.parquet",
+          "size": 47672
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2020_2021.parquet",
+          "size": 73193
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2021_2022.parquet",
+          "size": 26717
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2022_2023.parquet",
+          "size": 23316
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2023_2024.parquet",
+          "size": 28451
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2024_2025.parquet",
+          "size": 16993
+        },
+        {
+          "path": "responses/agency=fsis/fsis_2025_2026.parquet",
+          "size": 14003
+        }
+      ]
+    },
+    "responses/noaa": {
+      "bytes": 1822891,
+      "files": [
+        {
+          "path": "responses/agency=noaa/noaa_2016_2017.parquet",
+          "size": 256086
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2017_2018.parquet",
+          "size": 206722
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2018_2019.parquet",
+          "size": 181715
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2019_2020.parquet",
+          "size": 161017
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2020_2021.parquet",
+          "size": 222402
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2021_2022.parquet",
+          "size": 211311
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2022_2023.parquet",
+          "size": 168442
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2023_2024.parquet",
+          "size": 170777
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2024_2025.parquet",
+          "size": 160992
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2025_2026.parquet",
+          "size": 64452
+        },
+        {
+          "path": "responses/agency=noaa/noaa_2026_2027.parquet",
+          "size": 18975
+        }
+      ]
+    },
+    "responses/nhtsa": {
+      "bytes": 1886267,
+      "files": [
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 93799
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 103971
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 348152
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 373830
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 366599
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 139853
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 134033
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 88614
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 86973
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 117575
+        },
+        {
+          "path": "responses/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 32868
+        }
+      ]
+    },
+    "provisions/proposed/ams": {
+      "bytes": 546617,
+      "files": [
+        {
+          "path": "provisions/proposed/agency=ams/units.parquet",
+          "size": 546617
+        }
+      ]
+    },
+    "provisions/proposed/aphis": {
+      "bytes": 283486,
+      "files": [
+        {
+          "path": "provisions/proposed/agency=aphis/units.parquet",
+          "size": 283486
+        }
+      ]
+    },
+    "provisions/proposed/fsis": {
+      "bytes": 85772,
+      "files": [
+        {
+          "path": "provisions/proposed/agency=fsis/units.parquet",
+          "size": 85772
+        }
+      ]
+    },
+    "provisions/proposed/noaa": {
+      "bytes": 2071055,
+      "files": [
+        {
+          "path": "provisions/proposed/agency=noaa/units.parquet",
+          "size": 2071055
+        }
+      ]
+    },
+    "provisions/proposed/nhtsa": {
+      "bytes": 282113,
+      "files": [
+        {
+          "path": "provisions/proposed/agency=nhtsa/units.parquet",
+          "size": 282113
+        }
+      ]
+    },
+    "provisions/final/ams": {
+      "bytes": 542680,
+      "files": [
+        {
+          "path": "provisions/final/agency=ams/units.parquet",
+          "size": 542680
+        }
+      ]
+    },
+    "provisions/final/aphis": {
+      "bytes": 299590,
+      "files": [
+        {
+          "path": "provisions/final/agency=aphis/units.parquet",
+          "size": 299590
+        }
+      ]
+    },
+    "provisions/final/fsis": {
+      "bytes": 100071,
+      "files": [
+        {
+          "path": "provisions/final/agency=fsis/units.parquet",
+          "size": 100071
+        }
+      ]
+    },
+    "provisions/final/noaa": {
+      "bytes": 3052702,
+      "files": [
+        {
+          "path": "provisions/final/agency=noaa/units.parquet",
+          "size": 3052702
+        }
+      ]
+    },
+    "provisions/final/nhtsa": {
+      "bytes": 314110,
+      "files": [
+        {
+          "path": "provisions/final/agency=nhtsa/units.parquet",
+          "size": 314110
+        }
+      ]
+    },
+    "links/claim_to_proposed_provision/ams": {
+      "bytes": 1403637,
+      "files": [
+        {
+          "path": "links/claim_to_proposed_provision/agency=ams/claim_to_proposed_provision.parquet",
+          "size": 1403637
+        }
+      ]
+    },
+    "links/claim_to_proposed_provision/aphis": {
+      "bytes": 1915989,
+      "files": [
+        {
+          "path": "links/claim_to_proposed_provision/agency=aphis/claim_to_proposed_provision.parquet",
+          "size": 1915989
+        }
+      ]
+    },
+    "links/claim_to_proposed_provision/fsis": {
+      "bytes": 341450,
+      "files": [
+        {
+          "path": "links/claim_to_proposed_provision/agency=fsis/claim_to_proposed_provision.parquet",
+          "size": 341450
+        }
+      ]
+    },
+    "links/claim_to_proposed_provision/noaa": {
+      "bytes": 5883406,
+      "files": [
+        {
+          "path": "links/claim_to_proposed_provision/agency=noaa/claim_to_proposed_provision.parquet",
+          "size": 5883406
+        }
+      ]
+    },
+    "links/claim_to_proposed_provision/nhtsa": {
+      "bytes": 772892,
+      "files": [
+        {
+          "path": "links/claim_to_proposed_provision/agency=nhtsa/claim_to_proposed_provision.parquet",
+          "size": 772892
+        }
+      ]
+    },
+    "links/proposed_to_final_provision/ams": {
+      "bytes": 265305,
+      "files": [
+        {
+          "path": "links/proposed_to_final_provision/agency=ams/proposed_to_final_provision.parquet",
+          "size": 265305
+        }
+      ]
+    },
+    "links/proposed_to_final_provision/aphis": {
+      "bytes": 134525,
+      "files": [
+        {
+          "path": "links/proposed_to_final_provision/agency=aphis/proposed_to_final_provision.parquet",
+          "size": 134525
+        }
+      ]
+    },
+    "links/proposed_to_final_provision/fsis": {
+      "bytes": 31810,
+      "files": [
+        {
+          "path": "links/proposed_to_final_provision/agency=fsis/proposed_to_final_provision.parquet",
+          "size": 31810
+        }
+      ]
+    },
+    "links/proposed_to_final_provision/noaa": {
+      "bytes": 76262,
+      "files": [
+        {
+          "path": "links/proposed_to_final_provision/agency=noaa/proposed_to_final_provision.parquet",
+          "size": 76262
+        }
+      ]
+    },
+    "links/proposed_to_final_provision/nhtsa": {
+      "bytes": 78179,
+      "files": [
+        {
+          "path": "links/proposed_to_final_provision/agency=nhtsa/proposed_to_final_provision.parquet",
+          "size": 78179
+        }
+      ]
+    },
+    "links/response_to_comment/ams": {
+      "bytes": 585631,
+      "files": [
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2016_2017.parquet",
+          "size": 81166
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2017_2018.parquet",
+          "size": 56702
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2018_2019.parquet",
+          "size": 110773
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2020_2021.parquet",
+          "size": 150219
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2021_2022.parquet",
+          "size": 67204
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2022_2023.parquet",
+          "size": 90024
+        },
+        {
+          "path": "links/response_to_comment/agency=ams/ams_2024_2025.parquet",
+          "size": 29543
+        }
+      ]
+    },
+    "links/response_to_comment/aphis": {
+      "bytes": 2174106,
+      "files": [
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2016_2017.parquet",
+          "size": 312175
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2017_2018.parquet",
+          "size": 301332
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2018_2019.parquet",
+          "size": 129826
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2019_2020.parquet",
+          "size": 359371
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2020_2021.parquet",
+          "size": 252270
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2021_2022.parquet",
+          "size": 81848
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2022_2023.parquet",
+          "size": 206260
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2023_2024.parquet",
+          "size": 343161
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2024_2025.parquet",
+          "size": 74823
+        },
+        {
+          "path": "links/response_to_comment/agency=aphis/aphis_2025_2026.parquet",
+          "size": 113040
+        }
+      ]
+    },
+    "links/response_to_comment/fsis": {
+      "bytes": 630659,
+      "files": [
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2016_2017.parquet",
+          "size": 95506
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2017_2018.parquet",
+          "size": 60826
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2018_2019.parquet",
+          "size": 96867
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2019_2020.parquet",
+          "size": 47340
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2020_2021.parquet",
+          "size": 114367
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2021_2022.parquet",
+          "size": 99965
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2022_2023.parquet",
+          "size": 20033
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2023_2024.parquet",
+          "size": 17319
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2024_2025.parquet",
+          "size": 49884
+        },
+        {
+          "path": "links/response_to_comment/agency=fsis/fsis_2025_2026.parquet",
+          "size": 28552
+        }
+      ]
+    },
+    "links/response_to_comment/noaa": {
+      "bytes": 4156113,
+      "files": [
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2016_2017.parquet",
+          "size": 564039
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2017_2018.parquet",
+          "size": 429652
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2018_2019.parquet",
+          "size": 445347
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2019_2020.parquet",
+          "size": 537997
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2020_2021.parquet",
+          "size": 608391
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2021_2022.parquet",
+          "size": 214163
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2022_2023.parquet",
+          "size": 644191
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2023_2024.parquet",
+          "size": 276531
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2024_2025.parquet",
+          "size": 252352
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2025_2026.parquet",
+          "size": 164339
+        },
+        {
+          "path": "links/response_to_comment/agency=noaa/noaa_2026_2027.parquet",
+          "size": 19111
+        }
+      ]
+    },
+    "links/response_to_comment/nhtsa": {
+      "bytes": 3595336,
+      "files": [
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2016_2017.parquet",
+          "size": 152892
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2017_2018.parquet",
+          "size": 118057
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2018_2019.parquet",
+          "size": 1739464
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2019_2020.parquet",
+          "size": 610676
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2020_2021.parquet",
+          "size": 219565
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2021_2022.parquet",
+          "size": 230599
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2022_2023.parquet",
+          "size": 199517
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2023_2024.parquet",
+          "size": 109548
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2024_2025.parquet",
+          "size": 52818
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2025_2026.parquet",
+          "size": 113342
+        },
+        {
+          "path": "links/response_to_comment/agency=nhtsa/nhtsa_2026_2027.parquet",
+          "size": 48858
+        }
+      ]
+    }
+  }
+}

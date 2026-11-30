@@ -1,0 +1,504 @@
+{
+  "sampling": "24 deterministic proposal/docket pairs sampled from the pinned public release",
+  "all_unique_pairs": 26,
+  "http_responses": {
+    "200": 24
+  },
+  "nonempty_proposal_date_fields": 22,
+  "rows": [
+    {
+      "docket_id": "EPA-HQ-SFUND-1986-0005",
+      "proposal_fr_number": "2020-14137",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-14137.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-14137",
+        "type": "Proposed Rule",
+        "publication_date": "2020-07-14",
+        "comments_close_on": "2020-08-13",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-HQ-SFUND-1986-005",
+          "FRL-10010-01-Region 10"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-07-14/pdf/2020-14137.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/07/14/2020-14137/national-oil-and-hazardous-substances-pollution-contingency-plan-national-priorities-list-deletion"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPP-2020-0124",
+      "proposal_fr_number": "2020-26702",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-26702.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-26702",
+        "type": "Proposed Rule",
+        "publication_date": "2020-12-04",
+        "comments_close_on": null,
+        "regulation_id_numbers": [
+          "2070-AJ49"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPP-2020-0124",
+          "FRL-10012-21"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-12-04/pdf/2020-26702.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/12/04/2020-26702/notification-of-submission-to-the-secretary-of-agriculture-pesticides-proposal-of-pesticide-product"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2018-0567",
+      "proposal_fr_number": "2018-19949",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2018-19949.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2018-19949",
+        "type": "Proposed Rule",
+        "publication_date": "2018-09-17",
+        "comments_close_on": "2018-10-17",
+        "regulation_id_numbers": [
+          "2070-AB27"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2018-0567",
+          "FRL-9983-59"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2018-09-17/pdf/2018-19949.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2018/09/17/2018-19949/significant-new-use-rules-on-certain-chemical-substances"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OAR-2018-0794",
+      "proposal_fr_number": "2023-07383",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2023-07383.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2023-07383",
+        "type": "Proposed Rule",
+        "publication_date": "2023-04-24",
+        "comments_close_on": "2023-06-23",
+        "regulation_id_numbers": [
+          "2060-AV53"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OAR-2018-0794",
+          "FRL-6716.3-01-OAR"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-04-24/pdf/2023-07383.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2023/04/24/2023-07383/national-emission-standards-for-hazardous-air-pollutants-coal--and-oil-fired-electric-utility-steam"
+      }
+    },
+    {
+      "docket_id": "EPA-R05-OAR-2007-1092",
+      "proposal_fr_number": "2017-17230",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2017-17230.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2017-17230",
+        "type": "Proposed Rule",
+        "publication_date": "2017-08-15",
+        "comments_close_on": "2017-09-14",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-R05-OAR-2007-1092",
+          "FRL-9966-14-Region 5"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2017-08-15/pdf/2017-17230.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2017/08/15/2017-17230/air-plan-approval-michigan-minor-new-source-review"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-TRI-2016-0390",
+      "proposal_fr_number": "2017-04313",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2017-04313.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2017-04313",
+        "type": "Proposed Rule",
+        "publication_date": "2017-03-08",
+        "comments_close_on": "2017-05-06",
+        "regulation_id_numbers": [
+          "2070-AK16"
+        ],
+        "docket_ids": [
+          "EPA-HQ-TRI-2016-0390",
+          "FRL-9959-41"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2017-03-08/pdf/2017-04313.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2017/03/08/2017-04313/addition-of-natural-gas-processing-facilities-to-the-toxics-release-inventory-tri-extension-of"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OAR-2018-0794",
+      "proposal_fr_number": "2025-10992",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2025-10992.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2025-10992",
+        "type": "Proposed Rule",
+        "publication_date": "2025-06-17",
+        "comments_close_on": "2025-08-11",
+        "regulation_id_numbers": [
+          "2060-AW68"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OAR-2018-0794",
+          "FRL-6716.4-01-OAR"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-06-17/pdf/2025-10992.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2025/06/17/2025-10992/national-emission-standards-for-hazardous-air-pollutants-coal--and-oil-fired-electric-utility-steam"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2020-0549",
+      "proposal_fr_number": "2024-19929",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2024-19929.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2024-19929",
+        "type": "Proposed Rule",
+        "publication_date": "2024-09-05",
+        "comments_close_on": "2024-10-07",
+        "regulation_id_numbers": [
+          "2070-AK67"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2020-0549",
+          "FRL 7902.1-01-OCSPP"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2024-09-05/pdf/2024-19929.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2024/09/05/2024-19929/perfluoroalkyl-and-polyfluoroalkyl-substances-pfas-data-reporting-and-recordkeeping-under-the-toxic"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OAR-2019-0392",
+      "proposal_fr_number": "2023-25276",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2023-25276.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2023-25276",
+        "type": "Proposed Rule",
+        "publication_date": "2023-11-16",
+        "comments_close_on": "2024-01-02",
+        "regulation_id_numbers": [
+          "2060-AT07"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OAR-2019-0392",
+          "FRL-5949.1-01-OAR"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-11-16/pdf/2023-25276.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2023/11/16/2023-25276/national-emission-standards-for-hazardous-air-pollutants-rubber-tire-manufacturing"
+      }
+    },
+    {
+      "docket_id": "FWS-HQ-MB-2021-0057",
+      "proposal_fr_number": "2022-12754",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2022-12754.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2022-12754",
+        "type": "Proposed Rule",
+        "publication_date": "2022-06-14",
+        "comments_close_on": "2022-07-14",
+        "regulation_id_numbers": [
+          "1018-BF07"
+        ],
+        "docket_ids": [
+          "Docket No. FWS-HQ-MB-2021-0057",
+          "FF09M30000-223-FXMB1231099BPP0"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2022-06-14/pdf/2022-12754.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2022/06/14/2022-12754/migratory-bird-hunting-proposed-migratory-bird-hunting-regulations-on-certain-federal-indian"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OAR-2017-0664",
+      "proposal_fr_number": "2023-10068",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2023-10068.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2023-10068",
+        "type": "Proposed Rule",
+        "publication_date": "2023-05-15",
+        "comments_close_on": "2023-06-29",
+        "regulation_id_numbers": [
+          "2060-AV58"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OAR-2017-0664",
+          "FRL-5925.1-01-OAR"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-05-15/pdf/2023-10068.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2023/05/15/2023-10068/national-emission-standards-for-hazardous-air-pollutants-taconite-iron-ore-processing-amendments"
+      }
+    },
+    {
+      "docket_id": "EPA-R09-OAR-2018-0535",
+      "proposal_fr_number": "2018-19017",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2018-19017.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2018-19017",
+        "type": "Proposed Rule",
+        "publication_date": "2018-08-31",
+        "comments_close_on": "2018-10-01",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-R09-OAR-2018-0535",
+          "FRL-9983-00-Region 9"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2018-08-31/pdf/2018-19017.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2018/08/31/2018-19017/clean-air-plans-2008-8-hour-ozone-nonattainment-area-requirements-san-joaquin-valley-california"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OEM-2015-0725",
+      "proposal_fr_number": "2017-06526",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2017-06526.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2017-06526",
+        "type": "Proposed Rule",
+        "publication_date": "2017-04-03",
+        "comments_close_on": "2017-05-19",
+        "regulation_id_numbers": [
+          "2050-AG91"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OEM-2015-0725",
+          "FRL-9960-44-OLEM"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2017-04-03/pdf/2017-06526.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2017/04/03/2017-06526/accidental-release-prevention-requirements-risk-management-programs-under-the-clean-air-act-further"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPP-2019-0701",
+      "proposal_fr_number": "2022-09731",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2022-09731.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2022-09731",
+        "type": "Proposed Rule",
+        "publication_date": "2022-05-06",
+        "comments_close_on": "2022-06-06",
+        "regulation_id_numbers": [
+          "2070-AK56"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPP-2019-0701",
+          "FRL-7542-03-OCSPP"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2022-05-06/pdf/2022-09731.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2022/05/06/2022-09731/pesticides-proposal-to-add-chitosan-to-the-list-of-active-ingredients-permitted-in-exempted-minimum"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OLEM-2021-0556",
+      "proposal_fr_number": "2021-27407",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2021-27407.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2021-27407",
+        "type": "Proposed Rule",
+        "publication_date": "2021-12-20",
+        "comments_close_on": "2022-01-20",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-HQ-OLEM-2021-0556",
+          "FRL-7122-04-OLEM"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2021-12-20/pdf/2021-27407.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2021/12/20/2021-27407/alternate-pcb-extraction-methods-and-amendments-to-pcb-cleanup-and-disposal-regulations-extension-of"
+      }
+    },
+    {
+      "docket_id": "EPA-R03-OAR-2020-0157",
+      "proposal_fr_number": "2020-12499",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-12499.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-12499",
+        "type": "Proposed Rule",
+        "publication_date": "2020-06-12",
+        "comments_close_on": "2020-07-13",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-R03-OAR-2020-0157",
+          "FRL-10010-42-Region 3"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-06-12/pdf/2020-12499.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/06/12/2020-12499/air-plan-approval-pennsylvania-allegheny-county-area-attainment-plan-for-the-2012-fine-particulate"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OAR-2017-0015",
+      "proposal_fr_number": "2022-27994",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2022-27994.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2022-27994",
+        "type": "Proposed Rule",
+        "publication_date": "2023-01-05",
+        "comments_close_on": "2023-02-21",
+        "regulation_id_numbers": [
+          "2060-AV59"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OAR-2017-0015",
+          "FRL-5948.1-01-OAR"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-01-05/pdf/2022-27994.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2023/01/05/2022-27994/national-emission-standards-for-hazardous-air-pollutants-lime-manufacturing-plants-amendments"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2016-0231",
+      "proposal_fr_number": "2017-08772",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2017-08772.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2017-08772",
+        "type": "Proposed Rule",
+        "publication_date": "2017-05-01",
+        "comments_close_on": "2017-05-19",
+        "regulation_id_numbers": [
+          "2070-AK07",
+          "2070-AK11"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2016-0387",
+          "EPA-HQ-OPPT-2016-0231",
+          "FRL-9961-66"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2017-05-01/pdf/2017-08772.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2017/05/01/2017-08772/trichloroethylene-regulation-of-vapor-degreasing-under-tsca-section-6a-methylene-chloride-and"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2020-0549",
+      "proposal_fr_number": "2021-16490",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2021-16490.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2021-16490",
+        "type": "Proposed Rule",
+        "publication_date": "2021-08-03",
+        "comments_close_on": "2021-09-27",
+        "regulation_id_numbers": [
+          "2070-AK67"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2020-0549",
+          "FRL-7902-03-OCSPP"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2021-08-03/pdf/2021-16490.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2021/08/03/2021-16490/tsca-section-8a7-reporting-and-recordkeeping-requirements-for-perfluoroalkyl-and-polyfluoroalkyl"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPP-2019-0508",
+      "proposal_fr_number": "2020-17158",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-17158.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-17158",
+        "type": "Proposed Rule",
+        "publication_date": "2020-08-20",
+        "comments_close_on": null,
+        "regulation_id_numbers": [
+          "2070-AK54"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPP-2019-0508",
+          "FRL-10002-27"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-08-20/pdf/2020-17158.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/08/20/2020-17158/notification-of-submission-to-the-secretary-of-agriculture-pesticides-exemptions-of-certain"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2019-0080",
+      "proposal_fr_number": "2019-20785",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2019-20785.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2019-20785",
+        "type": "Proposed Rule",
+        "publication_date": "2019-09-26",
+        "comments_close_on": "2019-10-28",
+        "regulation_id_numbers": [
+          "2070-AK34"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2019-0080",
+          "FRL-10000-22"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2019-09-26/pdf/2019-20785.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2019/09/26/2019-20785/regulation-of-persistent-bioaccumulative-and-toxic-chemicals-under-tsca-section-6h-extension-of"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-OPPT-2017-0414",
+      "proposal_fr_number": "2018-17349",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2018-17349.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2018-17349",
+        "type": "Proposed Rule",
+        "publication_date": "2018-08-17",
+        "comments_close_on": "2018-09-17",
+        "regulation_id_numbers": [
+          "2070-AB27"
+        ],
+        "docket_ids": [
+          "EPA-HQ-OPPT-2017-0414",
+          "FRL-9981-82"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2018-08-17/pdf/2018-17349.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2018/08/17/2018-17349/significant-new-use-rules-on-certain-chemical-substances"
+      }
+    },
+    {
+      "docket_id": "FWS-R1-ES-2020-0050",
+      "proposal_fr_number": "2020-15675",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-15675.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-15675",
+        "type": "Proposed Rule",
+        "publication_date": "2020-08-11",
+        "comments_close_on": "2020-10-13",
+        "regulation_id_numbers": [
+          "1018-BF01"
+        ],
+        "docket_ids": [
+          "Docket No. FWS-R1-ES-2020-0050",
+          "FF09E21000 FXES11110900000 201"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-08-11/pdf/2020-15675.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/08/11/2020-15675/endangered-and-threatened-wildlife-and-plants-revised-designation-of-critical-habitat-for-the"
+      }
+    },
+    {
+      "docket_id": "EPA-HQ-SFUND-1986-0005",
+      "proposal_fr_number": "2020-15722",
+      "source_url": "https://www.federalregister.gov/api/v1/documents/2020-15722.json?fields%5B%5D=document_number&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=regulation_id_numbers&fields%5B%5D=docket_ids&fields%5B%5D=pdf_url&fields%5B%5D=html_url",
+      "status": 200,
+      "metadata": {
+        "document_number": "2020-15722",
+        "type": "Proposed Rule",
+        "publication_date": "2020-07-21",
+        "comments_close_on": "2020-08-20",
+        "regulation_id_numbers": [],
+        "docket_ids": [
+          "EPA-HQ-SFUND-1986-0005",
+          "FRL-10011-64-Region 2"
+        ],
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2020-07-21/pdf/2020-15722.pdf",
+        "html_url": "https://www.federalregister.gov/documents/2020/07/21/2020-15722/national-oil-and-hazardous-substances-pollution-contingency-plan-national-priorities-list-deletion"
+      }
+    }
+  ]
+}
