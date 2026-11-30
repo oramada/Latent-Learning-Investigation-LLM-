@@ -1,0 +1,175 @@
+{
+  "budgets": [
+    32
+  ],
+  "checkpoints": {
+    "coherent-439727": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/coherent-439727/model.pt",
+      "seed": 439727,
+      "sha256": "a99dd1480c6d2b1983449cdc3d74d430a71c0d788d818f157502b263eb37a7b3"
+    },
+    "coherent-806951": {
+      "arm": "coherent",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/coherent-806951/model.pt",
+      "seed": 806951,
+      "sha256": "248c205dbb3915fb8ac1b378368d76b1b77e733213a7f2f22dd6648204f0e7c0"
+    },
+    "disrupted-439727": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/disrupted-439727/model.pt",
+      "seed": 439727,
+      "sha256": "99812fefca67ed98a6724aabce362c98ebb6baf356c952a2c42754cf62bb2d0c"
+    },
+    "disrupted-806951": {
+      "arm": "disrupted",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/disrupted-806951/model.pt",
+      "seed": 806951,
+      "sha256": "2a04d7eeada853dd220d305d8096cd89af86957dc839edb6d216f23dd9dec081"
+    },
+    "remapped-439727": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/remapped-439727/model.pt",
+      "seed": 439727,
+      "sha256": "429f3a278fa911c42b733bc30d7706767ff5fb6c642d1db5e9b1cb0cbd860bed"
+    },
+    "remapped-806951": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/remapped-806951/model.pt",
+      "seed": 806951,
+      "sha256": "7429c121375b5426b3ce6933dabce144656077c6f0c2a2dfece0395bc8683395"
+    },
+    "untrained-439727": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/coherent-439727/model.pt",
+      "seed": 439727,
+      "sha256": "a99dd1480c6d2b1983449cdc3d74d430a71c0d788d818f157502b263eb37a7b3",
+      "untrained": true
+    },
+    "untrained-806951": {
+      "arm": "untrained",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/309df3d3304b581c/runs/coherent-806951/model.pt",
+      "seed": 806951,
+      "sha256": "248c205dbb3915fb8ac1b378368d76b1b77e733213a7f2f22dd6648204f0e7c0",
+      "untrained": true
+    }
+  },
+  "locked_at": "2026-11-30T07:53:10.001491+00:00",
+  "panels": {
+    "fit": {
+      "case_labels": 960,
+      "file": "fit.jsonl",
+      "groups": 320,
+      "motif_source": "development",
+      "motifs": {
+        "ports:0,0,2": 84,
+        "ports:0,2,1": 80,
+        "ports:0,2,3": 78,
+        "ports:0,3,1": 78
+      },
+      "rows": 320,
+      "sha256": "f5470669c938db76dccbafcd7ed802934d44cf155f197ceb7f1e698381f8ace6"
+    },
+    "pilot": {
+      "case_labels": 240,
+      "file": "pilot.jsonl",
+      "groups": 80,
+      "motif_source": "development",
+      "motifs": {
+        "ports:0,0,2": 15,
+        "ports:0,2,1": 22,
+        "ports:0,2,3": 22,
+        "ports:0,3,1": 21
+      },
+      "rows": 80,
+      "sha256": "4ba01bb82a8bcb6d127f93e623e3036764b3cf032e3fa8ae93e22a84e2516a05"
+    },
+    "validation": {
+      "case_labels": 240,
+      "file": "validation.jsonl",
+      "groups": 80,
+      "motif_source": "development",
+      "motifs": {
+        "ports:0,0,2": 17,
+        "ports:0,2,1": 20,
+        "ports:0,2,3": 23,
+        "ports:0,3,1": 20
+      },
+      "rows": 80,
+      "sha256": "78eb811af7e630f18e2f326374745bf943db50805fbfa42cc46111d8072bcbd2"
+    }
+  },
+  "phase": "development",
+  "sources": {
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "latent_diagnosis_modal.py": "85a4d33e135919e1c9c0854790cca51e26d780bf6e241772117b5242c0826ed5",
+    "latent_exposure_readout.py": "537237c8ebbba369551872aee8a2a841f3fa2af3fc7af12055a71cf304b72b62",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  },
+  "tasks": {
+    "diagnosis": {
+      "fit": "fit",
+      "pilot": "pilot",
+      "validation": "validation"
+    }
+  }
+}
