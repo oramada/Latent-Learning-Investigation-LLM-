@@ -16,7 +16,7 @@ from .corpus import file_hash,write_json
 from .lexicon import lexemes
 from .second_round_wiring_modal import immutable_image,volume
 
-APP='rse-latent-docket-menu-v1'
+APP='rse-latent-docket-menu-cpu-v1'
 MODEL='sentence-transformers/all-MiniLM-L6-v2'
 MODEL_REVISION='1110a243fdf4706b3f48f1d95db1a4f5529b4d41'
 OUT=Path('results/latent-learning-program-v1/stage-6')
@@ -25,7 +25,7 @@ REMOTE='/latent-learning-program-v1/dockets'
 BUDGET=256
 LABEL_BUDGET=96
 app=modal.App(APP)
-image=immutable_image().pip_install('numpy==2.2.5','scikit-learn==1.6.1')
+image=immutable_image().pip_install('numpy==2.2.5','scikit-learn==1.6.1').env({'HF_HUB_DISABLE_XET':'1','TOKENIZERS_PARALLELISM':'false'})
 
 
 def component_map(rows):
@@ -70,6 +70,8 @@ def lock():
     write_json(OUT/'docket_splits.json',split)
     write_json(OUT/'selector_protocol.json',{
         'locked_at':datetime.now(timezone.utc).isoformat(),'phase':'single-agency feasibility',
+        'device':'Modal CPU, equivalent scoring after L4 capacity wait',
+        'original_l4_lock_sha256':file_hash(OUT/'selector_protocol_l4.json'),
         'budget_tokens':BUDGET,'tokenizer':'research.lexicon.lexemes, whole claim records, ceiling applies to text only',
         'label_budget_provisions':LABEL_BUDGET,
         'primary':'Docket-macro Brier difference for coverage versus frequency on modified versus survived aligned provisions.',
@@ -91,7 +93,7 @@ def encode(model,tokenizer,texts):
     out=[]
     with torch.inference_mode():
         for start in range(0,len(texts),96):
-            batch=tokenizer(texts[start:start+96],padding=True,truncation=True,max_length=256,return_tensors='pt').to('cuda')
+            batch=tokenizer(texts[start:start+96],padding=True,truncation=True,max_length=256,return_tensors='pt').to(model.device)
             matrix=model(**batch).last_hidden_state
             mask=batch.attention_mask.unsqueeze(-1)
             out.append(F.normalize((matrix*mask).sum(1)/mask.sum(1).clamp_min(1)).cpu().numpy())
@@ -126,9 +128,10 @@ def prepare(rows,plan,split):
     import torch
     from transformers import AutoModel,AutoTokenizer
 
+    torch.set_num_threads(6)
     torch.set_float32_matmul_precision('highest')
     tokenizer=AutoTokenizer.from_pretrained(plan['model'],revision=plan['model_revision'])
-    model=AutoModel.from_pretrained(plan['model'],revision=plan['model_revision'],use_safetensors=True).cuda().eval()
+    model=AutoModel.from_pretrained(plan['model'],revision=plan['model_revision'],use_safetensors=True).eval()
     output={}
     outcomes={}
     for docket in rows:
@@ -268,7 +271,7 @@ def evaluate(data,outcomes,plan,split):
     return {'menu_selections':logs,'predictions':rows,'coverage':audits}
 
 
-@app.function(image=image,gpu='L4',cpu=4,memory=12288,timeout=900,volumes={'/rse':volume})
+@app.function(image=image,cpu=8,memory=12288,timeout=900,volumes={'/rse':volume})
 def run(protocol_sha):
     sys.path.insert(0,'/opt/second-round')
     from research.corpus import file_hash,write_json

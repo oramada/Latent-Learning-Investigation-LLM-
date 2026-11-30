@@ -1,0 +1,5 @@
+{
+  "call_id": "fc-01M8NQ836RMWEVZ9116E27B4SB",
+  "state": "cancelled-before-allocation",
+  "reason": "L4 queue had no running input or provisioned worker. Retry identical study using Modal CPU."
+}
