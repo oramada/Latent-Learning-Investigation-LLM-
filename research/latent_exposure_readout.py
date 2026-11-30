@@ -13,7 +13,7 @@ REMOTE = '/latent-learning-program-v1/exposure-readout'
 app = modal.App(APP)
 
 
-def features(groups,wording,model,tokenizer):
+def features(groups,wording,model,tokenizer,convention_offset=0):
     import torch
     from torch.nn import functional as F
     from research.second_round_precision_probe import score_fp32
@@ -31,15 +31,14 @@ def features(groups,wording,model,tokenizer):
             before.extend([group['before']]*3)
     probabilities,hidden=score_fp32(model,tokenizer,prompts)
     observed_index=torch.tensor(observed)
-    native=probabilities[torch.arange(len(prompts)),observed_index]
+    native=probabilities[torch.arange(len(prompts)),(observed_index+convention_offset)%5]
     raw=torch.cat((hidden,native[:,None],F.one_hot(observed_index,5).float(),
                    F.one_hot(torch.tensor(before),5).float()),dim=-1)
     projection=torch.randn(raw.shape[1],WIDTH,generator=torch.Generator().manual_seed(6971))/WIDTH**.5
     return cases,{'frozen':F.normalize((raw@projection).reshape(len(cases),3,WIDTH),dim=-1)},torch.tensor(reference),{}
 
 
-@app.function(image=image,gpu='H100!',cpu=6,memory=24576,timeout=1200,max_containers=8,volumes={'/rse':volume})
-def run(lock_hash,key):
+def run_readout(lock_hash,key):
     import pyarrow as pa
     import pyarrow.parquet as pq
     import torch
@@ -79,7 +78,7 @@ def run(lock_hash,key):
                 raise ValueError('A diagnostic configuration file changed')
             groups=rows(path)
             for wording in ('familiar',) if split in ('fit','validation') else ('familiar','unfamiliar'):
-                view[split,wording]=features(groups,wording,model,tokenizer)
+                view[split,wording]=features(groups,wording,model,tokenizer,plan.get('convention_offset',0))
         prediction.extend(row|{'objective':task,'arm':checkpoint['arm'],'seed':checkpoint['seed']}
                           for row in evaluate(view,plan['budgets'],['frozen']))
     result.parent.mkdir(parents=True,exist_ok=True)
@@ -90,3 +89,17 @@ def run(lock_hash,key):
     write_json(result,receipt)
     volume.commit()
     return receipt
+
+
+@app.function(image=image,gpu='H100!',cpu=6,memory=24576,timeout=1200,max_containers=8,volumes={'/rse':volume})
+def run(lock_hash,key):
+    return run_readout(lock_hash,key)
+
+
+convention_app=modal.App('rse-frozen-learner-remap-v1')
+
+
+@convention_app.function(image=image,gpu='H100!',cpu=6,memory=24576,timeout=1200,max_containers=8,
+                         volumes={'/rse':volume})
+def score_corrected(lock_hash,key):
+    return run_readout(lock_hash,key)

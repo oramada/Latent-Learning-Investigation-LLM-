@@ -43,7 +43,7 @@ def lock_pilot():
         'sources':{name:file_hash(Path('research')/name) for name in SOURCES}})
 
 
-def submit(phase, root=None, panels=None):
+def submit(phase, root=None, panels=None, app_name=APP, function_name="run"):
     root=ROOT/phase if root is None else root
     file=root/'run_protocol.json'
     digest=file_hash(file)
@@ -57,7 +57,7 @@ def submit(phase, root=None, panels=None):
         for entry in plan['panels'].values():
             stage_file(panels/entry['file'],f'{remote}/{entry["file"]}',entry['sha256'])
         stage_file(file,f'{remote}/run_protocol.json',digest)
-    worker=modal.Function.from_name(APP,'run')
+    worker=modal.Function.from_name(app_name,function_name)
     for key in plan['checkpoints']:
         if key not in ledger:
             call=worker.spawn(digest,key)
