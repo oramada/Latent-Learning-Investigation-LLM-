@@ -1,0 +1,11 @@
+environment,arm,trained_seeds,lookup_recall,one_step_recall,composition_pair_accuracy,composition_device_accuracy,strict_readout_diagnosis,strict_zero_label_diagnosis,shortcut_advantage
+synthetic,A,2,1.0,0.73,0.0015625,0.18984375,0.0,0.0,0.0
+synthetic,B,2,1.0,0.5925,0.003125,0.19453125,0.0,0.0,0.0
+synthetic,C,2,1.0,0.63,0.0,0.1921875,0.0,0.0,0.0
+synthetic,D,2,0.9724999999999999,0.4975,0.0,0.19609375,0.0,0.0,0.0
+synthetic,E,2,1.0,0.6475,0.0,0.18125,0.0,0.0,0.0
+authored-text,A,2,1.0,0.8925000000000001,0.0,0.33984375,0.0,0.0,0.0
+authored-text,B,2,1.0,0.8775,0.0,0.33359375,0.0,0.0,0.0
+authored-text,C,2,1.0,0.8875,0.0,0.3359375,0.0,0.0,0.0
+authored-text,D,2,1.0,0.8875,0.0,0.34140625,0.0,0.0,0.0
+authored-text,E,2,1.0,0.8775,0.0,0.33671874999999996,0.0,0.0,0.0

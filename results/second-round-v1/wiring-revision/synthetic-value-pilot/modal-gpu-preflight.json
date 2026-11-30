@@ -1,0 +1,10 @@
+{
+  "cell": [
+    "A",
+    2731
+  ],
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "plan_sha256": "1faabdea74a19e8a7cec56a92afa5f37a8249760c9655604a1a5688381d172f4",
+  "state": "validated",
+  "warm_start_sha256": "2b32aa8db0eaf28285ef4ecb1b4cf7c7fd8080a1d9df66326107c3d9defbd5a2"
+}

@@ -1,0 +1,114 @@
+{
+  "scope": "Official public fast entity tracking for Stage II-B development.",
+  "data_pin": {
+    "repo": "BabyLM-community/BabyLM-2026-Strict-Evals",
+    "revision": "8d52da9424a9ff30b9e8266c4f751aba9c504233"
+  },
+  "preflight_sha256": "5e8bf84adacfdf4d0e1db688e280c16fc41064e9bf62075a9caba21dd6063b3b",
+  "included_items": 2238,
+  "data_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "evaluator_sha256": "1e4b11f53dd71a6203ed7936160774bb634220c54eea605bae70503b57432668",
+  "models": {
+    "ordinary-30M": {
+      "model_sha256": "650e8389ea2404a963c789b01677798e17915834d63542c705cb181744bbb421",
+      "source": {
+        "source_checkpoint_sha256": "61db227ff5612ed464e3b9af73c3b64423d6eaa9d6342e9014a1065660f59b2b",
+        "source_run_sha256": null,
+        "training_identity_sha256": "39923af474d8f93c9ae9a93c83ef16b238c0a1553d1ab8f08b8aca93519009b5",
+        "step": 911,
+        "budget_checkpoint": {
+          "file": "emitted-tokens-30000000.pt",
+          "step": 911,
+          "emitted_tokens": 29987882,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 29987882,
+          "requested_budget": 30000000
+        },
+        "training_units": {
+          "emitted_tokens": 29987882,
+          "source_tokens": 29547294,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 29767588,
+          "padded_forward_positions": 30522256,
+          "examples": 220294,
+          "eligible_views": 128782,
+          "source_views": 128782,
+          "record_views": 0,
+          "examples_without_views": 91512,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "stream_sha256": "f321f087358c382f494c7321739446737bbea04a02e6a30a85d104f36fe1255a",
+        "model_sha256": "650e8389ea2404a963c789b01677798e17915834d63542c705cb181744bbb421",
+        "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+        "base_vocab_size": 16384,
+        "record_marker_ids": [
+          16384,
+          16385,
+          16386,
+          16387,
+          16388
+        ]
+      },
+      "official_report_sha256": "2314d5158595180e9642e2803691367c28e7703371b1c0ff8bf38adc42174d26",
+      "predictions_sha256": "23beef48403b5ecb5da80aa85c152829648b270db9729394ae8dacd16739ea21",
+      "evaluation_wall_seconds": 3092.8844869518653
+    },
+    "published-final": {
+      "model_sha256": "6371f29fa56d462d8992d1efca59ba28e82270661be9eba6fb48b918e3cecf94",
+      "source": {
+        "revision": "c63a5f744a22e4bb2ab69b71e65d8d44ee951225"
+      },
+      "official_report_sha256": "6f01ac2df98e8afe15d220ea2c0a163eac4e8e525df8e31e02ec561d6a1297dd",
+      "predictions_sha256": "11faa1db026278affd4f0a29be09653f6279635fb2a3ebfbe274f5ac86b5c856",
+      "evaluation_wall_seconds": 8086.602359534707
+    },
+    "ordinary-100M": {
+      "model_sha256": "11be1e4778f12c2d001ec4a1ff9936f3c417af4f064b79b11caaf20104097216",
+      "source": {
+        "source_checkpoint_sha256": "424e0080d12848ff55de13942fb6ba5ffe0beb08b21f570210e6c6d277f03473",
+        "source_run_sha256": "73fc0753b67ef914eff63b9e86c43d7a2a229a626787a1008b6d4142f4dd4a22",
+        "training_identity_sha256": "39923af474d8f93c9ae9a93c83ef16b238c0a1553d1ab8f08b8aca93519009b5",
+        "step": 3038,
+        "budget_checkpoint": {
+          "file": "emitted-tokens-100000000.pt",
+          "step": 3038,
+          "emitted_tokens": 99999773,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 99999773,
+          "requested_budget": 100000000
+        },
+        "training_units": {
+          "emitted_tokens": 99999773,
+          "source_tokens": 98531381,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 99265577,
+          "padded_forward_positions": 101777263,
+          "examples": 734196,
+          "eligible_views": 429374,
+          "source_views": 429374,
+          "record_views": 0,
+          "examples_without_views": 304822,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "stream_sha256": "731955d66b958896b296e102e8c642889fa8fb4738b5e91a7457cf54ccc020dc",
+        "model_sha256": "11be1e4778f12c2d001ec4a1ff9936f3c417af4f064b79b11caaf20104097216",
+        "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+        "base_vocab_size": 16384,
+        "record_marker_ids": [
+          16384,
+          16385,
+          16386,
+          16387,
+          16388
+        ]
+      },
+      "official_report_sha256": "1d06dce421d8efbbed2737015fa6734d7266295d8991bcbdc7dcab60a5926939",
+      "predictions_sha256": "ccdb26637d4547d8da571cb8533c1045c571940919e8cd8086f963b5f791c804",
+      "evaluation_wall_seconds": 4966.570474698674
+    }
+  }
+}

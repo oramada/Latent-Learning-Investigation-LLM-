@@ -1,0 +1,86 @@
+{
+  "scope": "Deterministic target schedule on the pilot data and a source-only replay control",
+  "seed": 42,
+  "span": 16,
+  "corpus_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+  "policies": {
+    "O": {
+      "default": {
+        "emitted_tokens": 9999836,
+        "documents": 73378,
+        "counts": {
+          "source": 43116,
+          "ineligible": 30262
+        },
+        "target_position_buckets": {
+          "2": 8154,
+          "0": 19571,
+          "1": 12226,
+          "3": 3165
+        },
+        "stream_sha256": "69ad58170bc2148496fb28dbd484b4911352ba2bf9d66c4b98c4de50ae4f5bbd",
+        "view_stream_sha256": "02818a39a78c75d110e28c9c645d350cb760cf04e879b7ba3e777b2f2e4b75a5",
+        "teacher_tokens_if_active": 689856
+      },
+      "source_only": {
+        "emitted_tokens": 9999836,
+        "documents": 73378,
+        "counts": {
+          "source": 43116,
+          "ineligible": 30262
+        },
+        "target_position_buckets": {
+          "2": 8154,
+          "0": 19571,
+          "1": 12226,
+          "3": 3165
+        },
+        "stream_sha256": "69ad58170bc2148496fb28dbd484b4911352ba2bf9d66c4b98c4de50ae4f5bbd",
+        "view_stream_sha256": "02818a39a78c75d110e28c9c645d350cb760cf04e879b7ba3e777b2f2e4b75a5",
+        "teacher_tokens_if_active": 689856
+      }
+    },
+    "T": {
+      "default": {
+        "emitted_tokens": 9999603,
+        "documents": 27259,
+        "counts": {
+          "source": 7307,
+          "record": 19549,
+          "ineligible": 403
+        },
+        "target_position_buckets": {
+          "2": 5213,
+          "5": 1484,
+          "0": 4417,
+          "3": 5595,
+          "1": 5918,
+          "4": 2998,
+          "6": 1047,
+          "7": 184
+        },
+        "stream_sha256": "30a4c77c53086391843d9853aa66ac6c4d7437f27426f6f60e39adbff7b944af",
+        "view_stream_sha256": "006cdaed5fa8cbfc8f82c1459c9c05174870ccca87fbbf975c6a2be5a090fb91",
+        "teacher_tokens_if_active": 429696
+      },
+      "source_only": {
+        "emitted_tokens": 9999603,
+        "documents": 27259,
+        "counts": {
+          "source": 16059,
+          "ineligible": 11200
+        },
+        "target_position_buckets": {
+          "2": 3035,
+          "0": 7278,
+          "1": 4552,
+          "3": 1194
+        },
+        "stream_sha256": "30a4c77c53086391843d9853aa66ac6c4d7437f27426f6f60e39adbff7b944af",
+        "view_stream_sha256": "797b78610f1178ad875b0d5db3e51ed8d616d111791b67d8777f4289d1a5eabb",
+        "teacher_tokens_if_active": 256944
+      }
+    }
+  },
+  "plan_sha256": "d2a7b300d41f640555d43843d55bd8d9500e43566bc9e92e1ef3d2c36b0310cf"
+}

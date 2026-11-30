@@ -1,0 +1,129 @@
+{
+  "scope": "development data release; the independent delayed-task test set is absent",
+  "seed": 581390,
+  "splitting": {
+    "lines_per_group": 8,
+    "groups_per_block": 64,
+    "development_block_rule": "keyed(source, block, split) mod 20 == 0",
+    "development_priority_for_dedup": true,
+    "near_duplicate_rule": "64-bit trigram SimHash, at most 3 differing bits, at least 20 words",
+    "train_group_quota_total": 24000,
+    "dev_group_quota_per_source": 192
+  },
+  "policy_shape": {
+    "depth": 3,
+    "root_cap": 3,
+    "auxiliary_cap": 256,
+    "source_cap": 254
+  },
+  "source_hashes": {
+    "bnc_spoken.train.txt": "5faeb263a858bbaeb0b7e405348488e773ba6cfee9d261268585df4a7a0bb23c",
+    "childes.train.txt": "c5644070fa56d4c0b8ed9fa3d77b82b1cf1aeded2e17c254af0e41bd8e070ed5",
+    "gutenberg.train.txt": "48e6098e00cfd5379490487d3c4c442f75b481907e5af09f5c2777ea6cca4b53",
+    "open_subtitles.train.txt": "227316b91977ec9ea342ce70e0cf28957bd2ac6f33bc84c74340076b2dde8916",
+    "simple_wiki.train.txt": "34d1ec65e3d365de1a16b45c58dcc1bdd1625d4ce9af372640d39c17eb399ea0",
+    "switchboard.train.txt": "0ea96d15dd652ac79dcbe059651cbab55a6bb70db7edde740a1085e3c2394773"
+  },
+  "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+  "bank_source_hashes": {
+    "data.adj": "ca1033bf627eb95f6cbb2864f8990be8e6a01a3c182e7d7c7094ccf8ead242cc",
+    "data.adv": "aea301f39ac1b24be9a880dbc6cc6331bc5391f58c7525a1b298a13c922f2ed3",
+    "data.noun": "2cad22fe43461ee7ae61a564ae6a518c57445c8597e53542caddb5c26a6a5d94",
+    "data.verb": "eb1cf196dab6e1b815a1c86fa20c909fb7413b2f34250d7fe60a0fb35ef59e03"
+  },
+  "splits": {
+    "development": {
+      "counts": {
+        "examples": 1480,
+        "source_tokens": 196430,
+        "O_eligible": 1480,
+        "O_emitted_tokens": 199390
+      },
+      "per_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 199,
+          "source_tokens": 16794
+        },
+        "childes.train.txt": {
+          "examples": 192,
+          "source_tokens": 13287
+        },
+        "gutenberg.train.txt": {
+          "examples": 438,
+          "source_tokens": 83809
+        },
+        "open_subtitles.train.txt": {
+          "examples": 192,
+          "source_tokens": 13621
+        },
+        "simple_wiki.train.txt": {
+          "examples": 331,
+          "source_tokens": 58326
+        },
+        "switchboard.train.txt": {
+          "examples": 128,
+          "source_tokens": 10593
+        }
+      },
+      "sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0"
+    },
+    "train": {
+      "counts": {
+        "examples": 33531,
+        "source_tokens": 4502329,
+        "changed_tree_level": 27993,
+        "O_eligible": 33531,
+        "O_emitted_tokens": 4569391,
+        "C_eligible": 33531,
+        "C_emitted_tokens": 12295411,
+        "T_eligible": 33531,
+        "T_emitted_tokens": 12295411,
+        "L_eligible": 33531,
+        "L_emitted_tokens": 12295411,
+        "P_eligible": 33531,
+        "P_emitted_tokens": 12295411,
+        "D_eligible": 33488,
+        "D_emitted_tokens": 12291389,
+        "R_eligible": 21854,
+        "R_emitted_tokens": 7672423
+      },
+      "per_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 1929,
+          "source_tokens": 177417
+        },
+        "childes.train.txt": {
+          "examples": 7101,
+          "source_tokens": 493142
+        },
+        "gutenberg.train.txt": {
+          "examples": 11722,
+          "source_tokens": 2212330
+        },
+        "open_subtitles.train.txt": {
+          "examples": 5649,
+          "source_tokens": 388988
+        },
+        "simple_wiki.train.txt": {
+          "examples": 7073,
+          "source_tokens": 1224834
+        },
+        "switchboard.train.txt": {
+          "examples": 57,
+          "source_tokens": 5618
+        }
+      },
+      "sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465"
+    }
+  },
+  "build_seconds": 670.0906734019518,
+  "verification": {
+    "block_overlap": 0,
+    "example_id_overlap": 0,
+    "text_hash_overlap": 0,
+    "block_counts": {
+      "train": 12302,
+      "development": 486
+    }
+  }
+}

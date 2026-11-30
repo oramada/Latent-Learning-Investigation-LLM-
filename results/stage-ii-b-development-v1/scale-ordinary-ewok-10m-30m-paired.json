@@ -1,0 +1,128 @@
+{
+  "scope": "Paired public fast EWoK comparison of two milestones from one ordinary GPT-2 development seed.",
+  "source_checkpoints": {
+    "10000000": {
+      "emitted_tokens": 9973132,
+      "source_checkpoint_sha256": "d18393a576eea97614fb7f1ed84195230d70aa50aab2c6cc14425c3adad347ae",
+      "model_sha256": "55d12d379ae2b5c99d4f045eaa01fc22db74e0f96e064d30073ffa1ced16c2c0",
+      "official_report_sha256": "8c4076aed26c51af611d3a078898022483d3c6c4932f2627aae7b6c0203e08b8",
+      "predictions_sha256": "10c753ac883cc6b3d50de251e7880b11a90ab40c87961aa88498617cbfd6b2e8",
+      "wall_seconds": 66.9018196631223,
+      "accuracy_percent": 48.91
+    },
+    "30000000": {
+      "emitted_tokens": 29987882,
+      "source_checkpoint_sha256": "61db227ff5612ed464e3b9af73c3b64423d6eaa9d6342e9014a1065660f59b2b",
+      "model_sha256": "650e8389ea2404a963c789b01677798e17915834d63542c705cb181744bbb421",
+      "official_report_sha256": "fdfdf42c39e826023af7264b40c5f2eaf319f33aa77fd341bc46920d9ed4c5af",
+      "predictions_sha256": "883c1a7e3151367b8635c6cf09f6cb7dfec290c2c33a9c3f9d0d5d955b31b1fb",
+      "wall_seconds": 82.17118705995381,
+      "accuracy_percent": 49.09
+    }
+  },
+  "gold_files_sha256": {
+    "agent-properties.jsonl": "8e5a6578357ddff25ba40a66b6b18d9df23d8e235ff97a06b0835cd922812d4c",
+    "material-dynamics.jsonl": "bb2ff97ba4bf3d90215451bc4d39a84f9bda2e2f0abafab5a89d764845f47e3d",
+    "material-properties.jsonl": "06563eb680fe7d02f8c865f2218a2e4d84079fbc84b13b8ed3a238905be27aea",
+    "physical-dynamics.jsonl": "51e7256543f268cf4a7ff265d3cda216e8b432cb93e63e288d2eabf4efb947cd",
+    "physical-interactions.jsonl": "bd2c17284fa1376b3080bfbba895fa3b8dd1ddd9bf5b14dc0b138da8986789f5",
+    "physical-relations.jsonl": "5167d9d5dc2835244eecb28c169c649dee76719d7ab3f324737a836ad672d246",
+    "quantitative-properties.jsonl": "1be39f14ea9ab537543d7001378625a9b258f8c9f4039ca85633941f3289bcc6",
+    "social-interactions.jsonl": "9efb0862135abbcfc120412762568f002d9fc97effdf015995d67cd30b243f6b",
+    "social-properties.jsonl": "fbf5f4d5e18405a32070b4145fa91dbc122cc48f2a89922e5cb74c616a0e00b6",
+    "social-relations.jsonl": "3f1f54da2c89b406629748a339a09deedcac1518dc61f0aadbc7b68c3013b5aa",
+    "spatial-relations.jsonl": "c3a65f3f7f589894df52b337c466333f3673c7f4eab77c8b77cf0de435c90d90"
+  },
+  "evaluator_sha256": "1e4b11f53dd71a6203ed7936160774bb634220c54eea605bae70503b57432668",
+  "totals": {
+    "both_correct": 320,
+    "10m_only_correct": 218,
+    "30m_only_correct": 220,
+    "both_wrong": 342,
+    "identical_candidate_strings": 0
+  },
+  "correct_answers": {
+    "10000000": 538,
+    "30000000": 540
+  },
+  "by_domain": {
+    "agent-properties": {
+      "both_correct": 33,
+      "10m_only_correct": 14,
+      "30m_only_correct": 18,
+      "both_wrong": 35,
+      "identical_candidate_strings": 0
+    },
+    "material-dynamics": {
+      "both_correct": 34,
+      "10m_only_correct": 16,
+      "30m_only_correct": 19,
+      "both_wrong": 31,
+      "identical_candidate_strings": 0
+    },
+    "material-properties": {
+      "both_correct": 31,
+      "10m_only_correct": 25,
+      "30m_only_correct": 14,
+      "both_wrong": 30,
+      "identical_candidate_strings": 0
+    },
+    "physical-dynamics": {
+      "both_correct": 38,
+      "10m_only_correct": 18,
+      "30m_only_correct": 12,
+      "both_wrong": 32,
+      "identical_candidate_strings": 0
+    },
+    "physical-interactions": {
+      "both_correct": 24,
+      "10m_only_correct": 21,
+      "30m_only_correct": 22,
+      "both_wrong": 33,
+      "identical_candidate_strings": 0
+    },
+    "physical-relations": {
+      "both_correct": 32,
+      "10m_only_correct": 21,
+      "30m_only_correct": 13,
+      "both_wrong": 34,
+      "identical_candidate_strings": 0
+    },
+    "quantitative-properties": {
+      "both_correct": 33,
+      "10m_only_correct": 19,
+      "30m_only_correct": 21,
+      "both_wrong": 27,
+      "identical_candidate_strings": 0
+    },
+    "social-interactions": {
+      "both_correct": 26,
+      "10m_only_correct": 22,
+      "30m_only_correct": 25,
+      "both_wrong": 27,
+      "identical_candidate_strings": 0
+    },
+    "social-properties": {
+      "both_correct": 22,
+      "10m_only_correct": 20,
+      "30m_only_correct": 32,
+      "both_wrong": 26,
+      "identical_candidate_strings": 0
+    },
+    "social-relations": {
+      "both_correct": 22,
+      "10m_only_correct": 27,
+      "30m_only_correct": 26,
+      "both_wrong": 25,
+      "identical_candidate_strings": 0
+    },
+    "spatial-relations": {
+      "both_correct": 25,
+      "10m_only_correct": 15,
+      "30m_only_correct": 18,
+      "both_wrong": 42,
+      "identical_candidate_strings": 0
+    }
+  },
+  "limitations": "Descriptive within-run comparison on public items. Published evaluator exports only the winning sentence; tie status is not observable in these records."
+}

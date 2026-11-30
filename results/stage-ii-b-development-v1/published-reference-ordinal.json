@@ -1,0 +1,1300 @@
+{
+  "scope": "Stage II-B development diagnostic. All readout splits are group-disjoint.",
+  "panel_sha256": "eb8a7804c1ca91d2c749892cdafd4708ac43fd10afec09b061ac3f47a0000e0e",
+  "model_sha256": "6371f29fa56d462d8992d1efca59ba28e82270661be9eba6fb48b918e3cecf94",
+  "groups_limit_per_family": null,
+  "device": "cuda",
+  "backend": "causal",
+  "wall_seconds": 12.054267148021609,
+  "summary": {
+    "candidate-only": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "full": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "primitive": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "wiring-ablated": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "ordinal:gear-transmission:1:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.911616802215576,
+        -3.5233538150787354,
+        -4.55642557144165
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:1:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.314291000366211,
+        -3.9456539154052734,
+        -5.336943626403809
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:1:01",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.56098747253418,
+        -4.915539264678955,
+        -3.5250463485717773
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:1:01",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.336943626403809,
+        -5.314291000366211,
+        -3.9456539154052734
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:1:02",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.917118072509766,
+        -3.527482748031616,
+        -4.56170654296875
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:1:02",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.314291000366211,
+        -3.9456539154052734,
+        -5.336943626403809
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.5031139850616455,
+        -4.392276287078857,
+        -4.713870048522949
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.9456539154052734,
+        -5.336943626403809,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:00",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.5439350605010986,
+        -4.437413215637207,
+        -4.794390678405762
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:01",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.395949840545654,
+        -3.5037145614624023,
+        -4.718238830566406
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:01",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.336943626403809,
+        -3.9456539154052734,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:01",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.440430164337158,
+        -3.545546293258667,
+        -4.79745626449585
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:02",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.394822120666504,
+        -3.504596710205078,
+        -4.716603755950928
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:02",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.336943626403809,
+        -3.9456539154052734,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:02",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.437659740447998,
+        -3.5452802181243896,
+        -4.794547080993652
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:03",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.391092300415039,
+        -3.4991843700408936,
+        -4.712706565856934
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:03",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.336943626403809,
+        -3.9456539154052734,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:03",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.4368085861206055,
+        -3.5411453247070312,
+        -4.793298721313477
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:04",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.5010921955108643,
+        -4.394674301147461,
+        -4.717029094696045
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:04",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9456539154052734,
+        -5.336943626403809,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:04",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.5439212322235107,
+        -4.439908981323242,
+        -4.796285629272461
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:05",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.3940277099609375,
+        -3.5020453929901123,
+        -4.716507911682129
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:05",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.336943626403809,
+        -3.9456539154052734,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:05",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.437572479248047,
+        -3.543813705444336,
+        -4.794835090637207
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:06",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.716029644012451,
+        -4.394026756286621,
+        -3.5038022994995117
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:06",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.314291000366211,
+        -5.336943626403809,
+        -3.9456539154052734
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:06",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.7973246574401855,
+        -4.440174102783203,
+        -3.5446605682373047
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:07",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.504802942276001,
+        -4.398197174072266,
+        -4.720851421356201
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:07",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9456539154052734,
+        -5.336943626403809,
+        -5.314291000366211
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:07",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.5466792583465576,
+        -4.443899154663086,
+        -4.801019668579102
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:08",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.718323707580566,
+        -3.5052852630615234,
+        -4.396262168884277
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:08",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.314291000366211,
+        -3.9456539154052734,
+        -5.336943626403809
+      ]
+    },
+    {
+      "id": "ordinal:gear-transmission:2:08",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.796932220458984,
+        -3.545863389968872,
+        -4.440003395080566
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.3655686378479,
+        -4.711048603057861,
+        -3.363239049911499
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -5.826516151428223,
+        -5.9200334548950195,
+        -4.038502216339111
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:01",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.363166570663452,
+        -4.366679668426514,
+        -4.718660831451416
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:01",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.038502216339111,
+        -5.826516151428223,
+        -5.9200334548950195
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:02",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.3645565509796143,
+        -4.710990905761719,
+        -4.363306522369385
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:1:02",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.038502216339111,
+        -5.9200334548950195,
+        -5.826516151428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.394136428833008,
+        -4.6911211013793945,
+        -4.35003662109375
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.038502216339111,
+        -5.9200334548950195,
+        -5.826516151428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:00",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.446361780166626,
+        -4.743765830993652,
+        -4.441750526428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:01",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.3955776691436768,
+        -4.696462631225586,
+        -4.352223873138428
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:01",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.038502216339111,
+        -5.9200334548950195,
+        -5.826516151428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:01",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.448089838027954,
+        -4.751834392547607,
+        -4.445477485656738
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:02",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.345262050628662,
+        -3.395627021789551,
+        -4.688175201416016
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:02",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.826516151428223,
+        -4.038502216339111,
+        -5.9200334548950195
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:02",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.436819553375244,
+        -3.4485533237457275,
+        -4.74111795425415
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:03",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.691801071166992,
+        -3.3943843841552734,
+        -4.346528053283691
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:03",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.9200334548950195,
+        -4.038502216339111,
+        -5.826516151428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:03",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.743831634521484,
+        -3.446765899658203,
+        -4.437453269958496
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:04",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.3479132652282715,
+        -3.395636796951294,
+        -4.696827411651611
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:04",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.826516151428223,
+        -4.038502216339111,
+        -5.9200334548950195
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:04",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.440311431884766,
+        -3.448375701904297,
+        -4.751493453979492
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:05",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.343739032745361,
+        -3.3958823680877686,
+        -4.689536094665527
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:05",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.826516151428223,
+        -4.038502216339111,
+        -5.9200334548950195
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:05",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.434893608093262,
+        -3.448951005935669,
+        -4.742159366607666
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:06",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.690813064575195,
+        -3.394249200820923,
+        -4.348061561584473
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:06",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.9200334548950195,
+        -4.038502216339111,
+        -5.826516151428223
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:06",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.74290657043457,
+        -3.4470407962799072,
+        -4.4398512840271
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:07",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.6957621574401855,
+        -4.349388122558594,
+        -3.395303964614868
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:07",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -5.9200334548950195,
+        -5.826516151428223,
+        -4.038502216339111
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:07",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.750432014465332,
+        -4.442595481872559,
+        -3.4483823776245117
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:08",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.395031690597534,
+        -4.345141410827637,
+        -4.688328742980957
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:08",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.038502216339111,
+        -5.826516151428223,
+        -5.9200334548950195
+      ]
+    },
+    {
+      "id": "ordinal:hydraulic-relay:2:08",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.4482696056365967,
+        -4.437132358551025,
+        -4.74110221862793
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.0125885009765625,
+        -3.1428043842315674,
+        -4.653515338897705
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.879302024841309,
+        -3.9269168376922607,
+        -5.637470245361328
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:01",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.016622543334961,
+        -4.653658390045166,
+        -3.1421024799346924
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:01",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.879302024841309,
+        -5.637470245361328,
+        -3.9269168376922607
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:02",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.1420280933380127,
+        -5.013167381286621,
+        -4.651976585388184
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:1:02",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.9269168376922607,
+        -5.879302024841309,
+        -5.637470245361328
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:00",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.535572052001953,
+        -3.1570186614990234,
+        -4.8897504806518555
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:00",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.637470245361328,
+        -3.9269168376922607,
+        -5.879302024841309
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:00",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.637839317321777,
+        -3.1688458919525146,
+        -5.031183242797852
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:01",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.1570122241973877,
+        -4.535794258117676,
+        -4.8891215324401855
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:01",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.9269168376922607,
+        -5.637470245361328,
+        -5.879302024841309
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:01",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.1688120365142822,
+        -4.636630535125732,
+        -5.028947353363037
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:02",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.5381622314453125,
+        -3.158674955368042,
+        -4.89232063293457
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:02",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.637470245361328,
+        -3.9269168376922607,
+        -5.879302024841309
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:02",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.639743804931641,
+        -3.170585870742798,
+        -5.033041000366211
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:03",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.896604061126709,
+        -3.157811403274536,
+        -4.53882360458374
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:03",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.879302024841309,
+        -3.9269168376922607,
+        -5.637470245361328
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:03",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.038452625274658,
+        -3.169658660888672,
+        -4.641146659851074
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:04",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.53834867477417,
+        -4.895525932312012,
+        -3.1572048664093018
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:04",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.637470245361328,
+        -5.879302024841309,
+        -3.9269168376922607
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:04",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.639379978179932,
+        -5.036029815673828,
+        -3.1690495014190674
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:05",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.541227340698242,
+        -4.8982062339782715,
+        -3.158635377883911
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:05",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.637470245361328,
+        -5.879302024841309,
+        -3.9269168376922607
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:05",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.642864227294922,
+        -5.039456367492676,
+        -3.17047381401062
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:06",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.1567490100860596,
+        -4.890297889709473,
+        -4.534908294677734
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:06",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9269168376922607,
+        -5.879302024841309,
+        -5.637470245361328
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:06",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.169137954711914,
+        -5.030646800994873,
+        -4.636810302734375
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:07",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.155825614929199,
+        -4.535141468048096,
+        -4.889625549316406
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:07",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9269168376922607,
+        -5.637470245361328,
+        -5.879302024841309
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:07",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.168058395385742,
+        -4.63554573059082,
+        -5.028543472290039
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:08",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.892483711242676,
+        -3.1570615768432617,
+        -4.536727428436279
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:08",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.879302024841309,
+        -3.9269168376922607,
+        -5.637470245361328
+      ]
+    },
+    {
+      "id": "ordinal:optical-attenuation:2:08",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.032227516174316,
+        -3.169306993484497,
+        -4.63776969909668
+      ]
+    }
+  ]
+}

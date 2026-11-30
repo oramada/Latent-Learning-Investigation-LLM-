@@ -1,0 +1,236 @@
+{
+  "scope": "Completed four-arm numerical pilot evaluation on 64 development groups per family and a common seed",
+  "task_panel": "numerical",
+  "fit_labels_per_family": 32,
+  "cells": {
+    "O-ntp": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.3333333333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2552083333333333,
+            0.4166666666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.359375,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2760416666666667,
+            0.4427083333333333
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3472222222222222,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3611111111111111,
+            "simple-input": 0.375
+          },
+          "advantage": -0.02777777777777779,
+          "interval": [
+            -0.09375000000000006,
+            0.013888888888888895
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 16,
+            "hydraulic-relay": 16,
+            "optical-attenuation": 16
+          }
+        }
+      },
+      "passes": false,
+      "source_loss": 5.027437248765585,
+      "source_tokens": 45511,
+      "source_metrics_sha256": "77b7b65a67bc8a7dff15e10be7df1988ec08207aed2a707a8b0b4f195c97dff4",
+      "score_sha256": "6a377f6e84ff52896e18d361fc60c6133aa9a181af64256ec57b7f59b8ce1296",
+      "gate_sha256": "ca4e08206d7cce7701cae240fad8259df69a482b7c45eeaa9a850955796b8efb"
+    },
+    "O-hybrid": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.3072916666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.22916666666666666,
+            0.390625
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3489583333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.265625,
+            0.4322916666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.35416666666666663,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.37499999999999994,
+            "simple-input": 0.375
+          },
+          "advantage": -0.02083333333333337,
+          "interval": [
+            -0.09375,
+            0.006944444444444475
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 16,
+            "hydraulic-relay": 16,
+            "optical-attenuation": 16
+          }
+        }
+      },
+      "passes": false,
+      "source_loss": 5.029204520115533,
+      "source_tokens": 45511,
+      "source_metrics_sha256": "643f4309575c724d10206d64c864b32c64d8d93807a0c0b66254e30422d6b7b7",
+      "score_sha256": "ef1b703a1d9c383519d22babde0f80ff7119237b8bff3b5d49e2462a49125d1a",
+      "gate_sha256": "43bf185eda5bb325c242ec1ed248288d71c0733f4bf97e30cf20a1292c6ff435"
+    },
+    "T-ntp": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.2916666666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.21875,
+            0.375
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3229166666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.24479166666666666,
+            0.40625
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.35416666666666663,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3611111111111111,
+            "simple-input": 0.375
+          },
+          "advantage": -0.02083333333333337,
+          "interval": [
+            -0.09027777777777779,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 16,
+            "hydraulic-relay": 16,
+            "optical-attenuation": 16
+          }
+        }
+      },
+      "passes": false,
+      "source_loss": 5.574239340027772,
+      "source_tokens": 45511,
+      "source_metrics_sha256": "92c92ec1d290443a9c7015138c408da09629d5445fa6878b0f0fd523a7eef3d4",
+      "score_sha256": "80e24dd2c46af71be0b74c6c47377f36b68a81f607e6f57dc8328df796aef031",
+      "gate_sha256": "a7453dfc07e81a434287da25fc704ff9a46a30a204863ffdecfc539531da74b9"
+    },
+    "T-hybrid": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.2916666666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.21875,
+            0.375
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3229166666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.24479166666666666,
+            0.40625
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 64,
+            "hydraulic-relay": 64,
+            "optical-attenuation": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3611111111111111,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3611111111111111,
+            "simple-input": 0.375
+          },
+          "advantage": -0.013888888888888895,
+          "interval": [
+            -0.08680555555555558,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "gear-transmission": 16,
+            "hydraulic-relay": 16,
+            "optical-attenuation": 16
+          }
+        }
+      },
+      "passes": false,
+      "source_loss": 5.576096491918329,
+      "source_tokens": 45511,
+      "source_metrics_sha256": "5971cf55366b32736cf2fc8eab23600ee0655576a7a1158d66afc180fb2b834e",
+      "score_sha256": "9e459df8545228e5db68fb42b516c8a023e19f944ce932c5f2a28842bb7cbfa6",
+      "gate_sha256": "95f2ba4650dd4217f1f2624bce493f9fbff5da432355ceee9d07077ac5bb1479"
+    }
+  },
+  "confirmed_across_independent_model_training_seeds": false
+}

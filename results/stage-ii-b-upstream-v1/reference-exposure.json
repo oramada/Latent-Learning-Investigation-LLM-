@@ -1,0 +1,28 @@
+{
+  "scope": "exact tokenizer and batching counts from the local official baseline",
+  "per_epoch": {
+    "nominal_words": 100000000,
+    "content_tokens": 143895892,
+    "source_tokens": {
+      "bnc_spoken": 9732599,
+      "childes": 48668243,
+      "gutenberg": 28097351,
+      "open_subtitles": 32980513,
+      "simple_wiki": 24057654,
+      "switchboard": 359532
+    },
+    "document_rows": 282150,
+    "rows_by_source": {
+      "bnc_spoken": 19084,
+      "childes": 95428,
+      "gutenberg": 55093,
+      "open_subtitles": 64668,
+      "simple_wiki": 47172,
+      "switchboard": 705
+    },
+    "emitted_tokens_including_bos_eos": 144460192,
+    "scored_positions_including_eos": 144178042,
+    "optimizer_steps": 17635
+  },
+  "epochs_requested": 10
+}

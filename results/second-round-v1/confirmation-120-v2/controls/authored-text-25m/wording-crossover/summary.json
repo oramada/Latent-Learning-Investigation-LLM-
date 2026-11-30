@@ -1,0 +1,45 @@
+{
+  "checkpoint_sha256": "46215bd58870dc6547e72f98611cecf9b4e21670f0535e2e8a5ab519241dfc4d",
+  "crossed_results": {
+    "confirmation/familiar": {
+      "group_accuracy": 0.3625,
+      "groups": 320,
+      "groups_correct": 116,
+      "item_accuracy": 0.603125,
+      "items": 640,
+      "items_correct": 386,
+      "ties": 0
+    },
+    "confirmation/heldout": {
+      "group_accuracy": 0.0,
+      "groups": 320,
+      "groups_correct": 0,
+      "item_accuracy": 0.296875,
+      "items": 640,
+      "items_correct": 190,
+      "ties": 0
+    },
+    "development/familiar": {
+      "group_accuracy": 0.3375,
+      "groups": 320,
+      "groups_correct": 108,
+      "item_accuracy": 0.5578125,
+      "items": 640,
+      "items_correct": 357,
+      "ties": 0
+    },
+    "development/heldout": {
+      "group_accuracy": 0.0,
+      "groups": 320,
+      "groups_correct": 0,
+      "item_accuracy": 0.2953125,
+      "items": 640,
+      "items_correct": 189,
+      "ties": 0
+    }
+  },
+  "development_archive_sha256": "c5898cd7cf0ccf6b9df5cb731be654a80497fd0fdb5d57f70d4fa1aa5f72251a",
+  "interpretation_scope": "exploratory follow-up on the qualified positive control; no new training",
+  "predictions_sha256": "dbf408c765ec2b4e64078b4ef6258a0968d304bc015971e1b24f556bbb623bd0",
+  "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44"
+}

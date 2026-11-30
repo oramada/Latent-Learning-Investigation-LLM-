@@ -1,0 +1,176 @@
+{
+  "gpt2": {
+    "scope": "Natural-text packing replay with fixed optimizer groups and matched document membership",
+    "seed": 42,
+    "model_architecture": "gpt2",
+    "microbatch_documents": 8,
+    "scored_target_group_cap": 32768,
+    "input_data_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "model_config_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "policies": {
+      "O": {
+        "realized_emitted_tokens": 999784,
+        "source_order": {
+          "groups": 31,
+          "examples": 7264,
+          "scored_targets": 992520,
+          "padded_query_positions": 1762057,
+          "base_forward": 359566051843584,
+          "hybrid_extra_forward": 11878984581120,
+          "hybrid_backward": 719142373702656,
+          "teacher_targets": 4353
+        },
+        "length_bucket": {
+          "groups": 31,
+          "examples": 7264,
+          "scored_targets": 992520,
+          "padded_query_positions": 1017960,
+          "base_forward": 205508446433280,
+          "hybrid_extra_forward": 11878984581120,
+          "hybrid_backward": 411027162882048,
+          "teacher_targets": 4353
+        }
+      },
+      "T": {
+        "realized_emitted_tokens": 999738,
+        "source_order": {
+          "groups": 31,
+          "examples": 2704,
+          "scored_targets": 997034,
+          "padded_query_positions": 1313481,
+          "base_forward": 279769197878784,
+          "hybrid_extra_forward": 7269840322560,
+          "hybrid_backward": 559544680922112,
+          "teacher_targets": 2664
+        },
+        "length_bucket": {
+          "groups": 31,
+          "examples": 2704,
+          "scored_targets": 997034,
+          "padded_query_positions": 1040754,
+          "base_forward": 218449802861568,
+          "hybrid_extra_forward": 7269840322560,
+          "hybrid_backward": 436905890887680,
+          "teacher_targets": 2664
+        }
+      }
+    },
+    "seconds": 12.178707896731794
+  },
+  "smollm2": {
+    "scope": "Natural-text packing replay with fixed optimizer groups and matched document membership",
+    "seed": 42,
+    "model_architecture": "smollm2",
+    "microbatch_documents": 8,
+    "scored_target_group_cap": 32768,
+    "input_data_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "policies": {
+      "O": {
+        "realized_emitted_tokens": 999784,
+        "source_order": {
+          "groups": 31,
+          "examples": 7264,
+          "scored_targets": 992520,
+          "padded_query_positions": 1762057,
+          "base_forward": 437209923217536,
+          "hybrid_extra_forward": 14871838261248,
+          "hybrid_backward": 874429260615936,
+          "teacher_targets": 4353
+        },
+        "length_bucket": {
+          "groups": 31,
+          "examples": 7264,
+          "scored_targets": 992520,
+          "padded_query_positions": 1017960,
+          "base_forward": 248424411386880,
+          "hybrid_extra_forward": 14871838261248,
+          "hybrid_backward": 496858236954624,
+          "teacher_targets": 4353
+        }
+      },
+      "T": {
+        "realized_emitted_tokens": 999738,
+        "source_order": {
+          "groups": 31,
+          "examples": 2704,
+          "scored_targets": 997034,
+          "padded_query_positions": 1313481,
+          "base_forward": 347919140792448,
+          "hybrid_extra_forward": 9101442023424,
+          "hybrid_backward": 695844042985728,
+          "teacher_targets": 2664
+        },
+        "length_bucket": {
+          "groups": 31,
+          "examples": 2704,
+          "scored_targets": 997034,
+          "padded_query_positions": 1040754,
+          "base_forward": 269623923547392,
+          "hybrid_extra_forward": 9101442023424,
+          "hybrid_backward": 539253608495616,
+          "teacher_targets": 2664
+        }
+      }
+    },
+    "seconds": 10.8668068703264
+  },
+  "bert": {
+    "scope": "Natural-text packing replay with fixed optimizer groups and matched document membership",
+    "seed": 42,
+    "model_architecture": "bert",
+    "microbatch_documents": 8,
+    "scored_target_group_cap": 32768,
+    "input_data_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "model_config_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "policies": {
+      "O": {
+        "realized_emitted_tokens": 999784,
+        "source_order": {
+          "groups": 5,
+          "examples": 7264,
+          "scored_targets": 147656,
+          "padded_query_positions": 1774723,
+          "base_forward": 364340983785984,
+          "hybrid_extra_forward": 138126460502016,
+          "hybrid_backward": 981187189429248,
+          "teacher_targets": 4353
+        },
+        "length_bucket": {
+          "groups": 5,
+          "examples": 7264,
+          "scored_targets": 147656,
+          "padded_query_positions": 1004032,
+          "base_forward": 203833366216704,
+          "hybrid_extra_forward": 123737586831360,
+          "hybrid_backward": 631394206949376,
+          "teacher_targets": 4353
+        }
+      },
+      "T": {
+        "realized_emitted_tokens": 999738,
+        "source_order": {
+          "groups": 5,
+          "examples": 2704,
+          "scored_targets": 140787,
+          "padded_query_positions": 1316944,
+          "base_forward": 282107383013376,
+          "hybrid_extra_forward": 175942352830464,
+          "hybrid_backward": 901566076207104,
+          "teacher_targets": 2664
+        },
+        "length_bucket": {
+          "groups": 5,
+          "examples": 2704,
+          "scored_targets": 140787,
+          "padded_query_positions": 1008222,
+          "base_forward": 212577926906880,
+          "hybrid_extra_forward": 159330504019968,
+          "hybrid_backward": 729283466373120,
+          "teacher_targets": 2664
+        }
+      }
+    },
+    "seconds": 18.8448253730312
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source_checkpoint_sha256": "3bc3a5fc2e4015b60eae612672158f41567f4af7cb92e86accd46fa6b605557c",
+  "source_run_sha256": "f7d139404a95f1bfeb0acc3b966d75486f722a7d3ecad431227a669a854f5421",
+  "training_identity_sha256": "d5e5e7529214406bec683b63d78d01ffd057acc0d3859de9c9c035c19f84c3b2",
+  "step": 430,
+  "budget_checkpoint": {
+    "file": "emitted-tokens-100000000.pt",
+    "step": 430,
+    "emitted_tokens": 99999852,
+    "progress_unit": "emitted_tokens",
+    "realized_budget": 99999852,
+    "requested_budget": 100000000
+  },
+  "training_units": {
+    "emitted_tokens": 99999852,
+    "source_tokens": 36634409,
+    "auxiliary_tokens": 62819617,
+    "scored_tokens": 14051284,
+    "padded_forward_positions": 100741698,
+    "examples": 272913,
+    "eligible_views": 268874,
+    "source_views": 73176,
+    "record_views": 195698,
+    "examples_without_views": 4039,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "stream_sha256": "c3a84dfb1e6f056b05c22b14ac2a6126ee34bd43e21c50afa2ddaa537d5596d2",
+  "model_sha256": "f5e4d6f089dd162368de140f53127cd56cb5cbde86d41937fc57a9925484bde9",
+  "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+  "base_vocab_size": 16384,
+  "record_marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "gpt2": {
+    "steps": 6,
+    "pause_at_step": 3,
+    "all_backbone_tensors_equal": true,
+    "all_ema_and_predictor_tensors_equal": true,
+    "stream_sha256": "9dc3f40924d6200aadf88aa43517543d54f74dc04aaa2c2379184bdec7656a3a",
+    "tensor_count": 29,
+    "resource_units": {
+      "emitted_tokens": 3430,
+      "source_tokens": 2129,
+      "auxiliary_tokens": 1277,
+      "scored_tokens": 3418,
+      "padded_forward_positions": 4488,
+      "examples": 12,
+      "eligible_views": 12,
+      "ema_forward_tokens": 192,
+      "auxiliary_examples": 12,
+      "encoder_prefix_positions": 0
+    }
+  },
+  "bert": {
+    "steps": 6,
+    "pause_at_step": 3,
+    "all_backbone_tensors_equal": true,
+    "all_ema_and_predictor_tensors_equal": true,
+    "stream_sha256": "9dc3f40924d6200aadf88aa43517543d54f74dc04aaa2c2379184bdec7656a3a",
+    "tensor_count": 44,
+    "resource_units": {
+      "emitted_tokens": 3430,
+      "source_tokens": 2129,
+      "auxiliary_tokens": 1277,
+      "scored_tokens": 496,
+      "padded_forward_positions": 4500,
+      "examples": 12,
+      "eligible_views": 12,
+      "ema_forward_tokens": 192,
+      "auxiliary_examples": 12,
+      "encoder_prefix_positions": 2926
+    }
+  }
+}

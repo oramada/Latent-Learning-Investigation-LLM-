@@ -1,0 +1,182 @@
+{
+  "synthetic/22925": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "auxiliary_value_targets": 4965904,
+    "base_order_sha256": "2c22f45b64bbe5f83aff4667054963a33b70655171bdaa6a73646431a956eae2",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "2d17952b77aaf45aa859749c626bd00e700f77564dc2d8f6069ce214f65448d3",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 438240,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 45423488,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "value_targets": 1606688,
+    "verified_arms": [
+      "A",
+      "E"
+    ],
+    "warm_start_sha256": "ee8f32e5de071d50a576bab79731c944c2bd647ddce110c41fe1f6682731075a",
+    "warmup_counts": {
+      "input_tokens": 17926518,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  },
+  "synthetic/24465": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "auxiliary_value_targets": 4965904,
+    "base_order_sha256": "cd599fe976178a51240dc72a356da46717a3ea588898738fed622cbae84f710f",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "7c10a880843277399a123ed8a22ba20f722cd0e6075a209ea34b7eec989d3763",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 438240,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 45423488,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "value_targets": 1606688,
+    "verified_arms": [
+      "A",
+      "E"
+    ],
+    "warm_start_sha256": "7341634c93f0146bc69d2ec892d7450276d8b5a239332ce6d6cd1bc0430c8dd4",
+    "warmup_counts": {
+      "input_tokens": 17930611,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  },
+  "synthetic/86896": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "auxiliary_value_targets": 4965904,
+    "base_order_sha256": "184c21493c058ab74a081ee4f465bf5d9468e7f73b69843557acfe093adbf47c",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "ce60d246ba6b57030198e7302492949afb8d32ce5d21914a9346dde3b2dc4611",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 438240,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 45423488,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "value_targets": 1606688,
+    "verified_arms": [
+      "A",
+      "E"
+    ],
+    "warm_start_sha256": "6dd49712f7899d8deb1d44c664c0c99156e67d7dd135b782bb6dde38a2cb7e1b",
+    "warmup_counts": {
+      "input_tokens": 17930758,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  },
+  "synthetic/98745": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "auxiliary_value_targets": 4965904,
+    "base_order_sha256": "29298cb37ee8187172a21a26bb1b4097fbf55d43b37498423ca6df97043f4ba6",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "e632c6c9fa2ac899d4280395aea4bd669f1370646eb94b50ecc010a2bc992476",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 438240,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 45423488,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "value_targets": 1606688,
+    "verified_arms": [
+      "A",
+      "E"
+    ],
+    "warm_start_sha256": "a650c604e6cbfd43bba7762933c4483f233b6139378d53d0f2c108e6cd4a3002",
+    "warmup_counts": {
+      "input_tokens": 17920736,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "arm": "A",
+  "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+  "checkpoint_sha256": "eb0c56657c33dcfeef3636096c6cdeab3494a3b5d4632d90eafbb342c83e18b4",
+  "environment": "synthetic",
+  "epochs": 4,
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      9,
+      0
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "620.70.06",
+    "memory_bytes": 85031190528,
+    "name": "NVIDIA H100 80GB HBM3",
+    "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "initialization_sha256": "8f28e7878931ae3f03cd88f79d6a1b09f0da56716275895620a54909ddd5a02b",
+  "model": {
+    "context": 384,
+    "heads": 12,
+    "layers": 14,
+    "vocabulary": 113,
+    "width": 768
+  },
+  "peak_bytes": 8682100224,
+  "plan_sha256": "d624db1f0874a08beb715f4ed0420cdb7fb844b82396793e0ebf9fd417c4a8e2",
+  "post_training_primitive_refresh": {
+    "checkpoint_sha256": "eb0c56657c33dcfeef3636096c6cdeab3494a3b5d4632d90eafbb342c83e18b4",
+    "counts": {
+      "input_tokens": 17937941,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    },
+    "hardware": {
+      "bf16": true,
+      "capability": [
+        9,
+        0
+      ],
+      "cuda_runtime": "13.0",
+      "device": "cuda",
+      "driver": "620.70.06",
+      "memory_bytes": 85031190528,
+      "name": "NVIDIA H100 80GB HBM3",
+      "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+      "python": "3.12.10",
+      "torch": "2.11.0+cu130",
+      "torch_architectures": [
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_90",
+        "sm_100",
+        "sm_120"
+      ]
+    },
+    "initialization_sha256": "972c9229da61b3527f16ad3c7ceb98b930c346e9dea5ae47761c5bcb5fb7c450",
+    "model": {
+      "context": 384,
+      "heads": 12,
+      "layers": 14,
+      "vocabulary": 113,
+      "width": 768
+    },
+    "parent_checkpoint_sha256": "19712ac5dcee680c28fa76b66f7ba04cc44bbbe09c154a458648f0e730554bc2",
+    "peak_bytes": 4221236736,
+    "scale": "100m",
+    "seed": 2731,
+    "steps": 3000,
+    "training_manifest_sha256": "a3c6fbfc34299ee3b915176d1ea04f0a9434a8421a92774ef846d4576fa15df1",
+    "training_seconds": 59.16730561799999
+  },
+  "primitive_encounters": 438240,
+  "primitive_loss_tokens": 14610670,
+  "scale": "100m",
+  "seed": 2731,
+  "steps": 18260,
+  "total_loss_tokens": 133506246,
+  "training_log_sha256": "7b90fdec0ea8182a49e8f7932268996ebb25731c0e1441df1847b901e8af2c7f",
+  "training_seconds": 749.927186857,
+  "warm_start_sha256": "6f049f86c4d30ead2c17e8168abddf5d97e81ecf7200694a17e95bec578c92bf",
+  "warmup_counts": {
+    "input_tokens": 17937941,
+    "node_value_targets": 312000,
+    "paired_devices": 0,
+    "primitive": 72000,
+    "single_gate": 312000,
+    "source_value_targets": 624000,
+    "traced_devices": 0
+  },
+  "warmup_training_seconds": 59.809965137999995
+}

@@ -1,0 +1,8 @@
+{
+  "verified_release_sha256": "8421ad3ac42b75804511c31f65841a3cec5fbb3758d0b18c447f0aa48bdb1145",
+  "profiles": {
+    "gpt2-O-129-256-base.json": "31bf7f95408b9f7adbc8514d0c47aa794725747e6a110e76d90eb65abaa4fe38"
+  },
+  "packing_replay_sha256": "75ebdd95bd13fbfc22d36c8a4402e29e96b0daa756c150ba9e4143e0126a0ebe",
+  "scope": "100M emitted-token ordinary-text proficiency calibration from fresh full-size GPT-2 weights"
+}

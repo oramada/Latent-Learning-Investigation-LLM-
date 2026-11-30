@@ -1,0 +1,36 @@
+TEMPERATURE: 1.00
+
+### UID ACCURACY
+social-properties: 50.00
+social-relations: 50.00
+agent-properties: 48.00
+physical-dynamics: 49.00
+social-interactions: 54.00
+material-dynamics: 45.00
+physical-relations: 58.00
+spatial-relations: 47.00
+physical-interactions: 53.00
+quantitative-properties: 51.00
+material-properties: 49.00
+
+### CONTEXT_TYPE ACCURACY
+direct: 49.90
+indirect: 50.74
+
+### CONTEXT_CONTRAST ACCURACY
+antonym: 51.67
+negation: 50.00
+other: 45.68
+variable swap: 52.13
+active-passive: 0.00
+material: 43.88
+variable_swap: 50.00
+number: 63.64
+
+### TARGET_CONTRAST ACCURACY
+concept swap: 49.94
+variable swap: 51.98
+
+### AVERAGE ACCURACY
+50.36
+

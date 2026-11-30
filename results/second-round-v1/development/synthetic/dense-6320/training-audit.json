@@ -1,0 +1,26 @@
+{
+  "primitives": {
+    "emphasized_targets": 86400,
+    "loss_tokens": 2879862,
+    "primitive_examples": 86400,
+    "three_node_examples": 0,
+    "two_node_examples": 0,
+    "updates": 900
+  },
+  "three_node": {
+    "emphasized_targets": 864793,
+    "loss_tokens": 45603306,
+    "primitive_examples": 48000,
+    "three_node_examples": 288000,
+    "two_node_examples": 48000,
+    "updates": 4000
+  },
+  "two_node": {
+    "emphasized_targets": 336442,
+    "loss_tokens": 15586432,
+    "primitive_examples": 48000,
+    "three_node_examples": 0,
+    "two_node_examples": 144000,
+    "updates": 2000
+  }
+}

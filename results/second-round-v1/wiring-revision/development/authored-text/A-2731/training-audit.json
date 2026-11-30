@@ -1,0 +1,57 @@
+{
+  "annotation_encounters_per_device": 2,
+  "base_order_sha256": "5e4c175a5492014f6d071fe192894dd9a7c4f52644b0d53fd3516cbc200e43aa",
+  "epochs": [
+    {
+      "annotated_documents": 9732,
+      "annotation_tokens": 1917204,
+      "answer_only_documents": 29190,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9732,
+      "annotation_tokens": 1917204,
+      "answer_only_documents": 29190,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    },
+    {
+      "annotated_documents": 9730,
+      "annotation_tokens": 1916810,
+      "answer_only_documents": 29192,
+      "source_tokens": 3658358
+    }
+  ],
+  "loss_tokens": 50955210,
+  "training_pairs": 19461,
+  "truncations": 0
+}

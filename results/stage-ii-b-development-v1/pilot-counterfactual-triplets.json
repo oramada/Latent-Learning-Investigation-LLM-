@@ -1,0 +1,1411 @@
+{
+  "scope": "Descriptive matched-counterfactual checks on the pilot and published-reference development scores.",
+  "credit": "Strict correctness requires the correct candidate to be the unique maximizer. A complete triplet must score all three counterfactuals correctly. Top choice sets use candidate text so changing the option order has no effect.",
+  "panels": {
+    "numeric": {
+      "panel_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+      "runs": {
+        "O-hybrid": {
+          "scores_sha256": "3c90cf77b73b306411a61d5ba0197ac9bb9557e0fa9fd22a0e8a020e61b33fe4",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  4,
+                  11,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  3,
+                  12,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              }
+            }
+          }
+        },
+        "O-ntp": {
+          "scores_sha256": "4f3d2f122e68e34f0f9e9dcf21e16693c2a97152c3e59c3ce6f407dc0c7f01a9",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  1,
+                  11,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  14,
+                  2,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 3
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  5,
+                  10,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  3,
+                  12,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              }
+            }
+          }
+        },
+        "T-hybrid": {
+          "scores_sha256": "2a4c22db42ba7b958925f1c3a156cd748a0ec423560554bde39857645df5738e",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  4,
+                  11,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  4,
+                  11,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              }
+            }
+          }
+        },
+        "T-ntp": {
+          "scores_sha256": "3d134921d954e01d9be85d726aacdf427fa18bf68e73ad79a9f7c2656af19203",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  12,
+                  4,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  4,
+                  11,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  4,
+                  11,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              }
+            }
+          }
+        },
+        "untrained": {
+          "scores_sha256": "67fe1f45bb75daa1948c31be43f4e2632ff8d0571645562a8ba2303e1519ad5f",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  10,
+                  6,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 7
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  1,
+                  10,
+                  5,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 6
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  11,
+                  5,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  13,
+                  3,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  3,
+                  12,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  3,
+                  12,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            }
+          }
+        },
+        "oracle": {
+          "scores_sha256": "ab0bd7fc211b70bea7eece5689b21873e167049eedc44a414a7d29e5bd77a1f8",
+          "families": {
+            "gear-transmission": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 8
+              }
+            },
+            "hydraulic-relay": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 11
+              }
+            },
+            "optical-attenuation": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 2
+              }
+            }
+          }
+        },
+        "simple-input": {
+          "scores_sha256": "63672701799632c96af01bdce97775a7626cb0465224123143ae5f7e1827b1b1",
+          "families": {
+            "gear-transmission": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  5,
+                  10,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 4
+              }
+            },
+            "hydraulic-relay": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  6,
+                  8,
+                  2,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 5
+              }
+            },
+            "optical-attenuation": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  14,
+                  2,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "routing": {
+      "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+      "runs": {
+        "O-hybrid": {
+          "scores_sha256": "ccce4a7b9f774ff005b7995efe277524be2f465d9084927084cae67725ea2870",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "O-ntp": {
+          "scores_sha256": "84cd4d0c00b7bf0ad6bd25011916d9a0f55c915cc5e30532aa1589706e1116a7",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  1,
+                  15,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 1
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "T-hybrid": {
+          "scores_sha256": "7988b29b71700d6ea10f72e57552e1e9a64433aa5a25505f89b895d1e87c2b78",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "T-ntp": {
+          "scores_sha256": "f33805340dbb650f56ec3754a572f8925da5e9422d37374abcba640508014fc8",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "published-final": {
+          "scores_sha256": "661503610604c64d8f117ae622ca58631d03c63e75b3986fa315facf0fb9be8d",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  15,
+                  1,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 1
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "untrained": {
+          "scores_sha256": "b15d43e63fbc73578271fc1e0c520a8b25f2190278cfc23f974e89e436eddd94",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "oracle": {
+          "scores_sha256": "a2d44cc2ce282154aeb052d393261976d88e0f16c8785fe533da0bdd08deec83",
+          "families": {
+            "belt-drive-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "full": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  0,
+                  0,
+                  16
+                ],
+                "groups_with_changed_top_choice_set": 16
+              },
+              "candidate-only": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              },
+              "wiring-ablated": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  16,
+                  0,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        },
+        "simple-input": {
+          "scores_sha256": "e2d07ffa7556643d58b2c3dd9b74120442b252f03748d2d92716194f7be335dd",
+          "families": {
+            "belt-drive-routing": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "optical-fiber-routing": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            },
+            "pneumatic-routing": {
+              "simple-input": {
+                "audit_groups": 16,
+                "groups_by_strictly_correct_items": [
+                  0,
+                  16,
+                  0,
+                  0
+                ],
+                "groups_with_changed_top_choice_set": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

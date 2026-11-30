@@ -1,0 +1,277 @@
+{
+  "scope": "Independent routing development panel on all four trained arms and their common untrained initialization",
+  "groups_per_family": 64,
+  "fit_labels_per_family": 32,
+  "cells": {
+    "O-ntp": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.3645833333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.28125,
+            0.4479166666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3489583333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2708333333333333,
+            0.4322916666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3263888888888889,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3333333333333333,
+            "simple-input": 0.3333333333333333
+          },
+          "advantage": -0.00694444444444442,
+          "interval": [
+            -0.02777777777777779,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 16,
+            "optical-fiber-routing": 16,
+            "pneumatic-routing": 16
+          }
+        }
+      },
+      "passes": false,
+      "gate_sha256": "8f5271418cff8340627a9755a7202c81b8e1579c41ed9ecf9eee6d9c39409999",
+      "scores_sha256": "0d7a8a814c8f50b3daf12791bd4cc91b1efcf8182d748f791816b7fdd2d45f38"
+    },
+    "O-hybrid": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.359375,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2760416666666667,
+            0.4427083333333333
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3541666666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2708333333333333,
+            0.4375
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3333333333333333,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3333333333333333,
+            "simple-input": 0.3333333333333333
+          },
+          "advantage": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 16,
+            "optical-fiber-routing": 16,
+            "pneumatic-routing": 16
+          }
+        }
+      },
+      "passes": false,
+      "gate_sha256": "416796ee6d5b7ddbff5f6a005366748e7d73d08c1db73d49f15ef6701748dcb8",
+      "scores_sha256": "4ee4da1a0659905b1dff87ea9af6d5e43802a96f2059ac3a7c2f4abb09758bf1"
+    },
+    "T-ntp": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.3645833333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.28125,
+            0.4479166666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3854166666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.3020833333333333,
+            0.46875
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3333333333333333,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3333333333333333,
+            "simple-input": 0.3333333333333333
+          },
+          "advantage": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 16,
+            "optical-fiber-routing": 16,
+            "pneumatic-routing": 16
+          }
+        }
+      },
+      "passes": false,
+      "gate_sha256": "d4210fba586f2e54b780206fbbbd8eee35a7e643a28e88f20ec704b69c77e327",
+      "scores_sha256": "147ede004a25420290cf998fe9d8e2d3b3c853666fef35d75047b691957daec9"
+    },
+    "T-hybrid": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.3645833333333333,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.28125,
+            0.4479166666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.375,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.2916666666666667,
+            0.4583333333333333
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3333333333333333,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3333333333333333,
+            "simple-input": 0.3333333333333333
+          },
+          "advantage": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 16,
+            "optical-fiber-routing": 16,
+            "pneumatic-routing": 16
+          }
+        }
+      },
+      "passes": false,
+      "gate_sha256": "0f953491f5dbf66e7fc4a596f757e6ee9c83fafa7e28914813d21f92d5463b3c",
+      "scores_sha256": "0ce870bcaf51cef95c40d7e70fd175c66808cd580f4f21d447e70ba107b4bb38"
+    },
+    "untrained": {
+      "checks": {
+        "primitive": {
+          "accuracy": 0.2760416666666667,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.19791666666666666,
+            0.3541666666666667
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "composition": {
+          "accuracy": 0.3125,
+          "chance": 0.3333333333333333,
+          "interval": [
+            0.23958333333333334,
+            0.3958333333333333
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 64,
+            "optical-fiber-routing": 64,
+            "pneumatic-routing": 64
+          }
+        },
+        "transfer": {
+          "accuracy": {
+            "full": 0.3333333333333333,
+            "candidate-only": 0.3333333333333333,
+            "wiring-ablated": 0.3333333333333333,
+            "simple-input": 0.3333333333333333
+          },
+          "advantage": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "pass": false,
+          "groups_per_family": {
+            "belt-drive-routing": 16,
+            "optical-fiber-routing": 16,
+            "pneumatic-routing": 16
+          }
+        }
+      },
+      "passes": false,
+      "gate_sha256": "bf936a1295e36db2475a75877bf413a7ff80126becc0e9e041a6745b6f99a7ea",
+      "scores_sha256": "1491d81a39c6a6f2e769d8e668f95e1e6507b3967f9cc8833d0af15da223f320"
+    }
+  }
+}

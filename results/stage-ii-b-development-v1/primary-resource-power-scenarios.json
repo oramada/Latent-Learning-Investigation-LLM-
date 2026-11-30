@@ -1,0 +1,67 @@
+{
+  "scope": "Stage II-B compute and power sensitivity for the manuscript's proposed primary grid. Values are conditional scenarios for planning.",
+  "design_inputs": {
+    "confirmatory_contrasts": 4,
+    "cells_per_block": 4,
+    "familywise_alpha": 0.05,
+    "effect_to_detect_points": 3,
+    "target_marginal_power": 0.8,
+    "minimum_paired_blocks": 6,
+    "emitted_tokens_per_cell": 1000000000
+  },
+  "observed_ordinary_resource_sha256": "c154f95d3b2b943a50f334357a9d53c89939e45bda5fd3169fa528c13a906ab2",
+  "observed_ordinary_rates": {
+    "emitted_tokens_per_second": 5747.9529086002885,
+    "estimated_dense_operations_per_emitted_token": 616326423.8377689
+  },
+  "one_ordinary_cell_at_one_billion_elapsed_hours_at_observed_rate": 48.326383704737204,
+  "scenarios": [
+    {
+      "hypothetical_paired_sd_points": 1.0,
+      "power_at_six_blocks": 0.9895546470217467,
+      "blocks_for_80_percent_power_with_minimum_six": 6,
+      "power_at_calculated_blocks": 0.9895546470217467,
+      "grid_training_runs": 24,
+      "elapsed_training_hours_at_uniform_ordinary_rate": 1159.833208913693
+    },
+    {
+      "hypothetical_paired_sd_points": 2.0,
+      "power_at_six_blocks": 0.5232151279665255,
+      "blocks_for_80_percent_power_with_minimum_six": 9,
+      "power_at_calculated_blocks": 0.8624307576742364,
+      "grid_training_runs": 36,
+      "elapsed_training_hours_at_uniform_ordinary_rate": 1739.7498133705394
+    },
+    {
+      "hypothetical_paired_sd_points": 3.0,
+      "power_at_six_blocks": 0.22637651754112148,
+      "blocks_for_80_percent_power_with_minimum_six": 15,
+      "power_at_calculated_blocks": 0.8249163996239584,
+      "grid_training_runs": 60,
+      "elapsed_training_hours_at_uniform_ordinary_rate": 2899.5830222842324
+    },
+    {
+      "hypothetical_paired_sd_points": 5.0,
+      "power_at_six_blocks": 0.07687142609176943,
+      "blocks_for_80_percent_power_with_minimum_six": 35,
+      "power_at_calculated_blocks": 0.8126004433481201,
+      "grid_training_runs": 140,
+      "elapsed_training_hours_at_uniform_ordinary_rate": 6765.6937186632085
+    },
+    {
+      "hypothetical_paired_sd_points": 8.0,
+      "power_at_six_blocks": 0.03500931296963998,
+      "blocks_for_80_percent_power_with_minimum_six": 83,
+      "power_at_calculated_blocks": 0.8032984291888691,
+      "grid_training_runs": 332,
+      "elapsed_training_hours_at_uniform_ordinary_rate": 16044.359389972751
+    }
+  ],
+  "limitations": [
+    "Paired model-training variance remains unestimated. Panel bootstraps from a single seed do not measure this variance.",
+    "Power is per contrast under two-sided Bonferroni-corrected paired t tests, conditional on the hypothetical paired standard deviation.",
+    "The measured rate comes from one 10M-token ordinary GPT-2 interval sharing one GB10 with the upstream reproduction. The grid time holds that rate constant across all cells solely to indicate scale. Actual rates can vary by data policy, objective, hardware sharing and budget matching.",
+    "The time excludes dataset preparation, checkpoint evaluation, held-out adaptation, mechanism tiers and replications. The emitted-token horizon is a planning reference, while the manuscript proposes a primary endpoint at a common total cost."
+  ],
+  "power_implementation_sha256": "8ca08b0996b2189743c8cc533b32ff304e8dde3b412b5609b6321b42d0d6a96c"
+}

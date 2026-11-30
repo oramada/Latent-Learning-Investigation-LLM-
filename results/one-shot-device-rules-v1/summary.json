@@ -1,0 +1,509 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "artifacts/competence-v4/2730-mechanism/checkpoint-003600.pt",
+    "checkpoint_sha256": "8f97a2a96ab4f61bef8dcaed5b0ec05213706e48d4e63aeb118709d5f02c835c",
+    "inference_export_sha256": "857178f1ebb751ae0bb2c3603fa2c4644ea4f60b41eaec7874f37175d31345e0",
+    "run_sha256": "820ffa2519d0c47c57b270e15766fbd0b3cb4f52ae60eb2f782b63891b3f54cf",
+    "weights_verified_tensor_by_tensor": true
+  },
+  "conditions": {
+    "inapplicable_rules": {
+      "by_topology": {
+        "single_edge_redirect": {
+          "correct": 104,
+          "total": 512
+        },
+        "standard": {
+          "correct": 101,
+          "total": 512
+        }
+      },
+      "correct_devices": 205,
+      "correct_pairs": 0,
+      "device_accuracy": 0.2001953125,
+      "devices": 1024,
+      "pair_accuracy": 0.0,
+      "pairs": 512
+    },
+    "recovered_rules": {
+      "by_topology": {
+        "single_edge_redirect": {
+          "correct": 104,
+          "total": 512
+        },
+        "standard": {
+          "correct": 101,
+          "total": 512
+        }
+      },
+      "correct_devices": 205,
+      "correct_pairs": 0,
+      "device_accuracy": 0.2001953125,
+      "devices": 1024,
+      "pair_accuracy": 0.0,
+      "pairs": 512
+    },
+    "simulator": {
+      "by_topology": {
+        "single_edge_redirect": {
+          "correct": 512,
+          "total": 512
+        },
+        "standard": {
+          "correct": 512,
+          "total": 512
+        }
+      },
+      "correct_devices": 1024,
+      "correct_pairs": 512,
+      "device_accuracy": 1.0,
+      "devices": 1024,
+      "pair_accuracy": 1.0,
+      "pairs": 512
+    },
+    "unaided": {
+      "by_topology": {
+        "single_edge_redirect": {
+          "correct": 97,
+          "total": 512
+        },
+        "standard": {
+          "correct": 99,
+          "total": 512
+        }
+      },
+      "correct_devices": 196,
+      "correct_pairs": 0,
+      "device_accuracy": 0.19140625,
+      "devices": 1024,
+      "pair_accuracy": 0.0,
+      "pairs": 512
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "input_manifest_sha256": "ff8500811bfa3c6726fe73ee37bc1752dc745ee0aa56c80324519fbc79360b2f",
+  "paired_pair_accuracy_contrasts": {
+    "inapplicable_rules_minus_unaided": {
+      "difference": 0.0,
+      "paired_95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "recovered_rules_minus_inapplicable_rules": {
+      "difference": 0.0,
+      "familywise_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "paired_95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "recovered_rules_minus_unaided": {
+      "difference": 0.0,
+      "familywise_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "paired_95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "per_motif_correct_pairs": {
+    "0,1,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,1,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,2,4": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,3,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,4,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,4,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,5,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,6,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,7,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,7,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "0,7,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,0,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,0,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,0,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,2,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,3,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,4,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "1,6,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,1,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,1,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,3,4": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,6,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "2,6,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,0,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,1,4": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,1,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,2,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,4,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,4,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,5,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,5,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,7,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "3,7,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,0,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,0,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,1,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,1,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,3,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,3,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,5,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,5,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,5,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,6,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "4,6,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "5,3,2": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "5,4,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "5,4,6": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "5,6,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "5,7,3": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,1,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,2,4": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,2,5": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,4,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "6,5,7": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "7,1,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "7,2,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "7,3,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "7,4,0": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    },
+    "7,5,1": {
+      "inapplicable_rules": 0,
+      "recovered_rules": 0,
+      "simulator": 8,
+      "unaided": 0
+    }
+  },
+  "protocol_sha256": "34c0476c35099267544c1d2de2e702010bfc70bc2423ea5bd386be6fb8c363ce",
+  "rule_recovery": {
+    "archived_vs_reference_differences": [],
+    "entries": 200,
+    "h100_reextract_differences": []
+  },
+  "torch": "2.11.0+cu130"
+}

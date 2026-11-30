@@ -1,0 +1,45 @@
+{
+  "scope": "Verified late first-epoch milestones in the active pinned BabyLM reference run.",
+  "reference_code_revision": "127d0a55def41e878afcfbd7dd85eb6732c2abdf",
+  "milestones": {
+    "70M": {
+      "completed_updates": 12345,
+      "learning_rate_after_update": [
+        4.954813487104759e-05,
+        4.954813487104759e-05
+      ],
+      "scheduler_sha256": "572326e3e30adeb1af7a8748358b3af4aa4a0622eeaa2b0bc236cc7ebf2e2145",
+      "state_file_bytes": {
+        "scheduler": 1507,
+        "optimizer": 787530201,
+        "student": 393758285
+      }
+    },
+    "80M": {
+      "completed_updates": 14109,
+      "learning_rate_after_update": [
+        4.9385599503970774e-05,
+        4.9385599503970774e-05
+      ],
+      "scheduler_sha256": "307b4fccd6d59359d6c31daa256bdf47b4e9081af062b4a31944f44356084de8",
+      "state_file_bytes": {
+        "scheduler": 1507,
+        "optimizer": 787530201,
+        "student": 393758285
+      }
+    },
+    "90M": {
+      "completed_updates": 15872,
+      "learning_rate_after_update": [
+        4.919860911462443e-05,
+        4.919860911462443e-05
+      ],
+      "scheduler_sha256": "7ca15c1f8c007ce9181983aa593a26bf37715e755c4b0b212f5f4329e402a88f",
+      "state_file_bytes": {
+        "scheduler": 1507,
+        "optimizer": 787530201,
+        "student": 393758285
+      }
+    }
+  }
+}

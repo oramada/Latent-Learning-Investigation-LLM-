@@ -1,0 +1,172 @@
+{
+  "scope": "Reduced-shape CPU test of baseline reuse and all companion development paths.",
+  "smoke_configuration": {
+    "architecture": "gpt2",
+    "policies": [
+      "O",
+      "T"
+    ],
+    "objectives": [
+      "ntp",
+      "hybrid"
+    ],
+    "seeds": [
+      42
+    ],
+    "budget": {
+      "unit": "emitted_tokens",
+      "target": 4600,
+      "checkpoint_caps": [
+        1800,
+        4600
+      ]
+    },
+    "dry_run_size": true,
+    "batch": 4,
+    "accumulate_scored": 1100,
+    "length_bucket": true,
+    "deterministic": true,
+    "checkpoint_every": 2,
+    "variance_weight": 0.0,
+    "scope": "Single-block, emitted-token-matched development sensitivity factorial. No held-out evaluations."
+  },
+  "release_sha256": "be39cb3c64e9ad956f5e3e2e3cb7e3b738728412e8f4326cbe4a6442cbbc2c76",
+  "baseline_provenance": {
+    "baseline_grid_identity_sha256": "b45c65daca93d0f3455056270bc6e3558edb7296d3ce7125f6d18a37c9edf5f5",
+    "baseline_grid_results_sha256": "3d90c5559dfd8729ba4fe1ed8ee93bc92052db602b6514b08b65d234aa8758fc",
+    "eligibility_sha256": "202ac0343ae87ac12ba7f03e7c053e15d7eb93b68e2ffd920a3291d6a85b0120",
+    "common_document_count": 20,
+    "common_document_ids_sha256": "smoke",
+    "baseline_run_sha256": "61a4d3d4eb899b172b57010abcce365829636c3141d7bd938b0580e6001d03e4",
+    "plan": {
+      "architecture": "gpt2",
+      "policies": [
+        "O",
+        "T"
+      ],
+      "objectives": [
+        "ntp",
+        "hybrid"
+      ],
+      "seeds": [
+        42
+      ],
+      "budget": {
+        "unit": "emitted_tokens",
+        "target": 4600,
+        "checkpoint_caps": [
+          1800,
+          4600
+        ]
+      },
+      "dry_run_size": true,
+      "batch": 4,
+      "accumulate_scored": 1100,
+      "length_bucket": true,
+      "deterministic": true,
+      "checkpoint_every": 2,
+      "variance_weight": 0.0,
+      "scope": "Single-block, emitted-token-matched development sensitivity factorial. No held-out evaluations."
+    }
+  },
+  "baseline_reuse_verified": true,
+  "idempotent_prepare_only_verified": true,
+  "initialization_and_within_policy_streams_match": true,
+  "cells": {
+    "O-ntp": {
+      "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+      "stream_sha256": "105729429d43e01c2d01c5cc15d261d256bd2bd0da310a6e5c746679149363ca",
+      "view_stream_sha256": "7d12775a7438bb51ccdea4cb76602dab895edec954ca53773b7dfe61631dc637",
+      "realized_budget": 4589,
+      "eligible_examples_in_dataset": 20,
+      "units": {
+        "emitted_tokens": 4589,
+        "source_tokens": 4505,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 4547,
+        "padded_forward_positions": 5937,
+        "examples": 42,
+        "eligible_views": 10,
+        "source_views": 10,
+        "record_views": 0,
+        "examples_without_views": 32,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      }
+    },
+    "O-hybrid": {
+      "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+      "stream_sha256": "105729429d43e01c2d01c5cc15d261d256bd2bd0da310a6e5c746679149363ca",
+      "view_stream_sha256": "7d12775a7438bb51ccdea4cb76602dab895edec954ca53773b7dfe61631dc637",
+      "realized_budget": 4589,
+      "eligible_examples_in_dataset": 20,
+      "units": {
+        "emitted_tokens": 4589,
+        "source_tokens": 4505,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 4547,
+        "padded_forward_positions": 5937,
+        "examples": 42,
+        "eligible_views": 10,
+        "source_views": 10,
+        "record_views": 0,
+        "examples_without_views": 32,
+        "ema_forward_tokens": 160,
+        "auxiliary_examples": 10,
+        "encoder_prefix_positions": 0
+      }
+    },
+    "T-ntp": {
+      "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+      "stream_sha256": "495791f9d0c589d5707fbc1eb9fdb81bd21204eb2cef66819c0d222c0667cb00",
+      "view_stream_sha256": "dee164fc70252396ad765a56b94a26050c17fe8f164b4375b50fd8608c74f7bc",
+      "realized_budget": 4491,
+      "eligible_examples_in_dataset": 20,
+      "units": {
+        "emitted_tokens": 4491,
+        "source_tokens": 1274,
+        "auxiliary_tokens": 3191,
+        "scored_tokens": 4478,
+        "padded_forward_positions": 5217,
+        "examples": 13,
+        "eligible_views": 13,
+        "source_views": 1,
+        "record_views": 12,
+        "examples_without_views": 0,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      }
+    },
+    "T-hybrid": {
+      "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+      "stream_sha256": "495791f9d0c589d5707fbc1eb9fdb81bd21204eb2cef66819c0d222c0667cb00",
+      "view_stream_sha256": "dee164fc70252396ad765a56b94a26050c17fe8f164b4375b50fd8608c74f7bc",
+      "realized_budget": 4491,
+      "eligible_examples_in_dataset": 20,
+      "units": {
+        "emitted_tokens": 4491,
+        "source_tokens": 1274,
+        "auxiliary_tokens": 3191,
+        "scored_tokens": 4478,
+        "padded_forward_positions": 5217,
+        "examples": 13,
+        "eligible_views": 13,
+        "source_views": 1,
+        "record_views": 12,
+        "examples_without_views": 0,
+        "ema_forward_tokens": 208,
+        "auxiliary_examples": 13,
+        "encoder_prefix_positions": 0
+      }
+    }
+  },
+  "failed_preflight": {
+    "cell": "T-ntp",
+    "accumulated_scored_token_cap": 400,
+    "failure": "A subtree document exceeded the cap before training began.",
+    "retry_accumulated_scored_token_cap": 1100,
+    "log_sha256": "8b34b0108214ced50442fe947d80a1b063cac0460c295631c417bf144b897219"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "scope": "Early Stage II-B ordinary-language development check on matched nominal checkpoints",
+  "nominal_words": 20000000,
+  "absolute_nll_difference": 0.01350326873487262,
+  "checkpoints": [
+    {
+      "checkpoint": "local-20M",
+      "scope": "Stage II-B plain-language development, independent of confirmatory tasks",
+      "dataset_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+      "model_config_sha256": "6068ee1383037da7ed4861d7f044196f31065e8b32818d7597cd14cfbb5d4640",
+      "weights_sha256": "c8c0a6313059867feba743d82b77c2dd11b1919cdc83e729cca14fd1dc5f41fe",
+      "cuda": "13.0",
+      "device": "cpu",
+      "batches": 8,
+      "padding_positions": 7851,
+      "max_per_source": 16,
+      "source_tokens": 11601,
+      "overall_nats_per_source_token": 4.68272284287521,
+      "overall_perplexity": 108.06391340533138,
+      "source_macro_nats_per_token": 4.459867399894539,
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "loss": 8356.078842163086,
+          "tokens": 1695,
+          "examples": 16,
+          "nats_per_source_token": 4.929840024874977,
+          "perplexity": 138.3573768307861
+        },
+        "childes.train.txt": {
+          "loss": 3382.622039794922,
+          "tokens": 1104,
+          "examples": 16,
+          "nats_per_source_token": 3.0639692389446758,
+          "perplexity": 21.41237956133086
+        },
+        "gutenberg.train.txt": {
+          "loss": 16044.224609375,
+          "tokens": 3212,
+          "examples": 16,
+          "nats_per_source_token": 4.995088608149128,
+          "perplexity": 147.68603098957664
+        },
+        "open_subtitles.train.txt": {
+          "loss": 7519.852386474609,
+          "tokens": 1406,
+          "examples": 16,
+          "nats_per_source_token": 5.348401412855341,
+          "perplexity": 210.27189110854582
+        },
+        "simple_wiki.train.txt": {
+          "loss": 14704.233428955078,
+          "tokens": 2887,
+          "examples": 16,
+          "nats_per_source_token": 5.093257162783193,
+          "perplexity": 162.91965461045174
+        },
+        "switchboard.train.txt": {
+          "loss": 4317.256393432617,
+          "tokens": 1297,
+          "examples": 16,
+          "nats_per_source_token": 3.328647951759921,
+          "perplexity": 27.900593242126575
+        }
+      },
+      "wall_seconds": 65.98173024179414
+    },
+    {
+      "checkpoint": "published-20M",
+      "scope": "Stage II-B plain-language development, independent of confirmatory tasks",
+      "dataset_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+      "model_config_sha256": "6068ee1383037da7ed4861d7f044196f31065e8b32818d7597cd14cfbb5d4640",
+      "weights_sha256": "b984b245654aad7eb9cdc59c021970632745a9159b9980833e8c33d87c5d1324",
+      "cuda": "13.0",
+      "device": "cpu",
+      "batches": 8,
+      "padding_positions": 7851,
+      "max_per_source": 16,
+      "source_tokens": 11601,
+      "overall_nats_per_source_token": 4.669219574140337,
+      "overall_perplexity": 106.61450523954254,
+      "source_macro_nats_per_token": 4.447702150213426,
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "loss": 8396.300086975098,
+          "tokens": 1695,
+          "examples": 16,
+          "nats_per_source_token": 4.953569372846665,
+          "perplexity": 141.6797703896234
+        },
+        "childes.train.txt": {
+          "loss": 3420.0118408203125,
+          "tokens": 1104,
+          "examples": 16,
+          "nats_per_source_token": 3.0978368123372397,
+          "perplexity": 22.14998484599619
+        },
+        "gutenberg.train.txt": {
+          "loss": 15956.08903503418,
+          "tokens": 3212,
+          "examples": 16,
+          "nats_per_source_token": 4.96764913917627,
+          "perplexity": 143.68869787780238
+        },
+        "open_subtitles.train.txt": {
+          "loss": 7396.943283081055,
+          "tokens": 1406,
+          "examples": 16,
+          "nats_per_source_token": 5.2609838428741496,
+          "perplexity": 192.67095602734378
+        },
+        "simple_wiki.train.txt": {
+          "loss": 14699.123641967773,
+          "tokens": 2887,
+          "examples": 16,
+          "nats_per_source_token": 5.0914872331027965,
+          "perplexity": 162.63155331296556
+        },
+        "switchboard.train.txt": {
+          "loss": 4299.148391723633,
+          "tokens": 1297,
+          "examples": 16,
+          "nats_per_source_token": 3.314686500943433,
+          "perplexity": 27.51376709235176
+        }
+      },
+      "wall_seconds": 64.86804374167696
+    }
+  ]
+}

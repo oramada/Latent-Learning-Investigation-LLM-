@@ -1,0 +1,31 @@
+{
+  "scope": "Independent ordinary-text development calibration for the two replication backbones on the same verified BabyLM release. Neither arm uses the latent loss or any held-out task data.",
+  "common": {
+    "policies": ["O"],
+    "objectives": ["ntp"],
+    "budget": {
+      "unit": "emitted_tokens",
+      "target": 100000000,
+      "checkpoint_caps": [10000000, 30000000, 100000000]
+    },
+    "batch": 8,
+    "accumulate_scored": 32768,
+    "length_bucket": true,
+    "learning_rate": 0.00005,
+    "deterministic": true,
+    "checkpoint_every": 100,
+    "cuda_oom_retries": 3
+  },
+  "architectures": {
+    "smollm2": {
+      "base_model": "SmolLM2-135M",
+      "base_objective": "causal NTP",
+      "seed": 464495042
+    },
+    "bert": {
+      "base_model": "BERT-base",
+      "base_objective": "15% masked-language modeling",
+      "seed": 1783756324
+    }
+  }
+}

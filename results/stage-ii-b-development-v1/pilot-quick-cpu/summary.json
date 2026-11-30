@@ -1,0 +1,188 @@
+{
+  "scope": "Early CPU diagnostics of three completed engineering arms at a common seed. These use 12 groups per family and no fitted readout.",
+  "cells": {
+    "O-ntp": {
+      "source_nll": 5.124174504904446,
+      "source_tokens": 11601,
+      "source_data_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+      "routing_panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+      "routing_full_context": {
+        "belt-drive-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 5,
+            "accuracy": 0.4166666666666667
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "optical-fiber-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 6,
+            "accuracy": 0.5
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "pneumatic-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 3,
+            "accuracy": 0.25
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 5,
+            "accuracy": 0.4166666666666667
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        }
+      },
+      "emitted_tokens": 9999836,
+      "checkpoint_sha256": "710f67afb37d51930ec48dfb92df9311a75faef0ae44f0e46c938a26e989f152"
+    },
+    "O-hybrid": {
+      "source_nll": 5.12481092438699,
+      "source_tokens": 11601,
+      "source_data_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+      "routing_panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+      "routing_full_context": {
+        "belt-drive-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 6,
+            "accuracy": 0.5
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "optical-fiber-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 6,
+            "accuracy": 0.5
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "pneumatic-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 3,
+            "accuracy": 0.25
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 5,
+            "accuracy": 0.4166666666666667
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        }
+      },
+      "emitted_tokens": 9999836,
+      "checkpoint_sha256": "d5a806f69c8a8e54601aefa2808714188b9e3b1dda80b610bdd99457e2bfbeb7"
+    },
+    "T-ntp": {
+      "source_nll": 5.674150952100034,
+      "source_tokens": 11601,
+      "source_data_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+      "routing_panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+      "routing_full_context": {
+        "belt-drive-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 7,
+            "accuracy": 0.5833333333333334
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "optical-fiber-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 6,
+            "accuracy": 0.5
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        },
+        "pneumatic-routing": {
+          "composition": {
+            "tested": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333
+          },
+          "primitive": {
+            "tested": 12,
+            "correct": 5,
+            "accuracy": 0.4166666666666667
+          },
+          "transfer": {
+            "tested": 36,
+            "correct": 12,
+            "accuracy": 0.3333333333333333
+          }
+        }
+      },
+      "emitted_tokens": 9999603,
+      "checkpoint_sha256": "21bf8490a4a23ad5f4ea90912de67d72939524ef10e189db574eac5953527c7a"
+    }
+  }
+}

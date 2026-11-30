@@ -1,0 +1,76 @@
+{
+  "scope": "Observed latent diagnostics on sampled training updates of the two engineering hybrid pilot arms. These measurements use training targets and do not test delayed transfer.",
+  "window_rule": "First and last fifth of monitored updates with an active latent target",
+  "arms": {
+    "O-hybrid": {
+      "log_sha256": "02f631284797c0c88d891f3884e8f8f55c3288666a01349e57ac5d982eac6281",
+      "logged_optimizer_updates": 460,
+      "logged_updates_with_latent_targets": 460,
+      "matched_training_view_diagnostics": {
+        "early": {
+          "online_std": 0.2879272401332855,
+          "target_std": 0.16499773412942886,
+          "target_mean_norm": 11.45551872253418,
+          "constant_target_loss": 0.060554686933755875,
+          "shuffled_target_loss": 0.09486266225576401,
+          "prediction_loss": 0.06319302320480347,
+          "variance_penalty": 0.00018116926366928965,
+          "first_last_steps": [
+            1,
+            910
+          ],
+          "count": 92
+        },
+        "late": {
+          "online_std": 0.523703396320343,
+          "target_std": 0.3184979259967804,
+          "target_mean_norm": 11.010103702545166,
+          "constant_target_loss": 0.23379556834697723,
+          "shuffled_target_loss": 0.4119991958141327,
+          "prediction_loss": 0.14922203868627548,
+          "variance_penalty": 0.0,
+          "first_last_steps": [
+            3680,
+            4587
+          ],
+          "count": 92
+        }
+      }
+    },
+    "T-hybrid": {
+      "log_sha256": "a6260507445dd0e99ada9d37aa5a4d339b2f924d7964fa4a5991ee984379d9c9",
+      "logged_optimizer_updates": 172,
+      "logged_updates_with_latent_targets": 172,
+      "matched_training_view_diagnostics": {
+        "early": {
+          "online_std": 0.29623422026634216,
+          "target_std": 0.13120689988136292,
+          "target_mean_norm": 9.660153865814209,
+          "constant_target_loss": 0.06170450150966644,
+          "shuffled_target_loss": 0.09749455004930496,
+          "prediction_loss": 0.042952289804816246,
+          "variance_penalty": 1.5132114640437067e-05,
+          "first_last_steps": [
+            1,
+            330
+          ],
+          "count": 34
+        },
+        "late": {
+          "online_std": 0.4549707770347595,
+          "target_std": 0.1941637024283409,
+          "target_mean_norm": 10.877815246582031,
+          "constant_target_loss": 0.10430918633937836,
+          "shuffled_target_loss": 0.17307055741548538,
+          "prediction_loss": 0.0516919307410717,
+          "variance_penalty": 0.0,
+          "first_last_steps": [
+            1380,
+            1704
+          ],
+          "count": 34
+        }
+      }
+    }
+  }
+}

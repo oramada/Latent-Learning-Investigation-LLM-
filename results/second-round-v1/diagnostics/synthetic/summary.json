@@ -1,0 +1,147 @@
+{
+  "benchmark_sha256": "c065264cecda4cdc1294ddfafefe6571492beada5bfa7615886a4ec19e488177",
+  "checkpoint_sha256": "c8e21468bfcfd6316ff16e9ad0a08233cf151d152be6b471f2c0fc7f22c966e4",
+  "environment": "synthetic",
+  "panels": {
+    "one_step_bench": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.205,
+        "items": 200,
+        "items_correct": 41,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.185,
+        "items": 200,
+        "items_correct": 37,
+        "ties": 18
+      }
+    },
+    "one_step_technician": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.2,
+        "items": 200,
+        "items_correct": 40,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.2,
+        "items": 200,
+        "items_correct": 40,
+        "ties": 0
+      }
+    },
+    "one_step_worksheet": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.195,
+        "items": 200,
+        "items_correct": 39,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.175,
+        "items": 200,
+        "items_correct": 35,
+        "ties": 22
+      }
+    },
+    "primitive_lookup": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.34,
+        "items": 200,
+        "items_correct": 68,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.315,
+        "items": 200,
+        "items_correct": 63,
+        "ties": 22
+      }
+    },
+    "three_node_new_bench": {
+      "diagnostic_fp32": {
+        "group_accuracy": 0.00625,
+        "groups": 320,
+        "groups_correct": 2,
+        "item_accuracy": 0.2,
+        "items": 640,
+        "items_correct": 128,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "group_accuracy": 0.003125,
+        "groups": 320,
+        "groups_correct": 1,
+        "item_accuracy": 0.1140625,
+        "items": 640,
+        "items_correct": 73,
+        "ties": 261
+      }
+    },
+    "three_node_new_technician": {
+      "diagnostic_fp32": {
+        "group_accuracy": 0.009375,
+        "groups": 320,
+        "groups_correct": 3,
+        "item_accuracy": 0.2296875,
+        "items": 640,
+        "items_correct": 147,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "group_accuracy": 0.0,
+        "groups": 320,
+        "groups_correct": 0,
+        "item_accuracy": 0.1359375,
+        "items": 640,
+        "items_correct": 87,
+        "ties": 305
+      }
+    },
+    "three_node_seen_original": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.19375,
+        "items": 640,
+        "items_correct": 124,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.1421875,
+        "items": 640,
+        "items_correct": 91,
+        "ties": 163
+      }
+    },
+    "two_node_bench": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.1925,
+        "items": 400,
+        "items_correct": 77,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.1925,
+        "items": 400,
+        "items_correct": 77,
+        "ties": 3
+      }
+    },
+    "two_node_technician": {
+      "diagnostic_fp32": {
+        "item_accuracy": 0.195,
+        "items": 400,
+        "items_correct": 78,
+        "ties": 0
+      },
+      "locked_bfloat16": {
+        "item_accuracy": 0.1875,
+        "items": 400,
+        "items_correct": 75,
+        "ties": 27
+      }
+    }
+  },
+  "predictions_sha256": "afb982daf6b8f671b839ba86f8bc2ea7d388ef78c2744ca1a16c488504f4f2bd",
+  "scope": "decoding-and-two-node"
+}

@@ -1,0 +1,180 @@
+{
+  "pilot_effects": {
+    "synthetic/E": {
+      "effects": {
+        "composition_pair_accuracy": {
+          "mean": 0.37890625,
+          "sample_sd": 0.46228440216990163
+        },
+        "strict_readout_diagnosis": {
+          "mean": 0.33203125,
+          "sample_sd": 0.43535301152856487
+        }
+      },
+      "paired_seeds": {
+        "22925": {
+          "composition_pair_accuracy": 0.0,
+          "strict_readout_diagnosis": 0.0
+        },
+        "24465": {
+          "composition_pair_accuracy": 0.940625,
+          "strict_readout_diagnosis": 0.9166666666666666
+        },
+        "86896": {
+          "composition_pair_accuracy": 0.0,
+          "strict_readout_diagnosis": 0.0
+        },
+        "98745": {
+          "composition_pair_accuracy": 0.575,
+          "strict_readout_diagnosis": 0.41145833333333337
+        }
+      }
+    }
+  },
+  "replayed_cell_results": [
+    {
+      "all_development_gates_passed": true,
+      "arm": "A",
+      "checkpoint_sha256": "5be27a278485b06425626c84dca1a8ae584e0b520c29804317e84e963b1f574b",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 338.82417099099996,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3290700800,
+      "seed": 22925,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    },
+    {
+      "all_development_gates_passed": false,
+      "arm": "A",
+      "checkpoint_sha256": "bf0d901a9ddfa18193525abf61328464dd0e1981b5eb7ac1de72dba6ab3b8db2",
+      "composition_device_accuracy": 0.265625,
+      "composition_pair_accuracy": 0.059375,
+      "environment": "synthetic",
+      "gpu_training_seconds": 316.701615788,
+      "lookup_recall": 0.205,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3290694144,
+      "seed": 24465,
+      "shortcut_advantage": 0.08333333333333333,
+      "strict_readout_diagnosis": 0.08333333333333333,
+      "strict_zero_label_diagnosis": 0.15625
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "A",
+      "checkpoint_sha256": "3e609463d833042f5df43b566a3920a6c19650cddc4316cba40ea32a235c9c6d",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 318.687836567,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3290694144,
+      "seed": 86896,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "A",
+      "checkpoint_sha256": "1b2a1164e65975b5e7a04360b89716351f1c0f9f894be0fbb19d7f532d96a57d",
+      "composition_device_accuracy": 0.65,
+      "composition_pair_accuracy": 0.425,
+      "environment": "synthetic",
+      "gpu_training_seconds": 314.83805966600005,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3290741248,
+      "seed": 98745,
+      "shortcut_advantage": 0.5885416666666666,
+      "strict_readout_diagnosis": 0.5885416666666666,
+      "strict_zero_label_diagnosis": 0.5625
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "E",
+      "checkpoint_sha256": "6bfeff690475f9394599c8e77992dd3ac8d68ca8583c468b8bb28e65c85367f8",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 286.864622522,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3291246592,
+      "seed": 22925,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "E",
+      "checkpoint_sha256": "bf3f2bfe3b103ace6b6ed72cb6a82ded7088e379b82509dcac9f20bd1182438f",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 264.899829277,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3291246592,
+      "seed": 24465,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "E",
+      "checkpoint_sha256": "ddcaad1fd13997264da92f9f503d63ea36f01670f1b236c3bbc1e02a4e084c59",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 235.44001431600003,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3291246592,
+      "seed": 86896,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    },
+    {
+      "all_development_gates_passed": true,
+      "arm": "E",
+      "checkpoint_sha256": "3c946eae173f4a4ee217e2f3a5b1fada47e8d351a60f27a75e5b4634cb24c4f1",
+      "composition_device_accuracy": 1.0,
+      "composition_pair_accuracy": 1.0,
+      "environment": "synthetic",
+      "gpu_training_seconds": 231.852522647,
+      "lookup_recall": 1.0,
+      "loss_tokens": 45423488,
+      "one_step_recall": 1.0,
+      "optimizer_updates": 18260,
+      "peak_gpu_bytes": 3291246592,
+      "seed": 98745,
+      "shortcut_advantage": 1.0,
+      "strict_readout_diagnosis": 1.0,
+      "strict_zero_label_diagnosis": 1.0
+    }
+  ]
+}

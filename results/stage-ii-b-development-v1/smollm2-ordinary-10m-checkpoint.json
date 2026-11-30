@@ -1,0 +1,38 @@
+{
+  "scope": "Verified 10M emitted-token development checkpoint from the native-shape ordinary SmolLM2 run.",
+  "checkpoint_sha256": "bae91fc96374a13e40aa4489edc63157fdb0e87ec70d089aa53ce1c4fbb0ef01",
+  "initialization_sha256": "8d90767c04cfe0315a89a7b9d19e2bbf4dfafd48dc266c1980c2df640dde2830",
+  "budget": {
+    "file": "emitted-tokens-10000000.pt",
+    "step": 303,
+    "emitted_tokens": 9977750,
+    "progress_unit": "emitted_tokens",
+    "realized_budget": 9977750
+  },
+  "training_units": {
+    "emitted_tokens": 9977750,
+    "source_tokens": 9830984,
+    "auxiliary_tokens": 0,
+    "scored_tokens": 9904367,
+    "padded_forward_positions": 10154429,
+    "examples": 73383,
+    "eligible_views": 42992,
+    "source_views": 42992,
+    "record_views": 0,
+    "examples_without_views": 30391,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "estimated_training_operations": {
+    "base_forward": 2477179712034432,
+    "prefix_forward": 0,
+    "target_forward": 0,
+    "predictor_forward": 0,
+    "backward": 4954359424068864,
+    "optimizer_arithmetic": 595679771520,
+    "ema_arithmetic": 0
+  },
+  "training_seconds": 2575.943653614726,
+  "stream_sha256": "2d1dd2bd3cbb392b82d18343589b323f85fae322fa6606f323c89e9d8b1d4fce"
+}

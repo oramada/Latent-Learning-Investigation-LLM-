@@ -1,0 +1,36 @@
+{
+  "archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "arm": "A",
+  "predictions_sha256": "f5a88324f184051373b5558633c44c1acb2ee85ddcfdb2345720eef2371d949b",
+  "recovered_rule_executor": {
+    "lookup_prompt": {
+      "diagnosis_groups": 64,
+      "predicted_rule_values": {
+        "1": 38,
+        "2": 149,
+        "3": 13
+      },
+      "reference_diagnosis_groups_correct": 0,
+      "reference_rewiring_pairs_correct": 0,
+      "rewiring_pairs": 320,
+      "rule_entries": 200,
+      "rule_entries_correct": 41
+    },
+    "one_step_prompt": {
+      "diagnosis_groups": 64,
+      "predicted_rule_values": {
+        "0": 40,
+        "1": 40,
+        "2": 40,
+        "3": 40,
+        "4": 40
+      },
+      "reference_diagnosis_groups_correct": 64,
+      "reference_rewiring_pairs_correct": 320,
+      "rewiring_pairs": 320,
+      "rule_entries": 200,
+      "rule_entries_correct": 200
+    }
+  },
+  "seed": 24465
+}

@@ -1,0 +1,23 @@
+{
+  "development_bundles_sha256": {
+    "authored-text": "186ff5858ac5f2a191f33c5293268cddfe7e00c378d0ad63410fb34c3d4397d6",
+    "synthetic": "e8f6a3a46d63295a4eea8034cdd288f459fdd4cecac9604761b550b689f943e2"
+  },
+  "development_gates": {
+    "one_step_accuracy": 0.8,
+    "pair_accuracy": 0.25,
+    "shortcut_advantage": 0.1,
+    "strict_diagnosis_group_accuracy": 0.15
+  },
+  "graph_parsing": "Extract only declared leaves, operator names, and connections from the device description. Weights supply every numeric transformation.",
+  "implementation_sha256": {
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_modal.py": "35bde6ed90246d2e4723f4a309685c52c0aaae2e580d3e118fe3a09481664110",
+    "second_round_structured_control.py": "b5476a50ba3fdc435d9db277ee9d74273aada01bde053da7773915e3770ba885",
+    "second_round_train.py": "3b421fa8d423e1a9e3aa5aa12bbbb5cf7a939ec910bc0a52d660180a313832fc"
+  },
+  "scope": "Separable learned positive control for the assay. This graph module is outside the matched decoder matrix.",
+  "seed": 6328,
+  "training": "Fit train-only primitive and intermediate operation targets with a learned conditional distribution."
+}

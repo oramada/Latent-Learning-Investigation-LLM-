@@ -1,0 +1,87 @@
+{
+  "scope": "Dense operation replay of all four fixed-document pilot cells, with observed resource counters",
+  "data_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+  "architecture": "engineering-pilot GPT-2",
+  "cells": {
+    "O-ntp": {
+      "operations": {
+        "base_forward": 1044009571852800,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 2088019143705600,
+        "optimizer_arithmetic": 2114486049984,
+        "ema_arithmetic": 0
+      },
+      "total": 3134143201608384,
+      "verified_training_counts": {
+        "padded_forward_positions": 18376364,
+        "emitted_tokens": 9999836,
+        "eligible_views": 43116,
+        "ema_forward_tokens": 0
+      },
+      "training_seconds": 1189.1540813101456,
+      "run_sha256": "322ab174823abf54ec562d792bfb6941040ebf2494d79c5dc8165ea73acecfb8"
+    },
+    "O-hybrid": {
+      "operations": {
+        "base_forward": 1044009571852800,
+        "prefix_forward": 0,
+        "target_forward": 26751843041280,
+        "predictor_forward": 43797577728,
+        "backward": 2088106738861056,
+        "optimizer_arithmetic": 2154331447488,
+        "ema_arithmetic": 374726341440
+      },
+      "total": 3161441009121792,
+      "verified_training_counts": {
+        "padded_forward_positions": 18376364,
+        "emitted_tokens": 9999836,
+        "eligible_views": 43116,
+        "ema_forward_tokens": 689856
+      },
+      "training_seconds": 1298.717579570599,
+      "run_sha256": "c42557a0dff3b530ae6ce0fab20220ff32c3409ea219dafdc7029e7186dd6b0e"
+    },
+    "T-ntp": {
+      "operations": {
+        "base_forward": 815445578084480,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 1630891156168960,
+        "optimizer_arithmetic": 785499068928,
+        "ema_arithmetic": 0
+      },
+      "total": 2447122233322368,
+      "verified_training_counts": {
+        "padded_forward_positions": 13516091,
+        "emitted_tokens": 9999603,
+        "eligible_views": 26856,
+        "ema_forward_tokens": 0
+      },
+      "training_seconds": 840.9076658491977,
+      "run_sha256": "cf217bcd22d0fe3e26455e345cc03f616ac19e3fdaa6bf9d7580399914d88e53"
+    },
+    "T-hybrid": {
+      "operations": {
+        "base_forward": 815445578084480,
+        "prefix_forward": 0,
+        "target_forward": 16663129620480,
+        "predictor_forward": 27280539648,
+        "backward": 1630945717248256,
+        "optimizer_arithmetic": 800301021696,
+        "ema_arithmetic": 139205076480
+      },
+      "total": 2464021211591040,
+      "verified_training_counts": {
+        "padded_forward_positions": 13516091,
+        "emitted_tokens": 9999603,
+        "eligible_views": 26856,
+        "ema_forward_tokens": 429696
+      },
+      "training_seconds": 850.7290894803591,
+      "run_sha256": "549159644d54c365c5762857a9f3ad81b2d59042e2c31b1d479919eb9f5bc7bd"
+    }
+  }
+}

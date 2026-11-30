@@ -1,0 +1,193 @@
+{
+  "scope": "Deterministic full-size GPT-2 cost replay for the prospective O/T baseline and hybrid cells on the development release. This run performs no model updates.",
+  "originating_ordinary_checkpoint_sha256": "424e0080d12848ff55de13942fb6ba5ffe0beb08b21f570210e6c6d277f03473",
+  "data_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+  "model_config_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+  "bank_manifest_sha256": "0be221d54eab6b0d820d8d73414121bb3188396988ce24590cdd93588f30a345",
+  "seed": 356365880,
+  "settings": {
+    "batch": 8,
+    "accumulate_scored": 32768,
+    "length_bucket": true,
+    "span": 16,
+    "prediction_weight": 0.1,
+    "variance_weight": 0
+  },
+  "common_caps": {
+    "equal_emitted": 100000000,
+    "equal_estimated_operations": 61633990950331392
+  },
+  "evaluated_cells": {
+    "O-ntp": {
+      "equal_estimated_operations": {
+        "steps": 3037,
+        "units": {
+          "examples": 734022,
+          "scored_tokens": 99242193,
+          "emitted_tokens": 99976215,
+          "source_tokens": 98508171,
+          "padded_forward_positions": 101753005
+        },
+        "operations": {
+          "optimizer_arithmetic": 5081800340736,
+          "ema_arithmetic": 0,
+          "base_forward": 20538072017303040,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 41076144034606080
+        },
+        "estimated_operation_total": 61619297852249856
+      },
+      "equal_emitted": {
+        "steps": 3038,
+        "units": {
+          "examples": 734196,
+          "scored_tokens": 99265577,
+          "emitted_tokens": 99999773,
+          "source_tokens": 98531381,
+          "padded_forward_positions": 101777263
+        },
+        "operations": {
+          "optimizer_arithmetic": 5083473636864,
+          "ema_arithmetic": 0,
+          "base_forward": 20542969158898176,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 41085938317796352
+        },
+        "estimated_operation_total": 61633990950331392
+      }
+    },
+    "O-hybrid": {
+      "equal_estimated_operations": {
+        "steps": 2980,
+        "units": {
+          "examples": 720279,
+          "scored_tokens": 97378740,
+          "emitted_tokens": 98099019,
+          "source_tokens": 96658461,
+          "padded_forward_positions": 99842378
+        },
+        "operations": {
+          "optimizer_arithmetic": 5016458572800,
+          "ema_arithmetic": 881716869120,
+          "base_forward": 20152402589961216,
+          "prefix_forward": 0,
+          "target_forward": 1148942926086144,
+          "predictor_forward": 496875995136,
+          "backward": 40305798931912704
+        },
+        "estimated_operation_total": 61613539499397120
+      },
+      "equal_emitted": {
+        "steps": 3038,
+        "units": {
+          "examples": 734196,
+          "scored_tokens": 99265577,
+          "emitted_tokens": 99999773,
+          "source_tokens": 98531381,
+          "padded_forward_positions": 101777263
+        },
+        "operations": {
+          "optimizer_arithmetic": 5114094343680,
+          "ema_arithmetic": 898877801472,
+          "base_forward": 20542969158898176,
+          "prefix_forward": 0,
+          "target_forward": 1171220373700608,
+          "predictor_forward": 506510180352,
+          "backward": 41086951338157056
+        },
+        "estimated_operation_total": 62807660353081344
+      }
+    },
+    "T-ntp": {
+      "equal_estimated_operations": {
+        "steps": 2882,
+        "units": {
+          "examples": 256960,
+          "scored_tokens": 93884032,
+          "emitted_tokens": 94140992,
+          "source_tokens": 34481234,
+          "padded_forward_positions": 97927781
+        },
+        "operations": {
+          "optimizer_arithmetic": 4822439440896,
+          "ema_arithmetic": 0,
+          "base_forward": 20541143760864768,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 41082287521729536
+        },
+        "estimated_operation_total": 61628253722035200
+      },
+      "equal_emitted": {
+        "steps": 3062,
+        "units": {
+          "examples": 272933,
+          "scored_tokens": 99727024,
+          "emitted_tokens": 99999957,
+          "source_tokens": 36633143,
+          "padded_forward_positions": 104022905
+        },
+        "operations": {
+          "optimizer_arithmetic": 5123632743936,
+          "ema_arithmetic": 0,
+          "base_forward": 21819737503415808,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 43639475006831616
+        },
+        "estimated_operation_total": 65464336142991360
+      }
+    },
+    "T-hybrid": {
+      "equal_estimated_operations": {
+        "steps": 2850,
+        "units": {
+          "examples": 254115,
+          "scored_tokens": 92841775,
+          "emitted_tokens": 93095890,
+          "source_tokens": 34097769,
+          "padded_forward_positions": 96841856
+        },
+        "operations": {
+          "optimizer_arithmetic": 4797619776000,
+          "ema_arithmetic": 843252710400,
+          "base_forward": 20313339899535360,
+          "prefix_forward": 0,
+          "target_forward": 682862279393280,
+          "predictor_forward": 295313080320,
+          "backward": 40627270425231360
+        },
+        "estimated_operation_total": 61629408789726720
+      },
+      "equal_emitted": {
+        "steps": 3062,
+        "units": {
+          "examples": 272933,
+          "scored_tokens": 99727024,
+          "emitted_tokens": 99999957,
+          "source_tokens": 36633143,
+          "padded_forward_positions": 104022905
+        },
+        "operations": {
+          "optimizer_arithmetic": 5154495352320,
+          "ema_arithmetic": 905978876928,
+          "base_forward": 21819737503415808,
+          "prefix_forward": 0,
+          "target_forward": 733426384502784,
+          "predictor_forward": 317180215296,
+          "backward": 43640109367262208
+        },
+        "estimated_operation_total": 66199650909625344
+      }
+    }
+  },
+  "limitations": "All budgets stop at completed optimizer groups. Operation counts are estimates under the recorded dense model, and this replay measures no training wall time or held-out outcomes.",
+  "analysis_wall_seconds": 947.0470567024313,
+  "terminal_schedule": "At the end of the emitted-token schedule, a truncated document stream can leave a shorter final optimizer group. The separate estimated-operation cap uses the untruncated document stream and ends at its last full optimizer group."
+}

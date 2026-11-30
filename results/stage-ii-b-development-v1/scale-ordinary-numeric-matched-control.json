@@ -1,0 +1,160 @@
+{
+  "scope": "Same-initialization, single-seed numerical development diagnostic. Comparisons pair items and do not estimate run-to-run variation.",
+  "setup_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+  "runs": {
+    "initial": {
+      "scores_sha256": "b2b2c4ac823f22f9bf1705371508d5f7627bc51713500a5621cdeadc46e538d1",
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.2604166666666667,
+        "composition": 0.2916666666666667,
+        "transfer": {
+          "full": 0.375,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.38888888888888884,
+          "simple-input": 0.375
+        }
+      },
+      "evaluated": {
+        "primitive": 192,
+        "composition": 192,
+        "frozen_diagnosis": 144
+      }
+    },
+    "10000000": {
+      "scores_sha256": "e5b5dce337e77132779029ef70b9fa50c6e2637790e1392e1ac8354b4ac93795",
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3177083333333333,
+        "composition": 0.328125,
+        "transfer": {
+          "full": 0.375,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.375,
+          "simple-input": 0.375
+        }
+      },
+      "evaluated": {
+        "primitive": 192,
+        "composition": 192,
+        "frozen_diagnosis": 144
+      },
+      "versus_untrained": {
+        "primitive": {
+          "item_credit_changes": {
+            "same": 141,
+            "worse": 20,
+            "better": 31
+          },
+          "net_credit": 11
+        },
+        "composition": {
+          "item_credit_changes": {
+            "better": 41,
+            "same": 117,
+            "worse": 34
+          },
+          "net_credit": 7
+        },
+        "frozen_diagnosis": {
+          "item_credit_changes": {
+            "worse": 12,
+            "same": 120,
+            "better": 12
+          },
+          "net_credit": 0.0
+        }
+      }
+    },
+    "30000000": {
+      "scores_sha256": "f3e40fb080d799126f871de780b24a454c1bc6e1d8c00d1944c1a5c5c19b3a73",
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.2708333333333333,
+        "composition": 0.3489583333333333,
+        "transfer": {
+          "full": 0.375,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3680555555555555,
+          "simple-input": 0.375
+        }
+      },
+      "evaluated": {
+        "primitive": 192,
+        "composition": 192,
+        "frozen_diagnosis": 144
+      },
+      "versus_untrained": {
+        "primitive": {
+          "item_credit_changes": {
+            "same": 146,
+            "worse": 22,
+            "better": 24
+          },
+          "net_credit": 2
+        },
+        "composition": {
+          "item_credit_changes": {
+            "better": 45,
+            "same": 113,
+            "worse": 34
+          },
+          "net_credit": 11
+        },
+        "frozen_diagnosis": {
+          "item_credit_changes": {
+            "same": 122,
+            "better": 11,
+            "worse": 11
+          },
+          "net_credit": 0.0
+        }
+      }
+    },
+    "100000000": {
+      "scores_sha256": "b8f2b9c65b8f3dfe189b90b0256687a9a9ebebe4f161981838bac300670be6de",
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.2864583333333333,
+        "composition": 0.3541666666666667,
+        "transfer": {
+          "full": 0.35416666666666663,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3472222222222222,
+          "simple-input": 0.375
+        }
+      },
+      "evaluated": {
+        "primitive": 192,
+        "composition": 192,
+        "frozen_diagnosis": 144
+      },
+      "versus_untrained": {
+        "primitive": {
+          "item_credit_changes": {
+            "same": 141,
+            "worse": 23,
+            "better": 28
+          },
+          "net_credit": 5
+        },
+        "composition": {
+          "item_credit_changes": {
+            "better": 42,
+            "same": 120,
+            "worse": 30
+          },
+          "net_credit": 12
+        },
+        "frozen_diagnosis": {
+          "item_credit_changes": {
+            "same": 127,
+            "better": 7,
+            "worse": 10
+          },
+          "net_credit": -3.0
+        }
+      }
+    }
+  }
+}

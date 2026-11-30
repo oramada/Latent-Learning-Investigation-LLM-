@@ -1,0 +1,22 @@
+{
+  "scope": "Untrained control from the paired full-size ordinary GPT-2 initialization.",
+  "model_sha256": "64dc845debc7da73a103f20f9ec6b67035bb5f68e0ffd99a0a53a4bbed3e411a",
+  "panels": {
+    "numeric": {
+      "state": "completed",
+      "model_task_gate_pass": false,
+      "report_sha256": {
+        "numeric.json": "b2b2c4ac823f22f9bf1705371508d5f7627bc51713500a5621cdeadc46e538d1",
+        "numeric-gate.json": "ad52bdc975f3061d9201e2274c2f1b7852fcb6b24631874ca2ec8ed4d568bfc3"
+      }
+    },
+    "routing": {
+      "state": "completed",
+      "model_task_gate_pass": false,
+      "report_sha256": {
+        "routing.json": "6b7b50088bc5c6f8abb8d8d23b92db738a314a8bdead7ef50b53610cc4aeead8",
+        "routing-gate.json": "7c38afb0da0f73682c1ab7da696f40134ddc4e9ecbd7bb5dca65af43b5167c12"
+      }
+    }
+  }
+}

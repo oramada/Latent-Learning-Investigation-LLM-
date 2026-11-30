@@ -1,0 +1,65 @@
+{
+  "common_warmup_steps": 3000,
+  "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "expanded_archive_sha256": "c971d059bf0c1313ad8cf9db77b4dc9866f587b619507fa39f65a567b1fb00a2",
+  "expanded_configuration_stream_sha256": "33df01351b449c5a92b7e6b81e7ffd0c4ec97176cbb5bb2eda5e4646488f6f57",
+  "jobs": [
+    [
+      "A",
+      2731
+    ],
+    [
+      "B",
+      2731
+    ],
+    [
+      "C",
+      2731
+    ],
+    [
+      "D",
+      2731
+    ],
+    [
+      "E",
+      2731
+    ],
+    [
+      "A",
+      4817
+    ],
+    [
+      "B",
+      4817
+    ],
+    [
+      "C",
+      4817
+    ],
+    [
+      "D",
+      4817
+    ],
+    [
+      "E",
+      4817
+    ]
+  ],
+  "qualifying_control_summary_sha256": "0b4caa221e91197c09db20cc5f117c29af436b433ea1027b88b112c51f545805",
+  "recipe_candidate": "E",
+  "recipe_selection_evidence_sha256": "c6275739d7b3df421d52163e175144d25ac6e2f9140011dd515d8cee17815219",
+  "scope": "corrected synthetic 25M matched five-arm development matrix",
+  "source_sha256": {
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_expanded_pilot.py": "49ddd6cd074d1d407d401994ecb3b8d98b95d16ec35b1ca81ea6f2c154c2df47",
+    "second_round_pair_control.py": "b60b8cdc5e4959ff13db62fe2961fcf153b1d679259786be8a392a814e6424f6",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "training": {
+    "epochs": 4,
+    "scale": "25m"
+  }
+}

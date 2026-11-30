@@ -1,0 +1,50 @@
+{
+  "scope": "Terminal training evidence for the ordinary-only development calibration.",
+  "architecture": "gpt2",
+  "seed": 356365880,
+  "status": "verified_complete",
+  "source_release_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+  "counters": {
+    "steps": 3038,
+    "units": {
+      "emitted_tokens": 99999773,
+      "source_tokens": 98531381,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 99265577,
+      "padded_forward_positions": 101777263,
+      "examples": 734196,
+      "eligible_views": 429374,
+      "source_views": 429374,
+      "record_views": 0,
+      "examples_without_views": 304822,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 20542969158898176,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 41085938317796352,
+      "optimizer_arithmetic": 5083473636864,
+      "ema_arithmetic": 0
+    },
+    "training_seconds": 19235.06141837174,
+    "schedule_planning_seconds": 340.7911604321562,
+    "peak_allocated_bytes": 3940265984,
+    "peak_reserved_bytes": 6511656960
+  },
+  "checkpoint_storage_bytes": {
+    "10000000": 1181335171,
+    "30000000": 1181335299,
+    "100000000": 1181335363
+  },
+  "stored_file_sha256": {
+    "grid-identity.json": "bde76d1309afba46cfb7d61c8d55a69d5e96c79c0b3d2448ca283ecfffbc036e",
+    "grid-results.json": "a0eb8db684487a35f09fd21018d0fe1bf021bece19373b16feb1373bd9f82946",
+    "launcher.log.gz": "f5e8e7cdb50028958ffa3bef25621e352b19f6e093009fbcfe389d45b0cb444e",
+    "run.json": "73fc0753b67ef914eff63b9e86c43d7a2a229a626787a1008b6d4142f4dd4a22",
+    "training.jsonl.gz": "796faaf940ebdb36d45795a8b3938c8a13659d089b5b439aa537b29edc5b9396"
+  }
+}

@@ -1,0 +1,6205 @@
+{
+  "scope": "Stage II-B development diagnostic. All readout splits are group-disjoint.",
+  "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "model_sha256": "1b33cebbdd513b8d2ec97ad5a8608b101c1837f7f10f53730228ca92eda82239",
+  "groups_limit_per_family": 12,
+  "device": "cpu",
+  "backend": "causal",
+  "wall_seconds": 68.96069605881348,
+  "summary": {
+    "candidate-only": {
+      "belt-drive-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-fiber-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 7,
+          "accuracy": 0.5833333333333334
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 4,
+          "accuracy": 0.3333333333333333
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "pneumatic-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 1,
+          "accuracy": 0.08333333333333333
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "full": {
+      "belt-drive-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 4,
+          "accuracy": 0.3333333333333333
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-fiber-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 4,
+          "accuracy": 0.3333333333333333
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "pneumatic-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "wiring-ablated": {
+      "belt-drive-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-fiber-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "pneumatic-routing": {
+        "composition": {
+          "tested": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.648795127868652,
+        -7.0021891593933105,
+        -7.166929721832275
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.54129695892334,
+        -7.530625820159912,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.810195446014404,
+        -7.069460391998291,
+        -7.258342266082764
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.252668380737305,
+        -7.610348701477051,
+        -7.475631237030029
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.588799476623535,
+        -8.20068073272705,
+        -7.945404052734375
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.9466023445129395,
+        -7.195920944213867,
+        -7.921440601348877
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.491355895996094,
+        -7.867720127105713,
+        -8.561997413635254
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.130722999572754,
+        -7.3999528884887695,
+        -8.089378356933594
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.649250030517578,
+        -7.000775337219238,
+        -7.164394855499268
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.54129695892334,
+        -7.530625820159912,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.810195446014404,
+        -7.069460391998291,
+        -7.258342266082764
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.6482696533203125,
+        -7.001148223876953,
+        -7.164897441864014
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.54129695892334,
+        -7.530625820159912,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0000/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.810195446014404,
+        -7.069460391998291,
+        -7.258342266082764
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.497639656066895,
+        -7.8000168800354,
+        -7.06015157699585
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.983293533325195,
+        -8.548860549926758,
+        -7.526161193847656
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.530492782592773,
+        -7.801457405090332,
+        -7.055807590484619
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.4911980628967285,
+        -7.564844131469727,
+        -7.326864242553711
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.007707595825195,
+        -8.126192092895508,
+        -7.866151332855225
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.922547817230225,
+        -7.887144088745117,
+        -7.034670352935791
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.731634140014648,
+        -8.747095108032227,
+        -7.857691764831543
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.160364151000977,
+        -8.105619430541992,
+        -7.122252464294434
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.49563217163086,
+        -7.802220344543457,
+        -7.06018590927124
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.983293533325195,
+        -8.548860549926758,
+        -7.526161193847656
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.530492782592773,
+        -7.801457405090332,
+        -7.055807590484619
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.49663257598877,
+        -7.802375793457031,
+        -7.061206340789795
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.983293533325195,
+        -8.548860549926758,
+        -7.526161193847656
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.530492782592773,
+        -7.801457405090332,
+        -7.055807590484619
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.511308670043945,
+        -7.067606449127197,
+        -8.007262229919434
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.991179466247559,
+        -7.530625820159912,
+        -8.51463794708252
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.557530403137207,
+        -7.071479797363281,
+        -8.027748107910156
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.371880054473877,
+        -7.524073600769043,
+        -7.700577259063721
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.833684921264648,
+        -7.9571404457092285,
+        -8.163796424865723
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.048879623413086,
+        -7.749966621398926,
+        -7.927229881286621
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.826560974121094,
+        -8.449455261230469,
+        -8.527898788452148
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.088640213012695,
+        -7.922541618347168,
+        -8.0604829788208
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.509060859680176,
+        -7.066046714782715,
+        -8.007296562194824
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.991179466247559,
+        -7.530625820159912,
+        -8.51463794708252
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.557530403137207,
+        -7.071479797363281,
+        -8.027748107910156
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.510302543640137,
+        -7.066774845123291,
+        -8.007014274597168
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.991179466247559,
+        -7.530625820159912,
+        -8.51463794708252
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.557530403137207,
+        -7.071479797363281,
+        -8.027748107910156
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.126650333404541,
+        -8.44858455657959,
+        -7.341366291046143
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.833042621612549,
+        -8.985296249389648,
+        -7.950989246368408
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.185999393463135,
+        -8.460589408874512,
+        -7.402852535247803
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.333999156951904,
+        -7.659041881561279,
+        -7.3722004890441895
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.920154094696045,
+        -8.232574462890625,
+        -7.866151332855225
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.753787994384766,
+        -8.159415245056152,
+        -7.182395935058594
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.695046424865723,
+        -8.731634140014648,
+        -8.088860511779785
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.776227951049805,
+        -8.061033248901367,
+        -7.219524383544922
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.1284894943237305,
+        -8.447558403015137,
+        -7.343321323394775
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.833042621612549,
+        -8.985296249389648,
+        -7.950989246368408
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.185999393463135,
+        -8.460589408874512,
+        -7.402852535247803
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.127305030822754,
+        -8.446715354919434,
+        -7.34103536605835
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.833042621612549,
+        -8.985296249389648,
+        -7.950989246368408
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.185999393463135,
+        -8.460589408874512,
+        -7.402852535247803
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.645659446716309,
+        -7.457104682922363,
+        -7.149596691131592
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.152647018432617,
+        -8.070175170898438,
+        -7.838053226470947
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.682297229766846,
+        -7.52212381362915,
+        -7.197896480560303
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.346585273742676,
+        -7.328492641448975,
+        -6.938554286956787
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.79948616027832,
+        -7.816067695617676,
+        -7.452576637268066
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.659548282623291,
+        -7.25541353225708,
+        -6.973911762237549
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.570551872253418,
+        -7.897500991821289,
+        -7.628778457641602
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.723371505737305,
+        -7.336506366729736,
+        -7.033891677856445
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.64290189743042,
+        -7.453914642333984,
+        -7.146793365478516
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.152647018432617,
+        -8.070175170898438,
+        -7.838053226470947
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.682297229766846,
+        -7.52212381362915,
+        -7.197896480560303
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.647202968597412,
+        -7.457905292510986,
+        -7.150599002838135
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.152647018432617,
+        -8.070175170898438,
+        -7.838053226470947
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.682297229766846,
+        -7.52212381362915,
+        -7.197896480560303
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.6551995277404785,
+        -8.473252296447754,
+        -7.987071514129639
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -8.154058456420898,
+        -9.004605293273926,
+        -8.530014038085938
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.692491054534912,
+        -8.479865074157715,
+        -8.041918754577637
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.3452935218811035,
+        -7.012240886688232,
+        -7.670286655426025
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.920154094696045,
+        -7.583199977874756,
+        -8.232574462890625
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.51418924331665,
+        -8.147886276245117,
+        -7.322402477264404
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -8.05804443359375,
+        -8.747095108032227,
+        -8.080131530761719
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.474654197692871,
+        -8.106937408447266,
+        -7.3690185546875
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.655526161193848,
+        -8.471869468688965,
+        -7.986545562744141
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -8.154058456420898,
+        -9.004605293273926,
+        -8.530014038085938
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.692491054534912,
+        -8.479865074157715,
+        -8.041918754577637
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.654889106750488,
+        -8.472675323486328,
+        -7.987564563751221
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -8.154058456420898,
+        -9.004605293273926,
+        -8.530014038085938
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.692491054534912,
+        -8.479865074157715,
+        -8.041918754577637
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.401352882385254,
+        -7.0002360343933105,
+        -7.96986722946167
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.985296249389648,
+        -7.519195556640625,
+        -8.523602485656738
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.488035202026367,
+        -6.990468978881836,
+        -8.042468070983887
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.36378288269043,
+        -7.659128665924072,
+        -8.273755073547363
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.833684921264648,
+        -8.163796424865723,
+        -8.633036613464355
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.612032890319824,
+        -7.938894271850586,
+        -7.183584213256836
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.488377571105957,
+        -8.449455261230469,
+        -7.826560974121094
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.824020862579346,
+        -8.054930686950684,
+        -7.310873508453369
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.402302742004395,
+        -7.002648830413818,
+        -7.972114562988281
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.985296249389648,
+        -7.519195556640625,
+        -8.523602485656738
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.488035202026367,
+        -6.990468978881836,
+        -8.042468070983887
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.401211738586426,
+        -7.001035213470459,
+        -7.970672607421875
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.985296249389648,
+        -7.519195556640625,
+        -8.523602485656738
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.488035202026367,
+        -6.990468978881836,
+        -8.042468070983887
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.693728446960449,
+        -8.011703491210938,
+        -7.464781761169434
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.146283149719238,
+        -8.51463794708252,
+        -7.947225093841553
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.729747772216797,
+        -8.029562950134277,
+        -7.4016523361206055
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.467714309692383,
+        -7.553556442260742,
+        -7.275008678436279
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.9138922691345215,
+        -8.012001037597656,
+        -7.802538871765137
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.110669136047363,
+        -6.980696678161621,
+        -7.08299446105957
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.449739456176758,
+        -7.631250858306885,
+        -7.864292144775391
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.12752914428711,
+        -7.185112953186035,
+        -7.306356430053711
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.693394184112549,
+        -8.010560035705566,
+        -7.464256763458252
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.146283149719238,
+        -8.51463794708252,
+        -7.947225093841553
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.729747772216797,
+        -8.029562950134277,
+        -7.4016523361206055
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.692325115203857,
+        -8.010926246643066,
+        -7.463043212890625
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.146283149719238,
+        -8.51463794708252,
+        -7.947225093841553
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.729747772216797,
+        -8.029562950134277,
+        -7.4016523361206055
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.471646308898926,
+        -7.377875328063965,
+        -7.165725231170654
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.068999290466309,
+        -7.947225093841553,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.528909683227539,
+        -7.4021782875061035,
+        -7.2080512046813965
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.328520774841309,
+        -7.693309783935547,
+        -6.940465927124023
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.802538871765137,
+        -8.170708656311035,
+        -7.4246015548706055
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.147125720977783,
+        -7.926553726196289,
+        -7.048570156097412
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.824023723602295,
+        -8.449739456176758,
+        -7.864292144775391
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.1800432205200195,
+        -8.022419929504395,
+        -7.055153846740723
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.4670023918151855,
+        -7.37709903717041,
+        -7.163362979888916
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.068999290466309,
+        -7.947225093841553,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.528909683227539,
+        -7.4021782875061035,
+        -7.2080512046813965
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.465511322021484,
+        -7.373799800872803,
+        -7.161387920379639
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.068999290466309,
+        -7.947225093841553,
+        -7.8412909507751465
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.528909683227539,
+        -7.4021782875061035,
+        -7.2080512046813965
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.984628200531006,
+        -7.717641353607178,
+        -7.461810111999512
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.526986122131348,
+        -8.548860549926758,
+        -8.070175170898438
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.041777610778809,
+        -7.775489807128906,
+        -7.529524803161621
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.357194423675537,
+        -7.039063930511475,
+        -7.403488636016846
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.811047554016113,
+        -7.500996112823486,
+        -7.809898376464844
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.079843044281006,
+        -7.237452507019043,
+        -7.992687225341797
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.4935197830200195,
+        -7.721279144287109,
+        -8.420939445495605
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.041207790374756,
+        -7.2373881340026855,
+        -7.918250560760498
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.984069347381592,
+        -7.717898845672607,
+        -7.4613165855407715
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.526986122131348,
+        -8.548860549926758,
+        -8.070175170898438
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.041777610778809,
+        -7.77548885345459,
+        -7.529524803161621
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.983886241912842,
+        -7.716818809509277,
+        -7.460997581481934
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.526986122131348,
+        -8.548860549926758,
+        -8.070175170898438
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.041777610778809,
+        -7.77548885345459,
+        -7.529524803161621
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.53467845916748,
+        -8.010064125061035,
+        -7.707661151885986
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.985296249389648,
+        -8.523602485656738,
+        -8.533323287963867
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.451668739318848,
+        -8.012471199035645,
+        -7.772721290588379
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.300080299377441,
+        -7.632768630981445,
+        -8.075701713562012
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.858706951141357,
+        -8.226484298706055,
+        -8.61121940612793
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.138415336608887,
+        -7.096502304077148,
+        -7.293081283569336
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.944598197937012,
+        -7.898669242858887,
+        -7.9622802734375
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.222517967224121,
+        -7.325331211090088,
+        -7.44090461730957
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.535591125488281,
+        -8.011547088623047,
+        -7.708289623260498
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.985296249389648,
+        -8.523602485656738,
+        -8.533323287963867
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.451668739318848,
+        -8.012471199035645,
+        -7.772721290588379
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.53356647491455,
+        -8.011322975158691,
+        -7.708468914031982
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.985296249389648,
+        -8.523602485656738,
+        -8.533323287963867
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.451668739318848,
+        -8.012471199035645,
+        -7.772721290588379
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.13496732711792,
+        -7.345771312713623,
+        -8.44834041595459
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.851175785064697,
+        -7.96799373626709,
+        -9.009064674377441
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.185073375701904,
+        -7.400522708892822,
+        -8.46338176727295
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.645045757293701,
+        -7.3445658683776855,
+        -7.005402088165283
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.142694473266602,
+        -7.7773847579956055,
+        -7.421629428863525
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.204580783843994,
+        -6.573663711547852,
+        -7.948959827423096
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.766005039215088,
+        -7.506350994110107,
+        -8.359272956848145
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.360616683959961,
+        -6.74690055847168,
+        -8.136590957641602
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.13380765914917,
+        -7.345353126525879,
+        -8.447385787963867
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.851175785064697,
+        -7.96799373626709,
+        -9.009064674377441
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.185073375701904,
+        -7.400522708892822,
+        -8.46338176727295
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.134590148925781,
+        -7.346626281738281,
+        -8.448014259338379
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.851175785064697,
+        -7.96799373626709,
+        -9.009064674377441
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.185073375701904,
+        -7.400522708892822,
+        -8.46338176727295
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.356026649475098,
+        -6.830747127532959,
+        -6.520113468170166
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.151325225830078,
+        -7.380530834197998,
+        -7.098416328430176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.3690409660339355,
+        -6.823698043823242,
+        -6.4549241065979
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.037678241729736,
+        -7.652864456176758,
+        -7.286705017089844
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.465596675872803,
+        -7.9991135597229,
+        -7.744753360748291
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.955488681793213,
+        -7.623908042907715,
+        -7.656264305114746
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.699395656585693,
+        -7.9543304443359375,
+        -8.180363655090332
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.110318660736084,
+        -7.756813049316406,
+        -7.841273307800293
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.35347843170166,
+        -6.827695846557617,
+        -6.516242027282715
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.151325225830078,
+        -7.380530834197998,
+        -7.098416328430176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.3690409660339355,
+        -6.823698043823242,
+        -6.4549241065979
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.352869987487793,
+        -6.828788757324219,
+        -6.519486427307129
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.151325225830078,
+        -7.380530834197998,
+        -7.098416328430176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.3690409660339355,
+        -6.823698043823242,
+        -6.4549241065979
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.550800323486328,
+        -6.81466817855835,
+        -7.199479103088379
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.038172721862793,
+        -7.640669345855713,
+        -7.743913173675537
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.403053283691406,
+        -6.763274192810059,
+        -7.163682460784912
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.543371200561523,
+        -7.606098175048828,
+        -7.244288921356201
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.998560905456543,
+        -8.107658386230469,
+        -7.765169143676758
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.843611240386963,
+        -7.142192840576172,
+        -7.759066581726074
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.403123378753662,
+        -7.7680816650390625,
+        -8.060651779174805
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.719488620758057,
+        -7.097260475158691,
+        -7.608376502990723
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.552543640136719,
+        -6.814777374267578,
+        -7.200833320617676
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.038172721862793,
+        -7.640669345855713,
+        -7.743913173675537
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.403053283691406,
+        -6.763274192810059,
+        -7.163682460784912
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.551971435546875,
+        -6.813342094421387,
+        -7.200173854827881
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.038172721862793,
+        -7.640669345855713,
+        -7.743913173675537
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.403053283691406,
+        -6.763274192810059,
+        -7.163682460784912
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.131082057952881,
+        -6.092893600463867,
+        -6.759068965911865
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.739781856536865,
+        -6.683637619018555,
+        -7.665526390075684
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.1325483322143555,
+        -6.145214557647705,
+        -6.736279487609863
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.581259250640869,
+        -7.279492378234863,
+        -7.044384479522705
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.040654182434082,
+        -7.818734645843506,
+        -7.569086074829102
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.577899932861328,
+        -6.693881988525391,
+        -7.6590576171875
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.455794334411621,
+        -7.478403568267822,
+        -8.304315567016602
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.817099571228027,
+        -6.879056453704834,
+        -7.86453104019165
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.1325883865356445,
+        -6.094113826751709,
+        -6.761770725250244
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.739781856536865,
+        -6.683637619018555,
+        -7.665526390075684
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.1325483322143555,
+        -6.145214557647705,
+        -6.736279487609863
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.130944728851318,
+        -6.0955328941345215,
+        -6.7621049880981445
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.739781856536865,
+        -6.683637619018555,
+        -7.665526390075684
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.1325483322143555,
+        -6.145214557647705,
+        -6.736279487609863
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.821750640869141,
+        -6.718591213226318,
+        -6.249111652374268
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.310904026031494,
+        -7.665526390075684,
+        -7.077359676361084
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.785419464111328,
+        -6.723755836486816,
+        -6.293746471405029
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.251981258392334,
+        -7.944243907928467,
+        -7.609402179718018
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.737292289733887,
+        -8.380739212036133,
+        -8.087631225585938
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.724454402923584,
+        -7.11428165435791,
+        -6.932206630706787
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.023420333862305,
+        -7.733340263366699,
+        -7.388502597808838
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.741361141204834,
+        -7.121603488922119,
+        -6.856482028961182
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.816938400268555,
+        -6.716379642486572,
+        -6.244082927703857
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.310904026031494,
+        -7.665526390075684,
+        -7.077359676361084
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.785419464111328,
+        -6.723755836486816,
+        -6.293746471405029
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.81451416015625,
+        -6.713935852050781,
+        -6.241372108459473
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.310904026031494,
+        -7.665526390075684,
+        -7.077359676361084
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.785419464111328,
+        -6.723755836486816,
+        -6.293746471405029
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.770933628082275,
+        -6.1678619384765625,
+        -6.945198059082031
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.277029514312744,
+        -6.734358310699463,
+        -7.380530834197998
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.724540710449219,
+        -6.16462516784668,
+        -6.854520320892334
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.595766544342041,
+        -7.92999792098999,
+        -7.240991592407227
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.115735054016113,
+        -8.461394309997559,
+        -7.772092342376709
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.758485317230225,
+        -7.120177268981934,
+        -7.214932918548584
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.259851455688477,
+        -7.767500877380371,
+        -7.706536769866943
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.841097354888916,
+        -7.114361763000488,
+        -7.286487579345703
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.771539211273193,
+        -6.168883800506592,
+        -6.94542121887207
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.277029514312744,
+        -6.734358310699463,
+        -7.380530834197998
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.724540710449219,
+        -6.16462516784668,
+        -6.854520320892334
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.768479824066162,
+        -6.166423320770264,
+        -6.94433069229126
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.277029514312744,
+        -6.734358310699463,
+        -7.380530834197998
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.724540710449219,
+        -6.16462516784668,
+        -6.854520320892334
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.432377815246582,
+        -6.117298603057861,
+        -7.071613311767578
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.098416328430176,
+        -6.734358310699463,
+        -7.794198513031006
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.388239860534668,
+        -6.159901142120361,
+        -7.177145481109619
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.946284294128418,
+        -7.566775321960449,
+        -7.963932991027832
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.428183078765869,
+        -7.977248668670654,
+        -8.392012596130371
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.8510565757751465,
+        -7.149861812591553,
+        -7.773465633392334
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.392759799957275,
+        -7.7521491050720215,
+        -8.255094528198242
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.833286285400391,
+        -7.169303894042969,
+        -7.878012180328369
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.43213415145874,
+        -6.1150736808776855,
+        -7.072384834289551
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.098416328430176,
+        -6.734358310699463,
+        -7.794198513031006
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.388239860534668,
+        -6.159901142120361,
+        -7.177145481109619
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.432692050933838,
+        -6.117475986480713,
+        -7.074642181396484
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.098416328430176,
+        -6.734358310699463,
+        -7.794198513031006
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.388239860534668,
+        -6.159901142120361,
+        -7.177145481109619
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.7791852951049805,
+        -7.178936958312988,
+        -6.742548942565918
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.697746276855469,
+        -7.793187141418457,
+        -7.277724266052246
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.727269172668457,
+        -7.149327754974365,
+        -6.649488925933838
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.922954082489014,
+        -7.254611968994141,
+        -7.238609790802002
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.569086074829102,
+        -7.827660083770752,
+        -7.818734645843506
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.822562217712402,
+        -7.207171440124512,
+        -6.7246832847595215
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.455794334411621,
+        -7.749642848968506,
+        -7.4785332679748535
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.7148542404174805,
+        -7.171610355377197,
+        -6.69814395904541
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.782235145568848,
+        -7.180174827575684,
+        -6.742887020111084
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.697746276855469,
+        -7.793187141418457,
+        -7.277724266052246
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.727269172668457,
+        -7.149327754974365,
+        -6.649488925933838
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.780755519866943,
+        -7.180442810058594,
+        -6.743433475494385
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.697746276855469,
+        -7.793187141418457,
+        -7.277724266052246
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.727269172668457,
+        -7.149327754974365,
+        -6.649488925933838
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.529953956604004,
+        -6.768658638000488,
+        -7.205715179443359
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.0513105392456055,
+        -7.243334770202637,
+        -7.762091636657715
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.385478973388672,
+        -6.666788578033447,
+        -7.167019844055176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.609305381774902,
+        -6.931273460388184,
+        -7.247495174407959
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.160028457641602,
+        -7.569086074829102,
+        -7.818734645843506
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.841546058654785,
+        -7.147425651550293,
+        -7.233245849609375
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.455794334411621,
+        -7.8167595863342285,
+        -7.749642848968506
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.73056697845459,
+        -7.110349178314209,
+        -7.190207004547119
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.53339147567749,
+        -6.771218776702881,
+        -7.2099761962890625
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.0513105392456055,
+        -7.243334770202637,
+        -7.762091636657715
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.385478973388672,
+        -6.666788578033447,
+        -7.167019844055176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.531651496887207,
+        -6.7707672119140625,
+        -7.208033084869385
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.0513105392456055,
+        -7.243334770202637,
+        -7.762091636657715
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.385478973388672,
+        -6.666788578033447,
+        -7.167019844055176
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.780832290649414,
+        -7.278276443481445,
+        -6.182455062866211
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.380530834197998,
+        -8.032217979431152,
+        -7.151325225830078
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.89157247543335,
+        -7.287988662719727,
+        -6.406479835510254
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.924386501312256,
+        -7.4717607498168945,
+        -6.921305179595947
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.380739212036133,
+        -7.963327884674072,
+        -7.435417175292969
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.800357818603516,
+        -7.7152204513549805,
+        -6.821737766265869
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.023420333862305,
+        -8.243510246276855,
+        -7.388502597808838
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.555482387542725,
+        -7.726387023925781,
+        -6.7403106689453125
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.782087802886963,
+        -7.274454116821289,
+        -6.18400764465332
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.380530834197998,
+        -8.032217979431152,
+        -7.151325225830078
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.89157247543335,
+        -7.287988662719727,
+        -6.406479835510254
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.786257266998291,
+        -7.275213718414307,
+        -6.185788631439209
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.380530834197998,
+        -8.032217979431152,
+        -7.151325225830078
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.89157247543335,
+        -7.287988662719727,
+        -6.406479835510254
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.683980464935303,
+        -6.242434501647949,
+        -6.091111660003662
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.244020938873291,
+        -7.113302707672119,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.635434150695801,
+        -6.287240028381348,
+        -6.126880645751953
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.198485851287842,
+        -7.259973526000977,
+        -7.944309234619141
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.744753360748291,
+        -7.757911205291748,
+        -8.432981491088867
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.687741279602051,
+        -7.796653747558594,
+        -7.206727027893066
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.390589237213135,
+        -7.9543304443359375,
+        -7.632405757904053
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.658898830413818,
+        -7.5696611404418945,
+        -7.141024589538574
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.685733795166016,
+        -6.244719982147217,
+        -6.092321872711182
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.244020938873291,
+        -7.113302707672119,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.635434150695801,
+        -6.287240028381348,
+        -6.126880645751953
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.685599327087402,
+        -6.243766784667969,
+        -6.092134475708008
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.244020938873291,
+        -7.113302707672119,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.635434150695801,
+        -6.287240028381348,
+        -6.126880645751953
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.195378303527832,
+        -6.9344658851623535,
+        -6.163976192474365
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.760491847991943,
+        -7.337850093841553,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.152407169342041,
+        -6.865581512451172,
+        -6.175024509429932
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.676027297973633,
+        -7.61561918258667,
+        -8.042851448059082
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.097378730773926,
+        -7.975257873535156,
+        -8.392012596130371
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.971066951751709,
+        -7.677403450012207,
+        -7.674358367919922
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.7521491050720215,
+        -8.073984146118164,
+        -8.255093574523926
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.1584882736206055,
+        -7.63512659072876,
+        -7.74561071395874
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.195950984954834,
+        -6.93301248550415,
+        -6.1629791259765625
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.760491847991943,
+        -7.337850093841553,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.152407169342041,
+        -6.865581512451172,
+        -6.175024509429932
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.199151039123535,
+        -6.9354987144470215,
+        -6.165503978729248
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.760491847991943,
+        -7.337850093841553,
+        -6.713133335113525
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.152407169342041,
+        -6.86558198928833,
+        -6.175024509429932
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.5087409019470215,
+        -6.5949554443359375,
+        -6.982322692871094
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.665526390075684,
+        -7.221545219421387,
+        -7.739781856536865
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.771215915679932,
+        -6.721870422363281,
+        -7.17882776260376
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.002102851867676,
+        -7.273679256439209,
+        -6.977386474609375
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.507197380065918,
+        -7.813902854919434,
+        -7.552552700042725
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.816558837890625,
+        -7.73180627822876,
+        -7.135892391204834
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.406881809234619,
+        -8.27690601348877,
+        -7.693791389465332
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.823199272155762,
+        -7.735374450683594,
+        -7.200341701507568
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.508009433746338,
+        -6.594582557678223,
+        -6.980304718017578
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.665526390075684,
+        -7.221545219421387,
+        -7.739781856536865
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.771215915679932,
+        -6.721870422363281,
+        -7.17882776260376
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.505462646484375,
+        -6.5950822830200195,
+        -6.979574680328369
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.665526390075684,
+        -7.221545219421387,
+        -7.739781856536865
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.771215915679932,
+        -6.721870422363281,
+        -7.17882776260376
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.32948112487793,
+        -6.844577312469482,
+        -7.22983980178833
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.923863410949707,
+        -7.246638774871826,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.3809123039245605,
+        -6.819395065307617,
+        -7.181671142578125
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.016139984130859,
+        -7.055192947387695,
+        -6.770038604736328
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.498867034912109,
+        -7.498574256896973,
+        -7.236148834228516
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.1449809074401855,
+        -6.8327765464782715,
+        -5.873260974884033
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.303530216217041,
+        -6.984964370727539,
+        -6.329417705535889
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.043984889984131,
+        -6.780241012573242,
+        -5.798728942871094
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.329650402069092,
+        -6.844428062438965,
+        -7.230344772338867
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.923863410949707,
+        -7.246638774871826,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.3809123039245605,
+        -6.819395065307617,
+        -7.181671142578125
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.328829765319824,
+        -6.843722343444824,
+        -7.228084087371826
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.923863410949707,
+        -7.246638774871826,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.3809123039245605,
+        -6.819395065307617,
+        -7.181671142578125
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.065924167633057,
+        -7.737578868865967,
+        -7.363027095794678
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.234760284423828,
+        -7.9079790115356445
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.089485168457031,
+        -7.856803894042969,
+        -7.39810037612915
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.020739555358887,
+        -6.776848793029785,
+        -7.397659778594971
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.497805118560791,
+        -7.255101203918457,
+        -7.825555324554443
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.00286865234375,
+        -6.73600435256958,
+        -6.125705242156982
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.366205215454102,
+        -7.018316268920898,
+        -6.404381275177002
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.089785099029541,
+        -6.853567600250244,
+        -6.184437274932861
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.065457820892334,
+        -7.736299991607666,
+        -7.361956596374512
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.234760284423828,
+        -7.9079790115356445
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.089485168457031,
+        -7.856803894042969,
+        -7.39810037612915
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.063967704772949,
+        -7.738039493560791,
+        -7.361953258514404
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.234760284423828,
+        -7.9079790115356445
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.089485168457031,
+        -7.856803894042969,
+        -7.39810037612915
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.197611331939697,
+        -7.815946102142334,
+        -7.047727108001709
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.632821083068848,
+        -8.273457527160645,
+        -7.568539619445801
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.187528610229492,
+        -7.812699317932129,
+        -7.025907039642334
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.094857215881348,
+        -6.997251033782959,
+        -6.790520668029785
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.497813701629639,
+        -7.484658241271973,
+        -7.21705436706543
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.097894191741943,
+        -5.865527629852295,
+        -6.369692325592041
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.275856018066406,
+        -6.284909725189209,
+        -6.604726314544678
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.084726333618164,
+        -5.863368988037109,
+        -6.387807369232178
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.196474552154541,
+        -7.814662933349609,
+        -7.046437740325928
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.632821083068848,
+        -8.273457527160645,
+        -7.568539619445801
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.187528610229492,
+        -7.812699317932129,
+        -7.025907039642334
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.19730281829834,
+        -7.816572666168213,
+        -7.04671573638916
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.632821083068848,
+        -8.273457527160645,
+        -7.568539619445801
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.187528610229492,
+        -7.812699317932129,
+        -7.025907039642334
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.971654891967773,
+        -7.543142795562744,
+        -7.353780746459961
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.019275665283203,
+        -7.723222732543945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.070557594299316,
+        -7.615829944610596,
+        -7.391453742980957
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.891056060791016,
+        -7.2883148193359375,
+        -6.547887325286865
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.451231002807617,
+        -7.889065265655518,
+        -7.090196132659912
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.09228515625,
+        -6.194930553436279,
+        -6.105380535125732
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.443443298339844,
+        -6.655635833740234,
+        -6.487218379974365
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.077533721923828,
+        -6.277442932128906,
+        -6.1137847900390625
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.969714641571045,
+        -7.541403770446777,
+        -7.351134300231934
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.019275665283203,
+        -7.723222732543945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.070557594299316,
+        -7.615829944610596,
+        -7.391453742980957
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.969601631164551,
+        -7.541139602661133,
+        -7.351053237915039
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.547998428344727,
+        -8.019275665283203,
+        -7.723222732543945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.070557594299316,
+        -7.615829944610596,
+        -7.391453742980957
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.207610130310059,
+        -7.622001647949219,
+        -6.839807987213135
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.647800922393799,
+        -8.043365478515625,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.220083236694336,
+        -7.62725305557251,
+        -6.873347282409668
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -6.9401726722717285,
+        -7.386775016784668,
+        -6.590091705322266
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.356808185577393,
+        -7.7636895179748535,
+        -6.963850498199463
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.196747303009033,
+        -6.787201404571533,
+        -6.359708786010742
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.510054111480713,
+        -6.952291965484619,
+        -6.604726314544678
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.275596618652344,
+        -6.851695537567139,
+        -6.421878337860107
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.2055230140686035,
+        -7.620511531829834,
+        -6.8380513191223145
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.647800922393799,
+        -8.043365478515625,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.220083236694336,
+        -7.62725305557251,
+        -6.873347282409668
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.205111026763916,
+        -7.621422290802002,
+        -6.8380513191223145
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.647800922393799,
+        -8.043365478515625,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.220083236694336,
+        -7.62725305557251,
+        -6.873347282409668
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.0882134437561035,
+        -7.354133129119873,
+        -7.321073532104492
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.520716190338135,
+        -7.71991491317749,
+        -7.898324966430664
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.146241188049316,
+        -7.393484115600586,
+        -7.398349285125732
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.272843360900879,
+        -6.517571449279785,
+        -6.854693412780762
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.8978118896484375,
+        -7.064947128295898,
+        -7.432964324951172
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.083174228668213,
+        -5.819343566894531,
+        -6.720713138580322
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.407262325286865,
+        -6.322088718414307,
+        -7.005052089691162
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.096889972686768,
+        -5.937123775482178,
+        -6.904257297515869
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.0922746658325195,
+        -7.358707904815674,
+        -7.323821544647217
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.520716190338135,
+        -7.71991491317749,
+        -7.898324966430664
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.146241188049316,
+        -7.393484115600586,
+        -7.398349285125732
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.089847564697266,
+        -7.35615348815918,
+        -7.321837902069092
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.520716190338135,
+        -7.71991491317749,
+        -7.898324966430664
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.146241188049316,
+        -7.393484115600586,
+        -7.398349285125732
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.968742370605469,
+        -7.778068542480469,
+        -7.047945022583008
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.568539619445801,
+        -8.273457527160645,
+        -7.5456132888793945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.070561408996582,
+        -7.810135841369629,
+        -7.155201435089111
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.756317615509033,
+        -6.672849178314209,
+        -6.9046311378479
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.295151233673096,
+        -7.271825790405273,
+        -7.432684421539307
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/two-hop",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.335941791534424,
+        -5.813091278076172,
+        -6.728389739990234
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/two-hop",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.670570373535156,
+        -6.413801670074463,
+        -7.020919322967529
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/two-hop",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.471319675445557,
+        -5.9092183113098145,
+        -6.853906154632568
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.969361782073975,
+        -7.776790618896484,
+        -7.046786785125732
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.568539619445801,
+        -8.273457527160645,
+        -7.5456132888793945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.070561408996582,
+        -7.810135841369629,
+        -7.155201435089111
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.967653274536133,
+        -7.776466369628906,
+        -7.0463361740112305
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.568539619445801,
+        -8.273457527160645,
+        -7.5456132888793945
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.070561408996582,
+        -7.810135841369629,
+        -7.155201435089111
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.326398849487305,
+        -6.848001480102539,
+        -7.235941410064697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.937993049621582,
+        -7.245951175689697,
+        -7.647800922393799
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.378696441650391,
+        -6.820934295654297,
+        -7.188192367553711
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.532971382141113,
+        -7.05191707611084,
+        -7.016624450683594
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.959133148193359,
+        -7.498574256896973,
+        -7.498867034912109
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.835786819458008,
+        -6.226800918579102,
+        -6.38648796081543
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.984964370727539,
+        -6.537486553192139,
+        -6.641782283782959
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -6.783570766448975,
+        -6.229681491851807,
+        -6.327871322631836
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.327921390533447,
+        -6.850982189178467,
+        -7.239001750946045
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.937993049621582,
+        -7.245951175689697,
+        -7.647800922393799
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.378696441650391,
+        -6.820934295654297,
+        -7.188193321228027
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.327394485473633,
+        -6.8496856689453125,
+        -7.238217830657959
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.937993049621582,
+        -7.245951175689697,
+        -7.647800922393799
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.378696441650391,
+        -6.820934295654297,
+        -7.188193321228027
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.971617221832275,
+        -7.344038486480713,
+        -7.534847736358643
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.549182415008545,
+        -7.720544338226318,
+        -8.015451431274414
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -7.06725549697876,
+        -7.383697032928467,
+        -7.612697124481201
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -6.733976364135742,
+        -7.286917209625244,
+        -6.6538519859313965
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.314634323120117,
+        -7.889065265655518,
+        -7.281179428100586
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.087733745574951,
+        -6.728124618530273,
+        -6.180118083953857
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.443443298339844,
+        -7.054483890533447,
+        -6.655635833740234
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.075960159301758,
+        -6.889520645141602,
+        -6.267408847808838
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -6.977499485015869,
+        -7.3494157791137695,
+        -7.5384931564331055
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.549182415008545,
+        -7.720544338226318,
+        -8.015451431274414
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -7.06725549697876,
+        -7.383697032928467,
+        -7.612697124481201
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -6.973254680633545,
+        -7.345646858215332,
+        -7.53623104095459
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.549182415008545,
+        -7.720544338226318,
+        -8.015451431274414
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -7.06725549697876,
+        -7.383697032928467,
+        -7.612697124481201
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-0",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.55927848815918,
+        -7.306948184967041,
+        -6.845322608947754
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-0",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.043365478515625,
+        -7.937993049621582,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.619361400604248,
+        -7.362764358520508,
+        -6.858674049377441
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.900465965270996,
+        -6.752924919128418,
+        -7.303466796875
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.432964324951172,
+        -7.299786567687988,
+        -7.8978118896484375
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.837433338165283,
+        -5.854825496673584,
+        -6.830014705657959
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.059755325317383,
+        -6.322088718414307,
+        -7.005052089691162
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.848689556121826,
+        -5.890604496002197,
+        -6.907158374786377
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.558584213256836,
+        -7.3052897453308105,
+        -6.842794895172119
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.043365478515625,
+        -7.937993049621582,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.619361400604248,
+        -7.362764358520508,
+        -6.858674049377441
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.557097434997559,
+        -7.305352210998535,
+        -6.843107223510742
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.043365478515625,
+        -7.937993049621582,
+        -7.245951175689697
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.619361400604248,
+        -7.362764358520508,
+        -6.858674049377441
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.800521373748779,
+        -7.3967742919921875,
+        -7.198514938354492
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -8.234760284423828,
+        -7.9079790115356445,
+        -7.616684913635254
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -7.798275470733643,
+        -7.353916168212891,
+        -7.18800687789917
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/direct",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -6.93189811706543,
+        -6.584590435028076,
+        -7.045151233673096
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/direct",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.432684421539307,
+        -7.07644510269165,
+        -7.5596818923950195
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.849380016326904,
+        -6.241913318634033,
+        -6.046061038970947
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.989351749420166,
+        -6.616582870483398,
+        -6.347183704376221
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -6.881267070770264,
+        -6.254701137542725,
+        -6.063129901885986
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.802245140075684,
+        -7.397991180419922,
+        -7.199763774871826
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -8.234760284423828,
+        -7.9079790115356445,
+        -7.616684913635254
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -7.798275470733643,
+        -7.353916168212891,
+        -7.18800687789917
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.805775165557861,
+        -7.40059232711792,
+        -7.202891826629639
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -8.234760284423828,
+        -7.9079790115356445,
+        -7.616684913635254
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -7.798275470733643,
+        -7.353916168212891,
+        -7.18800687789917
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.542328357696533,
+        -6.958071708679199,
+        -7.192606449127197
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -8.041413307189941,
+        -7.568540573120117,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -7.614088535308838,
+        -7.019852638244629,
+        -7.179790019989014
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/direct",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -6.740550994873047,
+        -6.593805313110352,
+        -7.345577239990234
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/direct",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.214905738830566,
+        -7.002357006072998,
+        -7.825555324554443
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/two-hop",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -5.842514514923096,
+        -6.032131195068359,
+        -6.1221923828125
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/two-hop",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -6.320291042327881,
+        -6.366205215454102,
+        -6.404381275177002
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/two-hop",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -5.913980007171631,
+        -6.046453952789307,
+        -6.106849670410156
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.54288911819458,
+        -6.960017681121826,
+        -7.19374418258667
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -8.041413307189941,
+        -7.568540573120117,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -7.614088535308838,
+        -7.019852638244629,
+        -7.179790019989014
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.543618679046631,
+        -6.961169719696045,
+        -7.19660758972168
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -8.041413307189941,
+        -7.568540573120117,
+        -7.632821083068848
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/crossed-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -7.614088535308838,
+        -7.019852638244629,
+        -7.179790019989014
+      ]
+    }
+  ]
+}

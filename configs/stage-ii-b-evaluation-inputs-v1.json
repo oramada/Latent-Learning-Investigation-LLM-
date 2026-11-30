@@ -1,0 +1,63 @@
+{
+  "scope": "Input revisions for Stage II-B development. The independent delayed-task family and confirmatory endpoints will be registered after development.",
+  "strict_eval_bundle": {
+    "repo": "BabyLM-community/BabyLM-2026-Strict-Evals",
+    "revision": "8d52da9424a9ff30b9e8266c4f751aba9c504233"
+  },
+  "published_reference": {
+    "repo": "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict",
+    "milestones": {
+      "2M": "90de5fa1fec3a6e2deb5e586eb7a4542eadcb1f5",
+      "10M": "7e5fb02ea340f9e241f3fa7842d8c01637e2dc80",
+      "20M": "bae386d1e0d2476b6cc1772f5853033bf38c4fbc",
+      "30M": "e5dadf5c16054226fc6593b92262efa9e7f85ab8",
+      "100M": "9638c7f9b85b3bc203832e3bf4eb38ff28b50b88",
+      "final": "c63a5f744a22e4bb2ab69b71e65d8d44ee951225"
+    },
+    "scope": "Reproduction checks only. All experimental treatments initialize fresh weights."
+  },
+  "final_reference_reproduction": {
+    "checkpoint": "Full ten-epoch local and published final Strict GPT-2 checkpoints",
+    "shared_source_nll": {
+      "panel": "First 16 reserved development excerpts per BabyLM source in the frozen development release",
+      "max_absolute_difference_nats_per_source_token": 0.10
+    },
+    "shared_fast_blimp": {
+      "panel": "Pinned official fast BLiMP item bundle and evaluator, all 67 categories",
+      "max_absolute_reported_accuracy_difference_percentage_points": 3.0
+    },
+    "decision": "Both absolute differences must be within tolerance. Report per-category and paired string export diagnostics before interpreting agreement.",
+    "timing": "Recorded after the matched 2M smoke results and before scoring the final local checkpoint. Early milestones do not pass or fail this gate."
+  },
+  "full_ewok": {
+    "repo": "ewok-core/ewok-core-1.0",
+    "revision": "34d912a608066c92e2990a0328ffc3bd9a716042",
+    "access": "Hugging Face gated; public BabyLM fast subset is separate"
+  },
+  "global_piqa": {
+    "parallel": {
+      "repo": "mrlbenchmarks/global-piqa-parallel",
+      "revision": "30377478a7bff8ae4a93ddcc3e27ab19dd2a5da9"
+    },
+    "nonparallel": {
+      "repo": "mrlbenchmarks/global-piqa-nonparallel",
+      "revision": "7394a871c9257746234b2f189bc585734862aa18"
+    },
+    "language": "eng_latn"
+  },
+  "replication_architectures": {
+    "SmolLM2-135M": {
+      "repo": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
+    },
+    "BERT-base": {
+      "repo": "google-bert/bert-base-uncased",
+      "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+    },
+    "SmolLM2-360M": {
+      "repo": "HuggingFaceTB/SmolLM2-360M",
+      "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+      "status": "conditional scale replication"
+    }
+  }
+}

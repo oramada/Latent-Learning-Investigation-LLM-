@@ -1,0 +1,2111 @@
+{
+  "conditions": {
+    "authored-text/100m/A": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.9947916666666666,
+          "item_accuracy": 0.9971354166666666,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.003875968992248062,
+        "ports:0,1,0,3": 0.003875968992248062,
+        "ports:0,2,0,1": 0.004901960784313725,
+        "ports:0,2,0,3": 0.0,
+        "ports:0,2,3,1": 0.0,
+        "ports:1,0,2,1": 0.005952380952380952,
+        "ports:1,2,0,1": 0.0,
+        "ports:1,3,0,1": 0.0035460992907801418
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33072916666666663
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.984375,
+          "item_accuracy": 0.9947916666666666
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        }
+      },
+      "mean_composition_item_accuracy": 0.29140625,
+      "mean_composition_pair_accuracy": 0.002604166666666667,
+      "mean_deeper_item_accuracy": 0.3333333333333333,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 0.9991666666666666,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 1681.590241465
+    },
+    "authored-text/100m/B": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.003875968992248062,
+        "ports:0,1,0,3": 0.007751937984496124,
+        "ports:0,2,0,1": 0.00980392156862745,
+        "ports:0,2,0,3": 0.003703703703703704,
+        "ports:0,2,3,1": 0.017543859649122806,
+        "ports:1,0,2,1": 0.0,
+        "ports:1,2,0,1": 0.0,
+        "ports:1,3,0,1": 0.0
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.32696759259259256
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3298611111111111
+        }
+      },
+      "mean_composition_item_accuracy": 0.29401041666666666,
+      "mean_composition_pair_accuracy": 0.005208333333333334,
+      "mean_deeper_item_accuracy": 0.3005555555555556,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 1689.294694394
+    },
+    "authored-text/100m/C": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.0,
+        "ports:0,2,0,1": 0.004901960784313725,
+        "ports:0,2,0,3": 0.007407407407407408,
+        "ports:0,2,3,1": 0.0,
+        "ports:1,0,2,1": 0.011904761904761904,
+        "ports:1,2,0,1": 0.011904761904761904,
+        "ports:1,3,0,1": 0.0
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33072916666666663
+        }
+      },
+      "mean_composition_item_accuracy": 0.28854166666666664,
+      "mean_composition_pair_accuracy": 0.004166666666666667,
+      "mean_deeper_item_accuracy": 0.3244444444444444,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 1682.387395193
+    },
+    "authored-text/100m/D": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.007751937984496124,
+        "ports:0,2,0,1": 0.00980392156862745,
+        "ports:0,2,0,3": 0.0,
+        "ports:0,2,3,1": 0.0,
+        "ports:1,0,2,1": 0.005952380952380952,
+        "ports:1,2,0,1": 0.0,
+        "ports:1,3,0,1": 0.0
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0008680555555555555,
+          "item_accuracy": 0.33304398148148145
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33072916666666663
+        }
+      },
+      "mean_composition_item_accuracy": 0.30182291666666666,
+      "mean_composition_pair_accuracy": 0.002604166666666667,
+      "mean_deeper_item_accuracy": 0.3416666666666667,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 1679.58240742
+    },
+    "authored-text/100m/E": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.007751937984496124,
+        "ports:0,2,0,1": 0.0,
+        "ports:0,2,0,3": 0.007407407407407408,
+        "ports:0,2,3,1": 0.008771929824561403,
+        "ports:1,0,2,1": 0.011904761904761904,
+        "ports:1,2,0,1": 0.003968253968253968,
+        "ports:1,3,0,1": 0.0035460992907801418
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33159722222222227
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3385416666666667
+        }
+      },
+      "mean_composition_item_accuracy": 0.28828125,
+      "mean_composition_pair_accuracy": 0.005208333333333334,
+      "mean_deeper_item_accuracy": 0.3211111111111111,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 995.820897783
+    },
+    "authored-text/25m/A": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.9953125,
+          "item_accuracy": 0.99765625,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.003875968992248062,
+        "ports:0,2,0,1": 0.00980392156862745,
+        "ports:0,2,0,3": 0.003703703703703704,
+        "ports:0,2,3,1": 0.0,
+        "ports:1,0,2,1": 0.005952380952380952,
+        "ports:1,2,0,1": 0.003968253968253968,
+        "ports:1,3,0,1": 0.0035460992907801418
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3336226851851852
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.9921875,
+          "item_accuracy": 0.9973958333333334
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3324652777777778
+        }
+      },
+      "mean_composition_item_accuracy": 0.2872395833333333,
+      "mean_composition_pair_accuracy": 0.0036458333333333334,
+      "mean_deeper_item_accuracy": 0.30833333333333335,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 0.9991666666666666,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 646.144114039
+    },
+    "authored-text/25m/B": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.003875968992248062,
+        "ports:0,2,0,1": 0.0,
+        "ports:0,2,0,3": 0.0,
+        "ports:0,2,3,1": 0.0043859649122807015,
+        "ports:1,0,2,1": 0.0,
+        "ports:1,2,0,1": 0.003968253968253968,
+        "ports:1,3,0,1": 0.0070921985815602835
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.32957175925925924
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33333333333333337
+        }
+      },
+      "mean_composition_item_accuracy": 0.29375,
+      "mean_composition_pair_accuracy": 0.0026041666666666665,
+      "mean_deeper_item_accuracy": 0.31222222222222223,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 646.20126456
+    },
+    "authored-text/25m/C": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.0,
+        "ports:0,1,0,3": 0.003875968992248062,
+        "ports:0,2,0,1": 0.014705882352941176,
+        "ports:0,2,0,3": 0.0,
+        "ports:0,2,3,1": 0.0043859649122807015,
+        "ports:1,0,2,1": 0.005952380952380952,
+        "ports:1,2,0,1": 0.0,
+        "ports:1,3,0,1": 0.0035460992907801418
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3315972222222222
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3342013888888889
+        }
+      },
+      "mean_composition_item_accuracy": 0.29583333333333334,
+      "mean_composition_pair_accuracy": 0.0036458333333333334,
+      "mean_deeper_item_accuracy": 0.3105555555555556,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 636.9097125
+    },
+    "authored-text/25m/D": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.007751937984496124,
+        "ports:0,1,0,3": 0.003875968992248062,
+        "ports:0,2,0,1": 0.004901960784313725,
+        "ports:0,2,0,3": 0.003703703703703704,
+        "ports:0,2,3,1": 0.0043859649122807015,
+        "ports:1,0,2,1": 0.005952380952380952,
+        "ports:1,2,0,1": 0.007936507936507936,
+        "ports:1,3,0,1": 0.0
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0008680555555555555,
+          "item_accuracy": 0.33217592592592593
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3385416666666667
+        }
+      },
+      "mean_composition_item_accuracy": 0.30390625,
+      "mean_composition_pair_accuracy": 0.0046875,
+      "mean_deeper_item_accuracy": 0.33,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 636.836794567
+    },
+    "authored-text/25m/E": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,0,3,2": 0.003875968992248062,
+        "ports:0,1,0,3": 0.0,
+        "ports:0,2,0,1": 0.00980392156862745,
+        "ports:0,2,0,3": 0.003703703703703704,
+        "ports:0,2,3,1": 0.0,
+        "ports:1,0,2,1": 0.0,
+        "ports:1,2,0,1": 0.0,
+        "ports:1,3,0,1": 0.0070921985815602835
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.33188657407407407
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3324652777777778
+        }
+      },
+      "mean_composition_item_accuracy": 0.3,
+      "mean_composition_pair_accuracy": 0.003125,
+      "mean_deeper_item_accuracy": 0.32833333333333337,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 306844742,
+      "summed_training_gpu_seconds": 458.71875722799996
+    },
+    "synthetic/100m/A": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.01744186046511628,
+        "ports:1,1,0": 0.02027027027027027,
+        "ports:1,1,2": 0.006329113924050633,
+        "ports:1,2,1": 0.006172839506172839
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0078125,
+          "item_accuracy": 0.33217592592592593
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.3194444444444444
+        }
+      },
+      "mean_composition_item_accuracy": 0.19869791666666667,
+      "mean_composition_pair_accuracy": 0.012499999999999999,
+      "mean_deeper_item_accuracy": 0.19611111111111112,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 4736.688990004999
+    },
+    "synthetic/100m/B": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.011627906976744186,
+        "ports:1,1,0": 0.015765765765765768,
+        "ports:1,1,2": 0.014767932489451477,
+        "ports:1,2,1": 0.0020576131687242796
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.005208333333333333,
+          "item_accuracy": 0.34230324074074076
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.33854166666666663
+        }
+      },
+      "mean_composition_item_accuracy": 0.20260416666666667,
+      "mean_composition_pair_accuracy": 0.0109375,
+      "mean_deeper_item_accuracy": 0.21222222222222223,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 4771.923655781
+    },
+    "synthetic/100m/C": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.009689922480620155,
+        "ports:1,1,0": 0.015765765765765768,
+        "ports:1,1,2": 0.014767932489451477,
+        "ports:1,2,1": 0.012345679012345678
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.018229166666666668,
+          "item_accuracy": 0.3226273148148148
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.015625,
+          "item_accuracy": 0.3229166666666667
+        }
+      },
+      "mean_composition_item_accuracy": 0.19088541666666667,
+      "mean_composition_pair_accuracy": 0.013020833333333334,
+      "mean_deeper_item_accuracy": 0.18888888888888888,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 4771.4133833199985
+    },
+    "synthetic/100m/D": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.015503875968992248,
+        "ports:1,1,0": 0.009009009009009009,
+        "ports:1,1,2": 0.006329113924050633,
+        "ports:1,2,1": 0.008230452674897118
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.011284722222222222,
+          "item_accuracy": 0.33101851851851855
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.3315972222222222
+        }
+      },
+      "mean_composition_item_accuracy": 0.19973958333333333,
+      "mean_composition_pair_accuracy": 0.009895833333333333,
+      "mean_deeper_item_accuracy": 0.2011111111111111,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 4772.090697284
+    },
+    "synthetic/100m/E": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.01937984496124031,
+        "ports:1,1,0": 0.015765765765765768,
+        "ports:1,1,2": 0.010548523206751054,
+        "ports:1,2,1": 0.014403292181069957
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.34751157407407407
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.015625,
+          "item_accuracy": 0.33854166666666663
+        }
+      },
+      "mean_composition_item_accuracy": 0.203125,
+      "mean_composition_pair_accuracy": 0.015104166666666667,
+      "mean_deeper_item_accuracy": 0.19111111111111112,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 3228.126752446001
+    },
+    "synthetic/25m/A": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 0.8333333333333334,
+          "item_accuracy": 0.8651041666666667,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.015503875968992248,
+        "ports:1,1,0": 0.022522522522522525,
+        "ports:1,1,2": 0.004219409282700422,
+        "ports:1,2,1": 0.014403292181069957
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.3394097222222222
+        },
+        "recovered": {
+          "group_accuracy": 0.8333333333333334,
+          "item_accuracy": 0.8333333333333334
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.3289930555555556
+        }
+      },
+      "mean_composition_item_accuracy": 0.19609374999999998,
+      "mean_composition_pair_accuracy": 0.0140625,
+      "mean_deeper_item_accuracy": 0.19944444444444445,
+      "mean_lookup_recall": 0.8666666666666667,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 2028.05006308
+    },
+    "synthetic/25m/B": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.99375,
+          "item_accuracy": 0.996875,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.013565891472868217,
+        "ports:1,1,0": 0.009009009009009009,
+        "ports:1,1,2": 0.010548523206751054,
+        "ports:1,2,1": 0.008230452674897118
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.010416666666666666,
+          "item_accuracy": 0.32841435185185186
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 0.9947916666666666,
+          "item_accuracy": 0.9982638888888888
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.015625,
+          "item_accuracy": 0.34375
+        }
+      },
+      "mean_composition_item_accuracy": 0.19427083333333334,
+      "mean_composition_pair_accuracy": 0.010416666666666666,
+      "mean_deeper_item_accuracy": 0.19166666666666665,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 0.9983333333333333,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 1900.320556316
+    },
+    "synthetic/25m/C": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.001937984496124031,
+        "ports:1,1,0": 0.0045045045045045045,
+        "ports:1,1,2": 0.004219409282700422,
+        "ports:1,2,1": 0.004115226337448559
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.0008680555555555555,
+          "item_accuracy": 0.33015046296296297
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3255208333333333
+        }
+      },
+      "mean_composition_item_accuracy": 0.19479166666666667,
+      "mean_composition_pair_accuracy": 0.0036458333333333334,
+      "mean_deeper_item_accuracy": 0.21444444444444444,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 1933.4745896560007
+    },
+    "synthetic/25m/D": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.009689922480620155,
+        "ports:1,1,0": 0.011261261261261262,
+        "ports:1,1,2": 0.004219409282700422,
+        "ports:1,2,1": 0.012345679012345678
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.00954861111111111,
+          "item_accuracy": 0.34056712962962965
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.0078125,
+          "item_accuracy": 0.3342013888888889
+        }
+      },
+      "mean_composition_item_accuracy": 0.20234375,
+      "mean_composition_pair_accuracy": 0.009375,
+      "mean_deeper_item_accuracy": 0.20277777777777778,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 2006.8090503330002
+    },
+    "synthetic/25m/E": {
+      "composition_controls": {
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_3": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "constant_4": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.2,
+          "ties": 0
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0,
+          "ties": 0
+        }
+      },
+      "composition_pair_accuracy_by_motif": {
+        "ports:0,2,0": 0.003875968992248062,
+        "ports:1,1,0": 0.0045045045045045045,
+        "ports:1,1,2": 0.008438818565400843,
+        "ports:1,2,1": 0.008230452674897118
+      },
+      "diagnosis": {
+        "candidate_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_0": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_1": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "constant_2": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "feature_only": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "readout": {
+          "group_accuracy": 0.006944444444444444,
+          "item_accuracy": 0.33564814814814814
+        },
+        "recovered": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "recovered_one_step": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "reference": {
+          "group_accuracy": 1.0,
+          "item_accuracy": 1.0
+        },
+        "wiring_hidden": {
+          "group_accuracy": 0.0,
+          "item_accuracy": 0.3333333333333333
+        },
+        "zero_label": {
+          "group_accuracy": 0.005208333333333333,
+          "item_accuracy": 0.328125
+        }
+      },
+      "mean_composition_item_accuracy": 0.20338541666666668,
+      "mean_composition_pair_accuracy": 0.0062499999999999995,
+      "mean_deeper_item_accuracy": 0.2088888888888889,
+      "mean_lookup_recall": 1.0,
+      "mean_one_step_recall": 1.0,
+      "summed_loss_tokens": 272540928,
+      "summed_training_gpu_seconds": 1699.89537126
+    }
+  },
+  "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "uniform_independent_guessing": {
+    "device": 0.2,
+    "diagnosis_case": 0.3333333333333333,
+    "diagnosis_group": 0.037037037037037035,
+    "rewiring_pair": 0.04
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "arm": "B",
+  "benchmark_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+  "checkpoint_sha256": "1be1eb590a8fdc7f1e0d4b38784e8462bc63f240d4b70f178b951344a9529569",
+  "environment": "authored-text",
+  "epochs": 8,
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      9,
+      0
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "620.70.06",
+    "memory_bytes": 85031190528,
+    "name": "NVIDIA H100 80GB HBM3",
+    "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "initialization_sha256": "b50f579db85dc33933ae8695fdcda66c0a6777eade60ae1485e037cfcad5ad67",
+  "model": {
+    "context": 384,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 113,
+    "width": 512
+  },
+  "peak_bytes": 4564467712,
+  "primitive_encounters": 116928,
+  "primitive_loss_tokens": 4796198,
+  "scale": "25m",
+  "seed": 2731,
+  "steps": 4872,
+  "total_loss_tokens": 50955210,
+  "training_log_sha256": "7250ab19ad34392cf0e14df03554ea65d0d6215d92cbcacdc44dfa41daa6500f",
+  "training_seconds": 105.50739300600003
+}

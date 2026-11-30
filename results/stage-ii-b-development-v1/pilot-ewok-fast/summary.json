@@ -1,0 +1,52 @@
+{
+  "scope": "Single-seed engineering pilot public world-knowledge check",
+  "items": 1100,
+  "domains": 11,
+  "inputs": {
+    "files": {
+      "agent-properties.jsonl": "8e5a6578357ddff25ba40a66b6b18d9df23d8e235ff97a06b0835cd922812d4c",
+      "material-dynamics.jsonl": "bb2ff97ba4bf3d90215451bc4d39a84f9bda2e2f0abafab5a89d764845f47e3d",
+      "material-properties.jsonl": "06563eb680fe7d02f8c865f2218a2e4d84079fbc84b13b8ed3a238905be27aea",
+      "physical-dynamics.jsonl": "51e7256543f268cf4a7ff265d3cda216e8b432cb93e63e288d2eabf4efb947cd",
+      "physical-interactions.jsonl": "bd2c17284fa1376b3080bfbba895fa3b8dd1ddd9bf5b14dc0b138da8986789f5",
+      "physical-relations.jsonl": "5167d9d5dc2835244eecb28c169c649dee76719d7ab3f324737a836ad672d246",
+      "quantitative-properties.jsonl": "1be39f14ea9ab537543d7001378625a9b258f8c9f4039ca85633941f3289bcc6",
+      "social-interactions.jsonl": "9efb0862135abbcfc120412762568f002d9fc97effdf015995d67cd30b243f6b",
+      "social-properties.jsonl": "fbf5f4d5e18405a32070b4145fa91dbc122cc48f2a89922e5cb74c616a0e00b6",
+      "social-relations.jsonl": "3f1f54da2c89b406629748a339a09deedcac1518dc61f0aadbc7b68c3013b5aa",
+      "spatial-relations.jsonl": "c3a65f3f7f589894df52b337c466333f3673c7f4eab77c8b77cf0de435c90d90"
+    },
+    "evaluator_sha256": "1e4b11f53dd71a6203ed7936160774bb634220c54eea605bae70503b57432668",
+    "published_final_report_sha256": "6f52048f473a3ef6be771d3282bcd5cb936305387ca2291c2383ff85411d72f5"
+  },
+  "cells": {
+    "O-ntp": {
+      "official_report_sha256": "5f286a695af208ea9d0cd03d9a1649adcb1127846ebc7d5e3dd7fe301e775c54",
+      "model_sha256": "8a87705f05e6788d3964531800d6ca636073033f2eb684ea55876cc96ff006e2",
+      "wall_seconds": 37.1662472630851,
+      "accuracy_percent": 50.0,
+      "predictions_sha256": "12c5e2961b02761190b6a762061f0a7eac4cf4d7885741907000b7805fb868c9"
+    },
+    "O-hybrid": {
+      "official_report_sha256": "369cf424a3de53e106fc6f85ddf948e3594f3862e85eb1b2a113edb865ccce2a",
+      "model_sha256": "1b33cebbdd513b8d2ec97ad5a8608b101c1837f7f10f53730228ca92eda82239",
+      "wall_seconds": 37.75370955001563,
+      "accuracy_percent": 50.0,
+      "predictions_sha256": "b52192227921b0c1a24ce28c19762c20586f19e24c6820112eac7e5b1e482a2d"
+    },
+    "T-ntp": {
+      "official_report_sha256": "85eb777b3cbafec340776cccbab526c185d5d62b336faa77c53fcda57354356f",
+      "model_sha256": "bc6fc381656e5b22d062a99c14bd4198b22241e53e3b99769764c1f208d4610b",
+      "wall_seconds": 39.55047009186819,
+      "accuracy_percent": 51.09,
+      "predictions_sha256": "0030d4dabf4405257ef26c309f8c07368c06c9274f0f4bbdf4b557fcca7f9d2a"
+    },
+    "T-hybrid": {
+      "official_report_sha256": "0956f0b0a6631507ac7acf180ca8093e65d94434a4b39105fb1cd8427d15423f",
+      "model_sha256": "3cb424e0c6dd6433e1d61fa93431d2a7d521f074290f72746dec39a9b5685e75",
+      "wall_seconds": 38.79573934711516,
+      "accuracy_percent": 50.36,
+      "predictions_sha256": "3421c00edc167cf188f33495f59fed7c9221554cd843cfe9aeb828d4d6f4c56d"
+    }
+  }
+}

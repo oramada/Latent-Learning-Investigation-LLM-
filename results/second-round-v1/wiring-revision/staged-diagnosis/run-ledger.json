@@ -1,0 +1,20 @@
+{
+  "call_id": "fc-01M8MQS3K8GT32S4N4QC391D8B",
+  "composition": {
+    "group_accuracy": 0.45625,
+    "groups": 320,
+    "groups_correct": 146,
+    "item_accuracy": 0.596875,
+    "items": 640,
+    "items_correct": 382,
+    "ties": 0
+  },
+  "files": {
+    "predictions.jsonl": "317713981c2316340c77c4529e226f827549a4adefbf6a83e8437f3101f99861",
+    "summary.json": "c7df2d0661bb79e12f24ec1609cd5bfa6a1a005df385f714657ca776829e0309"
+  },
+  "shortcut_advantage": 0.4479166666666667,
+  "state": "completed",
+  "strict_readout": 0.4479166666666667,
+  "strict_zero_label": 0.46875
+}

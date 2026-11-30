@@ -1,0 +1,150 @@
+{
+  "A-2731": {
+    "arm": "A",
+    "call_id": "fc-01M8MT7ERS8C0H9PVBWBJY2WTK",
+    "checkpoint_sha256": "eb0c56657c33dcfeef3636096c6cdeab3494a3b5d4632d90eafbb342c83e18b4",
+    "files": {
+      "evaluation/predictions.jsonl": "3ad2fd1caea1cf8b85c7e7f4e1b2685da114cc5403b701837b3524b384010a9c",
+      "evaluation/summary.json": "02b819c111ed40bf29de50c702707078dea99c52742a67a04fb1197739c68a77",
+      "refresh/model.pt": "eb0c56657c33dcfeef3636096c6cdeab3494a3b5d4632d90eafbb342c83e18b4",
+      "refresh/run.json": "fb71c77b9827bd60e4ea4bec869dd4fc1ed427f3d9de0db74250d550251240e8",
+      "run.json": "c611eb9ea6b5309f9197b4b27f954ead9777f55b5a3d85c7479cb1accecb7997"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.2
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0375
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.010416666666666666
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.010416666666666666
+      }
+    },
+    "parent_sha256": "19712ac5dcee680c28fa76b66f7ba04cc44bbbe09c154a458648f0e730554bc2",
+    "seed": 2731,
+    "state": "refreshed"
+  },
+  "A-4817": {
+    "arm": "A",
+    "call_id": "fc-01M8MT7F2B6X6DK7KEPVD2E6HV",
+    "checkpoint_sha256": "04b0031b3b6e1da2ee872af2b0252f0c3dc04adda9b21609321c967894629e0a",
+    "files": {
+      "evaluation/predictions.jsonl": "ed26685be7c354d345426dcbaf10ecd763e8eef7c3b136e2ffe6138b3b6f8203",
+      "evaluation/summary.json": "2d5ddaf917f6581e2763131313e217e01f8024f71fdce9b887547907bc64778e",
+      "refresh/model.pt": "04b0031b3b6e1da2ee872af2b0252f0c3dc04adda9b21609321c967894629e0a",
+      "refresh/run.json": "60a4e82ad7dba51d162e24c8e783021008a4abfb767ee78475f594f77727b61c",
+      "run.json": "53db335a674a5e65384b288fa23f43d9ab90f4a0a7e4a4e33b3b2369ecf49a54"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.22
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.04375
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.015625
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.015625
+      }
+    },
+    "parent_sha256": "f558f48996b97b983983d716089b0881f1d513cc673bd01e43857df51072fb71",
+    "seed": 4817,
+    "state": "refreshed"
+  },
+  "E-2731": {
+    "arm": "E",
+    "call_id": "fc-01M8MT7EXGJJ3NK74VW0H1CNXZ",
+    "checkpoint_sha256": "c9ad18a28c32833e977cf776b7188faf4001ea889bc9573425b287f2fc775608",
+    "files": {
+      "evaluation/predictions.jsonl": "924753e7885484b4a736e513254f61eea3029e89de43e0a6b9c0f14d99f0e5b6",
+      "evaluation/summary.json": "065e54fac41046a7f56e4a2391e4320815ac3bf0dec6fdb092ed1eaec2f0f89d",
+      "refresh/model.pt": "c9ad18a28c32833e977cf776b7188faf4001ea889bc9573425b287f2fc775608",
+      "refresh/run.json": "a17133c15004a9373648e900dbbfef9b815ed2904471617271bbf9eb3d40a3d9",
+      "run.json": "51ad88eadf6e41f3fcf9cd822671f2bf76aa3bf6843601ba022a72f3b88dfbd3"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.995
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.021875
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "parent_sha256": "aab6669f441bcbf728b6bd163af00b8e35defe66f31e15b4767115f0af736c5b",
+    "seed": 2731,
+    "state": "refreshed"
+  },
+  "E-4817": {
+    "arm": "E",
+    "call_id": "fc-01M8MT7F674S20HA21Z2N9W388",
+    "checkpoint_sha256": "a1cefe0918d23af66121b02bb5529b4e94bc84aabc32ec7928cd2c309d8b4772",
+    "files": {
+      "evaluation/predictions.jsonl": "55639dfe989ed63ba637591c145aaff25e1e709a54210ec18c28fb6f086b8900",
+      "evaluation/summary.json": "7604e61bf9f19429931be425d048e9c416cc3948bbcce67fb60e4f4c81135c69",
+      "refresh/model.pt": "a1cefe0918d23af66121b02bb5529b4e94bc84aabc32ec7928cd2c309d8b4772",
+      "refresh/run.json": "26a4ca791a5e045c7c9817dc7f9445e69132971a5ac375c2a918ad2b6c2bf7cf",
+      "run.json": "0272c675e1f5d3b2f948c4f8d1770baa90c550268712fbf85cc7a73b773ceb6e"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.04375
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.010416666666666666
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.010416666666666666
+      }
+    },
+    "parent_sha256": "b9f978ca00ce1ab7be9654d00620d79ed2aa07249fb55c0146e71d69cdbd6085",
+    "seed": 4817,
+    "state": "refreshed"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "design_sha256": "007aa07999c0a86f828db8779d26976308ab8ed96802b4cfc7f0aa6c50ab6b27",
+  "source_sha256": {
+    "masked_exposure.py": "5bf45b933a57d71ca536a40cac522952d92fa2d35b6a38221a6288ddedd84c82",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "stage_ii_a_audit.py": "5f9067bc2d4681598e6aef6d54653476ec8190cea4772cb138a651b351c351b0",
+    "stage_ii_a_data.py": "9c790eb307009778ffe75fc8f41888e94cf9e0180793f1666431ae8fcbf3b06d",
+    "stage_ii_a_neural.py": "cfcd4d692b3d253ba408ae342111e77b6ee63850636c35f957c1daca7da6c9d0",
+    "stage_ii_a_run.py": "8db7fba64b625cc39fd00935d103dd0d80fc42ca1534e2546de09f31bf3bc242"
+  },
+  "settings": {
+    "blocks": [
+      0,
+      1,
+      2
+    ],
+    "audit_n": 16384,
+    "test_n": 16384,
+    "finite_n": 4096,
+    "alpha": 0.05,
+    "equivalence_margin": 0.02,
+    "training": {
+      "steps": 3200,
+      "batch_size": 64
+    }
+  },
+  "training": {
+    "steps": 3200,
+    "batch_size": 64,
+    "width": 96,
+    "layers": 3,
+    "heads": 4,
+    "learning_rate": 0.001,
+    "ntp_weight": 0.25,
+    "jepa_weight": 0.25,
+    "ema_decay": 0.99
+  },
+  "families": [
+    "reference",
+    "finite",
+    "brier",
+    "brier-ntp",
+    "brier-ntp-jepa"
+  ],
+  "claims": 1095,
+  "bounds": "three one-sided upper bounds per arm and a paired two-sided behavioral interval per budget, using a common Bonferroni family",
+  "certification": "strict directional sign and practical equivalence reported independently; abstain when neither property is established",
+  "cohorts": "fresh IID paired worlds independently keyed by target, block and split",
+  "ideal": {
+    "heldout-local": {
+      "panel": "balanced",
+      "first": {
+        "0": "4513/6561",
+        "1": "42641/52488",
+        "2": "24277/26244",
+        "4": "1"
+      },
+      "second": {
+        "0": "1/2",
+        "1": "5/8",
+        "2": "3/4",
+        "4": "1"
+      },
+      "gap": {
+        "0": "2465/13122",
+        "1": "2459/13122",
+        "2": "2297/13122",
+        "4": "0"
+      }
+    },
+    "heldout-reversed": {
+      "panel": "balanced",
+      "first": {
+        "0": "20313/38416",
+        "1": "34719/38416",
+        "2": "2320/2401",
+        "4": "1"
+      },
+      "second": {
+        "0": "12919/19208",
+        "1": "34719/38416",
+        "2": "2320/2401",
+        "4": "1"
+      },
+      "gap": {
+        "0": "-5525/38416",
+        "1": "0",
+        "2": "0",
+        "4": "0"
+      }
+    },
+    "heldout-tie": {
+      "panel": "balanced",
+      "first": {
+        "0": "10709/19208",
+        "1": "6555/9604",
+        "2": "15511/19208",
+        "4": "1"
+      },
+      "second": {
+        "0": "10709/19208",
+        "1": "6555/9604",
+        "2": "15511/19208",
+        "4": "1"
+      },
+      "gap": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "0"
+      }
+    },
+    "heldout-full-context": {
+      "panel": "saturation",
+      "first": {
+        "0": "1",
+        "1": "1",
+        "2": "1",
+        "4": "1"
+      },
+      "second": {
+        "0": "1",
+        "1": "1",
+        "2": "1",
+        "4": "1"
+      },
+      "gap": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "0"
+      }
+    },
+    "heldout-hyperedge": {
+      "panel": "hyperedge",
+      "first": {
+        "0": "6821/12005",
+        "1": "1314/1715",
+        "2": "11143/12005",
+        "4": "1"
+      },
+      "second": {
+        "0": "4546/12005",
+        "1": "6947/12005",
+        "2": "9348/12005",
+        "4": "1"
+      },
+      "gap": {
+        "0": "65/343",
+        "1": "2251/12005",
+        "2": "359/2401",
+        "4": "0"
+      }
+    },
+    "heldout-random-eight": {
+      "panel": "random-layout",
+      "first": {
+        "0": "72287/207360",
+        "1": "93023/207360",
+        "2": "113759/207360",
+        "4": "155231/207360",
+        "8": "1"
+      },
+      "second": {
+        "0": "1033/1920",
+        "1": "245/384",
+        "2": "1417/1920",
+        "4": "3187/3456",
+        "8": "1"
+      },
+      "gap": {
+        "0": "-39277/207360",
+        "1": "-39277/207360",
+        "2": "-39277/207360",
+        "4": "-35989/207360",
+        "8": "0"
+      }
+    },
+    "heldout-random-sixteen": {
+      "panel": "random-layout",
+      "first": {
+        "0": "382817/625000",
+        "1": "1609393/2500000",
+        "2": "843759/1250000",
+        "4": "230471/312500",
+        "8": "539067/625000",
+        "16": "1"
+      },
+      "second": {
+        "0": "3773251/6250000",
+        "1": "7937127/12500000",
+        "2": "1040969/1562500",
+        "4": "4554501/6250000",
+        "8": "5335751/6250000",
+        "16": "1"
+      },
+      "gap": {
+        "0": "54919/6250000",
+        "1": "54919/6250000",
+        "2": "54919/6250000",
+        "4": "54919/6250000",
+        "8": "54919/6250000",
+        "16": "0"
+      }
+    }
+  },
+  "execution_runtime": {
+    "torch": "2.11.0+cu130",
+    "torch_cuda_build": "13.0",
+    "device": "cuda"
+  },
+  "registered_at_utc": "2026-11-26T19:25:24.423963+00:00"
+}

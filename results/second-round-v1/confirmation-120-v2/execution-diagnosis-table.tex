@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrr@{}}
+\hline
+Condition & Correct devices & Correct pairs & Fitted diagnosis \\
+\hline
+\multicolumn{4}{@{}l}{First round, historical checkpoint} \\
+Unaided decoder & 196/1024 & 0/512 & -- \\
+Decoder, recovered rules & 205/1024 & 0/512 & -- \\
+Decoder, inapplicable rules & 205/1024 & 0/512 & -- \\
+Recovered-rule simulator & 1024/1024 & 512/512 & -- \\
+\hline
+\multicolumn{4}{@{}l}{Second round, matched confirmation} \\
+authored-text, 25m, A & 1103/3840 & 7/1920 & 0.00\% \\
+authored-text, 25m, E & 1152/3840 & 6/1920 & 0.00\% \\
+authored-text, 100m, A & 1119/3840 & 5/1920 & 0.00\% \\
+authored-text, 100m, E & 1107/3840 & 10/1920 & 0.00\% \\
+synthetic, 25m, A & 753/3840 & 27/1920 & 1.04\% \\
+synthetic, 25m, E & 781/3840 & 12/1920 & 0.69\% \\
+synthetic, 100m, A & 763/3840 & 24/1920 & 0.78\% \\
+synthetic, 100m, E & 780/3840 & 29/1920 & 1.04\% \\
+\hline
+\end{tabular}
+\caption{Historical and confirmatory composition share the strict paired endpoint and use different panels. Confirmatory counts sum over the registered independent runs. Diagnosis is the mean strict group accuracy over checkpoints and fitting draws.}
+\label{tab:rounds-composition-diagnosis}
+\end{table}

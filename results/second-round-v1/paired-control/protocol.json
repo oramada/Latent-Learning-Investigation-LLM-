@@ -1,0 +1,23 @@
+{
+  "bundles_sha256": {
+    "authored-text": "3dda563c395625341a9fc95181a1b559d13fee7ea8bc6f8c8ec883083081fd54",
+    "synthetic": "7f56f3dbe592adc22ff1b6170c8d92defa24db4b1f09565f53b3c5936d3c5575"
+  },
+  "gate_rule": "Retain the prespecified development thresholds and score the original locked two-operation development cases.",
+  "implementation_sha256": {
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_pair_control.py": "568082f4f581edc7931f196e2a9d893b610ff9b985518e59c6a19c590f2523d6",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "second_round_two_node_modal.py": "040bea2a572e2594b93148b915105d1a82fad96c449f595bcfe5cbd4a897f4df",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "paired_ranking_weight": 0.75,
+  "pairs_per_step": 32,
+  "scope": "Independent two-operation positive control after ordinary dense supervision failed the rewiring gate.",
+  "seed": 6341,
+  "training": "Train the 25M-scale decoder on matched training-only wiring changes with dense node traces, final-answer weighting and a contrastive loss on each pair\u2019s differing correct digits.",
+  "training_steps": 4800
+}

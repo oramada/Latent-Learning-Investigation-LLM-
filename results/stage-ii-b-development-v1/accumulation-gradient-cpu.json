@@ -1,0 +1,15 @@
+{
+  "scope": "Stage II-B gradient check on three subtree release documents with dropout disabled for numerical comparison",
+  "device": "cpu",
+  "microbatch_documents": [
+    1,
+    2
+  ],
+  "scored_tokens": 1036,
+  "eligible_views": 3,
+  "regularization_weight": 0.0,
+  "prediction_weight": 0.1,
+  "absolute_loss_difference": 9.5367431640625e-07,
+  "max_absolute_parameter_gradient_difference": 4.470348358154297e-08,
+  "checked_parameter_tensors": 35
+}

@@ -1,0 +1,16 @@
+{
+  "source_run_sha256": "322ab174823abf54ec562d792bfb6941040ebf2494d79c5dc8165ea73acecfb8",
+  "untrained": true,
+  "initialization_seed": 42,
+  "initialization_sha256": "15165677219120d25c71178337422d54a68e76deb470ad7f2783990fc59c4520",
+  "model_sha256": "ac8ab17c006a449bd1a177901ebc0b89b27fbe5f12fcbc8494e7b572c22f0b4c",
+  "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+  "base_vocab_size": 16384,
+  "record_marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388
+  ]
+}

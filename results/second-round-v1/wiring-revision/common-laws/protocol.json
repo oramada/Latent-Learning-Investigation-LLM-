@@ -1,0 +1,71 @@
+{
+  "base_bundle_sha256": "c5898cd7cf0ccf6b9df5cb731be654a80497fd0fdb5d57f70d4fa1aa5f72251a",
+  "base_protocol_sha256": "74af6c36b0df6bbc83e3184216c6e4c95f224f22b38e2125f3f3bca494b2fab3",
+  "jobs": [
+    [
+      "A",
+      2731
+    ],
+    [
+      "B",
+      2731
+    ],
+    [
+      "C",
+      2731
+    ],
+    [
+      "D",
+      2731
+    ],
+    [
+      "E",
+      2731
+    ],
+    [
+      "A",
+      4817
+    ],
+    [
+      "B",
+      4817
+    ],
+    [
+      "C",
+      4817
+    ],
+    [
+      "D",
+      4817
+    ],
+    [
+      "E",
+      4817
+    ]
+  ],
+  "revised_fact_stream": "original primitive records plus a second copy whose lookup prompt states the corresponding law before the question",
+  "scope": "authored-text development pilots after adding shared explicit laws",
+  "shared_laws": {
+    "absolute difference": "output the absolute difference",
+    "capped adder": "add the inputs up to four",
+    "capped multiplier": "multiply the inputs up to four",
+    "first selector": "output the first input",
+    "high selector": "output the larger input",
+    "low selector": "output the smaller input",
+    "mean floor": "output the mean rounded down",
+    "second selector": "output the second input"
+  },
+  "source_sha256": {
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_common_laws.py": "13312ff49091b13ddbd21d701f676b0cab6e1abc491783b34c2f8b8ca5f7cf4c",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_pair_control.py": "c3f5d0a6ebfee0528d6e7afeadf971254bf1e0391d8f7029aae64ee310153316",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "training": {
+    "epochs": 8,
+    "scale": "25m"
+  }
+}

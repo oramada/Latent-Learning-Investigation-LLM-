@@ -1,0 +1,92 @@
+{
+  "synthetic/2731": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "base_order_sha256": "b020fd4fd7cafbc6df60d2c7c639958124c08586cf328bdc18a42d6106219051",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "9c6a2d62dda8b914c6e52e46a3a179b52bb4c630e77f06b00d6d8f858129eb20",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 14610670,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 133506246,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "verified_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "warm_start_sha256": "2b32aa8db0eaf28285ef4ecb1b4cf7c7fd8080a1d9df66326107c3d9defbd5a2",
+    "warmup_counts": {
+      "input_tokens": 17937941,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  },
+  "synthetic/4817": {
+    "annotated_documents": 292112,
+    "annotation_encounters_per_device": 1,
+    "annotation_tokens": 38850896,
+    "answer_only_documents": 876336,
+    "base_order_sha256": "ce03a07f4e98c0123b981b361c8b9f0da6694b479e93a8c22152d75bda9e904c",
+    "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+    "initialization_sha256": "29ca72fcf12dda00b0009268336c99bf20214c429d79091a2f30e46cbb319f29",
+    "model": {
+      "context": 384,
+      "heads": 8,
+      "layers": 8,
+      "vocabulary": 113,
+      "width": 512
+    },
+    "primitive_encounters": 438240,
+    "primitive_loss_tokens": 14615820,
+    "source_tokens_per_epoch": [
+      18550610,
+      18550610,
+      18550610,
+      18550610
+    ],
+    "steps": 18260,
+    "total_loss_tokens": 133511396,
+    "training_pairs": 146056,
+    "truncations": 0,
+    "verified_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "warm_start_sha256": "509be903afc25f1a2acdb7e31ce0dd2655c0c8320f943cc9038ad6e30631bde1",
+    "warmup_counts": {
+      "input_tokens": 17925802,
+      "node_value_targets": 312000,
+      "paired_devices": 0,
+      "primitive": 72000,
+      "single_gate": 312000,
+      "source_value_targets": 624000,
+      "traced_devices": 0
+    }
+  }
+}

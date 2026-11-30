@@ -1,0 +1,6204 @@
+{
+  "scope": "zero-shot development diagnostic; no fitted delayed readout",
+  "panel_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+  "model_sha256": "6371f29fa56d462d8992d1efca59ba28e82270661be9eba6fb48b918e3cecf94",
+  "groups_limit_per_family": 12,
+  "device": "cuda",
+  "wall_seconds": 24.694501497782767,
+  "summary": {
+    "candidate-only": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 12,
+          "correct": 7,
+          "accuracy": 0.5833333333333334
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 12,
+          "correct": 2,
+          "accuracy": 0.16666666666666666
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 8,
+          "accuracy": 0.6666666666666666
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "full": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 12,
+          "correct": 8,
+          "accuracy": 0.6666666666666666
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 12,
+          "correct": 7,
+          "accuracy": 0.5833333333333334
+        },
+        "primitive": {
+          "tested": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "wiring-ablated": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 12,
+          "correct": 7,
+          "accuracy": 0.5833333333333334
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "transfer": {
+          "tested": 36,
+          "correct": 12,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "gear-transmission:00000/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -0.9711275696754456,
+        -1.9213159084320068,
+        -1.3724091053009033
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6941215991973877,
+        -2.921776533126831,
+        -2.52852201461792
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.96950364112854,
+        -1.7979824542999268,
+        -1.9146194458007812
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.859842300415039,
+        -2.96972393989563,
+        -2.9794046878814697
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.9706207513809204,
+        -1.7906047105789185,
+        -1.879058837890625
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6895103454589844,
+        -1.6040349006652832,
+        -2.833867311477661
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.842402458190918,
+        -4.086490154266357,
+        -4.540382385253906
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6119563579559326,
+        -1.5360658168792725,
+        -2.8594329357147217
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6002980470657349,
+        -1.684882402420044,
+        -2.8949334621429443
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.086490154266357,
+        -3.842402458190918,
+        -4.540382385253906
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5344711542129517,
+        -1.6085526943206787,
+        -2.9086670875549316
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6831626892089844,
+        -2.9285316467285156,
+        -1.591905117034912
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.842402458190918,
+        -4.540382385253906,
+        -4.086490154266357
+      ]
+    },
+    {
+      "id": "gear-transmission:00000/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.60649836063385,
+        -2.9380815029144287,
+        -1.5240018367767334
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -0.772415280342102,
+        -1.2069976329803467,
+        -1.7082836627960205
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -2.5396816730499268,
+        -2.546628713607788,
+        -2.818868398666382
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6141518354415894,
+        -1.744795799255371,
+        -1.9033414125442505
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.842247724533081,
+        -2.7340431213378906,
+        -2.9795405864715576
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5888919830322266,
+        -1.763355016708374,
+        -1.8924363851547241
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6790854930877686,
+        -1.8365583419799805,
+        -2.8814430236816406
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.9603419303894043,
+        -4.029378890991211,
+        -4.501756191253662
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.594480276107788,
+        -1.7745786905288696,
+        -2.8858909606933594
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6782588958740234,
+        -2.8810415267944336,
+        -1.8373970985412598
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9603419303894043,
+        -4.501756191253662,
+        -4.029378890991211
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5925778150558472,
+        -2.8893561363220215,
+        -1.7746556997299194
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.8706467151641846,
+        -1.6744662523269653,
+        -1.8379262685775757
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.501756191253662,
+        -3.9603419303894043,
+        -4.029378890991211
+      ]
+    },
+    {
+      "id": "gear-transmission:00001/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.879157543182373,
+        -1.5901288986206055,
+        -1.7744832038879395
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -0.86102294921875,
+        -0.6587953567504883,
+        -1.42117178440094
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.3821656703948975,
+        -2.5034642219543457,
+        -2.6841683387756348
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -0.8876411318778992,
+        -0.8463853001594543,
+        -1.1505451202392578
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.274012327194214,
+        -2.4619863033294678,
+        -2.4386253356933594
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -0.8167559504508972,
+        -0.8277224898338318,
+        -1.1163957118988037
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.7081663608551025,
+        -1.5334464311599731,
+        -1.4787402153015137
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.3958940505981445,
+        -3.854351043701172,
+        -3.9242591857910156
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.7407283782958984,
+        -1.4632329940795898,
+        -1.431350827217102
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5378105640411377,
+        -2.7253201007843018,
+        -1.4851773977279663
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.854351043701172,
+        -4.3958940505981445,
+        -3.9242591857910156
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.46517813205719,
+        -2.7607600688934326,
+        -1.4343767166137695
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4872547388076782,
+        -1.540574073791504,
+        -2.694899320602417
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9242591857910156,
+        -3.854351043701172,
+        -4.3958940505981445
+      ]
+    },
+    {
+      "id": "gear-transmission:00002/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4384970664978027,
+        -1.469731330871582,
+        -2.731245517730713
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -0.6063134074211121,
+        -1.118157982826233,
+        -1.0771023035049438
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -2.2035348415374756,
+        -2.67189621925354,
+        -2.397864818572998
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.1057733297348022,
+        -0.6735947728157043,
+        -1.1917288303375244
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.4386253356933594,
+        -2.274012327194214,
+        -2.719196319580078
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.0834572315216064,
+        -0.6221562027931213,
+        -1.1467006206512451
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.649113655090332,
+        -1.6067936420440674,
+        -2.5131278038024902
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.8457021713256836,
+        -4.0423784255981445,
+        -4.333739280700684
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5730806589126587,
+        -1.5584757328033447,
+        -2.546581983566284
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.6019129753112793,
+        -1.606449842453003,
+        -1.6506273746490479
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.333739280700684,
+        -4.0423784255981445,
+        -3.8457021713256836
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.6281230449676514,
+        -1.5566978454589844,
+        -1.5732241868972778
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6040992736816406,
+        -1.5977988243103027,
+        -1.6355777978897095
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.333739280700684,
+        -4.0423784255981445,
+        -3.8457021713256836
+      ]
+    },
+    {
+      "id": "gear-transmission:00003/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6289234161376953,
+        -1.5512501001358032,
+        -1.5607826709747314
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5443874597549438,
+        -1.660093069076538,
+        -0.7901788353919983
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6746060848236084,
+        -2.638908863067627,
+        -2.5396816730499268
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6423214673995972,
+        -1.4727859497070312,
+        -0.8158784508705139
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.6736717224121094,
+        -2.7323596477508545,
+        -2.529693603515625
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.60555899143219,
+        -1.445351243019104,
+        -0.7642424702644348
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.7453112602233887,
+        -1.6894675493240356,
+        -2.608657121658325
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.028379440307617,
+        -3.854351043701172,
+        -4.501756191253662
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.7134697437286377,
+        -1.6306943893432617,
+        -2.648235321044922
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.743333101272583,
+        -2.843431234359741,
+        -1.6886343955993652
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.028379440307617,
+        -4.501756191253662,
+        -3.854351043701172
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.7091553211212158,
+        -2.8718979358673096,
+        -1.6294143199920654
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.685948371887207,
+        -2.879091501235962,
+        -1.738938331604004
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.854351043701172,
+        -4.501756191253662,
+        -4.028379440307617
+      ]
+    },
+    {
+      "id": "gear-transmission:00004/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6277577877044678,
+        -2.907916307449341,
+        -1.7073121070861816
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -0.7146283984184265,
+        -1.2362178564071655,
+        -1.7324104309082031
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.8067972660064697,
+        -2.856919527053833,
+        -2.638908863067627
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4928003549575806,
+        -1.3688395023345947,
+        -1.771596908569336
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.529693603515625,
+        -2.547398328781128,
+        -2.6736717224121094
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4198228120803833,
+        -1.2906075716018677,
+        -1.7268692255020142
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.8786919116973877,
+        -1.6367769241333008,
+        -1.5861862897872925
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.460364818572998,
+        -3.9603419303894043,
+        -4.028379440307617
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.891136884689331,
+        -1.5479817390441895,
+        -1.516279935836792
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5862462520599365,
+        -1.6346642971038818,
+        -2.937570571899414
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.028379440307617,
+        -3.9603419303894043,
+        -4.460364818572998
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5176706314086914,
+        -1.5473310947418213,
+        -2.9592502117156982
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5853887796401978,
+        -2.91507625579834,
+        -1.6346023082733154
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.028379440307617,
+        -4.460364818572998,
+        -3.9603419303894043
+      ]
+    },
+    {
+      "id": "gear-transmission:00005/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5161588191986084,
+        -2.9291515350341797,
+        -1.5468018054962158
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -0.7221746444702148,
+        -1.5235626697540283,
+        -1.1310571432113647
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.8067972660064697,
+        -2.5396816730499268,
+        -2.68290638923645
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7469902038574219,
+        -1.5090219974517822,
+        -1.3815462589263916
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.7323596477508545,
+        -2.529693603515625,
+        -2.547398328781128
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7331496477127075,
+        -1.4435043334960938,
+        -1.3036640882492065
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.935793876647949,
+        -1.7288254499435425,
+        -1.5874634981155396
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.460364818572998,
+        -3.842402458190918,
+        -4.028379440307617
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.956846237182617,
+        -1.634590744972229,
+        -1.5190508365631104
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7246867418289185,
+        -1.5753891468048096,
+        -2.9174587726593018
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.842402458190918,
+        -4.028379440307617,
+        -4.460364818572998
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6264976263046265,
+        -1.505725622177124,
+        -2.929201364517212
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6578896045684814,
+        -2.8518521785736084,
+        -1.7553043365478516
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.028379440307617,
+        -4.460364818572998,
+        -3.842402458190918
+      ]
+    },
+    {
+      "id": "gear-transmission:00006/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6159768104553223,
+        -2.8850040435791016,
+        -1.690408706665039
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.489927887916565,
+        -0.728273868560791,
+        -1.7308461666107178
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.9706037044525146,
+        -2.89300537109375,
+        -2.638908863067627
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6220817565917969,
+        -1.7054765224456787,
+        -1.8670872449874878
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.883476734161377,
+        -2.6736717224121094,
+        -2.842247724533081
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5968431234359741,
+        -1.6598023176193237,
+        -1.828165054321289
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.8866013288497925,
+        -2.8268067836761475,
+        -1.6474053859710693
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.029378890991211,
+        -4.4419331550598145,
+        -3.8457021713256836
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.8177236318588257,
+        -2.8409202098846436,
+        -1.5573909282684326
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.849541425704956,
+        -1.6435856819152832,
+        -1.891769528388977
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.4419331550598145,
+        -3.8457021713256836,
+        -4.029378890991211
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.9086110591888428,
+        -1.577810525894165,
+        -1.8443005084991455
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.0625410079956055,
+        -1.8730818033218384,
+        -1.64707612991333
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.4419331550598145,
+        -4.029378890991211,
+        -3.8457021713256836
+      ]
+    },
+    {
+      "id": "gear-transmission:00007/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.1114680767059326,
+        -1.818892240524292,
+        -1.5780364274978638
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -0.6801632642745972,
+        -1.336716890335083,
+        -1.10740065574646
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.5034642219543457,
+        -2.634793996810913,
+        -2.397864818572998
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3592301607131958,
+        -1.1372581720352173,
+        -0.7433694005012512
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.7017593383789062,
+        -2.4386253356933594,
+        -2.6006112098693848
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3363412618637085,
+        -1.1022589206695557,
+        -0.7087644338607788
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5812908411026,
+        -2.500431776046753,
+        -1.4468220472335815
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9603419303894043,
+        -4.3958940505981445,
+        -3.9242591857910156
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.514418125152588,
+        -2.5362167358398438,
+        -1.3974456787109375
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.4486188888549805,
+        -1.671726942062378,
+        -2.748889684677124
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9242591857910156,
+        -3.9603419303894043,
+        -4.3958940505981445
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3898000717163086,
+        -1.5843638181686401,
+        -2.7476608753204346
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6780545711517334,
+        -2.742676258087158,
+        -1.4420791864395142
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.9603419303894043,
+        -4.3958940505981445,
+        -3.9242591857910156
+      ]
+    },
+    {
+      "id": "gear-transmission:00008/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5911263227462769,
+        -2.7446649074554443,
+        -1.3837460279464722
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6735401153564453,
+        -1.8868249654769897,
+        -0.974660336971283
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.6425137519836426,
+        -2.958014726638794,
+        -2.6941215991973877
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.8122892379760742,
+        -1.5173479318618774,
+        -0.9456822276115417
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.031791925430298,
+        -2.6740195751190186,
+        -2.721170663833618
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.798258662223816,
+        -1.5168544054031372,
+        -0.8989588618278503
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6841480731964111,
+        -1.7324588298797607,
+        -2.5797557830810547
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.854351043701172,
+        -4.028379440307617,
+        -4.540382385253906
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.61997652053833,
+        -1.6984418630599976,
+        -2.6116623878479004
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.7216882705688477,
+        -1.6633045673370361,
+        -2.9205589294433594
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.028379440307617,
+        -3.854351043701172,
+        -4.540382385253906
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6816951036453247,
+        -1.5985352993011475,
+        -2.9535858631134033
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.80289626121521,
+        -2.9285831451416016,
+        -1.7054901123046875
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.028379440307617,
+        -4.540382385253906,
+        -3.854351043701172
+      ]
+    },
+    {
+      "id": "gear-transmission:00009/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7407195568084717,
+        -2.9560680389404297,
+        -1.6246881484985352
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -0.6100923418998718,
+        -1.1218987703323364,
+        -1.0772185325622559
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.2035348415374756,
+        -2.67189621925354,
+        -2.397864818572998
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.192772388458252,
+        -1.10325026512146,
+        -1.0978163480758667
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.719196319580078,
+        -2.6662583351135254,
+        -2.658315896987915
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.1484599113464355,
+        -1.0518828630447388,
+        -1.0451933145523071
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.512015700340271,
+        -2.6391758918762207,
+        -1.5626442432403564
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9242591857910156,
+        -4.333739280700684,
+        -3.854351043701172
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.4533517360687256,
+        -2.639892101287842,
+        -1.4822261333465576
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.61191463470459,
+        -1.518526554107666,
+        -1.5720758438110352
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.333739280700684,
+        -3.9242591857910156,
+        -3.854351043701172
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.6379032135009766,
+        -1.4728856086730957,
+        -1.501615047454834
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5128127336502075,
+        -1.5644559860229492,
+        -2.61000657081604
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9242591857910156,
+        -3.854351043701172,
+        -4.333739280700684
+      ]
+    },
+    {
+      "id": "gear-transmission:00010/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4680464267730713,
+        -1.4955772161483765,
+        -2.6380460262298584
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2671289443969727,
+        -1.6070499420166016,
+        -0.7982379198074341
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -2.600111246109009,
+        -2.9098575115203857,
+        -2.7166647911071777
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2692252397537231,
+        -1.696438193321228,
+        -1.645072340965271
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6032958030700684,
+        -2.9560656547546387,
+        -2.8829779624938965
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2052589654922485,
+        -1.68447744846344,
+        -1.6085962057113647
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6366887092590332,
+        -2.8654582500457764,
+        -1.5434119701385498
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.028378486633301,
+        -4.55774450302124,
+        -3.9132187366485596
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5912126302719116,
+        -2.900233507156372,
+        -1.4701846837997437
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5525206327438354,
+        -2.8271100521087646,
+        -1.6123268604278564
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9132187366485596,
+        -4.55774450302124,
+        -4.028378486633301
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4784209728240967,
+        -2.8630011081695557,
+        -1.5692229270935059
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.875868320465088,
+        -1.597511649131775,
+        -1.556161642074585
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.55774450302124,
+        -4.028378486633301,
+        -3.9132187366485596
+      ]
+    },
+    {
+      "id": "gear-transmission:00011/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.906885862350464,
+        -1.5592877864837646,
+        -1.4818341732025146
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.4903430938720703,
+        -2.3391623497009277,
+        -3.088529586791992
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.4968581199646,
+        -4.563048839569092,
+        -4.024345874786377
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.283177614212036,
+        -3.623680353164673,
+        -3.8169782161712646
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.990410089492798,
+        -4.091724872589111,
+        -3.972649335861206
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.1201114654541016,
+        -3.4755280017852783,
+        -3.637587308883667
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.7780532836914062,
+        -1.6999824047088623,
+        -3.9757485389709473
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.8704371452331543,
+        -3.753488779067993,
+        -5.48659086227417
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.625605583190918,
+        -1.541133999824524,
+        -3.951462984085083
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7605772018432617,
+        -3.980226516723633,
+        -1.6944327354431152
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -3.8704371452331543,
+        -5.48659086227417,
+        -3.753488779067993
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6111762523651123,
+        -3.9691691398620605,
+        -1.5342578887939453
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.7755825519561768,
+        -3.865521192550659,
+        -1.6926422119140625
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.8704371452331543,
+        -5.48659086227417,
+        -3.753488779067993
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00000/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6133159399032593,
+        -3.8706257343292236,
+        -1.5140162706375122
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.4130871295928955,
+        -3.6883151531219482,
+        -3.8497183322906494
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.339534282684326,
+        -4.755524635314941,
+        -4.5972466468811035
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.4622867107391357,
+        -3.5284972190856934,
+        -3.808791399002075
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.849256753921509,
+        -4.576872825622559,
+        -4.793639183044434
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.299623727798462,
+        -3.3495850563049316,
+        -3.6867377758026123
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6304330825805664,
+        -1.7051317691802979,
+        -3.8812777996063232
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.739035129547119,
+        -3.807248592376709,
+        -5.5694708824157715
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4654114246368408,
+        -1.5638288259506226,
+        -3.8899612426757812
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6326920986175537,
+        -1.7237392663955688,
+        -4.000879764556885
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.739035129547119,
+        -3.807248592376709,
+        -5.5694708824157715
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.4587433338165283,
+        -1.5644861459732056,
+        -3.999995708465576
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.99347186088562,
+        -1.6339753866195679,
+        -1.723249077796936
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.5694708824157715,
+        -3.739035129547119,
+        -3.807248592376709
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00001/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9906387329101562,
+        -1.4630787372589111,
+        -1.566255807876587
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.334735870361328,
+        -2.6671090126037598,
+        -3.1204423904418945
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.563048839569092,
+        -4.4968581199646,
+        -4.0904059410095215
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.341747999191284,
+        -3.1705069541931152,
+        -3.475292205810547
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.054206848144531,
+        -4.127878189086914,
+        -4.543498516082764
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.1657869815826416,
+        -2.938952922821045,
+        -3.3011016845703125
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.114072322845459,
+        -1.608808159828186,
+        -1.760491967201233
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.783027648925781,
+        -3.7966530323028564,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.091633319854736,
+        -1.4187121391296387,
+        -1.5934914350509644
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6020004749298096,
+        -4.0694732666015625,
+        -1.7720108032226562
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.7966530323028564,
+        -5.783027648925781,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4134185314178467,
+        -4.059634685516357,
+        -1.6021244525909424
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5973399877548218,
+        -3.5739047527313232,
+        -1.8086398839950562
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.7966530323028564,
+        -5.783027648925781,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00002/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4116005897521973,
+        -3.5586118698120117,
+        -1.6374263763427734
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.2165911197662354,
+        -2.712555170059204,
+        -3.671278715133667
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.963306427001953,
+        -4.3591084480285645,
+        -4.306999683380127
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.2407712936401367,
+        -3.8123703002929688,
+        -3.7711410522460938
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9417917728424072,
+        -4.296117305755615,
+        -4.835643768310547
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.036421060562134,
+        -3.670346260070801,
+        -3.6355934143066406
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6073507070541382,
+        -1.750809907913208,
+        -3.8427698612213135
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.739035129547119,
+        -3.8704371452331543,
+        -5.45053768157959
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4372544288635254,
+        -1.592743992805481,
+        -3.827254056930542
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5992238521575928,
+        -3.6519014835357666,
+        -1.7395397424697876
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.739035129547119,
+        -5.45053768157959,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.430176019668579,
+        -3.6586222648620605,
+        -1.580959439277649
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.857755422592163,
+        -1.7375857830047607,
+        -1.581983208656311
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.45053768157959,
+        -3.8704371452331543,
+        -3.739035129547119
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00003/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.8402984142303467,
+        -1.5790297985076904,
+        -1.414536952972412
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.705570936203003,
+        -3.805072546005249,
+        -3.560810089111328
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.1344313621521,
+        -4.541344165802002,
+        -4.563048839569092
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.959088087081909,
+        -4.0301947593688965,
+        -3.5494823455810547
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.525209426879883,
+        -4.622097015380859,
+        -4.091724872589111
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.826934814453125,
+        -3.901656150817871,
+        -3.3984363079071045
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.0559844970703125,
+        -1.7628192901611328,
+        -1.5928789377212524
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.518978595733643,
+        -3.8592047691345215,
+        -3.7698421478271484
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.027994155883789,
+        -1.6098620891571045,
+        -1.43291175365448
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.0262861251831055,
+        -1.595719575881958,
+        -1.7619081735610962
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.518978595733643,
+        -3.7698421478271484,
+        -3.8592047691345215
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.003841876983643,
+        -1.4369261264801025,
+        -1.6123374700546265
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6024090051651,
+        -3.948317289352417,
+        -1.7675390243530273
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.7698421478271484,
+        -5.518978595733643,
+        -3.8592047691345215
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00004/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4437330961227417,
+        -3.919002056121826,
+        -1.6184699535369873
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.5684566497802734,
+        -2.660083293914795,
+        -3.541613817214966
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.642669200897217,
+        -4.270975112915039,
+        -4.1344313621521
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.6695384979248047,
+        -3.789746046066284,
+        -3.752713441848755
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.195619106292725,
+        -4.525209426879883,
+        -4.677723407745361
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.505402088165283,
+        -3.646099090576172,
+        -3.6316254138946533
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.992297410964966,
+        -1.5987884998321533,
+        -1.7384144067764282
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.651641845703125,
+        -3.7698421478271484,
+        -3.857665538787842
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.9764628410339355,
+        -1.4372774362564087,
+        -1.5889347791671753
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5965039730072021,
+        -3.9493260383605957,
+        -1.7340643405914307
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.7698421478271484,
+        -5.651641845703125,
+        -3.857665538787842
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4370657205581665,
+        -3.9482548236846924,
+        -1.5851566791534424
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.8374311923980713,
+        -1.584491491317749,
+        -1.7259018421173096
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.651641845703125,
+        -3.7698421478271484,
+        -3.857665538787842
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00005/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.833482503890991,
+        -1.4251444339752197,
+        -1.5763248205184937
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -2.525482654571533,
+        -3.4419987201690674,
+        -3.740668296813965
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.152745246887207,
+        -4.3591084480285645,
+        -4.554596424102783
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.9231035709381104,
+        -3.2352383136749268,
+        -3.6251585483551025
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.628246307373047,
+        -3.8594119548797607,
+        -4.372774600982666
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.767266035079956,
+        -3.1250011920928955,
+        -3.527010202407837
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5913023948669434,
+        -1.7345943450927734,
+        -4.0831522941589355
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -3.7698421478271484,
+        -3.857665538787842,
+        -5.629994869232178
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4314086437225342,
+        -1.585302710533142,
+        -4.063715934753418
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.7353684902191162,
+        -4.082045078277588,
+        -1.5951265096664429
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -3.857665538787842,
+        -5.629994869232178,
+        -3.7698421478271484
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5860331058502197,
+        -4.055073261260986,
+        -1.4358952045440674
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.7312225103378296,
+        -1.5906949043273926,
+        -3.8708152770996094
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.857665538787842,
+        -3.7698421478271484,
+        -5.629994869232178
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00006/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5825471878051758,
+        -1.4318102598190308,
+        -3.8770148754119873
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.4462172985076904,
+        -3.668905258178711,
+        -2.618419885635376
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.2856879234313965,
+        -4.270975112915039,
+        -4.405506134033203
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.86584210395813,
+        -3.887650728225708,
+        -3.620574951171875
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.264590263366699,
+        -4.677723407745361,
+        -4.195619106292725
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.7012436389923096,
+        -3.7978458404541016,
+        -3.4545350074768066
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.8981146812438965,
+        -1.6930263042449951,
+        -1.7798492908477783
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.548320293426514,
+        -3.753488779067993,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.88366961479187,
+        -1.5327006578445435,
+        -1.6285533905029297
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6920816898345947,
+        -1.7603881359100342,
+        -4.000870227813721
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.753488779067993,
+        -3.8704371452331543,
+        -5.548320293426514
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5326975584030151,
+        -1.610961675643921,
+        -3.9705348014831543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.749619245529175,
+        -1.6840107440948486,
+        -1.765842080116272
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.548320293426514,
+        -3.753488779067993,
+        -3.8704371452331543
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00007/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.742833375930786,
+        -1.5245599746704102,
+        -1.6159846782684326
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.6936635971069336,
+        -3.155907392501831,
+        -3.438767671585083
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.4968581199646,
+        -4.218837738037109,
+        -4.194884777069092
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.806488037109375,
+        -3.3447813987731934,
+        -3.2640373706817627
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.834009170532227,
+        -4.054206848144531,
+        -4.032753944396973
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -3.7043681144714355,
+        -3.1712427139282227,
+        -3.0882606506347656
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6889839172363281,
+        -1.6123813390731812,
+        -4.005054473876953
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.807248592376709,
+        -3.761070966720581,
+        -5.783027648925781
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.526436448097229,
+        -1.4311587810516357,
+        -3.9986531734466553
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6111068725585938,
+        -1.688884973526001,
+        -3.6028199195861816
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.761070966720581,
+        -3.807248592376709,
+        -5.783027648925781
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.432083010673523,
+        -1.5276267528533936,
+        -3.584418773651123
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.156391620635986,
+        -1.7289193868637085,
+        -1.6578121185302734
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.783027648925781,
+        -3.807248592376709,
+        -3.761070966720581
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00008/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.148529529571533,
+        -1.5875650644302368,
+        -1.492972731590271
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -2.629506826400757,
+        -3.1877918243408203,
+        -3.3509790897369385
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.152745246887207,
+        -3.8962111473083496,
+        -3.963306427001953
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.302551746368408,
+        -3.0084896087646484,
+        -3.5157129764556885
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.8594119548797607,
+        -4.1255106925964355,
+        -3.934201955795288
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.190349578857422,
+        -2.7604739665985107,
+        -3.324579954147339
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.314192056655884,
+        -1.682891607284546,
+        -1.7249689102172852
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.629994869232178,
+        -3.807248592376709,
+        -3.753488779067993
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.340782642364502,
+        -1.5228313207626343,
+        -1.549254298210144
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.088716983795166,
+        -1.6817079782485962,
+        -1.692770004272461
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.629994869232178,
+        -3.753488779067993,
+        -3.807248592376709
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.058501243591309,
+        -1.5224233865737915,
+        -1.5418283939361572
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6690833568572998,
+        -1.699491262435913,
+        -4.054732799530029
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.753488779067993,
+        -3.807248592376709,
+        -5.629994869232178
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00009/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5062153339385986,
+        -1.5470234155654907,
+        -4.034623146057129
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.6533641815185547,
+        -2.896292209625244,
+        -2.661189079284668
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.773924350738525,
+        -4.21398401260376,
+        -4.4968581199646
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.4702773094177246,
+        -3.418074131011963,
+        -3.1781845092773438
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.543498516082764,
+        -4.255210876464844,
+        -4.127878189086914
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.2973244190216064,
+        -3.2725157737731934,
+        -2.9423255920410156
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.700231909751892,
+        -4.074448108673096,
+        -1.6368001699447632
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.875969409942627,
+        -5.783027648925781,
+        -3.7698421478271484
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5268903970718384,
+        -4.062594890594482,
+        -1.4569926261901855
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.680649995803833,
+        -1.6406590938568115,
+        -4.103943347930908
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.875969409942627,
+        -3.7698421478271484,
+        -5.783027648925781
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5317347049713135,
+        -1.4736562967300415,
+        -4.098864555358887
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6530544757843018,
+        -4.137369632720947,
+        -1.6779619455337524
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.7698421478271484,
+        -5.783027648925781,
+        -3.875969409942627
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00010/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4849740266799927,
+        -4.126619815826416,
+        -1.5292205810546875
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -2.3861312866210938,
+        -3.2311315536499023,
+        -3.3733363151550293
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -3.7752177715301514,
+        -3.997732400894165,
+        -4.434943199157715
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.3839833736419678,
+        -3.3637938499450684,
+        -3.415397882461548
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -3.928837776184082,
+        -3.8145365715026855,
+        -3.9804484844207764
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.231534719467163,
+        -3.27097749710083,
+        -3.228677988052368
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.7444705963134766,
+        -3.656329393386841,
+        -1.578373670578003
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -3.8592047691345215,
+        -5.371299743652344,
+        -3.761070966720581
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.5976555347442627,
+        -3.626469850540161,
+        -1.4191066026687622
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.611276149749756,
+        -1.5698957443237305,
+        -1.7406930923461914
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-1",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.371299743652344,
+        -3.761070966720581,
+        -3.8592047691345215
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -3.5910937786102295,
+        -1.4110314846038818,
+        -1.5922963619232178
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.566733717918396,
+        -1.740055799484253,
+        -3.6291651725769043
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-2",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -3.761070966720581,
+        -3.8592047691345215,
+        -5.371299743652344
+      ]
+    },
+    {
+      "id": "hydraulic-relay:00011/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.409181833267212,
+        -1.5923317670822144,
+        -3.612043857574463
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.329608678817749,
+        -1.1894941329956055,
+        -0.7138921022415161
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.1486663818359375,
+        -4.244076728820801,
+        -4.180925369262695
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4951059818267822,
+        -1.3189823627471924,
+        -1.175150752067566
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.290630340576172,
+        -4.678229331970215,
+        -4.495193958282471
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3987221717834473,
+        -1.2066699266433716,
+        -1.0983165502548218
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.2679731845855713,
+        -1.407586693763733,
+        -2.7027196884155273
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -4.308485507965088,
+        -5.365660667419434
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.1772541999816895,
+        -1.2992007732391357,
+        -2.679908037185669
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.695659875869751,
+        -1.3998394012451172,
+        -1.2651288509368896
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.365660667419434,
+        -4.308485507965088,
+        -4.1587042808532715
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.671663999557495,
+        -1.2912355661392212,
+        -1.1735892295837402
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.2790942192077637,
+        -2.715089797973633,
+        -1.4025931358337402
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -5.365660667419434,
+        -4.308485507965088
+      ]
+    },
+    {
+      "id": "optical-attenuation:00000/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.1848728656768799,
+        -2.692007541656494,
+        -1.295050859451294
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2005722522735596,
+        -1.310355544090271,
+        -0.741548478603363
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.498532772064209,
+        -4.1486663818359375,
+        -3.952404260635376
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3696247339248657,
+        -2.7835440635681152,
+        -1.1877690553665161
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.678229331970215,
+        -4.930352687835693,
+        -4.502735614776611
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2498366832733154,
+        -2.665544033050537,
+        -1.0897551774978638
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.430605173110962,
+        -2.8399384021759033,
+        -1.4912968873977661
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.308485507965088,
+        -5.626143455505371,
+        -4.252025604248047
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3123431205749512,
+        -2.825892448425293,
+        -1.3772095441818237
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.8500311374664307,
+        -1.4665781259536743,
+        -1.4119125604629517
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.626143455505371,
+        -4.252025604248047,
+        -4.308485507965088
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -2.8386497497558594,
+        -1.359605073928833,
+        -1.2993113994598389
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.9136898517608643,
+        -1.4307801723480225,
+        -1.4998178482055664
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -5.626143455505371,
+        -4.308485507965088,
+        -4.252025604248047
+      ]
+    },
+    {
+      "id": "optical-attenuation:00001/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -2.8924331665039062,
+        -1.3120328187942505,
+        -1.3847240209579468
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.701084852218628,
+        -1.1781859397888184,
+        -2.0160069465637207
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.404670715332031,
+        -4.763924598693848,
+        -4.7461934089660645
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.8433071374893188,
+        -1.5049773454666138,
+        -2.1620614528656006
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -4.563357830047607,
+        -4.980051517486572,
+        -4.488319396972656
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.7151609659194946,
+        -1.4111405611038208,
+        -2.064584493637085
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3790171146392822,
+        -1.4161159992218018,
+        -2.9237070083618164
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.396960258483887,
+        -4.2213897705078125,
+        -5.570650100708008
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.275014042854309,
+        -1.314558982849121,
+        -2.8965001106262207
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4253166913986206,
+        -2.9579036235809326,
+        -1.3872026205062866
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.2213897705078125,
+        -5.570650100708008,
+        -4.396960258483887
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3240107297897339,
+        -2.9273438453674316,
+        -1.2834945917129517
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3876904249191284,
+        -2.964543581008911,
+        -1.422839641571045
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.396960258483887,
+        -5.570650100708008,
+        -4.2213897705078125
+      ]
+    },
+    {
+      "id": "optical-attenuation:00002/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2830942869186401,
+        -2.939497709274292,
+        -1.3210784196853638
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.182462453842163,
+        -1.1013429164886475,
+        -1.5918338298797607
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.5722856521606445,
+        -4.498558044433594,
+        -4.227800369262695
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.8717838525772095,
+        -1.7419577836990356,
+        -1.6273276805877686
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.381361961364746,
+        -5.088146686553955,
+        -4.4693989753723145
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.651842474937439,
+        -1.6190159320831299,
+        -1.4664793014526367
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.965928077697754,
+        -1.4350922107696533,
+        -1.4777255058288574
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.821089267730713,
+        -4.283703804016113,
+        -4.252025604248047
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.9524986743927,
+        -1.3241304159164429,
+        -1.3771995306015015
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4803686141967773,
+        -3.0802001953125,
+        -1.4292962551116943
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.252025604248047,
+        -5.821089267730713,
+        -4.283703804016113
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3814043998718262,
+        -3.064986228942871,
+        -1.3177237510681152
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4308217763900757,
+        -3.0384819507598877,
+        -1.484210729598999
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.283703804016113,
+        -5.821089267730713,
+        -4.252025604248047
+      ]
+    },
+    {
+      "id": "optical-attenuation:00003/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3185372352600098,
+        -3.013951063156128,
+        -1.3855119943618774
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.350529670715332,
+        -1.168595790863037,
+        -1.6879220008850098
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.429999828338623,
+        -4.782033920288086,
+        -4.232545375823975
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.9003469944000244,
+        -1.9678282737731934,
+        -1.9512910842895508
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.719960689544678,
+        -4.847456455230713,
+        -4.427000045776367
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -1.8190747499465942,
+        -1.817068099975586,
+        -1.7168217897415161
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -3.0015547275543213,
+        -1.369926929473877,
+        -1.4181180000305176
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.669764041900635,
+        -4.390065670013428,
+        -4.148933410644531
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.9728853702545166,
+        -1.2567294836044312,
+        -1.302118182182312
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3587732315063477,
+        -1.3785127401351929,
+        -2.935030221939087
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.390065670013428,
+        -4.148933410644531,
+        -5.669764041900635
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2569665908813477,
+        -1.2711892127990723,
+        -2.9072179794311523
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3692851066589355,
+        -2.9947617053985596,
+        -1.4190329313278198
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -4.390065670013428,
+        -5.669764041900635,
+        -4.148933410644531
+      ]
+    },
+    {
+      "id": "optical-attenuation:00004/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2565943002700806,
+        -2.965769052505493,
+        -1.302904725074768
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.8719635009765625,
+        -1.2049667835235596,
+        -1.718273639678955
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.686544895172119,
+        -4.763924598693848,
+        -4.465786933898926
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.8616571426391602,
+        -1.506095290184021,
+        -1.789084792137146
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.533455848693848,
+        -4.980051517486572,
+        -4.799761772155762
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6737282276153564,
+        -1.4165149927139282,
+        -1.5982377529144287
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2703804969787598,
+        -2.9285850524902344,
+        -1.4030253887176514
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -5.570650100708008,
+        -4.308485507965088
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.1792126893997192,
+        -2.898144006729126,
+        -1.294715404510498
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3987822532653809,
+        -2.951205015182495,
+        -1.2671602964401245
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.308485507965088,
+        -5.570650100708008,
+        -4.1587042808532715
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.2908399105072021,
+        -2.9252126216888428,
+        -1.1756762266159058
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.28073251247406,
+        -1.3959764242172241,
+        -2.9134340286254883
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -4.308485507965088,
+        -5.570650100708008
+      ]
+    },
+    {
+      "id": "optical-attenuation:00005/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.1864787340164185,
+        -1.2901307344436646,
+        -2.8880207538604736
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.0563080310821533,
+        -1.6980652809143066,
+        -1.066028356552124
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.5722856521606445,
+        -4.704282283782959,
+        -4.576870918273926
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.8304734230041504,
+        -1.8369321823120117,
+        -2.2824034690856934
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.67354154586792,
+        -4.610012054443359,
+        -4.743285179138184
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.704451322555542,
+        -1.6993274688720703,
+        -2.126704216003418
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.9724583625793457,
+        -1.4642916917800903,
+        -1.3884241580963135
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -5.634262561798096,
+        -4.396960258483887,
+        -4.1587042808532715
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -2.956533908843994,
+        -1.3743696212768555,
+        -1.30484938621521
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.4057092666625977,
+        -1.4763680696487427,
+        -2.9778542518615723
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -4.396960258483887,
+        -5.634262561798096
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3189488649368286,
+        -1.3837453126907349,
+        -2.9650959968566895
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3911669254302979,
+        -1.4686989784240723,
+        -2.9891750812530518
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -4.396960258483887,
+        -5.634262561798096
+      ]
+    },
+    {
+      "id": "optical-attenuation:00006/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3070292472839355,
+        -1.376523733139038,
+        -2.973787546157837
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.6849805116653442,
+        -0.9508113265037537,
+        -2.156883955001831
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.927492618560791,
+        -4.465786933898926,
+        -4.7139153480529785
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.790866732597351,
+        -2.5466015338897705,
+        -2.0491342544555664
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -5.055344581604004,
+        -4.469400882720947,
+        -4.483271598815918
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.6495164632797241,
+        -2.415618896484375,
+        -1.9291125535964966
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.4706436395645142,
+        -2.887420177459717,
+        -1.4661955833435059
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.148933410644531,
+        -5.534964561462402,
+        -4.283703804016113
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3619970083236694,
+        -2.859027147293091,
+        -1.3446975946426392
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.453858733177185,
+        -1.467252254486084,
+        -2.955308437347412
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -4.283703804016113,
+        -4.148933410644531,
+        -5.534964561462402
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3303087949752808,
+        -1.3598096370697021,
+        -2.9196970462799072
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4636905193328857,
+        -2.8634939193725586,
+        -1.4623072147369385
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.148933410644531,
+        -5.534964561462402,
+        -4.283703804016113
+      ]
+    },
+    {
+      "id": "optical-attenuation:00007/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3564765453338623,
+        -2.8391897678375244,
+        -1.341499924659729
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -0.9811423420906067,
+        -0.8084490895271301,
+        -1.5915958881378174
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.344107151031494,
+        -3.952404260635376,
+        -4.358109951019287
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.1011961698532104,
+        -1.3662053346633911,
+        -1.0682837963104248
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/two-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.539541244506836,
+        -4.678229331970215,
+        -4.474106788635254
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -0.9661864042282104,
+        -1.2463303804397583,
+        -0.9425306916236877
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3354511260986328,
+        -1.4310613870620728,
+        -2.883777141571045
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.396960258483887,
+        -4.148933410644531,
+        -5.626143455505371
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.2344520092010498,
+        -1.3269352912902832,
+        -2.8640503883361816
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.3617243766784668,
+        -2.9121944904327393,
+        -1.459525465965271
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.396960258483887,
+        -5.626143455505371,
+        -4.148933410644531
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -1.2509008646011353,
+        -2.8897058963775635,
+        -1.3489164113998413
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.4377720355987549,
+        -1.3360540866851807,
+        -2.8837573528289795
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.148933410644531,
+        -4.396960258483887,
+        -5.626143455505371
+      ]
+    },
+    {
+      "id": "optical-attenuation:00008/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 1,
+      "expected": 1,
+      "candidate_scores": [
+        -1.339612603187561,
+        -1.2397222518920898,
+        -2.88818097114563
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.154062032699585,
+        -1.1684449911117554,
+        -1.5741112232208252
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/single-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.3523430824279785,
+        -4.686544895172119,
+        -4.369732856750488
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/two-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.8997931480407715,
+        -1.7589671611785889,
+        -1.91812002658844
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.728806972503662,
+        -4.530119895935059,
+        -4.738493919372559
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/two-stage",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -2.7918620109558105,
+        -1.5886106491088867,
+        -1.7617857456207275
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -3.131322145462036,
+        -1.4994674921035767,
+        -1.3945902585983276
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -5.656481742858887,
+        -4.256623268127441,
+        -4.396960258483887
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 0,
+      "candidate_scores": [
+        -3.119569778442383,
+        -1.3913151025772095,
+        -1.2907028198242188
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.465996503829956,
+        -1.378766655921936,
+        -3.158782482147217
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.256623268127441,
+        -4.396960258483887,
+        -5.656481742858887
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.3595136404037476,
+        -1.2750887870788574,
+        -3.1488704681396484
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.4954127073287964,
+        -3.199467897415161,
+        -1.3878504037857056
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -4.256623268127441,
+        -5.656481742858887,
+        -4.396960258483887
+      ]
+    },
+    {
+      "id": "optical-attenuation:00009/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.391955018043518,
+        -3.1961634159088135,
+        -1.281273603439331
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 2,
+      "candidate_scores": [
+        -0.7138921022415161,
+        -1.1894941329956055,
+        -1.329608678817749
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -4.180925369262695,
+        -4.244076728820801,
+        -4.1486663818359375
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2246862649917603,
+        -1.2656726837158203,
+        -1.4833189249038696
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.624560356140137,
+        -4.1102166175842285,
+        -4.2906293869018555
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.148750901222229,
+        -1.1492061614990234,
+        -1.385495662689209
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.2831469774246216,
+        -2.703526020050049,
+        -1.3994958400726318
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -5.365660667419434,
+        -4.390065670013428
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -1.1914342641830444,
+        -2.680367946624756,
+        -1.2958287000656128
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-1",
+      "variant": "full",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2849645614624023,
+        -2.7014517784118652,
+        -1.3971741199493408
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.1587042808532715,
+        -5.365660667419434,
+        -4.390065670013428
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -1.1929038763046265,
+        -2.677560329437256,
+        -1.2926348447799683
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-2",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.411635398864746,
+        -1.3002393245697021,
+        -2.721630811691284
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -4.390065670013428,
+        -4.1587042808532715,
+        -5.365660667419434
+      ]
+    },
+    {
+      "id": "optical-attenuation:00010/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.2976216077804565,
+        -1.200136661529541,
+        -2.693415403366089
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/single-stage",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 0,
+      "candidate_scores": [
+        -1.5078294277191162,
+        -1.0130200386047363,
+        -1.6243711709976196
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/single-stage",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 0,
+      "expected": 0,
+      "candidate_scores": [
+        -4.56280517578125,
+        -4.761322498321533,
+        -4.653048992156982
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/two-stage",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.6357601881027222,
+        -1.6622480154037476,
+        -1.5341533422470093
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/two-stage",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -4.664830684661865,
+        -4.401454448699951,
+        -5.6519622802734375
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/two-stage",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -1.5308793783187866,
+        -1.541544795036316,
+        -1.4618626832962036
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-0",
+      "variant": "full",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.46712064743042,
+        -2.880095958709717,
+        -1.437691569328308
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-0",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 0,
+      "expected": 1,
+      "candidate_scores": [
+        -4.252025604248047,
+        -5.764456748962402,
+        -4.321683406829834
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-0",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 2,
+      "expected": 1,
+      "candidate_scores": [
+        -1.3511106967926025,
+        -2.844174861907959,
+        -1.3144595623016357
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-1",
+      "variant": "full",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.9632973670959473,
+        -1.4320040941238403,
+        -1.4772186279296875
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-1",
+      "variant": "candidate-only",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -5.764456748962402,
+        -4.321683406829834,
+        -4.252025604248047
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-1",
+      "variant": "wiring-ablated",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -2.9212348461151123,
+        -1.3230974674224854,
+        -1.3738194704055786
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-2",
+      "variant": "full",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.9238734245300293,
+        -1.4705227613449097,
+        -1.437374234199524
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-2",
+      "variant": "candidate-only",
+      "correct": false,
+      "predicted": 1,
+      "expected": 2,
+      "candidate_scores": [
+        -5.764456748962402,
+        -4.252025604248047,
+        -4.321683406829834
+      ]
+    },
+    {
+      "id": "optical-attenuation:00011/intervention-2",
+      "variant": "wiring-ablated",
+      "correct": true,
+      "predicted": 2,
+      "expected": 2,
+      "candidate_scores": [
+        -2.879072666168213,
+        -1.354468584060669,
+        -1.3141305446624756
+      ]
+    }
+  ]
+}

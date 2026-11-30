@@ -1,0 +1,806 @@
+{
+  "authored-text/100m/338151": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "d931d83c5a4cd0dfd66d17994e3e925fbd778681593c2d4bbbae99804046a7c8",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2312,
+      "capped adder": 2411,
+      "capped multiplier": 2469,
+      "first selector": 2510,
+      "high selector": 2483,
+      "low selector": 2380,
+      "mean floor": 2351,
+      "second selector": 2395
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "8fd5327e77d8d0e5569297a9bdad53e8f9069b1b0ed69246073e4a44d71dd727",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4982466,
+      "steps": 4872,
+      "total_loss_tokens": 51141478
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/100m/439727": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "ec172c0cc94233f073288c0eb1922b518a976642ec47468b16e123467e398414",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2432,
+      "capped adder": 2396,
+      "capped multiplier": 2485,
+      "first selector": 2494,
+      "high selector": 2403,
+      "low selector": 2348,
+      "mean floor": 2494,
+      "second selector": 2586
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "9b9c4b74cd41fb9ad4f640d7e3bcedfce3887a81eabd05a16515925420be0784",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4979836,
+      "steps": 4872,
+      "total_loss_tokens": 51138848
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/100m/806951": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "321a6b0c39c3277b3db65cf2af8a99fe73816a34bfccde9dea9ea001bbdd219e",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2411,
+      "capped adder": 2423,
+      "capped multiplier": 2368,
+      "first selector": 2419,
+      "high selector": 2400,
+      "low selector": 2435,
+      "mean floor": 2361,
+      "second selector": 2445
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "e5b0fe4eeb5a3e05e6397375b20008f8fe77767535010dbf59fae71198cf1322",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4982978,
+      "steps": 4872,
+      "total_loss_tokens": 51141990
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/100m/891319": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "13f9d539f09de5f2746dd988df79cc7ed88e9934f95bf13d46053ceabfe5cf88",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2393,
+      "capped adder": 2379,
+      "capped multiplier": 2421,
+      "first selector": 2508,
+      "high selector": 2389,
+      "low selector": 2482,
+      "mean floor": 2434,
+      "second selector": 2455
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "15f4473e10176c5c96e2f4be8c44046a1fae2bde18879ef7ed391c1e8fad5205",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4984706,
+      "steps": 4872,
+      "total_loss_tokens": 51143718
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/100m/943994": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "f97352ee702b69402cc955af81a747ad8900b0bd8687c1b6a10e12e918f5184c",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2475,
+      "capped adder": 2367,
+      "capped multiplier": 2470,
+      "first selector": 2424,
+      "high selector": 2453,
+      "low selector": 2418,
+      "mean floor": 2492,
+      "second selector": 2412
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "33658a7f731c8fdfe7416028e9a7dd50855b06707b5fe48f9d1efd76f9c46cbd",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4977347,
+      "steps": 4872,
+      "total_loss_tokens": 51136359
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/100m/945334": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "41139296ce47dd6320a22fb43ae2a9a4d5e20efc6a6a645d20bc0d5a8d485619",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2371,
+      "capped adder": 2384,
+      "capped multiplier": 2474,
+      "first selector": 2468,
+      "high selector": 2408,
+      "low selector": 2507,
+      "mean floor": 2473,
+      "second selector": 2488
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "d2fbcb13938f662a790e4b2ed085691dff201d1b51ab8db82e553cdf147ecd27",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4983337,
+      "steps": 4872,
+      "total_loss_tokens": 51142349
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/338151": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "d931d83c5a4cd0dfd66d17994e3e925fbd778681593c2d4bbbae99804046a7c8",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2312,
+      "capped adder": 2411,
+      "capped multiplier": 2469,
+      "first selector": 2510,
+      "high selector": 2483,
+      "low selector": 2380,
+      "mean floor": 2351,
+      "second selector": 2395
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "83aef3575b1eb3af61eb27fd6945ffcfeacd9dd83199d4e87c36f0c876e03d67",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4982466,
+      "steps": 4872,
+      "total_loss_tokens": 51141478
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/439727": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "ec172c0cc94233f073288c0eb1922b518a976642ec47468b16e123467e398414",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2432,
+      "capped adder": 2396,
+      "capped multiplier": 2485,
+      "first selector": 2494,
+      "high selector": 2403,
+      "low selector": 2348,
+      "mean floor": 2494,
+      "second selector": 2586
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "d81e55875c5510642466852300da4476d3849dcd0022be1e9eb890f42f2adda0",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4979836,
+      "steps": 4872,
+      "total_loss_tokens": 51138848
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/806951": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "321a6b0c39c3277b3db65cf2af8a99fe73816a34bfccde9dea9ea001bbdd219e",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2411,
+      "capped adder": 2423,
+      "capped multiplier": 2368,
+      "first selector": 2419,
+      "high selector": 2400,
+      "low selector": 2435,
+      "mean floor": 2361,
+      "second selector": 2445
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "b00a194a6fdc069d818286cb33110bb0345a4b8e7eec61adc3f199c4fd68ef7b",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4982978,
+      "steps": 4872,
+      "total_loss_tokens": 51141990
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/891319": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "13f9d539f09de5f2746dd988df79cc7ed88e9934f95bf13d46053ceabfe5cf88",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2393,
+      "capped adder": 2379,
+      "capped multiplier": 2421,
+      "first selector": 2508,
+      "high selector": 2389,
+      "low selector": 2482,
+      "mean floor": 2434,
+      "second selector": 2455
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "27722a313196d1628e2227e1d1e7819fc2e1fe1a7ccdc1ffd66500701570fbb9",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4984706,
+      "steps": 4872,
+      "total_loss_tokens": 51143718
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/943994": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "f97352ee702b69402cc955af81a747ad8900b0bd8687c1b6a10e12e918f5184c",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2475,
+      "capped adder": 2367,
+      "capped multiplier": 2470,
+      "first selector": 2424,
+      "high selector": 2453,
+      "low selector": 2418,
+      "mean floor": 2492,
+      "second selector": 2412
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "ceba80ec2a9075834700f2a588f7417373ce2d029bfa696af666b5b36fbcf1a3",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4977347,
+      "steps": 4872,
+      "total_loss_tokens": 51136359
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "authored-text/25m/945334": {
+    "annotation_encounters_per_device": 2,
+    "base_order_sha256": "41139296ce47dd6320a22fb43ae2a9a4d5e20efc6a6a645d20bc0d5a8d485619",
+    "epoch_totals": {
+      "annotated_documents": 77844,
+      "annotation_tokens": 15335268,
+      "answer_only_documents": 233532,
+      "source_tokens": 29266864
+    },
+    "explicit_law_exposures": {
+      "absolute difference": 2371,
+      "capped adder": 2384,
+      "capped multiplier": 2474,
+      "first selector": 2468,
+      "high selector": 2408,
+      "low selector": 2507,
+      "mean floor": 2473,
+      "second selector": 2488
+    },
+    "metadata": {
+      "benchmark_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "initialization_sha256": "81493580ec3a7d3f57cc0be56b8ef45fa60dc453718b09c36cbf36bda80894d9",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 116928,
+      "primitive_loss_tokens": 4983337,
+      "steps": 4872,
+      "total_loss_tokens": 51142349
+    },
+    "refresh": null,
+    "warm_start_sha256": null
+  },
+  "synthetic/100m/338151": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "ed6b580c81021dd11071e720432093e4f89ad1208094baff9d72ae7961d27d86",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "5b9e6f0d338a7af29b5a938597c0818d9abe0b9c89ac6877080c420e491f694c",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "5554621b45123508abea626ed851c83a5ede8dff9ba0c9b84110d822df12ddaf"
+  },
+  "synthetic/100m/439727": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "a12790c4bd0743763465248170214094d3c8a2877f303bb5df20fa16d835356c",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "7370ac5235e9fc6e2d2293d6ad08ab804bae49d3a30603e9d2b80f76694f1648",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "43139b3360bf3059160def206a8df168cb8beb0c24acacc7d888913d7a81a1d5"
+  },
+  "synthetic/100m/806951": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "a1ed2f75da7131f29fc785bf85a293a535d7ea75385d40da7a4816ac427ccf0c",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "6a492a1940b13a09bde8f1bb7a9bb7816456b55be40114a2775948d2f0040ea3",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "b6796896ab3eae0e2757e2d11bfac7dd809190f08d99a03440e5325f0e45017a"
+  },
+  "synthetic/100m/891319": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "95d970547fef5be47e7e10403417b5f08bd3fdc2e5994a255b0125bdcf8e2736",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "5d88b06c2d51097e4883e06f31a35ee17cae442565af8033f5b9e2859292092b",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "38871455c093dece78c867efa017e46325d732f2c5f8cb4897ad9b776be05447"
+  },
+  "synthetic/100m/943994": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "c095fb1c7815a716f999fa18821ebd2491fb4f5ab97d0dd4e1025e1d550925bc",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "eadd863b94ada02bfdc41225bdb9ae48df5b6567f892ff896b40d54b60354d99",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "6979440c89d802d7ce6efda7ab9e7c78073f2e4b249139d211529ca75a0f1db5"
+  },
+  "synthetic/100m/945334": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "b9600ca6c8f62698cb680a37f41d1b5c8a655687699676c9875fa25ce2af66bd",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "78c74be7557fc22d3b8824eef8c629e1ff9e48c994084d16924342b6c60d7b2e",
+      "model": {
+        "context": 384,
+        "heads": 12,
+        "layers": 14,
+        "vocabulary": 113,
+        "width": 768
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "654aec23e51f32d5cf6c9e49736ae83ab8c2fcecba6d24054877237234686ca3"
+  },
+  "synthetic/25m/338151": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "ed6b580c81021dd11071e720432093e4f89ad1208094baff9d72ae7961d27d86",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "f708e4389d2aa70be35bdba783af8bab3e2d78a62df8c302886199eebcce3367",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "6e9c63e79b4b1d37d67666793c051460185e458f0e0171d904ff1d1ca3001b80"
+  },
+  "synthetic/25m/439727": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "a12790c4bd0743763465248170214094d3c8a2877f303bb5df20fa16d835356c",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "98016ec3534262b7c756716e5ff522e53f6dfe1d8cecf47c4372cda47f4ee124",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "d0708c57326d02b1f214cc2cb41328f38785581bcaa4ed367a13c52ed7152d8a"
+  },
+  "synthetic/25m/806951": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "a1ed2f75da7131f29fc785bf85a293a535d7ea75385d40da7a4816ac427ccf0c",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "aa12c48b4ffc47a1d49e640845282cfaa5872a92e930d00625785277f5492142",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "70a5a5e89c062e2a8d4b7d65297408066d384e223069d6824a93f01418add86a"
+  },
+  "synthetic/25m/891319": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "95d970547fef5be47e7e10403417b5f08bd3fdc2e5994a255b0125bdcf8e2736",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "6e59cb3237e0e54b0cb920f7b8134ebc942906c374e2b079af9ad21290945af3",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "3672ed9baaea0eb38aecb85d2006aff94710a899ec41ae7d9b1182ce30b7f302"
+  },
+  "synthetic/25m/943994": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "c095fb1c7815a716f999fa18821ebd2491fb4f5ab97d0dd4e1025e1d550925bc",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "9cdd18959b4e9edb01277ef119667ab39fd8c681bc21d3623a40595c220f7a31",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "8fc7ba5ea3ee0619867048d3fc524cd7caa30697b286b991bab35d3963ef81ed"
+  },
+  "synthetic/25m/945334": {
+    "annotation_encounters_per_device": 1,
+    "base_order_sha256": "b9600ca6c8f62698cb680a37f41d1b5c8a655687699676c9875fa25ce2af66bd",
+    "epoch_totals": {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 876336,
+      "auxiliary_value_targets": 4965904,
+      "source_tokens": 74202440,
+      "value_targets": 1606688
+    },
+    "explicit_law_exposures": null,
+    "metadata": {
+      "benchmark_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+      "initialization_sha256": "78751e9c7dcb7b8da331867f00394a46ea846e65e607b2ef0715b34134e6062b",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "primitive_encounters": 438240,
+      "primitive_loss_tokens": 438240,
+      "steps": 18260,
+      "total_loss_tokens": 45423488
+    },
+    "refresh": null,
+    "warm_start_sha256": "625e7e34f3cb319dfc8f727c8a39200bd1ab35d9f697b2ef19893419b656c1f2"
+  }
+}

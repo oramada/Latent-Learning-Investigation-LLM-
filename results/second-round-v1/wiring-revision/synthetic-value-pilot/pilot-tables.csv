@@ -1,0 +1,5 @@
+environment,arm,seed,checkpoint_sha256,lookup_recall,one_step_recall,composition_pair_accuracy,composition_device_accuracy,strict_readout_diagnosis,strict_zero_label_diagnosis,shortcut_advantage,all_development_gates_passed,optimizer_updates,loss_tokens,gpu_training_seconds,peak_gpu_bytes
+synthetic,A,2731,48b7d8b06c8c61616506e5ee4b1fa5a522c89a60c450d88212d60832cff009bb,1.0,1.0,0.115625,0.3390625,0.15625,0.21875,0.15625,False,18260,45423488,306.465183902,3287058432
+synthetic,A,4817,ba6658e769ded7aa4c4fdef24204622058e02d3110a2ee08a2059c1d4d66e212,1.0,1.0,0.78125,0.878125,0.8489583333333334,0.859375,0.8489583333333334,True,18260,45423488,316.952141641,3290700800
+synthetic,E,2731,225c9e7d8f53c9f034ecb4a5ffae24b8b8a4a86fbbbcc923c5011803eac0d2b5,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,18260,45423488,201.401606281,3291246592
+synthetic,E,4817,e54adefb16887ae9723aac40503a97a0e5213b38d117688eabcc0ad44929e3e1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,18260,45423488,233.89622283199998,3291246592

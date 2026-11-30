@@ -1,0 +1,33 @@
+{
+  "annotation_encounters_per_device": 1,
+  "base_order_sha256": "b020fd4fd7cafbc6df60d2c7c639958124c08586cf328bdc18a42d6106219051",
+  "epochs": [
+    {
+      "annotated_documents": 292112,
+      "annotation_tokens": 38850896,
+      "answer_only_documents": 0,
+      "source_tokens": 18550610
+    },
+    {
+      "annotated_documents": 0,
+      "annotation_tokens": 0,
+      "answer_only_documents": 292112,
+      "source_tokens": 18550610
+    },
+    {
+      "annotated_documents": 0,
+      "annotation_tokens": 0,
+      "answer_only_documents": 292112,
+      "source_tokens": 18550610
+    },
+    {
+      "annotated_documents": 0,
+      "annotation_tokens": 0,
+      "answer_only_documents": 292112,
+      "source_tokens": 18550610
+    }
+  ],
+  "loss_tokens": 133506246,
+  "training_pairs": 146056,
+  "truncations": 0
+}

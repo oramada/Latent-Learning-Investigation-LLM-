@@ -1,0 +1,69 @@
+{
+  "dense": {
+    "base_order_sha256": "24c503147cf7af76379f54becf6922836136c72d09d2a26ba941f0d43c104afd",
+    "epochs": [
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      },
+      {
+        "annotated_encounters": 22500,
+        "annotation_tokens": 2272500,
+        "answer_only_encounters": 7500,
+        "scored_tokens": 4852500,
+        "source_tokens": 2430000
+      }
+    ],
+    "optimizer_updates": 2864,
+    "shared_primitive_examples": 600,
+    "trace_encounters_by_example": {
+      "6": 30000
+    },
+    "truncations": 0
+  }
+}

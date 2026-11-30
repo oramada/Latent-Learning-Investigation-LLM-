@@ -1,0 +1,82 @@
+{
+  "A-2731": {
+    "call_id": "fc-01M8MT61SAYGXFX6PHZGPWG9CV",
+    "checkpoint_sha256": "19712ac5dcee680c28fa76b66f7ba04cc44bbbe09c154a458648f0e730554bc2",
+    "composition": {
+      "group_accuracy": 0.0,
+      "groups": 320,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 640,
+      "items_correct": 128,
+      "ties": 0
+    },
+    "files": {
+      "predictions.jsonl": "59733e2d5757a9e9b723a4c52d903d966c34b19e0d82e40e0b328457f6e284a7",
+      "summary.json": "cf464ed6c356c5f4da434b2d5341c67db78089b6b7c84dd725701325e4875e38"
+    },
+    "pilot_sha256": "d624db1f0874a08beb715f4ed0420cdb7fb844b82396793e0ebf9fd417c4a8e2",
+    "state": "rescored",
+    "strict_readout": 0.0
+  },
+  "A-4817": {
+    "call_id": "fc-01M8MT6Z7D8K7ZDDWT1RHZ71ZV",
+    "checkpoint_sha256": "f558f48996b97b983983d716089b0881f1d513cc673bd01e43857df51072fb71",
+    "composition": {
+      "group_accuracy": 0.0,
+      "groups": 320,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 640,
+      "items_correct": 128,
+      "ties": 0
+    },
+    "files": {
+      "predictions.jsonl": "a59f9400c11d6cda706ad5bd9a34fe4860007f133252128e5da7de24168c7b18",
+      "summary.json": "92405195d6279a98c2be0e74bb8d014df91077f6494ea37a60ebb70bfdc41494"
+    },
+    "pilot_sha256": "d624db1f0874a08beb715f4ed0420cdb7fb844b82396793e0ebf9fd417c4a8e2",
+    "state": "rescored",
+    "strict_readout": 0.0
+  },
+  "E-2731": {
+    "call_id": "fc-01M8MT0BKYTHHSNT816PDDARG7",
+    "checkpoint_sha256": "aab6669f441bcbf728b6bd163af00b8e35defe66f31e15b4767115f0af736c5b",
+    "composition": {
+      "group_accuracy": 0.003125,
+      "groups": 320,
+      "groups_correct": 1,
+      "item_accuracy": 0.19375,
+      "items": 640,
+      "items_correct": 124,
+      "ties": 0
+    },
+    "files": {
+      "predictions.jsonl": "9638be43a4914f13c8f6bee99088bcb31719ec0bf2a72e0fdf63f2e9219946b3",
+      "summary.json": "f18100c64748bb37b4542de0c85feebfaae7ff99001c625ad2cb7defa7afb49d"
+    },
+    "pilot_sha256": "d624db1f0874a08beb715f4ed0420cdb7fb844b82396793e0ebf9fd417c4a8e2",
+    "state": "rescored",
+    "strict_readout": 0.0
+  },
+  "E-4817": {
+    "call_id": "fc-01M8MT0BS9E7TWYC73FVYZCEW2",
+    "checkpoint_sha256": "b9f978ca00ce1ab7be9654d00620d79ed2aa07249fb55c0146e71d69cdbd6085",
+    "composition": {
+      "group_accuracy": 0.009375,
+      "groups": 320,
+      "groups_correct": 3,
+      "item_accuracy": 0.2,
+      "items": 640,
+      "items_correct": 128,
+      "ties": 0
+    },
+    "files": {
+      "predictions.jsonl": "cf5827dae2a637838ca87b8cbef0c0ffe171773e20f519499cff31c70843ee38",
+      "summary.json": "98fcc8932cf0a1bc66d9cd8eb470f5c31d60155e130ee55792c1de3f5a52b376"
+    },
+    "pilot_sha256": "d624db1f0874a08beb715f4ed0420cdb7fb844b82396793e0ebf9fd417c4a8e2",
+    "state": "rescored",
+    "strict_readout": 0.0
+  }
+}

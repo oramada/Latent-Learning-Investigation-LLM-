@@ -1,0 +1,46 @@
+{
+  "scope": "Live launch verification for the 100M-token development run. Training and competence evaluations are in progress.",
+  "initial_checkpoint_sha256": "2447b797920fb2dd21ef958c2dd3b96ef26586edec638970d555949fa17ab2ee",
+  "initialization_sha256": "ce17593c0de54f8a5a4d8912065c980114f1a3d515b4f107759754a0542868de",
+  "parameters": 98429184,
+  "planned_updates": 3038,
+  "planned_emitted_tokens": 99999773,
+  "schedule_unit": "emitted_tokens",
+  "first_logged_update": {
+    "step": 1,
+    "loss": 9.83198070526123,
+    "learning_rate": 0.0,
+    "ntp": 9.831978797912598,
+    "source_nll": 9.827826499938965,
+    "non_source_nll_including_eos": 10.414693832397461,
+    "gradient_norm": 12.681007385253906,
+    "prediction": null,
+    "variance_penalty": null,
+    "diagnostics": {},
+    "units": {
+      "emitted_tokens": 32867,
+      "source_tokens": 32405,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 32636,
+      "padded_forward_positions": 33409,
+      "examples": 231,
+      "eligible_views": 143,
+      "source_views": 143,
+      "record_views": 0,
+      "examples_without_views": 88,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 6748776009216,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 13497552018432,
+      "optimizer_arithmetic": 1673296128,
+      "ema_arithmetic": 0
+    },
+    "seconds": 8.221331316046417
+  }
+}

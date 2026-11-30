@@ -1,0 +1,72 @@
+{
+  "calls": {
+    "A-2731": {
+      "call_id": "fc-01M8MTCCHVB46KS3NQYZF0QS1E",
+      "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+      "state": "dispatched"
+    },
+    "A-4817": {
+      "call_id": "fc-01M8MTCCTM3ZKXQWQYN441BP5T",
+      "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+      "state": "dispatched"
+    },
+    "E-2731": {
+      "call_id": "fc-01M8MTCCP495VHD7FPNH20Y3TK",
+      "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+      "state": "dispatched"
+    },
+    "E-4817": {
+      "call_id": "fc-01M8MTCCZJJ778D3ZCSG2MG1RS",
+      "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+      "state": "dispatched"
+    }
+  },
+  "diagnosis": "the value-target list shadowed the shared primitive sampler before any optimizer update",
+  "protocol": {
+    "common_warmup_steps": 3000,
+    "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+    "expanded_archive_sha256": "c971d059bf0c1313ad8cf9db77b4dc9866f587b619507fa39f65a567b1fb00a2",
+    "expanded_configuration_stream_sha256": "33df01351b449c5a92b7e6b81e7ffd0c4ec97176cbb5bb2eda5e4646488f6f57",
+    "jobs": [
+      [
+        "A",
+        2731
+      ],
+      [
+        "E",
+        2731
+      ],
+      [
+        "A",
+        4817
+      ],
+      [
+        "E",
+        4817
+      ]
+    ],
+    "qualifying_control_summary_sha256": "0b4caa221e91197c09db20cc5f117c29af436b433ea1027b88b112c51f545805",
+    "rationale": "Use the qualified positive control optimization form while matching all target sites and retaining the annotation-specific information contrast. A supervises a known input at the child slot. E supervises the worked child value on its scheduled annotated encounter.",
+    "recipe_candidate": "E",
+    "recipe_selection_evidence_sha256": "c6275739d7b3df421d52163e175144d25ac6e2f9140011dd515d8cee17815219",
+    "scope": "two-seed A/E value-focused development pilot at 25M on the qualified expanded corpus",
+    "score_development": "fp32",
+    "source_sha256": {
+      "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+      "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+      "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+      "second_round_expanded_pilot.py": "303f0484f556264df93e559da3bc1a4e9d189cbe974ed6f7881c113497fbc36e",
+      "second_round_pair_control.py": "7f7197e1e5d5eb88814c095708aac8020d3df82bac62444f38a01a2dc776a6e3",
+      "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+      "second_round_prefix_control.py": "d9fb9945edb47e154884effa6fdb612aa8d133b05470ff510ae04e45e6bc9882",
+      "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+      "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+    },
+    "training": {
+      "epochs": 4,
+      "scale": "25m",
+      "value_focused": true
+    }
+  },
+  "protocol_sha256": "82a344e9327065098fd45bd6ec90525687ae56dda388e430413e2f8f6a6629ef"
+}

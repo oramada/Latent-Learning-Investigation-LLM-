@@ -1,0 +1,45 @@
+{
+  "scope": "Independent reconstruction of the terminal GPT-2 checkpoint on official fast entity tracking.",
+  "included": 2238,
+  "correct": 365,
+  "micro_accuracy_percent": 16.309204647006254,
+  "official_macro_accuracy_percent": 17.31,
+  "uniform_choice_baseline_percent": 20.0,
+  "by_operation_count": {
+    "regular_0_ops": {
+      "items": 517,
+      "correct": 91,
+      "accuracy_percent": 17.60154738878143
+    },
+    "regular_1_ops": {
+      "items": 409,
+      "correct": 70,
+      "accuracy_percent": 17.114914425427873
+    },
+    "regular_2_ops": {
+      "items": 405,
+      "correct": 61,
+      "accuracy_percent": 15.061728395061728
+    },
+    "regular_3_ops": {
+      "items": 425,
+      "correct": 59,
+      "accuracy_percent": 13.882352941176471
+    },
+    "regular_4_ops": {
+      "items": 388,
+      "correct": 61,
+      "accuracy_percent": 15.721649484536082
+    },
+    "regular_5_ops": {
+      "items": 94,
+      "correct": 23,
+      "accuracy_percent": 24.46808510638298
+    }
+  },
+  "source_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "report_sha256": "1d06dce421d8efbbed2737015fa6734d7266295d8991bcbdc7dcab60a5926939",
+  "predictions_sha256": "ccdb26637d4547d8da571cb8533c1045c571940919e8cd8086f963b5f791c804",
+  "model_sha256": "11be1e4778f12c2d001ec4a1ff9936f3c417af4f064b79b11caaf20104097216",
+  "wall_seconds": 4966.570474698674
+}

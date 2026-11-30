@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "primitive": {
+      "accuracy": 0.2604166666666667,
+      "chance": 0.3333333333333333,
+      "interval": [
+        0.1875,
+        0.3385416666666667
+      ],
+      "pass": false,
+      "groups_per_family": {
+        "gear-transmission": 64,
+        "hydraulic-relay": 64,
+        "optical-attenuation": 64
+      }
+    },
+    "composition": {
+      "accuracy": 0.3645833333333333,
+      "chance": 0.3333333333333333,
+      "interval": [
+        0.28125,
+        0.4479166666666667
+      ],
+      "pass": false,
+      "groups_per_family": {
+        "gear-transmission": 64,
+        "hydraulic-relay": 64,
+        "optical-attenuation": 64
+      }
+    },
+    "transfer": {
+      "accuracy": {
+        "full": 0.3402777777777778,
+        "candidate-only": 0.3333333333333333,
+        "wiring-ablated": 0.3472222222222222,
+        "simple-input": 0.375
+      },
+      "advantage": -0.03472222222222221,
+      "interval": [
+        -0.09027777777777773,
+        0.00694444444444442
+      ],
+      "pass": false,
+      "groups_per_family": {
+        "gear-transmission": 16,
+        "hydraulic-relay": 16,
+        "optical-attenuation": 16
+      }
+    }
+  },
+  "oracle_accuracy_by_family": {
+    "gear-transmission": 1.0,
+    "hydraulic-relay": 1.0,
+    "optical-attenuation": 1.0
+  },
+  "oracle_pass": true,
+  "model_task_gate_pass": false,
+  "interval_scope": "Approximate paired group bootstrap within fixed development families and one trained checkpoint. This does not estimate across-training-seed uncertainty.",
+  "scope": "Stage II-B development task sensitivity; upstream reproduction is a separate gate",
+  "panel_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+  "scores_sha256": "0e6f89e179f34a2f840075d48b0c31890d11bdc15cd45effc45cb57ebd46d292",
+  "oracle_sha256": "ab0bd7fc211b70bea7eece5689b21873e167049eedc44a414a7d29e5bd77a1f8",
+  "settings_sha256": "6ac2527199a6da1853c17e4d85e6f24ccd39b70cafbcaddbd9b9d4bc1e987533",
+  "simple_control_sha256": "63672701799632c96af01bdce97775a7626cb0465224123143ae5f7e1827b1b1",
+  "settings": {
+    "scope": "Within-checkpoint development sensitivity on a three-choice panel. Use paired-seed calibration for training variation and the separately recorded final BabyLM reproduction gate before held-out allocation.",
+    "fit_labels_per_family": 32,
+    "bootstrap_draws": 6000,
+    "bootstrap_seed": 92702,
+    "familywise_alpha": 0.05,
+    "minimum_composition": 0.6,
+    "minimum_shortcut_advantage": 0.1,
+    "minimum_oracle_accuracy": 0.9,
+    "rule": "Require Bonferroni lower bootstrap bounds above one-third for primitive and composition, and above zero for the full-readout advantage over the stronger of candidate-only and wiring-ablated. Apply the composition and advantage minima to point estimates. Require the oracle minimum in every family. The routing diagnostic uses crossed wiring at fixed outcomes and candidates. The numerical-panel retrospective audit is development evidence."
+  }
+}

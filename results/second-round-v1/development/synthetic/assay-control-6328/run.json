@@ -1,0 +1,37 @@
+{
+  "architecture": "learned operator distributions with wired differentiable message passing",
+  "arm": "assay-control",
+  "checkpoint_sha256": "f48c259e7c35199624a6746adf6d611b315fd434ee59fee55f11513887b5378a",
+  "environment": "synthetic",
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      9,
+      0
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "620.70.06",
+    "memory_bytes": 85031190528,
+    "name": "NVIDIA H100 80GB HBM3",
+    "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "loss_unit": "supervised operation predictions rather than decoder tokens",
+  "peak_bytes": 3104768,
+  "seed": 6328,
+  "steps": 384,
+  "total_loss_tokens": 786432,
+  "training_rows": 90200,
+  "training_seconds": 0.5661227120000003,
+  "training_uses_reference_intermediates": true
+}

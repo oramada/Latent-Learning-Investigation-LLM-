@@ -1,0 +1,130 @@
+{
+  "estimated_training_gpu_hours": 9.968774164584712,
+  "measurement_scope": "Successful runs only. Worker training timers exclude source packing, failed or interrupted work, scheduling, artifact transfer, held-out scoring, and intervention.",
+  "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "training_by_condition": {
+    "authored-text/100m/A": {
+      "gpu_seconds": 1681.590241465,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/100m/B": {
+      "gpu_seconds": 1689.2946943939999,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/100m/C": {
+      "gpu_seconds": 1682.387395193,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/100m/D": {
+      "gpu_seconds": 1679.58240742,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/100m/E": {
+      "gpu_seconds": 995.820897783,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/25m/A": {
+      "gpu_seconds": 646.144114039,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/25m/B": {
+      "gpu_seconds": 646.20126456,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/25m/C": {
+      "gpu_seconds": 636.9097125,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/25m/D": {
+      "gpu_seconds": 636.836794567,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "authored-text/25m/E": {
+      "gpu_seconds": 458.71875722799996,
+      "loss_tokens": 306844742,
+      "optimizer_updates": 29232,
+      "runs": 6
+    },
+    "synthetic/100m/A": {
+      "gpu_seconds": 4736.688990004999,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/100m/B": {
+      "gpu_seconds": 4771.923655781,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/100m/C": {
+      "gpu_seconds": 4771.4133833199985,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/100m/D": {
+      "gpu_seconds": 4772.090697284,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/100m/E": {
+      "gpu_seconds": 3228.126752446001,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/25m/A": {
+      "gpu_seconds": 2028.05006308,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/25m/B": {
+      "gpu_seconds": 1900.320556316,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/25m/C": {
+      "gpu_seconds": 1933.4745896560007,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/25m/D": {
+      "gpu_seconds": 2006.8090503330002,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    },
+    "synthetic/25m/E": {
+      "gpu_seconds": 1699.89537126,
+      "loss_tokens": 272540928,
+      "optimizer_updates": 109560,
+      "runs": 6
+    }
+  },
+  "training_gpu_hours": 11.833966496841667,
+  "training_runs": 120,
+  "warmup_gpu_hours": 0.1486273947463889
+}

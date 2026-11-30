@@ -1,0 +1,204 @@
+{
+  "scope": "Read-only schedule audit of completed nominal word checkpoints from the still-running official BabyLM reference job.",
+  "reference_code_revision": "127d0a55def41e878afcfbd7dd85eb6732c2abdf",
+  "optimizer_steps_per_epoch": 17635,
+  "epochs_requested": 10,
+  "verified_milestones": {
+    "1M": {
+      "completed_updates": 177,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "f3d4994336cdf1612cb4143013cb6773d3f0b26895c9944b4066070112daa7b2",
+      "learning_rate_after_update": [
+        5.0198525241066365e-06,
+        5.0198525241066365e-06
+      ]
+    },
+    "2M": {
+      "completed_updates": 353,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "97c961e0bca08c2b6ec27a95478cdca393136a7988e7c4df0e8cf86471ed913e",
+      "learning_rate_after_update": [
+        1.0011344299489507e-05,
+        1.0011344299489507e-05
+      ]
+    },
+    "3M": {
+      "completed_updates": 530,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "4238317ed3b34f3dfbca8b6ccc33a88042a70aca0605ee2873a17fbfbf7231d8",
+      "learning_rate_after_update": [
+        1.5031196823596144e-05,
+        1.5031196823596144e-05
+      ]
+    },
+    "4M": {
+      "completed_updates": 706,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "02aac0338a2f9f4989131a9c7655bffa2faaaa793b2be312097b1616a30aa7a9",
+      "learning_rate_after_update": [
+        2.0022688598979014e-05,
+        2.0022688598979014e-05
+      ]
+    },
+    "5M": {
+      "completed_updates": 882,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "720add18b4f9df49c16a6c85cabe3b3d6ce4ee42d8f83662cf614b847162f3e8",
+      "learning_rate_after_update": [
+        2.5014180374361885e-05,
+        2.5014180374361885e-05
+      ]
+    },
+    "6M": {
+      "completed_updates": 1059,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "c6e18e8e39a9c32f1c28e99e68bb9dadcc05107b0da67cef1c5394917948b240",
+      "learning_rate_after_update": [
+        3.0034032898468523e-05,
+        3.0034032898468523e-05
+      ]
+    },
+    "7M": {
+      "completed_updates": 1235,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "a9599f41b32cf24b504bb87081ef5f14320b0082e94dd9e1b8b0fe33d5e8cb03",
+      "learning_rate_after_update": [
+        3.502552467385139e-05,
+        3.502552467385139e-05
+      ]
+    },
+    "8M": {
+      "completed_updates": 1411,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "5727e86e4713c1741090f3766944bf35786820885b988cfa714fef24b417849b",
+      "learning_rate_after_update": [
+        4.001701644923426e-05,
+        4.001701644923426e-05
+      ]
+    },
+    "9M": {
+      "completed_updates": 1588,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "716f1b7d93c0e58149ce99d1db21e32240ec780b9d61d852bee3b77fce049e0e",
+      "learning_rate_after_update": [
+        4.50368689733409e-05,
+        4.50368689733409e-05
+      ]
+    },
+    "10M": {
+      "completed_updates": 1764,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "252a07b9d86ee4eedc483de6d3fba82008fa8005fcd6b1ce9ceba0d877589776",
+      "learning_rate_after_update": [
+        4.9999999995952506e-05,
+        4.9999999995952506e-05
+      ]
+    },
+    "20M": {
+      "completed_updates": 3528,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "df0bfdbc4bd46294eb8c810587ceb2f7bfb897d7c8d03d8357af5d52f07529ba",
+      "learning_rate_after_update": [
+        4.998739221290333e-05,
+        4.998739221290333e-05
+      ]
+    },
+    "30M": {
+      "completed_updates": 5291,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "0707ba8e3e051d0493290ede7aee5f3b627c24964d3718492912a1fd2f98ea8d",
+      "learning_rate_after_update": [
+        4.9949638664116295e-05,
+        4.9949638664116295e-05
+      ]
+    },
+    "40M": {
+      "completed_updates": 7055,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "1b4adb9ff268a7369d1efff51723025fdf91bfae5052edc72f9ec5a2a4fba6ca",
+      "learning_rate_after_update": [
+        4.9886734560396284e-05,
+        4.9886734560396284e-05
+      ]
+    },
+    "50M": {
+      "completed_updates": 8818,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "4a16dab055b205b7d0bc02d39dbab07cb380f31afe9e6ae61dc3dc3dd07b8c3a",
+      "learning_rate_after_update": [
+        4.979881451843973e-05,
+        4.979881451843973e-05
+      ]
+    },
+    "60M": {
+      "completed_updates": 10582,
+      "state_sizes_bytes": {
+        "latest_student": 393758285,
+        "latest_optimizer": 787530201,
+        "latest_scheduler": 1507
+      },
+      "scheduler_sha256": "3d8e41794fb05f4f73172afaafc81343699e655be7545e6c8baea279364c96aa",
+      "learning_rate_after_update": [
+        4.968586738522263e-05,
+        4.968586738522263e-05
+      ]
+    }
+  },
+  "final_reference_gate_pending": true
+}

@@ -1,0 +1,12 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 72801,
+  "marginal_pair_effect": 0.446875,
+  "motifs": 4,
+  "pairs": 320,
+  "staged_scores_sha256": "3b388260ea65ce0640bf5d1eea54701da49274023f79c30058e0db4cd9fc4a0d",
+  "whole_motif_95_interval_conditional_on_checkpoint": [
+    0.3883495145631068,
+    0.5270655270655271
+  ]
+}

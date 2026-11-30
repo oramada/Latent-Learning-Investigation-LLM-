@@ -1,0 +1,74 @@
+{
+  "authored-text/2731": {
+    "actual_loss_tokens": 27946865,
+    "annotation_tokens": 11820000,
+    "initialized": "3410f9d0b3237f294a9ec703a218a6a42086441cb5ec22652964e6dc2f35dda7",
+    "matched_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "optimizer_updates": 2332,
+    "shared_primitive_examples": 103584,
+    "shared_primitive_loss_tokens": 4246865,
+    "source_order": "964cc39bb69a284d5e872fb39fed01a882c8ab9f15c0ac1fc0e31a0682ea61d1",
+    "source_tokens": 11280000,
+    "truncations": 0
+  },
+  "authored-text/4817": {
+    "actual_loss_tokens": 27947131,
+    "annotation_tokens": 11820000,
+    "initialized": "25efb6960c9c4301a1122fdbcc361934e5e983fc42ca159948a62e6d3beff4ec",
+    "matched_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "optimizer_updates": 2332,
+    "shared_primitive_examples": 103584,
+    "shared_primitive_loss_tokens": 4247131,
+    "source_order": "957794d3a4621e91d5379ec7579ed26300ab7312492679da297e1ec348c203c4",
+    "source_tokens": 11280000,
+    "truncations": 0
+  },
+  "synthetic/2731": {
+    "actual_loss_tokens": 25592751,
+    "annotation_tokens": 11820000,
+    "initialized": "3410f9d0b3237f294a9ec703a218a6a42086441cb5ec22652964e6dc2f35dda7",
+    "matched_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "optimizer_updates": 2332,
+    "shared_primitive_examples": 103584,
+    "shared_primitive_loss_tokens": 3452751,
+    "source_order": "360604cbf2d48a381773ad04bca270e7f2b8e6923e7600880a1ba4b0e4af9cf3",
+    "source_tokens": 9720000,
+    "truncations": 0
+  },
+  "synthetic/4817": {
+    "actual_loss_tokens": 25592917,
+    "annotation_tokens": 11820000,
+    "initialized": "25efb6960c9c4301a1122fdbcc361934e5e983fc42ca159948a62e6d3beff4ec",
+    "matched_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "optimizer_updates": 2332,
+    "shared_primitive_examples": 103584,
+    "shared_primitive_loss_tokens": 3452917,
+    "source_order": "99f370ad1531b29912749010ba89d80e1f312305ed33e8698c1cb2d646ab2581",
+    "source_tokens": 9720000,
+    "truncations": 0
+  }
+}

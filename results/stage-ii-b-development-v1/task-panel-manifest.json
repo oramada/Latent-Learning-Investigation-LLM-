@@ -1,0 +1,13 @@
+{
+  "scope": "independently constructed development task panel",
+  "seed": 950284,
+  "families": [
+    "gear-transmission",
+    "hydraulic-relay",
+    "optical-attenuation"
+  ],
+  "groups_per_family": 96,
+  "records": 1440,
+  "group_structure": "one primitive question, one composition question, and three counterfactual uses of the same unchanged starting configuration and change descriptions",
+  "sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65"
+}

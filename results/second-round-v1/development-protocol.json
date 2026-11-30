@@ -1,0 +1,56 @@
+{
+  "benchmark_sha256": {
+    "authored-text": "842dc126c6414b567d025dbfd64fee88c4c000fdcdcc8e3cc503cc3bb5b83ecb",
+    "synthetic": "c065264cecda4cdc1294ddfafefe6571492beada5bfa7615886a4ec19e488177"
+  },
+  "compute_order_sha256": "215d04ee6e48f339779d8038a961dd062c7f4c9cc38c4f5b4664eb1b1cd63431",
+  "confirmation_state": "held out, awaiting development gates and dated lock",
+  "dense_epochs": 8,
+  "dense_seed": 6319,
+  "development_bundles_sha256": {
+    "authored-text": "186ff5858ac5f2a191f33c5293268cddfe7e00c378d0ad63410fb34c3d4397d6",
+    "synthetic": "e8f6a3a46d63295a4eea8034cdd288f459fdd4cecac9604761b550b689f943e2"
+  },
+  "development_design": {
+    "all_five_arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "dense_is_an_independent_positive_control": true,
+    "fitting_labels_per_environment": 32,
+    "readout_draws": [
+      15577,
+      37289,
+      80173
+    ],
+    "training_planned_per_environment": 30000
+  },
+  "development_gates": {
+    "one_step_accuracy": 0.8,
+    "pair_accuracy": 0.25,
+    "shortcut_advantage": 0.1,
+    "strict_diagnosis_group_accuracy": 0.15
+  },
+  "first_round_report_sha256": "dda1d25d43adbfc68050b4f80499d10c513fb415222d4440c3402d7b27ddc4a5",
+  "implementation_sha256": {
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "0c1b03cb4a58413b541de83dfd9f81db93428a381ae7e0c9affd6c802f56f05a",
+    "second_round_modal.py": "ec0e419a891bcadd3d35b1fbedceb9c2690f2c6955a4a831f25080ef923ba2c9",
+    "second_round_train.py": "3b421fa8d423e1a9e3aa5aa12bbbb5cf7a939ec910bc0a52d660180a313832fc",
+    "synthetic.py": "fedc9cc57842bbf0104bd9f6091cf5ae75af967874add0c93197d2350977bbfb",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "paired_pilot_seeds": [
+    2731,
+    4817
+  ],
+  "pilot_epochs": 4,
+  "scope": "Locked development benchmark and dense-control pilot, with confirmation examples kept off the training workers."
+}

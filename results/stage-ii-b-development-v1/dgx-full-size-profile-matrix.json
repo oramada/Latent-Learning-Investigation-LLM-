@@ -1,0 +1,1274 @@
+{
+  "scope": "First full-size CUDA profile matrix on the GB10, using short runs on fixed real-text microbatches while the upstream reference was active",
+  "original_completed_profiles": 17,
+  "matched_pairs": {
+    "bert-O-129-256": {
+      "base_tokens_per_second": 1714.2998517637707,
+      "hybrid_tokens_per_second": 1348.0130560838468,
+      "hybrid_to_base_dense_forward_backward": 1.0304742991788116,
+      "eligible_views": 1
+    },
+    "bert-T-257-384": {
+      "base_tokens_per_second": 2768.80552541738,
+      "hybrid_tokens_per_second": 2095.8371983552806,
+      "hybrid_to_base_dense_forward_backward": 1.7124063685458593,
+      "eligible_views": 2
+    },
+    "bert-T-385-512": {
+      "base_tokens_per_second": 3644.3153305059486,
+      "hybrid_tokens_per_second": 2853.338831828235,
+      "hybrid_to_base_dense_forward_backward": 1.704449551061503,
+      "eligible_views": 2
+    },
+    "gpt2-T-257-384": {
+      "base_tokens_per_second": 3276.513647552543,
+      "hybrid_tokens_per_second": 2905.210209946469,
+      "hybrid_to_base_dense_forward_backward": 1.012811708621616,
+      "eligible_views": 2
+    },
+    "gpt2-T-385-512": {
+      "base_tokens_per_second": 4036.254732130542,
+      "hybrid_tokens_per_second": 3747.025523664078,
+      "hybrid_to_base_dense_forward_backward": 1.0087938730278552,
+      "eligible_views": 2
+    },
+    "smollm2-O-129-256": {
+      "base_tokens_per_second": 1772.3294292419575,
+      "hybrid_tokens_per_second": 1457.11593962828,
+      "hybrid_to_base_dense_forward_backward": 1.0103524089998415,
+      "eligible_views": 1
+    },
+    "smollm2-T-257-384": {
+      "base_tokens_per_second": 2751.0606465547885,
+      "hybrid_tokens_per_second": 2346.9387678741427,
+      "hybrid_to_base_dense_forward_backward": 1.0130010703099273,
+      "eligible_views": 2
+    },
+    "smollm2-T-385-512": {
+      "base_tokens_per_second": 3382.5401782347776,
+      "hybrid_tokens_per_second": 3102.9638883252674,
+      "hybrid_to_base_dense_forward_backward": 1.0087952243712563,
+      "eligible_views": 2
+    },
+    "gpt2-O-129-256": {
+      "base_tokens_per_second": 2149.598232157861,
+      "hybrid_tokens_per_second": 1720.081704831348,
+      "hybrid_to_base_dense_forward_backward": 1.0100699677963951,
+      "eligible_views": 1
+    }
+  },
+  "max_dense_total_relative_error": 0.02048580750024906,
+  "first_failure": {
+    "cell": "gpt2-O-129-256-hybrid",
+    "reason": "the selected batch had no eligible latent targets",
+    "log_sha256": "2c4f6dc543364b58c7b32f3503c72b0a6b4d183979c87f1410f653ddb5ef7e43",
+    "fixed_selector_pair_queued": true
+  },
+  "raw_profiles": {
+    "bert-O-129-256-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "O",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 54,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 90756384768,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 181512769536
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1676982357,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.006628597021610122,
+      "counted_operations_by_operator": {
+        "aten.addmm": 87122774016,
+        "aten._scaled_dot_product_efficient_attention": 3633610752,
+        "aten.mm": 174245548032,
+        "aten._scaled_dot_product_efficient_attention_backward": 9084026880
+      },
+      "counted_flops": {
+        "base_forward": 90756384768,
+        "additional_forward": 0,
+        "backward": 183329574912,
+        "total_forward_backward": 274085959680
+      },
+      "measured_update_seconds": [
+        0.22189516527578235,
+        0.22544561699032784,
+        0.23016382614150643,
+        0.2271316978149116,
+        0.22633146680891514
+      ],
+      "median_tokens_per_second": 1714.2998517637707,
+      "peak_allocated_bytes": 2002112512,
+      "peak_reserved_bytes": 2321547264,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "bert-O-129-256-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "O",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 54,
+      "ema_forward_tokens": 16,
+      "encoder_prefix_length": 11,
+      "estimated_dense_operations": {
+        "base_forward": 90756384768,
+        "prefix_forward": 1873022976,
+        "target_forward": 2727739392,
+        "predictor_forward": 1179648,
+        "backward": 185261174784
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1687061589,
+        "ema_arithmetic": 294703104
+      },
+      "relative_dense_total_difference": -0.0064404654758881555,
+      "counted_operations_by_operator": {
+        "aten.addmm": 91710818304,
+        "aten._scaled_dot_product_efficient_attention": 3633610752,
+        "aten._scaled_dot_product_flash_attention": 13897728,
+        "aten.mm": 177985032192,
+        "aten._scaled_dot_product_flash_attention_backward": 11151360,
+        "aten._scaled_dot_product_efficient_attention_backward": 9084026880
+      },
+      "counted_flops": {
+        "base_forward": 90756384768,
+        "additional_forward": 4601942016,
+        "backward": 187080210432,
+        "total_forward_backward": 282438537216
+      },
+      "measured_update_seconds": [
+        0.2878310400992632,
+        0.2879835069179535,
+        0.2746391771361232,
+        0.28793182503432035,
+        0.28541471203789115
+      ],
+      "median_tokens_per_second": 1348.0130560838468,
+      "peak_allocated_bytes": 2407321088,
+      "peak_reserved_bytes": 2772434944,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "bert-T-257-384-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 657,
+      "scored_targets": 92,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 141954232320,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 283908464640
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1676982357,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.00990755378126161,
+      "counted_operations_by_operator": {
+        "aten.addmm": 133431275520,
+        "aten._scaled_dot_product_efficient_attention": 8522956800,
+        "aten.mm": 266862551040,
+        "aten._scaled_dot_product_efficient_attention_backward": 21307392000
+      },
+      "counted_flops": {
+        "base_forward": 141954232320,
+        "additional_forward": 0,
+        "backward": 288169943040,
+        "total_forward_backward": 430124175360
+      },
+      "measured_update_seconds": [
+        0.2577971778810024,
+        0.23682422516867518,
+        0.22456397209316492,
+        0.23728643776848912,
+        0.23871643701568246
+      ],
+      "median_tokens_per_second": 2768.80552541738,
+      "peak_allocated_bytes": 1999841792,
+      "peak_reserved_bytes": 2466250752,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "bert-T-257-384-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 657,
+      "scored_targets": 92,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 276,
+      "estimated_dense_operations": {
+        "base_forward": 141954232320,
+        "prefix_forward": 99384164352,
+        "target_forward": 5455478784,
+        "predictor_forward": 2359296,
+        "backward": 482681511936
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1687061589,
+        "ema_arithmetic": 294703104
+      },
+      "relative_dense_total_difference": -0.009598337708208352,
+      "counted_operations_by_operator": {
+        "aten.addmm": 232638099456,
+        "aten._scaled_dot_product_efficient_attention": 14139260928,
+        "aten._scaled_dot_product_flash_attention": 18874368,
+        "aten.mm": 454402990080,
+        "aten._scaled_dot_product_efficient_attention_backward": 35348152320
+      },
+      "counted_flops": {
+        "base_forward": 141954232320,
+        "additional_forward": 104842002432,
+        "backward": 489751142400,
+        "total_forward_backward": 736547377152
+      },
+      "measured_update_seconds": [
+        0.32423857785761356,
+        0.31019844906404614,
+        0.3134785471484065,
+        0.3077355748973787,
+        0.31617974303662777
+      ],
+      "median_tokens_per_second": 2095.8371983552806,
+      "peak_allocated_bytes": 2507005440,
+      "peak_reserved_bytes": 2963275776,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "bert-T-385-512-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 139,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 205823794176,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 411647588352
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1676982357,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.013624421988854033,
+      "counted_operations_by_operator": {
+        "aten.addmm": 188766010368,
+        "aten._scaled_dot_product_efficient_attention": 17057783808,
+        "aten.mm": 377532020736,
+        "aten._scaled_dot_product_efficient_attention_backward": 42644459520
+      },
+      "counted_flops": {
+        "base_forward": 205823794176,
+        "additional_forward": 0,
+        "backward": 420176480256,
+        "total_forward_backward": 626000274432
+      },
+      "measured_update_seconds": [
+        0.3485922971740365,
+        0.2627825038507581,
+        0.26040556700900197,
+        0.25870497478172183,
+        0.24648915184661746
+      ],
+      "median_tokens_per_second": 3644.3153305059486,
+      "peak_allocated_bytes": 2068229120,
+      "peak_reserved_bytes": 2432696320,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "bert-T-385-512-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "bert",
+      "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 139,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 389,
+      "estimated_dense_operations": {
+        "base_forward": 205823794176,
+        "prefix_forward": 143314919424,
+        "target_forward": 5455478784,
+        "predictor_forward": 2359296,
+        "backward": 698282145792
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1687061589,
+        "ema_arithmetic": 294703104
+      },
+      "relative_dense_total_difference": -0.013221533127646729,
+      "counted_operations_by_operator": {
+        "aten.addmm": 326363298816,
+        "aten._scaled_dot_product_efficient_attention": 28214378496,
+        "aten._scaled_dot_product_flash_attention": 18874368,
+        "aten.mm": 641853388800,
+        "aten._scaled_dot_product_efficient_attention_backward": 70535946240
+      },
+      "counted_flops": {
+        "base_forward": 205823794176,
+        "additional_forward": 148772757504,
+        "backward": 712389335040,
+        "total_forward_backward": 1066985886720
+      },
+      "measured_update_seconds": [
+        0.3895401060581207,
+        0.3325928170233965,
+        0.3385416781529784,
+        0.3284196713939309,
+        0.33235327899456024
+      ],
+      "median_tokens_per_second": 2853.338831828235,
+      "peak_allocated_bytes": 2684021248,
+      "peak_reserved_bytes": 2881486848,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "gpt2-O-129-256-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "O",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        222,
+        202
+      ],
+      "emitted_tokens": 424,
+      "scored_targets": 422,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 89809873920,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 179619747840
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1673296128,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.0066381815587711855,
+      "counted_operations_by_operator": {
+        "aten.addmm": 75082235904,
+        "aten._scaled_dot_product_efficient_attention": 3600949248,
+        "aten.mm": 183544538112,
+        "aten._scaled_dot_product_efficient_attention_backward": 9002373120
+      },
+      "counted_flops": {
+        "base_forward": 89809873920,
+        "additional_forward": 0,
+        "backward": 181420222464,
+        "total_forward_backward": 271230096384
+      },
+      "measured_update_seconds": [
+        0.17708345083519816,
+        0.17647525295615196,
+        0.1777549609541893,
+        0.17964162165299058,
+        0.17727628536522388
+      ],
+      "median_tokens_per_second": 2391.7468663475033,
+      "peak_allocated_bytes": 2013277184,
+      "peak_reserved_bytes": 2342518784,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "gpt2-T-257-384-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "emitted_tokens": 657,
+      "scored_targets": 655,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 140711924736,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 281423849472
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1673296128,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.009936031302895078,
+      "counted_operations_by_operator": {
+        "aten.addmm": 115171393536,
+        "aten._scaled_dot_product_efficient_attention": 8472895488,
+        "aten.mm": 281545694208,
+        "aten._scaled_dot_product_efficient_attention_backward": 21182238720
+      },
+      "counted_flops": {
+        "base_forward": 140711924736,
+        "additional_forward": 0,
+        "backward": 285660297216,
+        "total_forward_backward": 426372221952
+      },
+      "measured_update_seconds": [
+        0.2076523406431079,
+        0.20575321558862925,
+        0.2005180111154914,
+        0.1896286797709763,
+        0.20022722287103534
+      ],
+      "median_tokens_per_second": 3276.513647552543,
+      "peak_allocated_bytes": 2103360512,
+      "peak_reserved_bytes": 2413821952,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "gpt2-T-257-384-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "emitted_tokens": 657,
+      "scored_targets": 655,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 140711924736,
+        "prefix_forward": 0,
+        "target_forward": 5455478784,
+        "predictor_forward": 2359296,
+        "backward": 281428568064
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1683375360,
+        "ema_arithmetic": 295878144
+      },
+      "relative_dense_total_difference": -0.009810344033658042,
+      "counted_operations_by_operator": {
+        "aten.addmm": 120610357248,
+        "aten._scaled_dot_product_efficient_attention": 8491769856,
+        "aten.mm": 281550412800,
+        "aten._scaled_dot_product_efficient_attention_backward": 21182238720
+      },
+      "counted_flops": {
+        "base_forward": 140711924736,
+        "additional_forward": 5457838080,
+        "backward": 285665015808,
+        "total_forward_backward": 431834778624
+      },
+      "measured_update_seconds": [
+        0.22614542581140995,
+        0.22023826092481613,
+        0.2185475709848106,
+        0.2287062997929752,
+        0.2262529470026493
+      ],
+      "median_tokens_per_second": 2905.210209946469,
+      "peak_allocated_bytes": 2520000512,
+      "peak_reserved_bytes": 2845835264,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "gpt2-T-385-512-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 947,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 204228034560,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 408456069120
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1673296128,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.01367316854316662,
+      "counted_operations_by_operator": {
+        "aten.addmm": 163074539520,
+        "aten._scaled_dot_product_efficient_attention": 16986931200,
+        "aten.mm": 398648770560,
+        "aten._scaled_dot_product_efficient_attention_backward": 42467328000
+      },
+      "counted_flops": {
+        "base_forward": 204228034560,
+        "additional_forward": 0,
+        "backward": 416949534720,
+        "total_forward_backward": 621177569280
+      },
+      "measured_update_seconds": [
+        0.2351189563050866,
+        0.2282154280692339,
+        0.23620013566687703,
+        0.21752354130148888,
+        0.23522231681272388
+      ],
+      "median_tokens_per_second": 4036.254732130542,
+      "peak_allocated_bytes": 2446559744,
+      "peak_reserved_bytes": 2543845376,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "gpt2-T-385-512-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 947,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 204228034560,
+        "prefix_forward": 0,
+        "target_forward": 5455478784,
+        "predictor_forward": 2359296,
+        "backward": 408460787712
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1683375360,
+        "ema_arithmetic": 295878144
+      },
+      "relative_dense_total_difference": -0.013553976593976669,
+      "counted_operations_by_operator": {
+        "aten.addmm": 168513503232,
+        "aten._scaled_dot_product_efficient_attention": 17005805568,
+        "aten.mm": 398653489152,
+        "aten._scaled_dot_product_efficient_attention_backward": 42467328000
+      },
+      "counted_flops": {
+        "base_forward": 204228034560,
+        "additional_forward": 5457838080,
+        "backward": 416954253312,
+        "total_forward_backward": 626640125952
+      },
+      "measured_update_seconds": [
+        0.28212670516222715,
+        0.2532675568945706,
+        0.2404184159822762,
+        0.25348199205473065,
+        0.24995379522442818
+      ],
+      "median_tokens_per_second": 3747.025523664078,
+      "peak_allocated_bytes": 2851196416,
+      "peak_reserved_bytes": 2967470080,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-O-129-256-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "O",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 386,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 108949591296,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 217899182592
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1965939840,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.010223052029111848,
+      "counted_operations_by_operator": {
+        "aten.bmm": 14144,
+        "aten.mm": 306593434368,
+        "aten._scaled_dot_product_efficient_attention": 6751779840,
+        "aten._scaled_dot_product_efficient_attention_backward": 16879449600
+      },
+      "counted_flops": {
+        "base_forward": 108949605440,
+        "additional_forward": 0,
+        "backward": 221275072512,
+        "total_forward_backward": 330224677952
+      },
+      "measured_update_seconds": [
+        0.22885370068252087,
+        0.20535638509318233,
+        0.22011640993878245,
+        0.21689319284632802,
+        0.21892092609778047
+      ],
+      "median_tokens_per_second": 1772.3294292419575,
+      "peak_allocated_bytes": 2410799616,
+      "peak_reserved_bytes": 2747269120,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-O-129-256-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "O",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 386,
+      "ema_forward_tokens": 16,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 108949591296,
+        "prefix_forward": 0,
+        "target_forward": 3415375872,
+        "predictor_forward": 1081344,
+        "backward": 217901345280
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1975183488,
+        "ema_arithmetic": 347373696
+      },
+      "relative_dense_total_difference": -0.010118306284983104,
+      "counted_operations_by_operator": {
+        "aten.bmm": 15168,
+        "aten.mm": 309992983296,
+        "aten._scaled_dot_product_efficient_attention": 6769474560,
+        "aten.addmm": 1376256,
+        "aten._scaled_dot_product_efficient_attention_backward": 16879449600
+      },
+      "counted_flops": {
+        "base_forward": 108949605440,
+        "additional_forward": 3416458240,
+        "backward": 221277235200,
+        "total_forward_backward": 333643298880
+      },
+      "measured_update_seconds": [
+        0.27745661698281765,
+        0.25856922194361687,
+        0.26975052105262876,
+        0.2662794287316501,
+        0.2616564380005002
+      ],
+      "median_tokens_per_second": 1457.11593962828,
+      "peak_allocated_bytes": 2897445376,
+      "peak_reserved_bytes": 3256877056,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-T-257-384-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 657,
+      "scored_targets": 655,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 172651647744,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 345303295488
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1965939840,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.015104367420118631,
+      "counted_operations_by_operator": {
+        "aten.bmm": 21696,
+        "aten.mm": 470294906112,
+        "aten._scaled_dot_product_efficient_attention": 15886679040,
+        "aten._scaled_dot_product_efficient_attention_backward": 39716697600
+      },
+      "counted_flops": {
+        "base_forward": 172651669440,
+        "additional_forward": 0,
+        "backward": 353246635008,
+        "total_forward_backward": 525898304448
+      },
+      "measured_update_seconds": [
+        0.2610138840973377,
+        0.23691862588748336,
+        0.2335015507414937,
+        0.23881698166951537,
+        0.24173733219504356
+      ],
+      "median_tokens_per_second": 2751.0606465547885,
+      "peak_allocated_bytes": 2475371008,
+      "peak_reserved_bytes": 2877292544,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-T-257-384-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        257,
+        384
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:12440-12447:0"
+      ],
+      "batch_lengths": [
+        340,
+        317
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 657,
+      "scored_targets": 655,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 172651647744,
+        "prefix_forward": 0,
+        "target_forward": 6830751744,
+        "predictor_forward": 2162688,
+        "backward": 345307620864
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1975183488,
+        "ema_arithmetic": 347373696
+      },
+      "relative_dense_total_difference": -0.0149105166914009,
+      "counted_operations_by_operator": {
+        "aten.bmm": 22720,
+        "aten.mm": 477094003968,
+        "aten._scaled_dot_product_efficient_attention": 15922068480,
+        "aten.addmm": 2752512,
+        "aten._scaled_dot_product_efficient_attention_backward": 39716697600
+      },
+      "counted_flops": {
+        "base_forward": 172651669440,
+        "additional_forward": 6832915456,
+        "backward": 353250960384,
+        "total_forward_backward": 532735545280
+      },
+      "measured_update_seconds": [
+        0.29936723597347736,
+        0.28040198469534516,
+        0.2799391313455999,
+        0.26817208202555776,
+        0.27756504295393825
+      ],
+      "median_tokens_per_second": 2346.9387678741427,
+      "peak_allocated_bytes": 2957004800,
+      "peak_reserved_bytes": 3292528640,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-T-385-512-base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "T",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 947,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 253818593280,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 507637186560
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1965939840,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.02048580750024906,
+      "counted_operations_by_operator": {
+        "aten.bmm": 30720,
+        "aten.mm": 665904291840,
+        "aten._scaled_dot_product_efficient_attention": 31850496000,
+        "aten._scaled_dot_product_efficient_attention_backward": 79626240000
+      },
+      "counted_flops": {
+        "base_forward": 253818624000,
+        "additional_forward": 0,
+        "backward": 523562434560,
+        "total_forward_backward": 777381058560
+      },
+      "measured_update_seconds": [
+        0.35322718136012554,
+        0.2804216928780079,
+        0.28549605002626777,
+        0.2684779376722872,
+        0.28055838216096163
+      ],
+      "median_tokens_per_second": 3382.5401782347776,
+      "peak_allocated_bytes": 2838317568,
+      "peak_reserved_bytes": 2917138432,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "smollm2-T-385-512-hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "smollm2",
+      "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "policy": "T",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        385,
+        512
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:4248-4255:0",
+        "bnc_spoken.train.txt:10392-10399:0"
+      ],
+      "batch_lengths": [
+        481,
+        468
+      ],
+      "eligible_view_count": 2,
+      "emitted_tokens": 949,
+      "scored_targets": 947,
+      "ema_forward_tokens": 32,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 253818593280,
+        "prefix_forward": 0,
+        "target_forward": 6830751744,
+        "predictor_forward": 2162688,
+        "backward": 507641511936
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1975183488,
+        "ema_arithmetic": 347373696
+      },
+      "relative_dense_total_difference": -0.020307202415892078,
+      "counted_operations_by_operator": {
+        "aten.bmm": 31744,
+        "aten.mm": 672703389696,
+        "aten._scaled_dot_product_efficient_attention": 31885885440,
+        "aten.addmm": 2752512,
+        "aten._scaled_dot_product_efficient_attention_backward": 79626240000
+      },
+      "counted_flops": {
+        "base_forward": 253818624000,
+        "additional_forward": 6832915456,
+        "backward": 523566759936,
+        "total_forward_backward": 784218299392
+      },
+      "measured_update_seconds": [
+        0.4149456690065563,
+        0.29532504407688975,
+        0.31241669226437807,
+        0.3058366240002215,
+        0.2985196360386908
+      ],
+      "median_tokens_per_second": 3102.9638883252674,
+      "peak_allocated_bytes": 3323383808,
+      "peak_reserved_bytes": 3397386240,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    }
+  },
+  "ordinary_gpt2_retest": {
+    "base": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "O",
+      "hybrid": false,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 386,
+      "ema_forward_tokens": 0,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 89809873920,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 179619747840
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1673296128,
+        "ema_arithmetic": 0
+      },
+      "relative_dense_total_difference": -0.0066381815587711855,
+      "counted_operations_by_operator": {
+        "aten.addmm": 75082235904,
+        "aten._scaled_dot_product_efficient_attention": 3600949248,
+        "aten.mm": 183544538112,
+        "aten._scaled_dot_product_efficient_attention_backward": 9002373120
+      },
+      "counted_flops": {
+        "base_forward": 89809873920,
+        "additional_forward": 0,
+        "backward": 181420222464,
+        "total_forward_backward": 271230096384
+      },
+      "measured_update_seconds": [
+        0.18440094869583845,
+        0.17112643085420132,
+        0.18049884587526321,
+        0.18250712333247066,
+        0.1791944159194827
+      ],
+      "median_tokens_per_second": 2149.598232157861,
+      "peak_allocated_bytes": 2013279232,
+      "peak_reserved_bytes": 2342518784,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    },
+    "hybrid": {
+      "scope": "engineering profile on a fixed real-text batch",
+      "architecture": "gpt2",
+      "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+      "policy": "O",
+      "hybrid": true,
+      "reduced_shape": false,
+      "attention_implementation": "sdpa",
+      "device": "NVIDIA GB10",
+      "context_bucket": [
+        129,
+        256
+      ],
+      "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+      "example_ids": [
+        "bnc_spoken.train.txt:1176-1183:0",
+        "bnc_spoken.train.txt:40088-40095:0"
+      ],
+      "batch_lengths": [
+        222,
+        166
+      ],
+      "eligible_view_count": 1,
+      "emitted_tokens": 388,
+      "scored_targets": 386,
+      "ema_forward_tokens": 16,
+      "encoder_prefix_length": 0,
+      "estimated_dense_operations": {
+        "base_forward": 89809873920,
+        "prefix_forward": 0,
+        "target_forward": 2727739392,
+        "predictor_forward": 1179648,
+        "backward": 179622107136
+      },
+      "estimated_step_arithmetic": {
+        "optimizer_arithmetic": 1683375360,
+        "ema_arithmetic": 295878144
+      },
+      "relative_dense_total_difference": -0.006572001713161794,
+      "counted_operations_by_operator": {
+        "aten.addmm": 77801717760,
+        "aten._scaled_dot_product_efficient_attention": 3610386432,
+        "aten.mm": 183546897408,
+        "aten._scaled_dot_product_efficient_attention_backward": 9002373120
+      },
+      "counted_flops": {
+        "base_forward": 89809873920,
+        "additional_forward": 2728919040,
+        "backward": 181422581760,
+        "total_forward_backward": 273961374720
+      },
+      "measured_update_seconds": [
+        0.22552098287269473,
+        0.23324011685326695,
+        0.22557068010792136,
+        0.2165488600730896,
+        0.22630671923980117
+      ],
+      "median_tokens_per_second": 1720.081704831348,
+      "peak_allocated_bytes": 2432866304,
+      "peak_reserved_bytes": 2829058048,
+      "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+    }
+  },
+  "complete_matched_pairs": 9,
+  "total_successful_profiles": 19
+}

@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "E",
+    "A"
+  ],
+  "benchmark_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 12819,
+  "coverage": 0.95,
+  "endpoints": {
+    "composition": {
+      "by_seed": {
+        "2731": -0.00625,
+        "4817": 0.034375
+      },
+      "conditional_motif_bootstrap_interval": [
+        -0.023148148148148147,
+        0.05555555555555555
+      ],
+      "groups": 320,
+      "motifs": 8,
+      "paired_sd": 0.028726212985703495,
+      "point_estimate": 0.014062500000000002,
+      "seed_t_interval": [
+        -0.24403228370354849,
+        0.27215728370354847
+      ]
+    },
+    "diagnosis": {
+      "by_seed": {
+        "2731": -0.08854166666666667,
+        "4817": 0.005208333333333332
+      },
+      "conditional_motif_bootstrap_interval": [
+        -0.06338028169014084,
+        -0.011111111111111112
+      ],
+      "groups": 64,
+      "motifs": 8,
+      "paired_sd": 0.06629126073623884,
+      "point_estimate": -0.04166666666666667,
+      "seed_t_interval": [
+        -0.6372700136748555,
+        0.5539366803415222
+      ]
+    }
+  },
+  "environment": "authored-text",
+  "input_hashes": {
+    "A-2731": {
+      "predictions_sha256": "2744856ecce5a3d9cbe00985be1d1bf21ead798df6510b207b7c541bc71390e8",
+      "run_sha256": "8496a4c8aa220bc2f16f17e00a88323bf09d153b97727a1d3faf0848fde8ec06"
+    },
+    "A-4817": {
+      "predictions_sha256": "1d519a594d80aef25fdc0a7ac7396a0ead8a5539528fe150bce12e95b22cddf2",
+      "run_sha256": "a527e4c3894b6e47a8c0a377c4c5c28791bba34658003baa969da024b15f4b03"
+    },
+    "E-2731": {
+      "predictions_sha256": "0fd259efbbd3539a1f333d9f68bc7761d60fa4a6ad8defaf7a8971261a824817",
+      "run_sha256": "44a2767391c29245470f70b9fdb8e5aaf9b21ada0f9679bf8c54a646600c3022"
+    },
+    "E-4817": {
+      "predictions_sha256": "85941c56a82d43318fa115a583d982b4dc1b13796dcc508b8d4a6c2ddb94db1e",
+      "run_sha256": "a8b870544bc651aabe7df0dcfb96bccdf5caa25af6ce874104784afb06a4cb32"
+    }
+  },
+  "phase": "development",
+  "uncertainty": "paired t interval across training seeds and separate paired whole-motif bootstrap with training seeds fixed"
+}

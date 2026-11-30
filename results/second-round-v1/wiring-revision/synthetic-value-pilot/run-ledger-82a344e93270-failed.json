@@ -1,0 +1,22 @@
+{
+  "A-2731": {
+    "call_id": "fc-01M8MTCCHVB46KS3NQYZF0QS1E",
+    "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+    "state": "dispatched"
+  },
+  "A-4817": {
+    "call_id": "fc-01M8MTCCTM3ZKXQWQYN441BP5T",
+    "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+    "state": "dispatched"
+  },
+  "E-2731": {
+    "call_id": "fc-01M8MTCCP495VHD7FPNH20Y3TK",
+    "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+    "state": "dispatched"
+  },
+  "E-4817": {
+    "call_id": "fc-01M8MTCCZJJ778D3ZCSG2MG1RS",
+    "monitor_error": "AttributeError(\"'list' object has no attribute 'choices'\")",
+    "state": "dispatched"
+  }
+}

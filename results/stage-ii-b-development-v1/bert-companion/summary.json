@@ -1,0 +1,186 @@
+{
+  "scope": "One locked Stage II-B BERT development block.",
+  "grid_result_sha256": "14e845b1a8d8c81ab7cacc701ae002aacfb368a8a6f3561851f47ab45a6c15c4",
+  "cells": {
+    "O-ntp": {
+      "state": "evaluated",
+      "run_sha256": "cb814fe44b9d8824f95fe9544da35bee8dc268661a495112d5fe4e364be02f1a",
+      "resource_units": {
+        "emitted_tokens": 99999917,
+        "source_tokens": 98531305,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 14777394,
+        "padded_forward_positions": 100389792,
+        "examples": 734306,
+        "eligible_views": 429474,
+        "source_views": 429474,
+        "record_views": 0,
+        "examples_without_views": 304832,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "report_sha256": {
+        "execution.log": "1304bbeee599ddd4eaee82e1abd18d3c0f8a5a221b4d0bcedbc7636d9f777147",
+        "language.json": "9bb803e99846e1bc1093944f94c3c186c0e05c28e29f780c92e0da0e0b882f36",
+        "numeric-gate.json": "b64118e574844559447ce5bfbeaa0a31cdcb47b17ad56eab3d00ff84e115220c",
+        "numeric.json": "44f11d3be97207a34c4e2f9341197ac83d34119d24abdeb18d8e90fde3a8e97b",
+        "routing-gate.json": "5265ca93d6bb680c82cf2106855b4ed8d834620e46ef2e0883258d84e3893430",
+        "routing.json": "5487b03f57faf22d1fa0622fa8a3cee9e4f0f8544b5515a64ba49c0a27361b66",
+        "source-checkpoint.json": "efa4a3e7dc73bdd4b59b819f46d3faa741f59c0649bdc677d5ba425e4031e55e"
+      },
+      "gate_passes": {
+        "numeric": false,
+        "routing": false
+      },
+      "initialization_sha256": "e78701d412133b99837a0bfc472e6c57b1682103591a46dd07729b4494664e4a",
+      "document_stream_sha256": "0ad89dde15c2b9bbacd4a749423b3006091e8cf9f5ff85d84fba810ae4e789b3",
+      "view_stream_sha256": "e14378e5ac75d419cbfe5139d8f88e874884eb4b8337f4ee09cc0b68db2834ff",
+      "masked_source_nll": 6.164726916803133,
+      "training_seconds": 19494.325787596405,
+      "terminal_device": "NVIDIA GB10",
+      "compact_artifact_sha256": {
+        "language.json": "9bb803e99846e1bc1093944f94c3c186c0e05c28e29f780c92e0da0e0b882f36",
+        "numeric-gate.json": "b64118e574844559447ce5bfbeaa0a31cdcb47b17ad56eab3d00ff84e115220c",
+        "routing-gate.json": "5265ca93d6bb680c82cf2106855b4ed8d834620e46ef2e0883258d84e3893430",
+        "source-checkpoint.json": "efa4a3e7dc73bdd4b59b819f46d3faa741f59c0649bdc677d5ba425e4031e55e",
+        "evaluation-manifest.json": "253d9466917e3586fdce2d850d1874c256a35ceb9553b7ca2db02e66244b14f1"
+      }
+    },
+    "O-hybrid": {
+      "state": "evaluated",
+      "run_sha256": "d5fce60ba6333c27a1dcdfd4c3ceb9fa8654e58ee956f1d24cabc7b3d00657ac",
+      "resource_units": {
+        "emitted_tokens": 99999917,
+        "source_tokens": 98531305,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 14777394,
+        "padded_forward_positions": 100389792,
+        "examples": 734306,
+        "eligible_views": 429474,
+        "source_views": 429474,
+        "record_views": 0,
+        "examples_without_views": 304832,
+        "ema_forward_tokens": 6871584,
+        "auxiliary_examples": 429474,
+        "encoder_prefix_positions": 62559403
+      },
+      "report_sha256": {
+        "execution.log": "7a17ede67169acf8f14077a227582f221a384b95e9ca8a18efafdbcc621cd8d1",
+        "language.json": "a93fe8787ef21cbbad0a1f988f220ab7c0646c7005c55a8ce75c40dcbd62d0fd",
+        "numeric-gate.json": "39ae79ed70694d300c637f1b84e8457325df9e5be115641c62b597cfe0e6b615",
+        "numeric.json": "1bc171ec8a954d20b70a28846da1b50ec9dafe0fe7ca079e4aa12b95ad8d9e01",
+        "routing-gate.json": "b84bde08f6e88ce957b0c0636366eca0b156e96517def6ba946bcf0a96a73702",
+        "routing.json": "3077055d1c811ad5a70aefb585a95dba4fb5705233807b052c25b78dfbba3275",
+        "source-checkpoint.json": "068e3c194fdefa2ffbb282ad3e50c41dfdea3804ca0126c15a616c7590eb0419"
+      },
+      "gate_passes": {
+        "numeric": false,
+        "routing": false
+      },
+      "initialization_sha256": "e78701d412133b99837a0bfc472e6c57b1682103591a46dd07729b4494664e4a",
+      "document_stream_sha256": "0ad89dde15c2b9bbacd4a749423b3006091e8cf9f5ff85d84fba810ae4e789b3",
+      "view_stream_sha256": "e14378e5ac75d419cbfe5139d8f88e874884eb4b8337f4ee09cc0b68db2834ff",
+      "masked_source_nll": 6.158868977782923,
+      "training_seconds": 13348.186368146,
+      "terminal_device": "NVIDIA H100 80GB HBM3",
+      "compact_artifact_sha256": {
+        "language.json": "a93fe8787ef21cbbad0a1f988f220ab7c0646c7005c55a8ce75c40dcbd62d0fd",
+        "numeric-gate.json": "39ae79ed70694d300c637f1b84e8457325df9e5be115641c62b597cfe0e6b615",
+        "routing-gate.json": "b84bde08f6e88ce957b0c0636366eca0b156e96517def6ba946bcf0a96a73702",
+        "source-checkpoint.json": "068e3c194fdefa2ffbb282ad3e50c41dfdea3804ca0126c15a616c7590eb0419",
+        "evaluation-manifest.json": "ac64d90154ea6369b294909bb923a0ab12898c93e9273a2179b73b1db7e12721"
+      }
+    },
+    "T-ntp": {
+      "state": "evaluated",
+      "run_sha256": "f7d139404a95f1bfeb0acc3b966d75486f722a7d3ecad431227a669a854f5421",
+      "resource_units": {
+        "emitted_tokens": 99999852,
+        "source_tokens": 36634409,
+        "auxiliary_tokens": 62819617,
+        "scored_tokens": 14051284,
+        "padded_forward_positions": 100741698,
+        "examples": 272913,
+        "eligible_views": 268874,
+        "source_views": 73176,
+        "record_views": 195698,
+        "examples_without_views": 4039,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "report_sha256": {
+        "execution.log": "90179080ca956957a8ad8a753ff1c36f40a025bf6c6a5ac30f962c9a4ccf3285",
+        "language.json": "cd6f33b7d8d25d20ab2f9f97b75855a725c1dccacce90d4c219484e2cba5fe7b",
+        "numeric-gate.json": "3bd8688fc1544ae21395b59b99cc39867f89606e1315248e097c742263fdf60a",
+        "numeric.json": "234127f8be757cdc6718030151e338ba7503f6aee4f5ec7ebe0d9087e860e42f",
+        "routing-gate.json": "fb3c2f68237a0c80f6a1c65968296f99e738409c47789591945bb7702f495dcd",
+        "routing.json": "2fc79c5478e689efd44e75c2271eb17cf26668b3f75f18c1e8420f10b634e189",
+        "source-checkpoint.json": "39bafa4f15ed91305cc8730b81e8bfdf582db42e988182ca1efe056686b9799c"
+      },
+      "gate_passes": {
+        "numeric": false,
+        "routing": false
+      },
+      "initialization_sha256": "e78701d412133b99837a0bfc472e6c57b1682103591a46dd07729b4494664e4a",
+      "document_stream_sha256": "c3a84dfb1e6f056b05c22b14ac2a6126ee34bd43e21c50afa2ddaa537d5596d2",
+      "view_stream_sha256": "72550a9480f1b348eeef1b59a85c919f5c4dddc944107177063ddcb98cdb3993",
+      "masked_source_nll": 6.623443822248267,
+      "training_seconds": 3035.3104169850003,
+      "terminal_device": "NVIDIA H100 80GB HBM3",
+      "compact_artifact_sha256": {
+        "language.json": "cd6f33b7d8d25d20ab2f9f97b75855a725c1dccacce90d4c219484e2cba5fe7b",
+        "numeric-gate.json": "3bd8688fc1544ae21395b59b99cc39867f89606e1315248e097c742263fdf60a",
+        "routing-gate.json": "fb3c2f68237a0c80f6a1c65968296f99e738409c47789591945bb7702f495dcd",
+        "source-checkpoint.json": "39bafa4f15ed91305cc8730b81e8bfdf582db42e988182ca1efe056686b9799c",
+        "evaluation-manifest.json": "5dc11fc34b352ca85c39797e7c351a059f1912d66b733e4eb023762e0f162552"
+      }
+    },
+    "T-hybrid": {
+      "state": "evaluated",
+      "run_sha256": "75b6a9b4d19d555a24f3404be5fd3c97b7ad62b9ab7041c31f4a256f8b9bb5b6",
+      "resource_units": {
+        "emitted_tokens": 99999852,
+        "source_tokens": 36634409,
+        "auxiliary_tokens": 62819617,
+        "scored_tokens": 14051284,
+        "padded_forward_positions": 100741698,
+        "examples": 272913,
+        "eligible_views": 268874,
+        "source_views": 73176,
+        "record_views": 195698,
+        "examples_without_views": 4039,
+        "ema_forward_tokens": 4301984,
+        "auxiliary_examples": 268874,
+        "encoder_prefix_positions": 83030713
+      },
+      "report_sha256": {
+        "execution.log": "142bbe2b427f6b0456aea672e97376ed7a76ebb18e77d6f0759bf6b745dd5006",
+        "language.json": "e7e3747bc197087a899286d6662821beca7ea560fc4d9d0ecaf4a1c2aa215e76",
+        "numeric-gate.json": "5cc9e707581e574da11855306aea6e203c58b79f8bcd2f958976afa983618d6f",
+        "numeric.json": "7bb9f62682c298dfd19634c98fa009806f4b1ae483f86126c2bb6b97f827de22",
+        "routing-gate.json": "2e0d3ee9b7f5c51d727c1e50478732e106a0bc8b8526071b1c3ba10e2208c71e",
+        "routing.json": "5a834ca2daca86d8cf26a684832701aa849098607f5b58200f912e5eb9dbbf70",
+        "source-checkpoint.json": "a52a7549bf77239432a9b8b9c3c79efc2da6e42c7d5eab243b7239b2a975852d"
+      },
+      "gate_passes": {
+        "numeric": false,
+        "routing": false
+      },
+      "initialization_sha256": "e78701d412133b99837a0bfc472e6c57b1682103591a46dd07729b4494664e4a",
+      "document_stream_sha256": "c3a84dfb1e6f056b05c22b14ac2a6126ee34bd43e21c50afa2ddaa537d5596d2",
+      "view_stream_sha256": "72550a9480f1b348eeef1b59a85c919f5c4dddc944107177063ddcb98cdb3993",
+      "masked_source_nll": 6.629474595052387,
+      "training_seconds": 4853.144612205,
+      "terminal_device": "NVIDIA H100 80GB HBM3",
+      "compact_artifact_sha256": {
+        "language.json": "e7e3747bc197087a899286d6662821beca7ea560fc4d9d0ecaf4a1c2aa215e76",
+        "numeric-gate.json": "5cc9e707581e574da11855306aea6e203c58b79f8bcd2f958976afa983618d6f",
+        "routing-gate.json": "2e0d3ee9b7f5c51d727c1e50478732e106a0bc8b8526071b1c3ba10e2208c71e",
+        "source-checkpoint.json": "a52a7549bf77239432a9b8b9c3c79efc2da6e42c7d5eab243b7239b2a975852d",
+        "evaluation-manifest.json": "6572efabc5566656a27a3bf3db4a034b491468afce73a9504265df5587b4e787"
+      }
+    }
+  }
+}

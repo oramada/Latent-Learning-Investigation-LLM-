@@ -1,0 +1,14 @@
+{
+  "source_checkpoint_sha256": "edee324c95a20b40dbe86630fa717b5333710fc035db733836d6ac20497d9afe",
+  "source_run_sha256": "cb814fe44b9d8824f95fe9544da35bee8dc268661a495112d5fe4e364be02f1a",
+  "model_sha256": "3d4cfd20d656e78b9d4843177ff8de17f760d1e3d4f2829277dec20ff7c60fdd",
+  "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+  "base_vocab_size": 16384,
+  "record_marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Whole-span shuffle across microbatches with exact CPU resume",
+  "restart_update": 2,
+  "complete_updates": 6,
+  "checked_fields": [
+    "step",
+    "model",
+    "latent",
+    "optimizer",
+    "scheduler",
+    "cpu_rng",
+    "units",
+    "operations",
+    "stream_sha256",
+    "view_stream_sha256",
+    "teacher_stream_sha256"
+  ],
+  "teacher_stream_sha256": "e35b1883be256af5a1e387fe7ca24514bf9d18fd7e7dcbef8480be55698b5baf"
+}

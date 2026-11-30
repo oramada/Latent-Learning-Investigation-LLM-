@@ -1,0 +1,35 @@
+{
+  "scope": "Ordinary GPT-2 from fresh weights, single-seed Stage II-B development calibration.",
+  "checkpoint": {
+    "file": "emitted-tokens-10000000.pt",
+    "step": 303,
+    "emitted_tokens": 9973132,
+    "progress_unit": "emitted_tokens",
+    "realized_budget": 9973132,
+    "requested_budget": 10000000
+  },
+  "source_nll": 5.335382993422072,
+  "task_gates": {
+    "numeric": false,
+    "routing": false
+  },
+  "public_fast_ewok": {
+    "emitted_tokens": 9973132,
+    "source_checkpoint_sha256": "d18393a576eea97614fb7f1ed84195230d70aa50aab2c6cc14425c3adad347ae",
+    "model_sha256": "55d12d379ae2b5c99d4f045eaa01fc22db74e0f96e064d30073ffa1ced16c2c0",
+    "official_report_sha256": "8c4076aed26c51af611d3a078898022483d3c6c4932f2627aae7b6c0203e08b8",
+    "predictions_sha256": "10c753ac883cc6b3d50de251e7880b11a90ab40c87961aa88498617cbfd6b2e8",
+    "wall_seconds": 66.9018196631223,
+    "accuracy_percent": 48.91
+  },
+  "archive_sha256": {
+    "source-checkpoint.json": "ca3d1e27d4363830d16ee4dea79412e303b0176e751be0d3fc34c6d44c062dc0",
+    "language.json": "48893601d69e134a9d3474939e93b70b984ee773c4e2fb6cf2e72923aafeca04",
+    "routing-scores.json.gz": "fd1182d555d9bea03ce0d9ffdfb6e246c9fae131b9d71ad14cc2192a98f7644b",
+    "routing-gate.json": "3afbf98fcc140823dd09da824e7ee2022a243460308cc8158ec2b1494d5339b1",
+    "numeric-scores.json.gz": "c03e71b20e4fe1d0ef8ea3b92cfbdcd717b6f9fb6f9f6f4564515cececa13000",
+    "numeric-gate.json": "bc4f6b9dc1c9698bfd0f766a6381d11133773359e194a5c5778af3d88d08d724",
+    "ewok-fast-report.txt": "8c4076aed26c51af611d3a078898022483d3c6c4932f2627aae7b6c0203e08b8",
+    "ewok-fast-predictions.json.gz": "55801ad47610664a6424ee36862b28fd08d04a560ff053c1e3cc35f6afcdf785"
+  }
+}

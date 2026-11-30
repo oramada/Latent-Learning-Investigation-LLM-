@@ -1,0 +1,97 @@
+{
+  "dense": {
+    "base_order_sha256": "9601b287dd21872145ff75ef4568d5cdcc9e6d4526ef5ce7def79d55da81c07a",
+    "epochs": [
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      },
+      {
+        "annotated_encounters": 9000,
+        "annotation_tokens": 621000,
+        "answer_only_encounters": 3000,
+        "scored_tokens": 1371000,
+        "source_tokens": 690000
+      }
+    ],
+    "optimizer_updates": 1716,
+    "shared_primitive_examples": 600,
+    "trace_encounters_by_example": {
+      "9": 12000
+    },
+    "truncations": 0
+  }
+}

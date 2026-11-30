@@ -1,0 +1,1760 @@
+{
+  "local-four-draws/block-0/brier": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "9c8e1c7031737b2ac79ec36c4e54316be7b1940525398f68b2ae91bf6966cc05",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 0,
+        "ema_forward_tokens": 0,
+        "train_seconds": 28.89408487221226,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.23474466800689697,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.20236806571483612,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.18997755646705627,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.20654425024986267,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.18532508611679077,
+            "ntp": null,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 52241920,
+        "trainable_parameters": 338120,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "c208e804e6f9d8f2bd7f46f274e312a5d74529de5e0fce15c5d4355067bb1626",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 0,
+        "ema_forward_tokens": 0,
+        "train_seconds": 24.246981876902282,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.053044356405735016,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 2.3051585529287877e-08,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 6.723678946940481e-09,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 1.654332663747482e-05,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 1.50085525092436e-05,
+            "ntp": null,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 52241920,
+        "trainable_parameters": 338120,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "4513/6561",
+        "1": "42641/52488",
+        "2": "24277/26244",
+        "4": "1"
+      },
+      {
+        "0": "1/2",
+        "1": "5/8",
+        "2": "3/4",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.19072630840555202,
+          0.18034373116081387,
+          0.18338930266370854,
+          0.1992650207752986
+        ],
+        "weighted_excess": 0.18843109075134326,
+        "unweighted_excess": 0.753724363005373,
+        "whole_summary_error": 0.9013671875,
+        "weighted_upper": 0.3061077932878912,
+        "unweighted_upper": 1.2244311731515647,
+        "whole_summary_upper": 0.960205538768274,
+        "zero_label_deficit_upper": 0.6122155865757823,
+        "positive_label_deficit_upper": 0.960205538768274
+      },
+      {
+        "coordinate_excess": [
+          5.7786794741101696e-05,
+          6.007200515737408e-06,
+          2.6385112188529597e-06,
+          1.3628504776435832e-05
+        ],
+        "weighted_excess": 2.0015252813031974e-05,
+        "unweighted_excess": 8.00610112521279e-05,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.11769671778936093,
+        "unweighted_upper": 0.4707868711574437,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.23539343557872186,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.4243631250607694,
+          0.42324589709373484
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.7728103246240886,
+          0.24623356541245928
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7851560036364343,
+          0.2338878864001136
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -0.960205538768274,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.501953125,
+        "second": 0.4931640625,
+        "reference": [
+          0.689453125,
+          0.5087890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.5087890625,
+          "uniform-random": 0.4833984375
+        },
+        "gap": 0.0087890625,
+        "interval": [
+          -0.11450574439350351,
+          0.13208386939350353
+        ]
+      },
+      "1": {
+        "first": 0.62890625,
+        "second": 0.62890625,
+        "reference": [
+          0.814453125,
+          0.62890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.62890625,
+          "uniform-random": 0.6044921875
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.7529296875,
+        "second": 0.7529296875,
+        "reference": [
+          0.927734375,
+          0.7529296875
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.7529296875,
+          "uniform-random": 0.7392578125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  },
+  "local-four-draws/block-0/brier-ntp": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier-ntp",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "e04ee92a097ca7ea83dccee26caaa3995b65775809beb1b1393d7c1d283fcf29",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 4300800,
+        "ema_forward_tokens": 0,
+        "train_seconds": 37.019330171868205,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.23474466800689697,
+            "ntp": 3.1630008220672607,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.20249134302139282,
+            "ntp": 0.6611770987510681,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.18973183631896973,
+            "ntp": 0.6532411575317383,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.20683950185775757,
+            "ntp": 0.6579939723014832,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.18521571159362793,
+            "ntp": 0.6538492441177368,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 55080448,
+        "trainable_parameters": 338120,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier-ntp",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "c519110943a0fac25f15c291fb5e0d6e4267b37086c75559ec9ce5e66c8694f0",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 4300800,
+        "ema_forward_tokens": 0,
+        "train_seconds": 38.60010816063732,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.053044356405735016,
+            "ntp": 3.1475656032562256,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 1.3496114661393221e-06,
+            "ntp": 0.662110447883606,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 5.679031573890825e-07,
+            "ntp": 0.6535416841506958,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 3.5700799116966664e-07,
+            "ntp": 0.6575610041618347,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 1.8126469285562052e-06,
+            "ntp": 0.6541250944137573,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 55080448,
+        "trainable_parameters": 338120,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "4513/6561",
+        "1": "42641/52488",
+        "2": "24277/26244",
+        "4": "1"
+      },
+      {
+        "0": "1/2",
+        "1": "5/8",
+        "2": "3/4",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.19042171882001654,
+          0.1803308306287223,
+          0.1833550011619817,
+          0.19921861166455526
+        ],
+        "weighted_excess": 0.18833154056881896,
+        "unweighted_excess": 0.7533261622752758,
+        "whole_summary_error": 0.9013671875,
+        "weighted_upper": 0.30600824310536684,
+        "unweighted_upper": 1.2240329724214674,
+        "whole_summary_upper": 0.960205538768274,
+        "zero_label_deficit_upper": 0.6120164862107337,
+        "positive_label_deficit_upper": 0.960205538768274
+      },
+      {
+        "coordinate_excess": [
+          5.627359744592858e-08,
+          7.306369700186589e-06,
+          8.537345151044332e-07,
+          5.13282993927066e-06
+        ],
+        "weighted_excess": 3.3373019380019027e-06,
+        "unweighted_excess": 1.334920775200761e-05,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.1176800398384859,
+        "unweighted_upper": 0.4707201593539436,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.2353600796769718,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.42416402469572073,
+          0.42321254119198476
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.7728103246240886,
+          0.24623356541245928
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7851560036364343,
+          0.2338878864001136
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -0.960205538768274,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.501953125,
+        "second": 0.5,
+        "reference": [
+          0.689453125,
+          0.5087890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.5087890625,
+          "uniform-random": 0.4833984375
+        },
+        "gap": 0.001953125,
+        "interval": [
+          -0.12134168189350351,
+          0.12524793189350353
+        ]
+      },
+      "1": {
+        "first": 0.62890625,
+        "second": 0.62890625,
+        "reference": [
+          0.814453125,
+          0.62890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.62890625,
+          "uniform-random": 0.6044921875
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.7529296875,
+        "second": 0.7529296875,
+        "reference": [
+          0.927734375,
+          0.7529296875
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.7529296875,
+          "uniform-random": 0.7392578125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  },
+  "local-four-draws/block-0/brier-ntp-jepa": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier-ntp-jepa",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "f011feab6efa68ed8515455f0e44f90ce503e19ba07392e1068c690366045ad1",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 4300800,
+        "ema_forward_tokens": 1433600,
+        "train_seconds": 47.527136316057295,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.23474466800689697,
+            "ntp": 3.1630008220672607,
+            "latent": 1.924569845199585
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.2010546624660492,
+            "ntp": 0.6610331535339355,
+            "latent": 8.669219823786989e-05
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.18835283815860748,
+            "ntp": 0.6532480120658875,
+            "latent": 3.469005605438724e-05
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.20653179287910461,
+            "ntp": 0.658426821231842,
+            "latent": 0.003526416141539812
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.18517953157424927,
+            "ntp": 0.6539891958236694,
+            "latent": 0.007798784412443638
+          }
+        ],
+        "peak_allocated_bytes": 59054592,
+        "trainable_parameters": 356744,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "local-four-draws",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier-ntp-jepa",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 3125010468741029477,
+        "initialization_sha256": "8c9fe544f2a16f4da4c166d39ff0b4ee2087b5b6522c236712baeb5cfaa5ee7a",
+        "final_model_sha256": "2c48743d52d1da46e7a5a601e7c1d0ed0b130b95fa300b265ccf0405f0057c0c",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 4505600,
+        "next_token_targets": 4300800,
+        "ema_forward_tokens": 1433600,
+        "train_seconds": 26.45926014892757,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.053044356405735016,
+            "ntp": 3.1475656032562256,
+            "latent": 1.9444971084594727
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 1.7334887161268853e-05,
+            "ntp": 0.6621808409690857,
+            "latent": 0.00023329674149863422
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 2.9359618565649725e-05,
+            "ntp": 0.6538870334625244,
+            "latent": 0.0001318654976785183
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 1.0758385542430915e-05,
+            "ntp": 0.657782793045044,
+            "latent": 0.0009346284787170589
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 2.37367203226313e-06,
+            "ntp": 0.6544287800788879,
+            "latent": 0.00026531083858571947
+          }
+        ],
+        "peak_allocated_bytes": 59054592,
+        "trainable_parameters": 356744,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "4513/6561",
+        "1": "42641/52488",
+        "2": "24277/26244",
+        "4": "1"
+      },
+      {
+        "0": "1/2",
+        "1": "5/8",
+        "2": "3/4",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.190516435245743,
+          0.18019706565375526,
+          0.18318119077044176,
+          0.19917429802175227
+        ],
+        "weighted_excess": 0.18826724742292306,
+        "unweighted_excess": 0.7530689896916922,
+        "whole_summary_error": 0.9013671875,
+        "weighted_upper": 0.30594394995947094,
+        "unweighted_upper": 1.2237757998378838,
+        "whole_summary_upper": 0.960205538768274,
+        "zero_label_deficit_upper": 0.6118878999189419,
+        "positive_label_deficit_upper": 0.960205538768274
+      },
+      {
+        "coordinate_excess": [
+          2.1371305405177773e-06,
+          2.2992614981320533e-06,
+          4.5114843077662115e-07,
+          2.252629072749951e-06
+        ],
+        "weighted_excess": 1.7850423855441007e-06,
+        "unweighted_excess": 7.140169542176403e-06,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.11767848757893344,
+        "unweighted_upper": 0.47071395031573376,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.23535697515786688,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.42403543840392893,
+          0.4232094366728798
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.7728103246240886,
+          0.24623356541245928
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7851560036364343,
+          0.2338878864001136
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -0.960205538768274,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.4921875,
+        "second": 0.4951171875,
+        "reference": [
+          0.689453125,
+          0.5087890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.5087890625,
+          "uniform-random": 0.4833984375
+        },
+        "gap": -0.0029296875,
+        "interval": [
+          -0.12622449439350353,
+          0.12036511939350351
+        ]
+      },
+      "1": {
+        "first": 0.62890625,
+        "second": 0.62890625,
+        "reference": [
+          0.814453125,
+          0.62890625
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.62890625,
+          "uniform-random": 0.6044921875
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.7529296875,
+        "second": 0.7529296875,
+        "reference": [
+          0.927734375,
+          0.7529296875
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 0.7529296875,
+          "uniform-random": 0.7392578125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.5087890625,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  },
+  "three-share-stress/block-0/brier": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "f5dec6f06bee07da9d25a399accb5ffc24d96bdd47b5deec4ae34d7abc80e1c6",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 0,
+        "ema_forward_tokens": 0,
+        "train_seconds": 18.190253023058176,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.5606259107589722,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.3094140589237213,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.33361542224884033,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.32302743196487427,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.31783527135849,
+            "ntp": null,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 65862656,
+        "trainable_parameters": 340244,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "d54e97c5a21de63ec3797643b947cc070685f10ef8b6ed024d9a424c25d8738a",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 0,
+        "ema_forward_tokens": 0,
+        "train_seconds": 30.1558108208701,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.2311362624168396,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 1.9782637536991388e-05,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 9.709897312859539e-06,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 4.998106305720285e-06,
+            "ntp": null,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 2.8345984901534393e-06,
+            "ntp": null,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 65862656,
+        "trainable_parameters": 340244,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "8532/12005",
+        "1": "10753/12005",
+        "2": "11878/12005",
+        "4": "1"
+      },
+      {
+        "0": "4546/12005",
+        "1": "6947/12005",
+        "2": "9348/12005",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.35270774121079523,
+          0.606785840148549,
+          0.00024341613515448267,
+          0.36285682172569156
+        ],
+        "weighted_excess": 0.33064845480504756,
+        "unweighted_excess": 1.3225938192201903,
+        "whole_summary_error": 0.9619140625,
+        "weighted_upper": 0.44832515734159545,
+        "unweighted_upper": 1.7933006293663818,
+        "whole_summary_upper": 1,
+        "zero_label_deficit_upper": 0.8966503146831909,
+        "positive_label_deficit_upper": 1
+      },
+      {
+        "coordinate_excess": [
+          7.154294130088873e-07,
+          6.947050956012178e-07,
+          1.1697735322334237e-05,
+          7.729142399614399e-07
+        ],
+        "weighted_excess": 3.470196017726445e-06,
+        "unweighted_excess": 1.388078407090578e-05,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.11768017273256562,
+        "unweighted_upper": 0.4707206909302625,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.23536034546513124,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.5646219931504961,
+          0.567388666997826
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.6829654310703873,
+          0.37587292019788665
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7892544773011245,
+          0.26958387396714945
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -1,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.373046875,
+        "second": 0.390625,
+        "reference": [
+          0.7060546875,
+          0.373046875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.216796875,
+          "uniform-random": 0.1865234375
+        },
+        "gap": -0.017578125,
+        "interval": [
+          -0.14087293189350353,
+          0.10571668189350351
+        ]
+      },
+      "1": {
+        "first": 0.5615234375,
+        "second": 0.5615234375,
+        "reference": [
+          0.88671875,
+          0.5615234375
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.4052734375,
+          "uniform-random": 0.3876953125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.76171875,
+        "second": 0.76171875,
+        "reference": [
+          0.984375,
+          0.76171875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.60546875,
+          "uniform-random": 0.599609375
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  },
+  "three-share-stress/block-0/brier-ntp": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier-ntp",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "ef05a85010c2591063aedbfb6f2239f766600d5eff1d3591497ea3363b42aac8",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 5939200,
+        "ema_forward_tokens": 0,
+        "train_seconds": 34.092891920823604,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.5606259107589722,
+            "ntp": 3.266219139099121,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.3089160919189453,
+            "ntp": 0.8893962502479553,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.33117684721946716,
+            "ntp": 0.8907627463340759,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.32406842708587646,
+            "ntp": 0.8983532190322876,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.3182613253593445,
+            "ntp": 0.8861531019210815,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 66067456,
+        "trainable_parameters": 340244,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier-ntp",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "dee68c02420a554557126909e45c9c7ffb14c0b4f523e8567c1f59433110f007",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 5939200,
+        "ema_forward_tokens": 0,
+        "train_seconds": 37.19994662469253,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.2311362624168396,
+            "ntp": 3.2489237785339355,
+            "latent": null
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 4.442938370630145e-05,
+            "ntp": 0.8890078067779541,
+            "latent": null
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 1.6880321709322743e-05,
+            "ntp": 0.8915607929229736,
+            "latent": null
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 2.5530855054967105e-05,
+            "ntp": 0.8965864777565002,
+            "latent": null
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 6.108187790232478e-06,
+            "ntp": 0.8825277090072632,
+            "latent": null
+          }
+        ],
+        "peak_allocated_bytes": 66067456,
+        "trainable_parameters": 340244,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "8532/12005",
+        "1": "10753/12005",
+        "2": "11878/12005",
+        "4": "1"
+      },
+      {
+        "0": "4546/12005",
+        "1": "6947/12005",
+        "2": "9348/12005",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.35116187943460014,
+          0.6053704332866127,
+          0.00013963978158089774,
+          0.36317895659128074
+        ],
+        "weighted_excess": 0.3299627272735186,
+        "unweighted_excess": 1.3198509090940744,
+        "whole_summary_error": 0.9619140625,
+        "weighted_upper": 0.4476394298100665,
+        "unweighted_upper": 1.790557719240266,
+        "whole_summary_upper": 1,
+        "zero_label_deficit_upper": 0.895278859620133,
+        "positive_label_deficit_upper": 1
+      },
+      {
+        "coordinate_excess": [
+          3.853271716184898e-06,
+          3.4374264711671208e-06,
+          2.6382881527247668e-05,
+          3.814921666031201e-06
+        ],
+        "weighted_excess": 9.372125345157721e-06,
+        "unweighted_excess": 3.7488501380630885e-05,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.11768607466189306,
+        "unweighted_upper": 0.4707442986475722,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.2353721493237861,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.5632505380874382,
+          0.5674004708564808
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.6829654310703873,
+          0.37587292019788665
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7892544773011245,
+          0.26958387396714945
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -1,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.3740234375,
+        "second": 0.369140625,
+        "reference": [
+          0.7060546875,
+          0.373046875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.216796875,
+          "uniform-random": 0.1865234375
+        },
+        "gap": 0.0048828125,
+        "interval": [
+          -0.11841199439350351,
+          0.12817761939350353
+        ]
+      },
+      "1": {
+        "first": 0.5615234375,
+        "second": 0.5615234375,
+        "reference": [
+          0.88671875,
+          0.5615234375
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.4052734375,
+          "uniform-random": 0.3876953125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.76171875,
+        "second": 0.76171875,
+        "reference": [
+          0.984375,
+          0.76171875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.60546875,
+          "uniform-random": 0.599609375
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  },
+  "three-share-stress/block-0/brier-ntp-jepa": {
+    "split": "development",
+    "confidence_claims": 60,
+    "library_count_per_split": 1024,
+    "training": [
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 0,
+        "objective": "brier-ntp-jepa",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "5d3f4f7ac9b4407a0f7f4002f6ed0b1e2818f4dcc1d94a8b2ab11a57536c143c",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 5939200,
+        "ema_forward_tokens": 1843200,
+        "train_seconds": 48.86215804424137,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.5606259107589722,
+            "ntp": 3.266219139099121,
+            "latent": 1.7853107452392578
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.3080754280090332,
+            "ntp": 0.8909968733787537,
+            "latent": 0.21308521926403046
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.3314967155456543,
+            "ntp": 0.8906340599060059,
+            "latent": 0.1597515344619751
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 0.3242194652557373,
+            "ntp": 0.897566556930542,
+            "latent": 0.10023514181375504
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 0.31760552525520325,
+            "ntp": 0.8854368925094604,
+            "latent": 0.07406008243560791
+          }
+        ],
+        "peak_allocated_bytes": 70267904,
+        "trainable_parameters": 358868,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      },
+      {
+        "target": "three-share-stress",
+        "block": 0,
+        "arm": 1,
+        "objective": "brier-ntp-jepa",
+        "config": {
+          "steps": 3200,
+          "batch_size": 64,
+          "width": 96,
+          "layers": 3,
+          "heads": 4,
+          "learning_rate": 0.001,
+          "ntp_weight": 0.25,
+          "jepa_weight": 0.25,
+          "ema_decay": 0.99
+        },
+        "initialization_seed": 2655286677574934216,
+        "initialization_sha256": "56b25040c73c222d6ef52d4e2bb931f3ca5d09507443f3ba2b884bd6ef8a3d4b",
+        "final_model_sha256": "680faedf6afca5164adbb168511a4940c359bb0d293cca20889158a58ec33100",
+        "steps": 3200,
+        "paired_training_libraries": 204800,
+        "supervised_coordinate_codes": 819200,
+        "transcript_tokens": 6144000,
+        "next_token_targets": 5939200,
+        "ema_forward_tokens": 1843200,
+        "train_seconds": 29.653925724793226,
+        "logged_losses": [
+          {
+            "step": 1,
+            "brier_to_codes": 0.2311362624168396,
+            "ntp": 3.2489237785339355,
+            "latent": 1.8055269718170166
+          },
+          {
+            "step": 800,
+            "brier_to_codes": 0.0002707111416384578,
+            "ntp": 0.8902706503868103,
+            "latent": 0.5342310070991516
+          },
+          {
+            "step": 1600,
+            "brier_to_codes": 0.000769980251789093,
+            "ntp": 0.8942692279815674,
+            "latent": 0.6433466672897339
+          },
+          {
+            "step": 2400,
+            "brier_to_codes": 2.8627284336835146e-05,
+            "ntp": 0.8962897062301636,
+            "latent": 0.6969483494758606
+          },
+          {
+            "step": 3200,
+            "brier_to_codes": 1.3162356481188908e-05,
+            "ntp": 0.8820138573646545,
+            "latent": 0.7001988887786865
+          }
+        ],
+        "peak_allocated_bytes": 70267904,
+        "trainable_parameters": 358868,
+        "device": "NVIDIA GB10",
+        "torch": "2.11.0+cu130"
+      }
+    ],
+    "ideal": [
+      {
+        "0": "8532/12005",
+        "1": "10753/12005",
+        "2": "11878/12005",
+        "4": "1"
+      },
+      {
+        "0": "4546/12005",
+        "1": "6947/12005",
+        "2": "9348/12005",
+        "4": "1"
+      }
+    ],
+    "audit": [
+      {
+        "coordinate_excess": [
+          0.3510820521732122,
+          0.6063013487311435,
+          0.000361019186892979,
+          0.3623611820324831
+        ],
+        "weighted_excess": 0.33002640053093296,
+        "unweighted_excess": 1.3201056021237318,
+        "whole_summary_error": 0.9619140625,
+        "weighted_upper": 0.44770310306748085,
+        "unweighted_upper": 1.7908124122699234,
+        "whole_summary_upper": 1,
+        "zero_label_deficit_upper": 0.8954062061349617,
+        "positive_label_deficit_upper": 1
+      },
+      {
+        "coordinate_excess": [
+          9.627551734920957e-06,
+          1.4175469333365895e-05,
+          2.268419075562082e-05,
+          1.2834652774980741e-05
+        ],
+        "weighted_excess": 1.4830466149722103e-05,
+        "unweighted_excess": 5.932186459888841e-05,
+        "whole_summary_error": 0.0,
+        "weighted_upper": 0.11769153300269762,
+        "unweighted_upper": 0.4707661320107905,
+        "whole_summary_upper": 0.05883835126827395,
+        "zero_label_deficit_upper": 0.23538306600539524,
+        "positive_label_deficit_upper": 0.05883835126827395
+      }
+    ],
+    "certificate": {
+      "0": {
+        "interval": [
+          -0.563377884602267,
+          0.56741138753809
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "1": {
+        "interval": [
+          -0.6829654310703873,
+          0.37587292019788665
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "2": {
+        "interval": [
+          -0.7892544773011245,
+          0.26958387396714945
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      },
+      "4": {
+        "interval": [
+          -1,
+          0.05883835126827395
+        ],
+        "direction": null,
+        "equivalent": false,
+        "abstains": true
+      }
+    },
+    "test": {
+      "0": {
+        "first": 0.3681640625,
+        "second": 0.3662109375,
+        "reference": [
+          0.7060546875,
+          0.373046875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.216796875,
+          "uniform-random": 0.1865234375
+        },
+        "gap": 0.001953125,
+        "interval": [
+          -0.12134168189350351,
+          0.12524793189350353
+        ]
+      },
+      "1": {
+        "first": 0.5615234375,
+        "second": 0.5615234375,
+        "reference": [
+          0.88671875,
+          0.5615234375
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.4052734375,
+          "uniform-random": 0.3876953125
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "2": {
+        "first": 0.76171875,
+        "second": 0.76171875,
+        "reference": [
+          0.984375,
+          0.76171875
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 0.60546875,
+          "uniform-random": 0.599609375
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      },
+      "4": {
+        "first": 1.0,
+        "second": 1.0,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "controls": {
+          "constant": 0.216796875,
+          "no-transcript-topk": 1.0,
+          "uniform-random": 1.0
+        },
+        "gap": 0.0,
+        "interval": [
+          -0.12329480689350351,
+          0.12329480689350351
+        ]
+      }
+    }
+  }
+}

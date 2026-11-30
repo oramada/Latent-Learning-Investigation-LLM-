@@ -1,0 +1,56 @@
+{
+  "scope": "Descriptive matched initialization comparison on the numerical panel for one trained seed. Intervals resample audit groups within these exact model checkpoints.",
+  "bootstrap_seed": 3049,
+  "resamples": 6000,
+  "untrained_full_readout": 0.3958333333333333,
+  "trained_minus_untrained": {
+    "O-ntp": {
+      "trained_minus_untrained": -0.04861111111111111,
+      "within_checkpoint_group_resampling_interval": [
+        -0.09722222222222222,
+        -0.006944444444444443
+      ],
+      "audit_groups_by_family": {
+        "gear-transmission": 16,
+        "hydraulic-relay": 16,
+        "optical-attenuation": 16
+      }
+    },
+    "O-hybrid": {
+      "trained_minus_untrained": -0.041666666666666664,
+      "within_checkpoint_group_resampling_interval": [
+        -0.09027777777777778,
+        0.0
+      ],
+      "audit_groups_by_family": {
+        "gear-transmission": 16,
+        "hydraulic-relay": 16,
+        "optical-attenuation": 16
+      }
+    },
+    "T-ntp": {
+      "trained_minus_untrained": -0.041666666666666664,
+      "within_checkpoint_group_resampling_interval": [
+        -0.09027777777777778,
+        0.0
+      ],
+      "audit_groups_by_family": {
+        "gear-transmission": 16,
+        "hydraulic-relay": 16,
+        "optical-attenuation": 16
+      }
+    },
+    "T-hybrid": {
+      "trained_minus_untrained": -0.034722222222222224,
+      "within_checkpoint_group_resampling_interval": [
+        -0.08333333333333333,
+        0.006944444444444444
+      ],
+      "audit_groups_by_family": {
+        "gear-transmission": 16,
+        "hydraulic-relay": 16,
+        "optical-attenuation": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "counterfactual accumulation schedule on the fixed GPT-2 pilot streams",
+  "seed": 42,
+  "data_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+  "scored_token_target": 32768,
+  "cells": {
+    "O": {
+      "emitted_tokens": 9999836,
+      "scored_tokens": 9926458,
+      "fixed_document_batch_updates": 4587,
+      "planned_accumulated_updates": 304,
+      "full_update_scored_range": [
+        32515,
+        32768
+      ],
+      "final_update_scored_tokens": 26836
+    },
+    "T": {
+      "emitted_tokens": 9999603,
+      "scored_tokens": 9972344,
+      "fixed_document_batch_updates": 1704,
+      "planned_accumulated_updates": 307,
+      "full_update_scored_range": [
+        32289,
+        32768
+      ],
+      "final_update_scored_tokens": 497
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "root_seed": 562843,
+  "purpose": "Development only. No held-out seeds or metrics are defined by this design.",
+  "layouts": {
+    "padded-local-dispersed": [
+      [null, [0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1], [3, 0], [3, 1], null],
+      [null, [0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], null]
+    ],
+    "competing-pairs": [
+      [[0, 0], [0, 1], [1, 0], [2, 0], [3, 0], [1, 1], [2, 1], [3, 1]],
+      [[1, 0], [1, 1], [0, 0], [2, 0], [3, 0], [0, 1], [2, 1], [3, 1]]
+    ],
+    "hyperedges": [
+      [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [2, 0], [3, 0], [3, 1], [3, 2]],
+      [[0, 0], [3, 0], [1, 0], [0, 1], [3, 1], [2, 0], [0, 2], [1, 1], [3, 2]]
+    ]
+  },
+  "targets": [
+    {"name": "zero-observations", "panel": "edge-case", "q": 2, "d": 4, "n": 0, "width": 2,
+      "layout_pair": "padded-local-dispersed", "budgets": [0, 1, 2, 4]},
+    {"name": "local-one-draw", "panel": "balanced", "q": 2, "d": 4, "n": 1, "width": 2,
+      "layout_pair": "padded-local-dispersed", "budgets": [0, 1, 2, 4]},
+    {"name": "local-four-draws", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "padded-local-dispersed", "budgets": [0, 1, 2, 4]},
+    {"name": "competing-01", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "competing-pairs", "weights": ["1/2", "1/4", "1/4", "0"], "budgets": [0, 1, 2, 4]},
+    {"name": "competing-10", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "competing-pairs", "weights": ["1/4", "1/2", "1/4", "0"], "budgets": [0, 1, 2, 4]},
+    {"name": "competing-tie", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "competing-pairs", "budgets": [0, 1, 2, 4]},
+    {"name": "clipped-full-window", "panel": "edge-case", "q": 5, "d": 4, "n": 1, "width": 16,
+      "layout_pair": "padded-local-dispersed", "budgets": [0, 1, 2, 4]},
+    {"name": "many-observations", "panel": "edge-case", "q": 5, "d": 4, "n": 64, "width": 5,
+      "layout_pair": "padded-local-dispersed", "budgets": [0, 1, 2, 4]},
+    {"name": "three-share-stress", "panel": "hyperedge", "q": 5, "d": 4, "n": 4, "width": 3,
+      "layout_pair": "hyperedges", "share_counts": [3, 2, 1, 3], "budgets": [0, 1, 2, 4]},
+    {"name": "permuted-eight", "panel": "random-layout", "q": 5, "d": 8, "n": 16, "width": 5,
+      "layout_seeds": [613, 711], "budgets": [0, 1, 2, 4, 8]},
+    {"name": "permuted-sixteen", "panel": "random-layout", "q": 2, "d": 16, "n": 4, "width": 8,
+      "layout_seeds": [925, 1615], "budgets": [0, 1, 2, 4, 8, 16]}
+  ]
+}

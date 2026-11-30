@@ -1,0 +1,14 @@
+{
+  "published_repo": "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict",
+  "published_revision": "9638c7f9b85b3bc203832e3bf4eb38ff28b50b88",
+  "published_files_sha256": {
+    "config.json": "6068ee1383037da7ed4861d7f044196f31065e8b32818d7597cd14cfbb5d4640",
+    "generation_config.json": "fcb7daa6a9d979ff21eeb432918f19033e7faa99610a4898dbdaf944ef808aff",
+    "model.safetensors": "2bb9aca31a12cab521364cbbcb11f66194af76e3a639971ebb3c5345814742f5",
+    "special_tokens_map.json": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793",
+    "tokenizer.json": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "tokenizer_config.json": "336387a8b93be04d459586950610dee73eb7828b68443d211505a8bfe9296f2e"
+  },
+  "local_optimizer_steps": 17636,
+  "local_model_sha256": "a1781e96f590b9fc98239e13133dba14ac612ece9bc2189cef0b4eb25171b203"
+}

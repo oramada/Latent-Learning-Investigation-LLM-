@@ -1,0 +1,237 @@
+{
+  "scope": "Development only. Uses the archived pilot label grid and draw seeds with a 60% diagnostic target.",
+  "raw_sha256": "307a231c638e4b2ebc8b25978e4b6e0e8e385de629e781c04b092d0caea31581",
+  "archive_sha256": "edd8b80fb4f4d316e13631667d7981c23545dba8b7bef4e917fc5314b5425860",
+  "model_inputs": {
+    "source_checkpoint_sha256": "424e0080d12848ff55de13942fb6ba5ffe0beb08b21f570210e6c6d277f03473",
+    "source_run_sha256": "73fc0753b67ef914eff63b9e86c43d7a2a229a626787a1008b6d4142f4dd4a22",
+    "training_identity_sha256": "39923af474d8f93c9ae9a93c83ef16b238c0a1553d1ab8f08b8aca93519009b5",
+    "step": 3038,
+    "budget_checkpoint": {
+      "file": "emitted-tokens-100000000.pt",
+      "step": 3038,
+      "emitted_tokens": 99999773,
+      "progress_unit": "emitted_tokens",
+      "realized_budget": 99999773,
+      "requested_budget": 100000000
+    },
+    "training_units": {
+      "emitted_tokens": 99999773,
+      "source_tokens": 98531381,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 99265577,
+      "padded_forward_positions": 101777263,
+      "examples": 734196,
+      "eligible_views": 429374,
+      "source_views": 429374,
+      "record_views": 0,
+      "examples_without_views": 304822,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "stream_sha256": "731955d66b958896b296e102e8c642889fa8fb4738b5e91a7457cf54ccc020dc",
+    "model_sha256": "11be1e4778f12c2d001ec4a1ff9936f3c417af4f064b79b11caaf20104097216",
+    "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+    "base_vocab_size": 16384,
+    "record_marker_ids": [
+      16384,
+      16385,
+      16386,
+      16387,
+      16388
+    ]
+  },
+  "plan": {
+    "cells": [
+      "full",
+      "candidate-only"
+    ],
+    "resource_unit": "fitting labels per family",
+    "resource_grid": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout_draw_ids": [
+      "3721",
+      "3732",
+      "3743"
+    ],
+    "block_ids": [
+      "gpt2-ordinary-seed-356365880"
+    ],
+    "accuracy_target": 0.6,
+    "alpha": 0.05
+  },
+  "per_draw_curves": {
+    "full": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3263888955116272,
+          0.3368055621782939,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3402777810891469,
+          0.3402777810891469,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      }
+    },
+    "candidate-only": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      }
+    },
+    "wiring-ablated": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ],
+        "first_crossing": null,
+        "right_censored": true
+      }
+    }
+  },
+  "validation_label_cost_per_family": {
+    "belt-drive-routing": 48,
+    "optical-fiber-routing": 48,
+    "pneumatic-routing": 48
+  },
+  "feature_preparation_seconds": 1513.1072137001902,
+  "readout_seconds": 80.00499853491783,
+  "crossings": {
+    "resource_unit": "fitting labels per family",
+    "resource_grid": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "accuracy_target": 0.6,
+    "paired_cells_left_minus_right": [
+      "full",
+      "candidate-only"
+    ],
+    "first_crossings": {
+      "gpt2-ordinary-seed-356365880": {
+        "full": {
+          "3721": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          },
+          "3732": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          },
+          "3743": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          }
+        },
+        "candidate-only": {
+          "3721": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          },
+          "3732": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          },
+          "3743": {
+            "first_crossing": null,
+            "right_censored": true,
+            "capped_crossing": 32
+          }
+        }
+      }
+    },
+    "observed_attainment_frequency": {
+      "full": 0,
+      "candidate-only": 0
+    },
+    "block_capped_differences": {
+      "gpt2-ordinary-seed-356365880": 0
+    },
+    "mean_capped_difference": 0,
+    "paired_standard_deviation": null,
+    "interval": null,
+    "confidence_level": 0.95,
+    "uncertainty_unit": "independent paired model-training blocks"
+  }
+}

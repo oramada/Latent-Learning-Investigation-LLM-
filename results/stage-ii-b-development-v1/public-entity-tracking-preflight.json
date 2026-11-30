@@ -1,0 +1,33 @@
+{
+  "scope": "Eligibility and tokenizer context preflight under the official fast entity-tracking decoder. This report contains no model outcome.",
+  "source_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "source_rows": 3152,
+  "official_included_rows": 2238,
+  "rows_removed_by_official_filter": 914,
+  "candidates_per_item": {
+    "5": 2238
+  },
+  "candidate_sequences": 11190,
+  "items_by_operation_count": {
+    "regular_0_ops": 517,
+    "regular_1_ops": 409,
+    "regular_2_ops": 405,
+    "regular_3_ops": 425,
+    "regular_4_ops": 388,
+    "regular_5_ops": 94
+  },
+  "checkpoint_context_checks": {
+    "published_final": {
+      "max_model_input_tokens": 235,
+      "position_capacity": 1024,
+      "candidate_sequences_over_capacity": 0,
+      "tokens_for_unpadded_candidate_sequences": 1750475
+    },
+    "ordinary_30m": {
+      "max_model_input_tokens": 235,
+      "position_capacity": 1024,
+      "candidate_sequences_over_capacity": 0,
+      "tokens_for_unpadded_candidate_sequences": 1750475
+    }
+  }
+}

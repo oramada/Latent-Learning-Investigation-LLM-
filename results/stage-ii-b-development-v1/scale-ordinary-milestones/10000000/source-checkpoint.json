@@ -1,0 +1,40 @@
+{
+  "source_checkpoint_sha256": "d18393a576eea97614fb7f1ed84195230d70aa50aab2c6cc14425c3adad347ae",
+  "source_run_sha256": null,
+  "training_identity_sha256": "39923af474d8f93c9ae9a93c83ef16b238c0a1553d1ab8f08b8aca93519009b5",
+  "step": 303,
+  "budget_checkpoint": {
+    "file": "emitted-tokens-10000000.pt",
+    "step": 303,
+    "emitted_tokens": 9973132,
+    "progress_unit": "emitted_tokens",
+    "realized_budget": 9973132,
+    "requested_budget": 10000000
+  },
+  "training_units": {
+    "emitted_tokens": 9973132,
+    "source_tokens": 9826544,
+    "auxiliary_tokens": 0,
+    "scored_tokens": 9899838,
+    "padded_forward_positions": 10150441,
+    "examples": 73294,
+    "eligible_views": 42869,
+    "source_views": 42869,
+    "record_views": 0,
+    "examples_without_views": 30425,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "stream_sha256": "53cde40624613ae5f4aff4a360cfec13d383a5a8eefb1bf9b39095506576ab1e",
+  "model_sha256": "55d12d379ae2b5c99d4f045eaa01fc22db74e0f96e064d30073ffa1ced16c2c0",
+  "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+  "base_vocab_size": 16384,
+  "record_marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388
+  ]
+}

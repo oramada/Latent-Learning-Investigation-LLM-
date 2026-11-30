@@ -1,0 +1,82 @@
+{
+  "scope": "Descriptive within-triplet audit at the 10M cap of the full-size ordinary GPT-2 calibration. Both methods use the frozen readout's 48 audit triplets per panel.",
+  "counting": "Candidate sets are compared by text. Strict success requires the correct candidate to be the unique top score on all three members.",
+  "panels": {
+    "numeric": {
+      "panel_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+      "uncompressed_scores_sha256": "e5b5dce337e77132779029ef70b9fa50c6e2637790e1392e1ac8354b4ac93795",
+      "zero_shot_likelihood": {
+        "full": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 1,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "candidate-only": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "wiring-ablated": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 1,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        }
+      },
+      "frozen_readout": {
+        "full": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 18,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "candidate-only": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "wiring-ablated": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 15,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        }
+      }
+    },
+    "routing": {
+      "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+      "uncompressed_scores_sha256": "880f698acac8a033e59b00cf2daa8d2ea7d323f704714701f5cc1ad649a7ad94",
+      "zero_shot_likelihood": {
+        "full": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "candidate-only": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "wiring-ablated": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        }
+      },
+      "frozen_readout": {
+        "full": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "candidate-only": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        },
+        "wiring-ablated": {
+          "triplets": 48,
+          "triplets_with_a_changed_top_candidate_set": 0,
+          "triplets_with_all_three_unique_top_answers_correct": 0
+        }
+      }
+    }
+  }
+}

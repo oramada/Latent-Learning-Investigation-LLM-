@@ -1,0 +1,57 @@
+{
+  "authored_text_faded_minus_restatements": {
+    "effects": {
+      "composition_pair_accuracy": {
+        "mean": 0.19531250000000003,
+        "sample_sd": 0.20108349089992444
+      },
+      "strict_readout_diagnosis": {
+        "mean": 0.23697916666666666,
+        "sample_sd": 0.18782523875267665
+      }
+    },
+    "paired_seeds": {
+      "2731": {
+        "composition_pair_accuracy": 0.3375,
+        "strict_readout_diagnosis": 0.36979166666666663
+      },
+      "4817": {
+        "composition_pair_accuracy": 0.05312500000000003,
+        "strict_readout_diagnosis": 0.10416666666666669
+      }
+    }
+  },
+  "authored_text_ordered_minus_restatements": {
+    "effects": {
+      "composition_pair_accuracy": {
+        "mean": -0.07812499999999997,
+        "sample_sd": 0.017677669529663664
+      },
+      "strict_readout_diagnosis": {
+        "mean": -0.15625,
+        "sample_sd": 0.007365695637359922
+      }
+    },
+    "paired_seeds": {
+      "2731": {
+        "composition_pair_accuracy": -0.06562499999999999,
+        "strict_readout_diagnosis": -0.16145833333333337
+      },
+      "4817": {
+        "composition_pair_accuracy": -0.09062499999999996,
+        "strict_readout_diagnosis": -0.15104166666666663
+      }
+    }
+  },
+  "confirmation_scored": false,
+  "control": "A",
+  "development_selection_evidence_sha256": "c6275739d7b3df421d52163e175144d25ac6e2f9140011dd515d8cee17815219",
+  "rationale": "With all eight laws shared, faded traces improved both strict endpoints in both paired authored-text seeds. Ordered traces lowered both endpoints in both seeds. The supplemental synthetic comparison estimates effect and precision for the selected recipe.",
+  "selected_at": "2026-11-29T23:15:51.249880+00:00",
+  "selected_trace_recipe": "E",
+  "stage": "recipe selected on development; confirmatory protocol awaiting precision estimates",
+  "synthetic_positive_control_summary_sha256": {
+    "100m": "6dd8b6a0a7bf7cff5618c94d1d72e46dd6b875b1d27cd9b2f0454a1e8e147d13",
+    "25m": "0b4caa221e91197c09db20cc5f117c29af436b433ea1027b88b112c51f545805"
+  }
+}

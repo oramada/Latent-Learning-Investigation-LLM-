@@ -1,0 +1,19 @@
+{
+  "scope": "Ordinary-text calibration from fresh weights at the lower end of the manuscript's 100–300M development range. Held-out tests and contrasts remain gated separately.",
+  "architecture": "gpt2",
+  "policies": ["O"],
+  "objectives": ["ntp"],
+  "seeds": [356365880],
+  "budget": {
+    "unit": "emitted_tokens",
+    "target": 100000000,
+    "checkpoint_caps": [10000000, 30000000, 100000000]
+  },
+  "batch": 8,
+  "accumulate_scored": 32768,
+  "length_bucket": true,
+  "learning_rate": 0.00005,
+  "deterministic": true,
+  "checkpoint_every": 100,
+  "cuda_oom_retries": 3
+}

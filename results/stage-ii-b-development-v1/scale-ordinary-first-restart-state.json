@@ -1,0 +1,36 @@
+{
+  "scope": "Read-only audit of the first periodic restart state in the live Stage II-B 100M ordinary development run.",
+  "step": 100,
+  "checkpoint_sha256": "2cbe4617ebbee1920de08ab60a33b147e00742711a19055c0a3456d02155cab3",
+  "initialization_sha256": "ce17593c0de54f8a5a4d8912065c980114f1a3d515b4f107759754a0542868de",
+  "optimizer_parameter_states": 148,
+  "cuda_rng_states": 1,
+  "scheduler_completed_steps": 100,
+  "training_seconds": 577.0016645649448,
+  "units": {
+    "emitted_tokens": 3290691,
+    "source_tokens": 3242253,
+    "auxiliary_tokens": 0,
+    "scored_tokens": 3266472,
+    "padded_forward_positions": 3349249,
+    "examples": 24219,
+    "eligible_views": 14204,
+    "source_views": 14204,
+    "record_views": 0,
+    "examples_without_views": 10015,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "estimated_operations": {
+    "base_forward": 675931834879488,
+    "prefix_forward": 0,
+    "target_forward": 0,
+    "predictor_forward": 0,
+    "backward": 1351863669758976,
+    "optimizer_arithmetic": 167329612800,
+    "ema_arithmetic": 0
+  },
+  "stream_sha256": "f653bc127d8002bbf04c45a0e97f3855d16f77263505ac4cf4ad3522643513fe",
+  "view_stream_sha256": "708e3a1d4724e5d448accc54e201bfb3122c713ed67db78e3b2ab4fa32bfe70d"
+}

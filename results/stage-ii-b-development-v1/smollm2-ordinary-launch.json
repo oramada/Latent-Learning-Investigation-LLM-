@@ -1,0 +1,55 @@
+{
+  "scope": "Verified fresh native-shape SmolLM2 base-objective development launch.",
+  "inputs": {
+    "verified_release_sha256": "8421ad3ac42b75804511c31f65841a3cec5fbb3758d0b18c447f0aa48bdb1145",
+    "ordinary_profile_sha256": "eb3486637e9eac407ae6e0c1f9496945e4c089360d465f30b565adc9cf43723c",
+    "protocol_config_sha256": "8777ac4694d31fec8cd2bb1e5b233ab9b4388322694a4f85744de3a64d933f57",
+    "input_pin_sha256": "3a68b358a382edb421271d87fc6d7312222e7b5bd80d6644a00d60b35bcd5a8f",
+    "base_objective": "causal NTP"
+  },
+  "grid_identity_sha256": "ead06d27ab397cff6ae9552bde9d85aa5f94e0a3e3117eab13d88815025c54f6",
+  "step_zero_checkpoint_sha256": "2f32b60a1e3d57996776cc37a6a8aaf178a152a60f52d80e6a9baa0f2263301f",
+  "initialization_sha256": "8d90767c04cfe0315a89a7b9d19e2bbf4dfafd48dc266c1980c2df640dde2830",
+  "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+  "model_type": "llama",
+  "planned_steps": 3038,
+  "planned_tokens": 99999966,
+  "first_update": {
+    "step": 1,
+    "loss": 10.18392276763916,
+    "learning_rate": 0.0,
+    "ntp": 10.183921813964844,
+    "source_nll": 10.184968948364258,
+    "non_source_nll_including_eos": 10.040160179138184,
+    "gradient_norm": 3.2809231281280518,
+    "prediction": null,
+    "variance_penalty": null,
+    "diagnostics": {},
+    "units": {
+      "emitted_tokens": 32872,
+      "source_tokens": 32400,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 32636,
+      "padded_forward_positions": 33508,
+      "examples": 236,
+      "eligible_views": 140,
+      "source_views": 140,
+      "record_views": 0,
+      "examples_without_views": 96,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 8170965103104,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 16341930206208,
+      "optimizer_arithmetic": 1965939840,
+      "ema_arithmetic": 0
+    },
+    "seconds": 11.815498312935233
+  },
+  "stored_state_tensor_elements": 125083584
+}

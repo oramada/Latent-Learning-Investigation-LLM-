@@ -1,0 +1,45 @@
+{
+  "scope": "Independent reconstruction of the public official fast entity-tracking result.",
+  "included": 2238,
+  "correct": 380,
+  "micro_accuracy_percent": 16.979445933869528,
+  "official_macro_accuracy_percent": 17.16,
+  "uniform_choice_baseline_percent": 20.0,
+  "by_operation_count": {
+    "regular_0_ops": {
+      "items": 517,
+      "correct": 82,
+      "accuracy_percent": 15.86073500967118
+    },
+    "regular_1_ops": {
+      "items": 409,
+      "correct": 74,
+      "accuracy_percent": 18.09290953545232
+    },
+    "regular_2_ops": {
+      "items": 405,
+      "correct": 81,
+      "accuracy_percent": 20.0
+    },
+    "regular_3_ops": {
+      "items": 425,
+      "correct": 68,
+      "accuracy_percent": 16.0
+    },
+    "regular_4_ops": {
+      "items": 388,
+      "correct": 58,
+      "accuracy_percent": 14.948453608247423
+    },
+    "regular_5_ops": {
+      "items": 94,
+      "correct": 17,
+      "accuracy_percent": 18.085106382978722
+    }
+  },
+  "source_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "report_sha256": "2314d5158595180e9642e2803691367c28e7703371b1c0ff8bf38adc42174d26",
+  "predictions_sha256": "23beef48403b5ecb5da80aa85c152829648b270db9729394ae8dacd16739ea21",
+  "model_sha256": "650e8389ea2404a963c789b01677798e17915834d63542c705cb181744bbb421",
+  "wall_seconds": 3092.8844869518653
+}

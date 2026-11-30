@@ -1,0 +1,84 @@
+{
+  "scope": "Export a paused ordinary model at a fixed exposure and reconcile it after the run completes",
+  "all_model_tensors_equal": 29,
+  "early": {
+    "source_checkpoint_sha256": "ef969e70f3efa19c66d9baf8387851f319749e85b6a13efa8433507bbceba1f4",
+    "source_run_sha256": null,
+    "training_identity_sha256": "dfbc8342251d5fecb867dfb75601e7f074dfda19e54a6452e7dddcd4b9a77966",
+    "step": 2,
+    "budget_checkpoint": {
+      "file": "emitted-tokens-2000.pt",
+      "step": 2,
+      "emitted_tokens": 1575,
+      "progress_unit": "emitted_tokens",
+      "realized_budget": 1575,
+      "requested_budget": 2000
+    },
+    "training_units": {
+      "emitted_tokens": 1575,
+      "source_tokens": 1555,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 1565,
+      "padded_forward_positions": 1954,
+      "examples": 10,
+      "eligible_views": 6,
+      "source_views": 6,
+      "record_views": 0,
+      "examples_without_views": 4,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "stream_sha256": "7d7afae163a0fec095c2f94daf52062b4ecd34f2b3b8a14bf64dadc679fb37bc",
+    "model_sha256": "1a7638468f619760b65c6998b7a20e6bcf69b153421c2be9085798db8da8e87f",
+    "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+    "base_vocab_size": 16384,
+    "record_marker_ids": [
+      16384,
+      16385,
+      16386,
+      16387,
+      16388
+    ]
+  },
+  "after_completion": {
+    "source_checkpoint_sha256": "ef969e70f3efa19c66d9baf8387851f319749e85b6a13efa8433507bbceba1f4",
+    "source_run_sha256": "9a693d43cab34ad542e40b4f8c216bababe0030a9c27797a0e260b0312c84b01",
+    "training_identity_sha256": "dfbc8342251d5fecb867dfb75601e7f074dfda19e54a6452e7dddcd4b9a77966",
+    "step": 2,
+    "budget_checkpoint": {
+      "file": "emitted-tokens-2000.pt",
+      "step": 2,
+      "emitted_tokens": 1575,
+      "progress_unit": "emitted_tokens",
+      "realized_budget": 1575,
+      "requested_budget": 2000
+    },
+    "training_units": {
+      "emitted_tokens": 1575,
+      "source_tokens": 1555,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 1565,
+      "padded_forward_positions": 1954,
+      "examples": 10,
+      "eligible_views": 6,
+      "source_views": 6,
+      "record_views": 0,
+      "examples_without_views": 4,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "stream_sha256": "7d7afae163a0fec095c2f94daf52062b4ecd34f2b3b8a14bf64dadc679fb37bc",
+    "model_sha256": "1a7638468f619760b65c6998b7a20e6bcf69b153421c2be9085798db8da8e87f",
+    "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+    "base_vocab_size": 16384,
+    "record_marker_ids": [
+      16384,
+      16385,
+      16386,
+      16387,
+      16388
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scope": "Completed BabyLM reference epoch prefix, verified against upstream logs and states.",
+  "completed_epochs": 10,
+  "requested_epochs": 10,
+  "totals": {
+    "optimizer_steps": 176350,
+    "content_tokens": 1438958920,
+    "emitted_tokens_including_bos_eos": 1444601920,
+    "scored_positions_including_eos": 1441780420,
+    "progress_bar_wall_seconds": 157020
+  },
+  "epochs": [
+    {
+      "epoch_zero_based": 0,
+      "cumulative_optimizer_updates": 17635,
+      "mean_training_loss_nats": 3.8440580186231004,
+      "progress_bar_wall_seconds": 14550,
+      "epoch_metrics_sha256": "7de4652167964b29b65d4fcd26280f96ef7482cfaca4a32ab81151fd2757314c",
+      "epoch_scheduler_sha256": "e67b610740c7477287539a0440dec292c4134b774663022db3985a6dfdb3b6a5",
+      "epoch_backbone_sha256": "06c1bc7776d18668d3818cbdc8612da9fd17fa4bcdb4da38cb1d7ce86f07aa9f"
+    },
+    {
+      "epoch_zero_based": 1,
+      "cumulative_optimizer_updates": 35270,
+      "mean_training_loss_nats": 3.1330085317942,
+      "progress_bar_wall_seconds": 15901,
+      "epoch_metrics_sha256": "747edacfd8de3ed5e8f58d487de83b8d2a30ae760490e4fb67d5ce731345a375",
+      "epoch_scheduler_sha256": "a98ffdb2a50ae65cd658b9fc65bf502c424745eefc99a2dcc7a3f8d7ed09e27d",
+      "epoch_backbone_sha256": "e63a39d5a1e14467431b6a0cceaa809057278870f5a1aaa8d902305649d7c6ab"
+    },
+    {
+      "epoch_zero_based": 2,
+      "cumulative_optimizer_updates": 52905,
+      "mean_training_loss_nats": 2.979506787021376,
+      "progress_bar_wall_seconds": 14926,
+      "epoch_metrics_sha256": "88ebb0938bae4e3617ba785f1e4923530817ffa5517038f3ce127346287b1fc3",
+      "epoch_scheduler_sha256": "ba9be3aa3538a70610bcef1676be4bd8903b477cc37061b6210bf06c12241487",
+      "epoch_backbone_sha256": "d1aaf83889b7ef9f413d6f423842233ca229339344259a70272f00b5ff18dec4"
+    },
+    {
+      "epoch_zero_based": 3,
+      "cumulative_optimizer_updates": 70540,
+      "mean_training_loss_nats": 2.889267809954352,
+      "progress_bar_wall_seconds": 15738,
+      "epoch_metrics_sha256": "803d77a59989793ae172dd6ddf1fbaf363ef6b550b07e4677f5edd28d02ba29a",
+      "epoch_scheduler_sha256": "804c8c58a3508fb67e170076acccb42da9c6b60a6c7bbfa0d036928a92f27257",
+      "epoch_backbone_sha256": "15ef5e017b8281e382471d3b9e043185f4243030612db1b31a86f4441dbb58bd"
+    },
+    {
+      "epoch_zero_based": 4,
+      "cumulative_optimizer_updates": 88175,
+      "mean_training_loss_nats": 2.8244674021465066,
+      "progress_bar_wall_seconds": 15530,
+      "epoch_metrics_sha256": "3cd831ca7b52d9dd900c83813d68b37e3d911f2914bdad9ee147bf36025e7bac",
+      "epoch_scheduler_sha256": "91a37fc6e9317596c8f389098e14ed89026159debf56a7823d5d1785240a24da",
+      "epoch_backbone_sha256": "cdcd34de94190076eef4120b0709b63a8c240a7bc27ae8c7f846d7e3621ad4be"
+    },
+    {
+      "epoch_zero_based": 5,
+      "cumulative_optimizer_updates": 105810,
+      "mean_training_loss_nats": 2.773865974163831,
+      "progress_bar_wall_seconds": 16349,
+      "epoch_metrics_sha256": "d34cefd892c448b8ed0fb898d74c366b5585d6797d3f948d4f1256098d79486c",
+      "epoch_scheduler_sha256": "daad702bcf511e63298e312ee260f5c8e9dd037fe1bf66d65c49b0b6bd4d5df3",
+      "epoch_backbone_sha256": "f33e24a4df69d8aa39c5977bcfe3ae7bfbec2319272033553e305fd11dc72ae4"
+    },
+    {
+      "epoch_zero_based": 6,
+      "cumulative_optimizer_updates": 123445,
+      "mean_training_loss_nats": 2.733918054440883,
+      "progress_bar_wall_seconds": 18112,
+      "epoch_metrics_sha256": "a888e84899aa8918e0c0859c6f21c5ddf0b9d4d60b49bca4a611caa261e34cdc",
+      "epoch_scheduler_sha256": "6e2b563046c7dbdce93060f8c0b36501c1432ff1b2fc98bdcd74a57831728435",
+      "epoch_backbone_sha256": "60ac64ddfdfba9f028cd9c387a7714a6c398684a894c1338e23155cccce12dd4"
+    },
+    {
+      "epoch_zero_based": 7,
+      "cumulative_optimizer_updates": 141080,
+      "mean_training_loss_nats": 2.7037907148685103,
+      "progress_bar_wall_seconds": 17786,
+      "epoch_metrics_sha256": "a8dc48425ac65ebbd8526e4532d1687ddfd781d18f538d760000450f31872af4",
+      "epoch_scheduler_sha256": "3d8ae6d0695e1d013eed6e605ef4fde68d180dcd775815bbd88447fd29c0f351",
+      "epoch_backbone_sha256": "00ed9f8993861f1b2cb68115bd6671b41677f9cd89098b6785255d59596ab31b"
+    },
+    {
+      "epoch_zero_based": 8,
+      "cumulative_optimizer_updates": 158715,
+      "mean_training_loss_nats": 2.683679011507921,
+      "progress_bar_wall_seconds": 14287,
+      "epoch_metrics_sha256": "55ea758b63c3aaf50da194b6a995b4270b03ead44f3e06f7b3a2059f3a956fa3",
+      "epoch_scheduler_sha256": "863061f6a0a9ffdf6b9590275ae8862e576ea52eb028499fed02f7f8a6416b33",
+      "epoch_backbone_sha256": "c2bb828455b0af011128bc429d0f064efa41f988a21544f016d5e394cad0ad5c"
+    },
+    {
+      "epoch_zero_based": 9,
+      "cumulative_optimizer_updates": 176350,
+      "mean_training_loss_nats": 2.6735650996430027,
+      "progress_bar_wall_seconds": 13841,
+      "epoch_metrics_sha256": "76874afa3c8efcd98e45e2a7028a2c4ac232fc3bcc681568a6dd8e41e478b2b1",
+      "epoch_scheduler_sha256": "e39e901616ad510ea39762e5400ad1ea75a6fd51ad5f5a05b33739f64cd083b7",
+      "epoch_backbone_sha256": "e8bd6bad3ebc145b36e9835fbbdd37710f673801b59064da47f8ab8fdd1cb949"
+    }
+  ],
+  "exposure_sha256": "1d9db4f3ad03b8dd3f1956e64c91d9a573aabbe9078135e3682778cf341c5956"
+}

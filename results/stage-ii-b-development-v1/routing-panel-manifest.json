@@ -1,0 +1,13 @@
+{
+  "scope": "Stage II-B development-only routing diagnostic with independently verified path answers",
+  "seed": 83957,
+  "families": [
+    "belt-drive-routing",
+    "optical-fiber-routing",
+    "pneumatic-routing"
+  ],
+  "groups_per_family": 96,
+  "records": 1440,
+  "sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "group_structure": "One primitive question, one two-hop question and three fixed-outcome wiring counterfactuals with identical ordered candidates"
+}

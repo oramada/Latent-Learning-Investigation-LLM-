@@ -1,0 +1,283 @@
+{
+  "development_cases": 480,
+  "development_label_counts": {
+    "0": 96,
+    "1": 96,
+    "2": 96,
+    "3": 96,
+    "4": 96
+  },
+  "environment": "synthetic",
+  "implementation_sha256": "571c71ec053539785b098d4b97e4cead315300eed03178e24c29c57cfdb4e2ac",
+  "motifs": {
+    "confirmation": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "development": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "train": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ]
+  },
+  "records": {
+    "development_diagnosis": {
+      "file": "development-diagnosis.jsonl",
+      "rows": 48,
+      "sha256": "cde5c09a320ffcf90d076b2ec870bc3eb9141e2f73ccda4c3342aad270893c12"
+    },
+    "development_rewiring": {
+      "file": "development-rewiring.jsonl",
+      "rows": 240,
+      "sha256": "e5c26a5db8c251da00bb7bd1e0892637f87e2b8dd5f544e65a320345b9a39464"
+    },
+    "fit_diagnosis": {
+      "file": "fit-diagnosis.jsonl",
+      "rows": 48,
+      "sha256": "f0da13c01000d388c036116f6bac1357beaa41abec05b2ea012f16d9b5f03c62"
+    },
+    "primitives": {
+      "file": "primitives.jsonl",
+      "rows": 200,
+      "sha256": "96d424454bddbb909addde745043d5214206b60ebfd44f973684ac0f701ad097"
+    },
+    "train": {
+      "file": "train.jsonl",
+      "rows": 12000,
+      "sha256": "66b81d5bcb87ee7c469b167d635f174a070e62db7a620d56d18ab87a520db921"
+    },
+    "validation_diagnosis": {
+      "file": "validation-diagnosis.jsonl",
+      "rows": 48,
+      "sha256": "5a96b273e29ac12c2706fd7ed2cb620f35c204970c20861290760228d35f05e8"
+    }
+  },
+  "reference_audited": true,
+  "scope": "Two-operation development only",
+  "source_wording": [
+    "bench",
+    "worksheet"
+  ],
+  "train_devices": 12000
+}

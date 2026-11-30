@@ -1,0 +1,83 @@
+{
+  "bundles_sha256": {
+    "authored-text": "c5898cd7cf0ccf6b9df5cb731be654a80497fd0fdb5d57f70d4fa1aa5f72251a",
+    "synthetic": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6"
+  },
+  "implementation_sha256": {
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_pair_control.py": "c3f5d0a6ebfee0528d6e7afeadf971254bf1e0391d8f7029aae64ee310153316",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "second_round_wiring.py": "f15de3e1be45d83bbbe683897b459174768aa6a45bb93ae042ac0c831ae2570b",
+    "second_round_wiring_modal.py": "d9f33fcf838a8b441712d891b81033dbf8a1f4e8a9d7e3c3e19a7731b466c6ed",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "jobs": [
+    [
+      "synthetic",
+      "dense",
+      6341
+    ],
+    [
+      "authored-text",
+      "A",
+      2731
+    ],
+    [
+      "authored-text",
+      "C",
+      2731
+    ],
+    [
+      "authored-text",
+      "E",
+      2731
+    ],
+    [
+      "authored-text",
+      "B",
+      2731
+    ],
+    [
+      "authored-text",
+      "D",
+      2731
+    ],
+    [
+      "authored-text",
+      "A",
+      4817
+    ],
+    [
+      "authored-text",
+      "C",
+      4817
+    ],
+    [
+      "authored-text",
+      "E",
+      4817
+    ],
+    [
+      "authored-text",
+      "B",
+      4817
+    ],
+    [
+      "authored-text",
+      "D",
+      4817
+    ]
+  ],
+  "pilot_recipe": {
+    "epochs": 8,
+    "scale": "25m"
+  },
+  "pilot_training_match": "Use a common sequence of output-changing training pairs, identical primitive sampling and shared answer and pair-ranking losses. All arms receive an annotation for each device twice. E places both early and C distributes them across the run.",
+  "qualifying_decoder_sha256": {
+    "authored-text": "1cf785ed4d0523f27a5990cd3902ebb3b89587d1dba1ca1da9ee21d08037aad3"
+  },
+  "scope": "Development only. Revise synthetic complexity to two operations on canonical held-out wiring; repeat the matched authored-text pilot after three-operation decoder qualification."
+}

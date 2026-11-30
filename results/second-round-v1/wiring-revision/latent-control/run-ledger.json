@@ -1,0 +1,33 @@
+{
+  "call_id": "fc-01M8MQKDZFJEPVVQ283K4HTASW",
+  "files": {
+    "evaluation/predictions.jsonl": "ed67a1245f7a16d93bedec46b452d96e3d36c1247c64f4996b1c01d2692e3b6f",
+    "evaluation/summary.json": "8edf12f2b818f98e12e84a0372f2aef6c1c8359d3c9ff4ea2b5c7ce9dbff18de",
+    "model.pt": "261f4ca72450f7ce36132be3af0d5409f1e9aa2c7a996dd2f9618efca670dc26",
+    "run.json": "23b7fb831c5150f9c1bc52adea1da98e9c480713befac7f654a0d19724313fce",
+    "training.jsonl": "a11ff4719f0c606d51cd22f0a0c566965fded3659d318dc3e90be26e93307934"
+  },
+  "gate": {
+    "one_step_accuracy": {
+      "pass": true,
+      "threshold": 0.8,
+      "value": 1.0
+    },
+    "pair_accuracy": {
+      "pass": false,
+      "threshold": 0.25,
+      "value": 0.040625
+    },
+    "shortcut_advantage": {
+      "pass": false,
+      "threshold": 0.1,
+      "value": 0.026041666666666668
+    },
+    "strict_diagnosis_group_accuracy": {
+      "pass": false,
+      "threshold": 0.15,
+      "value": 0.026041666666666668
+    }
+  },
+  "state": "completed"
+}

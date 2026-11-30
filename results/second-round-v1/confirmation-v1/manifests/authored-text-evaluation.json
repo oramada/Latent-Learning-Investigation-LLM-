@@ -1,0 +1,358 @@
+{
+  "audited_reference": true,
+  "base_manifest_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+  "bundle_phase": "evaluation",
+  "canonical_motif": "Root orientation and the three unchanged ordered leaf ports. Include all options for the fourth port in the same split.",
+  "environment": "authored-text",
+  "motifs": {
+    "confirmation": [
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ]
+    ],
+    "development": [
+      [
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "train": [
+      [
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "paired_training_port": [
+    0,
+    1
+  ],
+  "records": {
+    "confirmation_diagnosis": {
+      "file": "confirmation-diagnosis.jsonl",
+      "rows": 64,
+      "sha256": "fdd62cd0ea654bf389d30e77a3fc6db898c7fbb37b43a2976108b2828f7dde5a"
+    },
+    "confirmation_rewiring": {
+      "file": "confirmation-rewiring.jsonl",
+      "rows": 320,
+      "sha256": "72637a8445b9a3d47f202a08287b0bd54d140df5cf3ea3d2ec261d84f587a789"
+    },
+    "deeper": {
+      "file": "confirmation-deeper.jsonl",
+      "rows": 300,
+      "sha256": "79142821d4083b314a0a30fe5b343eae81bc33cf5ebfa0b9ffe64f4e2f0ad0ef"
+    },
+    "fit_diagnosis": {
+      "file": "fit-diagnosis.jsonl",
+      "rows": 64,
+      "sha256": "654900cb08a2c73a22f266a5470ab9987bda14a96e550a31b3a70426c44b37b7"
+    },
+    "primitives": {
+      "file": "primitives.jsonl",
+      "rows": 200,
+      "sha256": "bade3e6a003a75cafba0990a9a05c5716ffdaa834c225104407cbb9b377dafb4"
+    },
+    "validation_diagnosis": {
+      "file": "validation-diagnosis.jsonl",
+      "rows": 64,
+      "sha256": "fc424d2406490decce8f1944dfe10528c34d87cf8d2108443a13d2684320cc13"
+    }
+  },
+  "reserved_configurations_including_candidate_variants": {
+    "confirmation": 1408,
+    "development": 2944
+  },
+  "scope": "Connectivity-held-out development revision with shared primitive and operator inventories",
+  "seed": 785221,
+  "source_sha256": "0f67e4b30a1287083d81ebdbd48871f785721cd48381de9e547fb21b7a7beb53",
+  "templates": {
+    "confirmation": [
+      "inspection",
+      "service"
+    ],
+    "train_and_development": [
+      "bench",
+      "worksheet"
+    ]
+  },
+  "train_devices": 42000,
+  "train_operator_sequences": 336
+}

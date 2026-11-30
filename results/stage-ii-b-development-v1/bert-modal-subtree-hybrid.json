@@ -1,0 +1,112 @@
+{
+  "scope": "Locked BERT development companion training on one Modal H100.",
+  "dispatch": {
+    "function_call_id": "fc-01M8J89V6FVAXWTKJMW5RMH46Y",
+    "function_id": "fu-MqLYnXIAk6UeFMd437RjF1",
+    "volume": "rse-stage-ii-b-bert-t-hybrid-v1",
+    "submitted_epoch_seconds": 1795909020.974081
+  },
+  "cloud_execution": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "transformers": "4.57.3",
+    "grid_identity_sha256": "58476452c53c756d4926be12f9ffcea55d298ef2e47d9986ae4d29c746b0c127",
+    "baseline_run_sha256": "cb814fe44b9d8824f95fe9544da35bee8dc268661a495112d5fe4e364be02f1a",
+    "data_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+    "native_cpu_initialization_matches": false,
+    "container_wall_seconds": 5408.803745489,
+    "terminal_run_sha256": "75b6a9b4d19d555a24f3404be5fd3c97b7ad62b9ab7041c31f4a256f8b9bb5b6"
+  },
+  "downloaded_files": {
+    "cloud-execution.json": {
+      "sha256": "8830ff77b316fe73d906b7436aac5369593489f279f62f5686d8ace16b1dce4e",
+      "bytes": 565
+    },
+    "cloud-progress.json": {
+      "sha256": "eb5bc542b1e847ade61875439ad5d728025e6971bf6ebe5497d3d945f648547f",
+      "bytes": 86
+    },
+    "cloud-start.json": {
+      "sha256": "e7da447c13fdb74b4a00eb38f13ce0a321336e7633424c64918b330e66c053e6",
+      "bytes": 382
+    },
+    "emitted-tokens-10000000.pt": {
+      "sha256": "f7dc3162e30022ea17caf0c9b6abbd5fa5034b870a8752b0ee9e6c34acd3773d",
+      "bytes": 1584157175
+    },
+    "emitted-tokens-100000000.pt": {
+      "sha256": "3d7b37c97107eb03da908fa000d9d88af18753dd4ba0c84100915f6929fae27f",
+      "bytes": 1584157367
+    },
+    "emitted-tokens-30000000.pt": {
+      "sha256": "878a2e3d9845143ff12d5fa6eab4a4645514f5b1eb2a330a48d20e976670405d",
+      "bytes": 1584157303
+    },
+    "initial.pt": {
+      "sha256": "3ff3e287bfd8e493f62b0d585b0fc4798fa140a6c2c11073c9da75fef161a655",
+      "bytes": 790077835
+    },
+    "last.pt": {
+      "sha256": "3bdc5a84328b21f79a42b03c7f7366ed17462037b0102afd4eeae6b2d82dfae3",
+      "bytes": 394653371
+    },
+    "resume.pt": {
+      "sha256": "3d7b37c97107eb03da908fa000d9d88af18753dd4ba0c84100915f6929fae27f",
+      "bytes": 1584157367
+    },
+    "run.json": {
+      "sha256": "75b6a9b4d19d555a24f3404be5fd3c97b7ad62b9ab7041c31f4a256f8b9bb5b6",
+      "bytes": 5697
+    },
+    "training.jsonl": {
+      "sha256": "26e2a1c8d7e0b34dcf42c70b5269e9cb8beb1e2f2689679cae633e36e8b9e901",
+      "bytes": 45182
+    }
+  },
+  "realized_budget": 99999852,
+  "training_seconds": 4853.144612205,
+  "units": {
+    "emitted_tokens": 99999852,
+    "source_tokens": 36634409,
+    "auxiliary_tokens": 62819617,
+    "scored_tokens": 14051284,
+    "padded_forward_positions": 100741698,
+    "examples": 272913,
+    "eligible_views": 268874,
+    "source_views": 73176,
+    "record_views": 195698,
+    "examples_without_views": 4039,
+    "ema_forward_tokens": 4301984,
+    "auxiliary_examples": 268874,
+    "encoder_prefix_positions": 83030713
+  },
+  "estimated_operations": {
+    "base_forward": 21225820529064960,
+    "prefix_forward": 15115960433184768,
+    "target_forward": 733418201284608,
+    "predictor_forward": 317176676352,
+    "backward": 72684196277852160,
+    "optimizer_arithmetic": 725436483270,
+    "ema_arithmetic": 126722334720
+  },
+  "initialization_sha256": "e78701d412133b99837a0bfc472e6c57b1682103591a46dd07729b4494664e4a",
+  "stream_sha256": "c3a84dfb1e6f056b05c22b14ac2a6126ee34bd43e21c50afa2ddaa537d5596d2",
+  "integrated_path": "artifacts/stage-ii-b-development-companion-v1/bert/seed-1783756324/T-hybrid",
+  "verified_local_peer": false,
+  "independent_stream_replay": {
+    "steps": 430,
+    "units": {
+      "emitted_tokens": 99999852,
+      "source_tokens": 36634409,
+      "scored_tokens": 14051284,
+      "eligible_views": 268874,
+      "ema_forward_tokens": 4301984,
+      "examples": 272913
+    },
+    "stream_sha256": "c3a84dfb1e6f056b05c22b14ac2a6126ee34bd43e21c50afa2ddaa537d5596d2",
+    "view_stream_sha256": "72550a9480f1b348eeef1b59a85c919f5c4dddc944107177063ddcb98cdb3993",
+    "teacher_stream_sha256": "a3f00c0d22d2cbeece5d16000b7d41e73b150e9652976c9c673b98ef80fcfd06"
+  },
+  "verified_training_log_rows": 46
+}

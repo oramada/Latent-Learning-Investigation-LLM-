@@ -1,0 +1,37 @@
+{
+  "scope": "Completed first epoch and adjacent nominal 100M-word checkpoint of the pinned BabyLM training reproduction.",
+  "reference_code_revision": "127d0a55def41e878afcfbd7dd85eb6732c2abdf",
+  "train_epoch_0_mean_loss": 3.8440580186231004,
+  "train_epoch_0_completed_updates": 17635,
+  "train_epoch_0_exposure": {
+    "nominal_words": 100000000,
+    "content_tokens": 143895892,
+    "source_tokens": {
+      "bnc_spoken": 9732599,
+      "childes": 48668243,
+      "gutenberg": 28097351,
+      "open_subtitles": 32980513,
+      "simple_wiki": 24057654,
+      "switchboard": 359532
+    },
+    "document_rows": 282150,
+    "rows_by_source": {
+      "bnc_spoken": 19084,
+      "childes": 95428,
+      "gutenberg": 55093,
+      "open_subtitles": 64668,
+      "simple_wiki": 47172,
+      "switchboard": 705
+    },
+    "emitted_tokens_including_bos_eos": 144460192,
+    "scored_positions_including_eos": 144178042,
+    "optimizer_steps": 17635
+  },
+  "train_epoch_0_progress_log_elapsed_seconds": 14550,
+  "train_epoch_0_metrics_sha256": "7de4652167964b29b65d4fcd26280f96ef7482cfaca4a32ab81151fd2757314c",
+  "epoch_0_scheduler_sha256": "e67b610740c7477287539a0440dec292c4134b774663022db3985a6dfdb3b6a5",
+  "nominal_100m_completed_updates": 17636,
+  "nominal_100m_scheduler_sha256": "22ca2d7c56b69713ff879e4ef45f400a6cd63acd81c77a4c743be4d90dd7cd42",
+  "nominal_100m_weights_sha256": "a1781e96f590b9fc98239e13133dba14ac612ece9bc2189cef0b4eb25171b203",
+  "limitations": "Timing is from the upstream progress bar through its first completed epoch, whose device was shared with other work for part of the interval. The ten-epoch run remains active."
+}

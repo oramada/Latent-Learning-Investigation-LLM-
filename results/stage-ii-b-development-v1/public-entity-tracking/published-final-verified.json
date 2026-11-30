@@ -1,0 +1,45 @@
+{
+  "scope": "Independent reconstruction of the published BabyLM official fast entity-tracking result.",
+  "included": 2238,
+  "correct": 396,
+  "micro_accuracy_percent": 17.694369973190348,
+  "official_macro_accuracy_percent": 16.46,
+  "uniform_choice_baseline_percent": 20.0,
+  "by_operation_count": {
+    "regular_0_ops": {
+      "items": 517,
+      "correct": 176,
+      "accuracy_percent": 34.04255319148936
+    },
+    "regular_1_ops": {
+      "items": 409,
+      "correct": 64,
+      "accuracy_percent": 15.647921760391197
+    },
+    "regular_2_ops": {
+      "items": 405,
+      "correct": 41,
+      "accuracy_percent": 10.123456790123457
+    },
+    "regular_3_ops": {
+      "items": 425,
+      "correct": 53,
+      "accuracy_percent": 12.470588235294118
+    },
+    "regular_4_ops": {
+      "items": 388,
+      "correct": 49,
+      "accuracy_percent": 12.628865979381443
+    },
+    "regular_5_ops": {
+      "items": 94,
+      "correct": 13,
+      "accuracy_percent": 13.829787234042554
+    }
+  },
+  "source_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "report_sha256": "6f01ac2df98e8afe15d220ea2c0a163eac4e8e525df8e31e02ec561d6a1297dd",
+  "predictions_sha256": "11faa1db026278affd4f0a29be09653f6279635fb2a3ebfbe274f5ac86b5c856",
+  "model_sha256": "6371f29fa56d462d8992d1efca59ba28e82270661be9eba6fb48b918e3cecf94",
+  "wall_seconds": 8086.602359534707
+}

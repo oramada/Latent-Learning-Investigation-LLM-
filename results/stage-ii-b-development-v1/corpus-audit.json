@@ -1,0 +1,248 @@
+{
+  "stage-ii-b-corpus-development-v1": {
+    "scope": "development materialization; O is source-matched",
+    "parameters": {
+      "depth": 2,
+      "budget": 128,
+      "per_source": 64
+    },
+    "counts": {
+      "source_examples": 419,
+      "sources_with_expansion": 415,
+      "different_tree_level": 5,
+      "different_tree_organizer": 256,
+      "O_eligible": 419,
+      "O_tokens": 72006,
+      "C_eligible": 419,
+      "C_tokens": 118288,
+      "T_eligible": 419,
+      "T_tokens": 118288,
+      "L_eligible": 419,
+      "L_tokens": 118288,
+      "P_eligible": 419,
+      "P_tokens": 118288,
+      "D_eligible": 418,
+      "D_tokens": 118035,
+      "R_eligible": 299,
+      "R_tokens": 80815
+    },
+    "by_source": {
+      "bnc_spoken.train.txt": {
+        "examples": 65,
+        "expanded": 65
+      },
+      "childes.train.txt": {
+        "examples": 64,
+        "expanded": 61
+      },
+      "gutenberg.train.txt": {
+        "examples": 105,
+        "expanded": 105
+      },
+      "open_subtitles.train.txt": {
+        "examples": 64,
+        "expanded": 64
+      },
+      "simple_wiki.train.txt": {
+        "examples": 91,
+        "expanded": 90
+      },
+      "switchboard.train.txt": {
+        "examples": 30,
+        "expanded": 30
+      }
+    },
+    "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "paired_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "seconds": 23.777130600996315,
+    "independent_checks": {
+      "improved_organizer_score": 6
+    }
+  },
+  "stage-ii-b-corpus-r3-d3-b128": {
+    "scope": "development materialization; O is source-matched",
+    "parameters": {
+      "depth": 3,
+      "budget": 128,
+      "roots": 3,
+      "source_cap": 382,
+      "per_source": 64
+    },
+    "counts": {
+      "source_examples": 419,
+      "sources_with_expansion": 415,
+      "different_tree_level": 8,
+      "different_tree_organizer": 230,
+      "O_eligible": 419,
+      "O_tokens": 72006,
+      "C_eligible": 419,
+      "C_tokens": 115456,
+      "T_eligible": 419,
+      "T_tokens": 115456,
+      "L_eligible": 419,
+      "L_tokens": 115456,
+      "P_eligible": 419,
+      "P_tokens": 115456,
+      "D_eligible": 418,
+      "D_tokens": 115203,
+      "R_eligible": 306,
+      "R_tokens": 81871
+    },
+    "by_source": {
+      "bnc_spoken.train.txt": {
+        "examples": 65,
+        "expanded": 65
+      },
+      "childes.train.txt": {
+        "examples": 64,
+        "expanded": 61
+      },
+      "gutenberg.train.txt": {
+        "examples": 105,
+        "expanded": 105
+      },
+      "open_subtitles.train.txt": {
+        "examples": 64,
+        "expanded": 64
+      },
+      "simple_wiki.train.txt": {
+        "examples": 91,
+        "expanded": 90
+      },
+      "switchboard.train.txt": {
+        "examples": 30,
+        "expanded": 30
+      }
+    },
+    "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "paired_sha256": "8d013a7f50f2b8e7e1fe92c5d25ca46687963f009216679a6e0b74506f4ecc41",
+    "seconds": 28.786398869007826,
+    "independent_checks": {
+      "improved_organizer_score": 10
+    }
+  },
+  "stage-ii-b-corpus-r3-d3-b256": {
+    "scope": "development materialization; O is source-matched",
+    "parameters": {
+      "depth": 3,
+      "budget": 256,
+      "roots": 3,
+      "source_cap": 254,
+      "per_source": 64
+    },
+    "counts": {
+      "source_examples": 500,
+      "sources_with_expansion": 494,
+      "different_tree_level": 409,
+      "different_tree_organizer": 308,
+      "O_eligible": 500,
+      "O_tokens": 72167,
+      "C_eligible": 500,
+      "C_tokens": 187769,
+      "T_eligible": 500,
+      "T_tokens": 187769,
+      "L_eligible": 500,
+      "L_tokens": 187769,
+      "P_eligible": 500,
+      "P_tokens": 187769,
+      "D_eligible": 500,
+      "D_tokens": 187769,
+      "R_eligible": 293,
+      "R_tokens": 104936
+    },
+    "by_source": {
+      "bnc_spoken.train.txt": {
+        "examples": 69,
+        "expanded": 69
+      },
+      "childes.train.txt": {
+        "examples": 64,
+        "expanded": 61
+      },
+      "gutenberg.train.txt": {
+        "examples": 144,
+        "expanded": 143
+      },
+      "open_subtitles.train.txt": {
+        "examples": 64,
+        "expanded": 64
+      },
+      "simple_wiki.train.txt": {
+        "examples": 129,
+        "expanded": 127
+      },
+      "switchboard.train.txt": {
+        "examples": 30,
+        "expanded": 30
+      }
+    },
+    "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "paired_sha256": "8b28ce3451a26e6f596f3673f63744d93b698f7a797551fc781f5401bef527c2",
+    "seconds": 29.383533050771803,
+    "independent_checks": {
+      "improved_organizer_score": 196
+    }
+  },
+  "stage-ii-b-corpus-r2-d4-b256": {
+    "scope": "development materialization; O is source-matched",
+    "parameters": {
+      "depth": 4,
+      "budget": 256,
+      "roots": 2,
+      "source_cap": 254,
+      "per_source": 64
+    },
+    "counts": {
+      "source_examples": 500,
+      "sources_with_expansion": 494,
+      "different_tree_level": 369,
+      "different_tree_organizer": 398,
+      "O_eligible": 500,
+      "O_tokens": 72167,
+      "C_eligible": 500,
+      "C_tokens": 182168,
+      "T_eligible": 500,
+      "T_tokens": 182168,
+      "L_eligible": 500,
+      "L_tokens": 182168,
+      "P_eligible": 500,
+      "P_tokens": 182168,
+      "D_eligible": 500,
+      "D_tokens": 182168,
+      "R_eligible": 301,
+      "R_tokens": 105442
+    },
+    "by_source": {
+      "bnc_spoken.train.txt": {
+        "examples": 69,
+        "expanded": 69
+      },
+      "childes.train.txt": {
+        "examples": 64,
+        "expanded": 61
+      },
+      "gutenberg.train.txt": {
+        "examples": 144,
+        "expanded": 143
+      },
+      "open_subtitles.train.txt": {
+        "examples": 64,
+        "expanded": 64
+      },
+      "simple_wiki.train.txt": {
+        "examples": 129,
+        "expanded": 127
+      },
+      "switchboard.train.txt": {
+        "examples": 30,
+        "expanded": 30
+      }
+    },
+    "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "paired_sha256": "276dab37a78a85037d8437b68656235fefa3b6c72db39121cb9bb96a2f74e08b",
+    "seconds": 28.655085818842053,
+    "independent_checks": {
+      "improved_organizer_score": 311
+    }
+  }
+}

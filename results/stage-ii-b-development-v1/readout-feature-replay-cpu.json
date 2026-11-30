@@ -1,0 +1,10 @@
+{
+  "scope": "Frozen-readout feature extraction conformance on the actual full GPT-2 30M-token model and first routing group of each development family.",
+  "model_sha256": "650e8389ea2404a963c789b01677798e17915834d63542c705cb181744bbb421",
+  "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "exact_feature_match": true,
+  "routing_cases": 9,
+  "candidate_feature_vectors": 81,
+  "full_likelihood_and_readout_seconds": 33.51919016987085,
+  "readout_only_seconds": 34.221271325834095
+}

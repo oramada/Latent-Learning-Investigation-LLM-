@@ -1,0 +1,61 @@
+{
+  "scope": "Stage II-B plain-language development, independent of confirmatory tasks",
+  "dataset_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+  "model_config_sha256": "e2ca3914f50a95064dd32c1e1df6b3394088ab44f18d02125e75f0b8628ac12f",
+  "weights_sha256": "094c8f4b67c2064bb79a0ecda453eeb1b0ec873885e1cb4474872f0f57c64c9d",
+  "cuda": "13.0",
+  "backend": "causal",
+  "device": "cpu",
+  "batches": 8,
+  "padding_positions": 7851,
+  "max_per_source": 16,
+  "source_tokens": 11601,
+  "overall_nats_per_source_token": 4.622173704902485,
+  "overall_perplexity": 101.71489015788534,
+  "source_macro_nats_per_token": 4.432394776537095,
+  "by_source": {
+    "bnc_spoken.train.txt": {
+      "loss": 8507.320182800293,
+      "tokens": 1695,
+      "examples": 16,
+      "nats_per_source_token": 5.01906795445445,
+      "perplexity": 151.27024730855155
+    },
+    "childes.train.txt": {
+      "loss": 3449.768814086914,
+      "tokens": 1104,
+      "examples": 16,
+      "nats_per_source_token": 3.1247905924700308,
+      "perplexity": 22.755129499105927
+    },
+    "gutenberg.train.txt": {
+      "loss": 15424.791717529297,
+      "tokens": 3212,
+      "examples": 16,
+      "nats_per_source_token": 4.80223901542008,
+      "perplexity": 121.78278602211289
+    },
+    "open_subtitles.train.txt": {
+      "loss": 7659.671096801758,
+      "tokens": 1406,
+      "examples": 16,
+      "nats_per_source_token": 5.44784573029997,
+      "perplexity": 232.25728175689903
+    },
+    "simple_wiki.train.txt": {
+      "loss": 14424.711456298828,
+      "tokens": 2887,
+      "examples": 16,
+      "nats_per_source_token": 4.996436250882864,
+      "perplexity": 147.8851931657015
+    },
+    "switchboard.train.txt": {
+      "loss": 4155.573883056641,
+      "tokens": 1297,
+      "examples": 16,
+      "nats_per_source_token": 3.203989115695174,
+      "perplexity": 24.63058875178658
+    }
+  },
+  "wall_seconds": 34.20108699565753
+}

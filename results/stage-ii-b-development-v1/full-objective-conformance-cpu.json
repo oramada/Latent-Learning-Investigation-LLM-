@@ -1,0 +1,155 @@
+{
+  "gpt2": {
+    "scope": "Full-size objective parity on pinned real development text with fresh weights and dropout disabled",
+    "architecture": "gpt2",
+    "device": "cpu",
+    "seed": 4121,
+    "model_config_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "dataset_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "parameters": 98429184,
+    "torch": "2.11.0+cu130",
+    "cells": {
+      "O": {
+        "examples": [
+          "bnc_spoken.train.txt:888-895:0",
+          "bnc_spoken.train.txt:1640-1647:0"
+        ],
+        "scored_positions": 373,
+        "source_lengths": [
+          137,
+          234
+        ],
+        "emitted_lengths": [
+          139,
+          236
+        ],
+        "development_loss": 9.880387306213379,
+        "native_loss": 9.880387306213379,
+        "parameter_tensors_checked": 148,
+        "max_gradient_delta": 1.6391277313232422e-07
+      },
+      "T": {
+        "examples": [
+          "bnc_spoken.train.txt:480-487:0",
+          "bnc_spoken.train.txt:880-887:0"
+        ],
+        "scored_positions": 645,
+        "source_lengths": [
+          100,
+          53
+        ],
+        "emitted_lengths": [
+          343,
+          304
+        ],
+        "development_loss": 9.8316650390625,
+        "native_loss": 9.831665992736816,
+        "parameter_tensors_checked": 148,
+        "max_gradient_delta": 2.9802322387695312e-08
+      }
+    },
+    "seconds": 11.66067387117073
+  },
+  "smollm2": {
+    "scope": "Full-size objective parity on pinned real development text with fresh weights and dropout disabled",
+    "architecture": "smollm2",
+    "device": "cpu",
+    "seed": 4121,
+    "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "dataset_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "parameters": 115643520,
+    "torch": "2.11.0+cu130",
+    "cells": {
+      "O": {
+        "examples": [
+          "bnc_spoken.train.txt:888-895:0",
+          "bnc_spoken.train.txt:1640-1647:0"
+        ],
+        "scored_positions": 373,
+        "source_lengths": [
+          137,
+          234
+        ],
+        "emitted_lengths": [
+          139,
+          236
+        ],
+        "development_loss": 10.228950500488281,
+        "native_loss": 10.228950500488281,
+        "parameter_tensors_checked": 272,
+        "max_gradient_delta": 1.5236437320709229e-06
+      },
+      "T": {
+        "examples": [
+          "bnc_spoken.train.txt:480-487:0",
+          "bnc_spoken.train.txt:880-887:0"
+        ],
+        "scored_positions": 645,
+        "source_lengths": [
+          100,
+          53
+        ],
+        "emitted_lengths": [
+          343,
+          304
+        ],
+        "development_loss": 10.158212661743164,
+        "native_loss": 10.15821361541748,
+        "parameter_tensors_checked": 272,
+        "max_gradient_delta": 9.238719940185547e-07
+      }
+    },
+    "seconds": 13.164400258101523
+  },
+  "bert": {
+    "scope": "Full-size objective parity on pinned real development text with fresh weights and dropout disabled",
+    "architecture": "bert",
+    "device": "cpu",
+    "seed": 4121,
+    "model_config_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "dataset_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+    "parameters": 98646021,
+    "torch": "2.11.0+cu130",
+    "cells": {
+      "O": {
+        "examples": [
+          "bnc_spoken.train.txt:888-895:0",
+          "bnc_spoken.train.txt:1640-1647:0"
+        ],
+        "scored_positions": 62,
+        "source_lengths": [
+          137,
+          234
+        ],
+        "emitted_lengths": [
+          139,
+          236
+        ],
+        "development_loss": 9.909757614135742,
+        "native_loss": 9.909757614135742,
+        "parameter_tensors_checked": 202,
+        "max_gradient_delta": 3.0547380447387695e-07
+      },
+      "T": {
+        "examples": [
+          "bnc_spoken.train.txt:480-487:0",
+          "bnc_spoken.train.txt:880-887:0"
+        ],
+        "scored_positions": 87,
+        "source_lengths": [
+          100,
+          53
+        ],
+        "emitted_lengths": [
+          343,
+          304
+        ],
+        "development_loss": 9.670641899108887,
+        "native_loss": 9.67064094543457,
+        "parameter_tensors_checked": 202,
+        "max_gradient_delta": 2.682209014892578e-07
+      }
+    },
+    "seconds": 10.684578445274383
+  }
+}

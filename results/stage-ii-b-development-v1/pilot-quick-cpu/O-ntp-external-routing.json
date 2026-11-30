@@ -1,0 +1,1987 @@
+{
+  "scope": "Stage II-B development-only extraction and external composition",
+  "model_sha256": "8a87705f05e6788d3964531800d6ca636073033f2eb684ea55876cc96ff006e2",
+  "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "backend": "causal",
+  "device": "cpu",
+  "groups_per_family": 12,
+  "direct_questions": 36,
+  "extraction_questions": 144,
+  "candidate_sequences": 540,
+  "seconds": 22.372099544852972,
+  "families": {
+    "belt-drive-routing": {
+      "items": 12,
+      "first_hop_correct": 4,
+      "second_hop_correct": 12,
+      "end_to_end_correct": 5,
+      "routed_argmax_correct": 6,
+      "routed_mixture_correct": 5,
+      "oracle_correct": 12
+    },
+    "optical-fiber-routing": {
+      "items": 12,
+      "first_hop_correct": 4,
+      "second_hop_correct": 12,
+      "end_to_end_correct": 6,
+      "routed_argmax_correct": 5,
+      "routed_mixture_correct": 5,
+      "oracle_correct": 12
+    },
+    "pneumatic-routing": {
+      "items": 12,
+      "first_hop_correct": 5,
+      "second_hop_correct": 12,
+      "end_to_end_correct": 3,
+      "routed_argmax_correct": 3,
+      "routed_mixture_correct": 3,
+      "oracle_correct": 12
+    }
+  },
+  "predictions": [
+    {
+      "id": "routing:belt-drive-routing:0000/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Nickel"
+      ],
+      "output_names": [
+        "Lower",
+        "South",
+        "Upper"
+      ],
+      "direct_scores": [
+        -7.919212341308594,
+        -7.233763694763184,
+        -7.913679122924805
+      ],
+      "first_hop_scores": [
+        -7.484708309173584,
+        -8.234155654907227,
+        -7.597418308258057
+      ],
+      "second_hop_scores": [
+        [
+          -7.918835639953613,
+          -7.2229180335998535,
+          -7.868851184844971
+        ],
+        [
+          -8.179951667785645,
+          -7.339480876922607,
+          -8.127063751220703
+        ],
+        [
+          -7.928960800170898,
+          -7.23032808303833,
+          -7.877030372619629
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        2,
+        1,
+        0
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.24278025613352788,
+        0.5016659342344049,
+        0.2555538096320673
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0001/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Glass",
+        "Zinc"
+      ],
+      "output_names": [
+        "Lower",
+        "Upper",
+        "North"
+      ],
+      "direct_scores": [
+        -7.900182723999023,
+        -7.880721569061279,
+        -7.08054256439209
+      ],
+      "first_hop_scores": [
+        -7.50441837310791,
+        -7.32176399230957,
+        -7.569455146789551
+      ],
+      "second_hop_scores": [
+        [
+          -8.067748069763184,
+          -7.810965061187744,
+          -6.961805820465088
+        ],
+        [
+          -8.072493553161621,
+          -7.815799713134766,
+          -6.96837043762207
+        ],
+        [
+          -8.077924728393555,
+          -7.816263675689697,
+          -6.96219539642334
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.18785009480160006,
+        0.2431904836155665,
+        0.5689594215828334
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0002/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Glass",
+        "Nickel"
+      ],
+      "output_names": [
+        "West",
+        "Upper",
+        "Lower"
+      ],
+      "direct_scores": [
+        -7.033131122589111,
+        -7.740159034729004,
+        -7.915246963500977
+      ],
+      "first_hop_scores": [
+        -7.533105373382568,
+        -7.3689422607421875,
+        -7.684072017669678
+      ],
+      "second_hop_scores": [
+        [
+          -7.082502365112305,
+          -7.81028938293457,
+          -8.074687004089355
+        ],
+        [
+          -7.085078716278076,
+          -7.814630508422852,
+          -8.078889846801758
+        ],
+        [
+          -7.09419059753418,
+          -7.818003177642822,
+          -8.083775520324707
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.5393759963186133,
+        0.2606208721022596,
+        0.20000313157912716
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0003/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Glass",
+        "Nickel",
+        "Steel"
+      ],
+      "output_names": [
+        "East",
+        "Lower",
+        "West"
+      ],
+      "direct_scores": [
+        -6.784308910369873,
+        -8.150534629821777,
+        -7.189857006072998
+      ],
+      "first_hop_scores": [
+        -7.348458766937256,
+        -7.645033836364746,
+        -7.334236145019531
+      ],
+      "second_hop_scores": [
+        [
+          -6.553067207336426,
+          -7.913662910461426,
+          -7.148439407348633
+        ],
+        [
+          -6.560729503631592,
+          -7.9264726638793945,
+          -7.166337013244629
+        ],
+        [
+          -6.553105354309082,
+          -7.921534061431885,
+          -7.1430253982543945
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        0,
+        1,
+        2
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.5535985211354282,
+        0.14139832842668998,
+        0.30500315043788173
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0004/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "East",
+        "Central",
+        "North"
+      ],
+      "direct_scores": [
+        -6.671594619750977,
+        -7.262237548828125,
+        -7.020420074462891
+      ],
+      "first_hop_scores": [
+        -7.341254234313965,
+        -7.335771083831787,
+        -6.932426929473877
+      ],
+      "second_hop_scores": [
+        [
+          -6.5692219734191895,
+          -7.19855260848999,
+          -6.935328483581543
+        ],
+        [
+          -6.57543420791626,
+          -7.209317207336426,
+          -6.942343235015869
+        ],
+        [
+          -6.592186450958252,
+          -7.224929332733154,
+          -6.963016033172607
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.44977303888153797,
+        0.23904360386213144,
+        0.3111833572563306
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0005/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Nickel",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "Central",
+        "Upper",
+        "South"
+      ],
+      "direct_scores": [
+        -7.531181335449219,
+        -8.165031433105469,
+        -7.371209144592285
+      ],
+      "first_hop_scores": [
+        -7.660296440124512,
+        -7.347508907318115,
+        -7.016310691833496
+      ],
+      "second_hop_scores": [
+        [
+          -7.353336811065674,
+          -7.879836559295654,
+          -7.258197784423828
+        ],
+        [
+          -7.34473991394043,
+          -7.866000175476074,
+          -7.252184867858887
+        ],
+        [
+          -7.359709739685059,
+          -7.88987922668457,
+          -7.267912864685059
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.37202911230344454,
+        0.21975587213118614,
+        0.4082150155653693
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0006/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Nickel"
+      ],
+      "output_names": [
+        "East",
+        "Upper",
+        "West"
+      ],
+      "direct_scores": [
+        -6.630562782287598,
+        -7.92031192779541,
+        -7.188723564147949
+      ],
+      "first_hop_scores": [
+        -7.345361232757568,
+        -8.248025894165039,
+        -7.640367031097412
+      ],
+      "second_hop_scores": [
+        [
+          -6.709949016571045,
+          -8.134317398071289,
+          -7.180563926696777
+        ],
+        [
+          -6.482161998748779,
+          -7.868789196014404,
+          -7.1522650718688965
+        ],
+        [
+          -6.730993270874023,
+          -8.129453659057617,
+          -7.204095363616943
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.5415923796352984,
+        0.13250052912403998,
+        0.3259070912406617
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0007/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Copper",
+        "Steel",
+        "Zinc"
+      ],
+      "output_names": [
+        "Lower",
+        "North",
+        "West"
+      ],
+      "direct_scores": [
+        -8.10280704498291,
+        -7.016576766967773,
+        -7.074215412139893
+      ],
+      "first_hop_scores": [
+        -7.471439361572266,
+        -7.282864570617676,
+        -7.550205230712891
+      ],
+      "second_hop_scores": [
+        [
+          -8.084857940673828,
+          -6.976377487182617,
+          -7.082393646240234
+        ],
+        [
+          -8.091651916503906,
+          -6.978944778442383,
+          -7.065377235412598
+        ],
+        [
+          -8.094637870788574,
+          -6.975625991821289,
+          -7.076642990112305
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.14691042421118103,
+        0.4472122276439752,
+        0.40587734814484366
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0008/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Nickel",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "Lower",
+        "West"
+      ],
+      "direct_scores": [
+        -7.1942830085754395,
+        -7.910115718841553,
+        -7.037405014038086
+      ],
+      "first_hop_scores": [
+        -7.671870231628418,
+        -7.333096504211426,
+        -6.93269157409668
+      ],
+      "second_hop_scores": [
+        [
+          -7.160030841827393,
+          -7.889390468597412,
+          -7.014863014221191
+        ],
+        [
+          -7.155278205871582,
+          -7.881678581237793,
+          -6.992740631103516
+        ],
+        [
+          -7.176397323608398,
+          -7.901397228240967,
+          -7.021045684814453
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.377118435511771,
+        0.1823906860246935,
+        0.4404908784635354
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0009/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "North",
+        "South",
+        "Upper"
+      ],
+      "direct_scores": [
+        -7.142120838165283,
+        -7.3172101974487305,
+        -8.010682106018066
+      ],
+      "first_hop_scores": [
+        -7.3890461921691895,
+        -7.360790729522705,
+        -7.028956413269043
+      ],
+      "second_hop_scores": [
+        [
+          -6.923694610595703,
+          -7.116535663604736,
+          -7.665751934051514
+        ],
+        [
+          -6.931543350219727,
+          -7.127181053161621,
+          -7.66828727722168
+        ],
+        [
+          -6.952820301055908,
+          -7.148927688598633,
+          -7.69099235534668
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        0,
+        1,
+        2
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.43469382610158414,
+        0.357672725221822,
+        0.20763344867659386
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0010/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Nickel"
+      ],
+      "output_names": [
+        "West",
+        "South",
+        "Central"
+      ],
+      "direct_scores": [
+        -7.128330707550049,
+        -7.133529186248779,
+        -7.279067039489746
+      ],
+      "first_hop_scores": [
+        -7.29113245010376,
+        -8.087056159973145,
+        -7.623525142669678
+      ],
+      "second_hop_scores": [
+        [
+          -7.13689661026001,
+          -7.134912490844727,
+          -7.286705017089844
+        ],
+        [
+          -7.0313849449157715,
+          -7.214797496795654,
+          -7.290171146392822
+        ],
+        [
+          -7.151768684387207,
+          -7.144309043884277,
+          -7.2987236976623535
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.3561928745768611,
+        0.3439879126876806,
+        0.29981921273545825
+      ]
+    },
+    {
+      "id": "routing:belt-drive-routing:0011/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Glass",
+        "Nickel",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "East",
+        "Lower"
+      ],
+      "direct_scores": [
+        -7.227917671203613,
+        -6.595404624938965,
+        -7.910720348358154
+      ],
+      "first_hop_scores": [
+        -7.333926677703857,
+        -7.6347832679748535,
+        -6.999569892883301
+      ],
+      "second_hop_scores": [
+        [
+          -7.214158058166504,
+          -6.558446884155273,
+          -7.90946102142334
+        ],
+        [
+          -7.227010726928711,
+          -6.565901756286621,
+          -7.922061443328857
+        ],
+        [
+          -7.237244129180908,
+          -6.57374382019043,
+          -7.935227870941162
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.2912031992039386,
+        0.5636730567902449,
+        0.1451237440058165
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0000/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Steel",
+        "Tin",
+        "Zinc"
+      ],
+      "output_names": [
+        "West",
+        "Lower",
+        "Upper"
+      ],
+      "direct_scores": [
+        -6.9575934410095215,
+        -7.650546073913574,
+        -7.66765832901001
+      ],
+      "first_hop_scores": [
+        -7.290280342102051,
+        -7.027647972106934,
+        -7.656102657318115
+      ],
+      "second_hop_scores": [
+        [
+          -7.043833255767822,
+          -7.650120735168457,
+          -7.681234836578369
+        ],
+        [
+          -7.058419704437256,
+          -7.673637390136719,
+          -7.7067155838012695
+        ],
+        [
+          -7.052166938781738,
+          -7.655495643615723,
+          -7.689705848693848
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4831419872567944,
+        0.262651858168788,
+        0.2542061545744175
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0001/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Nickel",
+        "Steel",
+        "Zinc"
+      ],
+      "output_names": [
+        "South",
+        "West",
+        "Lower"
+      ],
+      "direct_scores": [
+        -6.870321750640869,
+        -7.106257438659668,
+        -7.752976417541504
+      ],
+      "first_hop_scores": [
+        -7.584145545959473,
+        -7.259425163269043,
+        -7.552030086517334
+      ],
+      "second_hop_scores": [
+        [
+          -6.685240745544434,
+          -7.040134429931641,
+          -7.7151947021484375
+        ],
+        [
+          -6.68408203125,
+          -7.028476715087891,
+          -7.7124457359313965
+        ],
+        [
+          -6.692176818847656,
+          -7.036641597747803,
+          -7.719632625579834
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4844997377497971,
+        0.3422805205811942,
+        0.17321974166900886
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0002/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "North",
+        "Upper"
+      ],
+      "direct_scores": [
+        -6.614919185638428,
+        -6.741306304931641,
+        -7.66623592376709
+      ],
+      "first_hop_scores": [
+        -7.583211421966553,
+        -7.287344932556152,
+        -7.03776216506958
+      ],
+      "second_hop_scores": [
+        [
+          -6.830989837646484,
+          -6.807929992675781,
+          -7.6915178298950195
+        ],
+        [
+          -6.835585594177246,
+          -6.808135032653809,
+          -7.689717769622803
+        ],
+        [
+          -6.853677272796631,
+          -6.822449684143066,
+          -7.715432643890381
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        2,
+        1,
+        0
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.4078329909956524,
+        0.4194029164915548,
+        0.17276409251279282
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0003/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Iron",
+        "Nickel",
+        "Steel"
+      ],
+      "output_names": [
+        "Lower",
+        "West",
+        "North"
+      ],
+      "direct_scores": [
+        -7.719637393951416,
+        -7.088351249694824,
+        -6.961276054382324
+      ],
+      "first_hop_scores": [
+        -7.96649169921875,
+        -7.591574192047119,
+        -7.2721405029296875
+      ],
+      "second_hop_scores": [
+        [
+          -7.845702171325684,
+          -7.146958351135254,
+          -6.876193046569824
+        ],
+        [
+          -7.770831108093262,
+          -7.164538383483887,
+          -6.995410919189453
+        ],
+        [
+          -7.765789985656738,
+          -7.157423973083496,
+          -6.993923187255859
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        2,
+        1,
+        0
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.19476394161766936,
+        0.36452010008485103,
+        0.44071595829747956
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0004/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Iron",
+        "Nickel",
+        "Steel"
+      ],
+      "output_names": [
+        "Upper",
+        "West",
+        "Central"
+      ],
+      "direct_scores": [
+        -7.747915744781494,
+        -7.08740758895874,
+        -7.212038516998291
+      ],
+      "first_hop_scores": [
+        -7.945703983306885,
+        -7.568327903747559,
+        -7.248905181884766
+      ],
+      "second_hop_scores": [
+        [
+          -7.725221157073975,
+          -7.14642333984375,
+          -7.236878395080566
+        ],
+        [
+          -7.650832176208496,
+          -7.014995574951172,
+          -7.187525749206543
+        ],
+        [
+          -7.6459641456604,
+          -7.003384590148926,
+          -7.183490753173828
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.22379162439504507,
+        0.41861998649761756,
+        0.35758838910733737
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0005/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Iron",
+        "Tin",
+        "Zinc"
+      ],
+      "output_names": [
+        "South",
+        "West",
+        "Upper"
+      ],
+      "direct_scores": [
+        -6.883718013763428,
+        -7.1189470291137695,
+        -7.760926723480225
+      ],
+      "first_hop_scores": [
+        -7.978214263916016,
+        -6.94542932510376,
+        -7.573826789855957
+      ],
+      "second_hop_scores": [
+        [
+          -6.803725242614746,
+          -7.177889823913574,
+          -7.760237216949463
+        ],
+        [
+          -6.96462345123291,
+          -7.19793176651001,
+          -7.777407646179199
+        ],
+        [
+          -6.953214168548584,
+          -7.191493034362793,
+          -7.762280464172363
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.45409764061363095,
+        0.3496466474509104,
+        0.19625571193545868
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0006/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "Central",
+        "East"
+      ],
+      "direct_scores": [
+        -6.8573503494262695,
+        -7.205380916595459,
+        -6.704167366027832
+      ],
+      "first_hop_scores": [
+        -7.244912624359131,
+        -7.259005069732666,
+        -6.924271583557129
+      ],
+      "second_hop_scores": [
+        [
+          -6.671006202697754,
+          -7.175024509429932,
+          -6.6231584548950195
+        ],
+        [
+          -6.6709465980529785,
+          -7.182295799255371,
+          -6.624745845794678
+        ],
+        [
+          -6.685500144958496,
+          -7.189755916595459,
+          -6.628645420074463
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        0,
+        1,
+        2
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.3766303861320871,
+        0.2270111249834538,
+        0.396358488884459
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0007/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Nickel",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "West",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.874356746673584,
+        -7.11559534072876,
+        -7.230771541595459
+      ],
+      "first_hop_scores": [
+        -7.5872979164123535,
+        -7.26754093170166,
+        -6.932185649871826
+      ],
+      "second_hop_scores": [
+        [
+          -6.686305046081543,
+          -7.03731632232666,
+          -7.210718631744385
+        ],
+        [
+          -6.684933662414551,
+          -7.024820804595947,
+          -7.205824375152588
+        ],
+        [
+          -6.699388027191162,
+          -7.036579132080078,
+          -7.213425636291504
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.43361429922013817,
+        0.3082433707020382,
+        0.2581423300778236
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0008/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Tin"
+      ],
+      "output_names": [
+        "Lower",
+        "Upper",
+        "North"
+      ],
+      "direct_scores": [
+        -7.809010982513428,
+        -7.731636047363281,
+        -6.842548370361328
+      ],
+      "first_hop_scores": [
+        -7.485799789428711,
+        -7.939103126525879,
+        -6.9334259033203125
+      ],
+      "second_hop_scores": [
+        [
+          -7.83459997177124,
+          -7.725149631500244,
+          -6.844951629638672
+        ],
+        [
+          -7.8216047286987305,
+          -7.710713863372803,
+          -6.8479180335998535
+        ],
+        [
+          -7.866774559020996,
+          -7.751646518707275,
+          -6.861670017242432
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.20734706405470912,
+        0.23206746911088696,
+        0.5605854668344038
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0009/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Steel"
+      ],
+      "output_names": [
+        "East",
+        "Lower",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.688482761383057,
+        -7.801932334899902,
+        -7.210820198059082
+      ],
+      "first_hop_scores": [
+        -7.253481864929199,
+        -7.956971168518066,
+        -7.218350410461426
+      ],
+      "second_hop_scores": [
+        [
+          -6.74310827255249,
+          -7.755634307861328,
+          -7.239785671234131
+        ],
+        [
+          -6.73477840423584,
+          -7.831777095794678,
+          -7.262811183929443
+        ],
+        [
+          -6.735958099365234,
+          -7.7536301612854,
+          -7.239663124084473
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.5102706099736298,
+        0.18200154045116862,
+        0.3077278495752015
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0010/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Nickel"
+      ],
+      "output_names": [
+        "West",
+        "Lower",
+        "Upper"
+      ],
+      "direct_scores": [
+        -6.960811614990234,
+        -7.691506385803223,
+        -7.68441104888916
+      ],
+      "first_hop_scores": [
+        -7.617782115936279,
+        -8.059530258178711,
+        -7.661125183105469
+      ],
+      "second_hop_scores": [
+        [
+          -7.014283657073975,
+          -7.698400020599365,
+          -7.658420562744141
+        ],
+        [
+          -7.156140327453613,
+          -7.7504730224609375,
+          -7.734198093414307
+        ],
+        [
+          -7.017385959625244,
+          -7.708887577056885,
+          -7.66170597076416
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        2,
+        1,
+        0
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4882363071708174,
+        0.25120347869233983,
+        0.2605602141368428
+      ]
+    },
+    {
+      "id": "routing:optical-fiber-routing:0011/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Tin"
+      ],
+      "output_names": [
+        "North",
+        "Upper",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.844540596008301,
+        -7.740952491760254,
+        -7.134410858154297
+      ],
+      "first_hop_scores": [
+        -7.267239570617676,
+        -8.00952434539795,
+        -6.990384578704834
+      ],
+      "second_hop_scores": [
+        [
+          -6.861106872558594,
+          -7.75167179107666,
+          -7.241929054260254
+        ],
+        [
+          -6.859951019287109,
+          -7.729203701019287,
+          -7.151594638824463
+        ],
+        [
+          -6.87424373626709,
+          -7.768334865570068,
+          -7.25567102432251
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        1,
+        2,
+        0
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4750930067286455,
+        0.1953586508100809,
+        0.32954834246127357
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0000/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Glass",
+        "Nickel",
+        "Zinc"
+      ],
+      "output_names": [
+        "South",
+        "Upper",
+        "East"
+      ],
+      "direct_scores": [
+        -6.125823497772217,
+        -6.790504455566406,
+        -5.8310723304748535
+      ],
+      "first_hop_scores": [
+        -6.719440937042236,
+        -6.973531246185303,
+        -7.04225492477417
+      ],
+      "second_hop_scores": [
+        [
+          -6.078655242919922,
+          -6.734788417816162,
+          -5.841379642486572
+        ],
+        [
+          -6.087454319000244,
+          -6.746767044067383,
+          -5.848605632781982
+        ],
+        [
+          -6.090785503387451,
+          -6.746757984161377,
+          -5.84995698928833
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.3586694713142923,
+        0.18592228798720561,
+        0.45540824069850194
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0001/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Nickel"
+      ],
+      "output_names": [
+        "North",
+        "Upper",
+        "South"
+      ],
+      "direct_scores": [
+        -5.98003625869751,
+        -6.69492769241333,
+        -6.103267192840576
+      ],
+      "first_hop_scores": [
+        -6.742746829986572,
+        -7.372309684753418,
+        -6.989486217498779
+      ],
+      "second_hop_scores": [
+        [
+          -6.038825988769531,
+          -6.827439785003662,
+          -6.165324687957764
+        ],
+        [
+          -6.112520217895508,
+          -6.789218425750732,
+          -6.133552074432373
+        ],
+        [
+          -6.046228408813477,
+          -6.835529804229736,
+          -6.169183254241943
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        2,
+        1,
+        0
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4219553158318446,
+        0.1967042451471688,
+        0.38134043902098663
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0002/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Glass",
+        "Nickel",
+        "Zinc"
+      ],
+      "output_names": [
+        "South",
+        "East",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.079034805297852,
+        -5.839963912963867,
+        -6.33076810836792
+      ],
+      "first_hop_scores": [
+        -6.747525691986084,
+        -6.95615816116333,
+        -7.082414150238037
+      ],
+      "second_hop_scores": [
+        [
+          -6.135997295379639,
+          -5.839479923248291,
+          -6.4001030921936035
+        ],
+        [
+          -6.139428615570068,
+          -5.848730087280273,
+          -6.411348819732666
+        ],
+        [
+          -6.1476216316223145,
+          -5.850424289703369,
+          -6.410032749176025
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        0,
+        1,
+        2
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.32162160324917094,
+        0.4319087409716843,
+        0.2464696557791447
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0003/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Tin"
+      ],
+      "output_names": [
+        "North",
+        "West",
+        "South"
+      ],
+      "direct_scores": [
+        -6.067266941070557,
+        -6.150999546051025,
+        -6.086513042449951
+      ],
+      "first_hop_scores": [
+        -6.8882012367248535,
+        -7.27488374710083,
+        -6.5359787940979
+      ],
+      "second_hop_scores": [
+        [
+          -5.962329864501953,
+          -6.119709491729736,
+          -6.097748279571533
+        ],
+        [
+          -6.011557102203369,
+          -6.233572483062744,
+          -6.136695861816406
+        ],
+        [
+          -5.970226764678955,
+          -6.122392177581787,
+          -6.110013484954834
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        0,
+        1,
+        2
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.3678947443931269,
+        0.3107074319214155,
+        0.32139782368545755
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0004/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Tin"
+      ],
+      "output_names": [
+        "West",
+        "Upper",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.14398717880249,
+        -6.741977691650391,
+        -6.317715167999268
+      ],
+      "first_hop_scores": [
+        -6.916828632354736,
+        -7.353550910949707,
+        -6.552823543548584
+      ],
+      "second_hop_scores": [
+        [
+          -6.19335412979126,
+          -6.777690410614014,
+          -6.382482528686523
+        ],
+        [
+          -6.177173614501953,
+          -6.708566188812256,
+          -6.3233962059021
+        ],
+        [
+          -6.203849792480469,
+          -6.799982070922852,
+          -6.392904281616211
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.4174071812379911,
+        0.2340016033681521,
+        0.3485912153938567
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0005/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Iron",
+        "Tin"
+      ],
+      "output_names": [
+        "South",
+        "East",
+        "Lower"
+      ],
+      "direct_scores": [
+        -6.071699619293213,
+        -5.785654067993164,
+        -6.688188552856445
+      ],
+      "first_hop_scores": [
+        -6.850044250488281,
+        -7.2589216232299805,
+        -6.501430511474609
+      ],
+      "second_hop_scores": [
+        [
+          -6.092880725860596,
+          -5.788405895233154,
+          -6.738505840301514
+        ],
+        [
+          -6.129887104034424,
+          -5.843671798706055,
+          -6.825337886810303
+        ],
+        [
+          -6.1057515144348145,
+          -5.79496431350708,
+          -6.755792140960693
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.3481682082646823,
+        0.47158463893556796,
+        0.18024715279974987
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0006/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Copper",
+        "Glass",
+        "Steel"
+      ],
+      "output_names": [
+        "Central",
+        "East",
+        "Upper"
+      ],
+      "direct_scores": [
+        -6.30734395980835,
+        -5.784294605255127,
+        -6.690101623535156
+      ],
+      "first_hop_scores": [
+        -6.897224426269531,
+        -6.7264723777771,
+        -6.66423225402832
+      ],
+      "second_hop_scores": [
+        [
+          -6.322256088256836,
+          -5.804817199707031,
+          -6.692631244659424
+        ],
+        [
+          -6.322730541229248,
+          -5.807438373565674,
+          -6.699581623077393
+        ],
+        [
+          -6.326014041900635,
+          -5.80855131149292,
+          -6.695507526397705
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.2971182989841845,
+        0.49811894393385137,
+        0.20476275708196431
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0007/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Nickel",
+        "Tin",
+        "Zinc"
+      ],
+      "output_names": [
+        "Upper",
+        "West",
+        "Central"
+      ],
+      "direct_scores": [
+        -6.794863224029541,
+        -6.178946018218994,
+        -6.350911617279053
+      ],
+      "first_hop_scores": [
+        -6.974781513214111,
+        -6.494322776794434,
+        -7.039062976837158
+      ],
+      "second_hop_scores": [
+        [
+          -6.756038188934326,
+          -6.207505702972412,
+          -6.350485324859619
+        ],
+        [
+          -6.763177394866943,
+          -6.205325603485107,
+          -6.3486552238464355
+        ],
+        [
+          -6.756509780883789,
+          -6.204872131347656,
+          -6.347571849822998
+        ]
+      ],
+      "first_hop_reference": 0,
+      "second_hop_references": [
+        0,
+        2,
+        1
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.23545565465510113,
+        0.4095705426856804,
+        0.35497380265921835
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0008/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Glass",
+        "Iron",
+        "Steel"
+      ],
+      "output_names": [
+        "North",
+        "Lower",
+        "West"
+      ],
+      "direct_scores": [
+        -6.062135696411133,
+        -6.691768646240234,
+        -6.1374688148498535
+      ],
+      "first_hop_scores": [
+        -6.707639217376709,
+        -7.269632816314697,
+        -6.647514820098877
+      ],
+      "second_hop_scores": [
+        [
+          -5.948055267333984,
+          -6.727457523345947,
+          -6.098875522613525
+        ],
+        [
+          -6.00050163269043,
+          -6.814662933349609,
+          -6.215398788452148
+        ],
+        [
+          -5.952127933502197,
+          -6.730496883392334,
+          -6.099177837371826
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.43386749802605723,
+        0.19758016463964262,
+        0.36855233733430004
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0009/two-hop",
+      "expected": 2,
+      "relay_names": [
+        "Copper",
+        "Glass",
+        "Iron"
+      ],
+      "output_names": [
+        "Upper",
+        "East",
+        "Lower"
+      ],
+      "direct_scores": [
+        -6.801536560058594,
+        -5.821579456329346,
+        -6.797910213470459
+      ],
+      "first_hop_scores": [
+        -6.874955177307129,
+        -6.706882476806641,
+        -7.263387203216553
+      ],
+      "second_hop_scores": [
+        [
+          -6.705878734588623,
+          -5.81700325012207,
+          -6.707378387451172
+        ],
+        [
+          -6.713243007659912,
+          -5.818431377410889,
+          -6.718723297119141
+        ],
+        [
+          -6.675914287567139,
+          -5.801429271697998,
+          -6.7386345863342285
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 1,
+      "routed_mixture": 1,
+      "routed_candidate_weights": [
+        0.22662712085664682,
+        0.5506951665346109,
+        0.22267771260874228
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0010/two-hop",
+      "expected": 0,
+      "relay_names": [
+        "Copper",
+        "Nickel",
+        "Tin"
+      ],
+      "output_names": [
+        "Lower",
+        "West",
+        "North"
+      ],
+      "direct_scores": [
+        -6.8102946281433105,
+        -6.188427448272705,
+        -6.028402805328369
+      ],
+      "first_hop_scores": [
+        -6.907856464385986,
+        -7.004023551940918,
+        -6.549302101135254
+      ],
+      "second_hop_scores": [
+        [
+          -6.815868854522705,
+          -6.216213226318359,
+          -6.029638767242432
+        ],
+        [
+          -6.83227014541626,
+          -6.227329254150391,
+          -6.042848110198975
+        ],
+        [
+          -6.83953857421875,
+          -6.226642608642578,
+          -6.044243335723877
+        ]
+      ],
+      "first_hop_reference": 1,
+      "second_hop_references": [
+        1,
+        0,
+        2
+      ],
+      "routed_argmax": 2,
+      "routed_mixture": 2,
+      "routed_candidate_weights": [
+        0.19841148968190575,
+        0.36398235021808084,
+        0.43760616010001335
+      ]
+    },
+    {
+      "id": "routing:pneumatic-routing:0011/two-hop",
+      "expected": 1,
+      "relay_names": [
+        "Iron",
+        "Steel",
+        "Tin"
+      ],
+      "output_names": [
+        "East",
+        "North",
+        "South"
+      ],
+      "direct_scores": [
+        -5.803309917449951,
+        -6.011739253997803,
+        -6.096858978271484
+      ],
+      "first_hop_scores": [
+        -7.303353786468506,
+        -6.713075160980225,
+        -6.55759334564209
+      ],
+      "second_hop_scores": [
+        [
+          -5.785136699676514,
+          -5.951257705688477,
+          -6.082099914550781
+        ],
+        [
+          -5.807575702667236,
+          -6.065209865570068,
+          -6.108027935028076
+        ],
+        [
+          -5.812600612640381,
+          -6.071966648101807,
+          -6.118287563323975
+        ]
+      ],
+      "first_hop_reference": 2,
+      "second_hop_references": [
+        2,
+        0,
+        1
+      ],
+      "routed_argmax": 0,
+      "routed_mixture": 0,
+      "routed_candidate_weights": [
+        0.3958307606783007,
+        0.31152121499644053,
+        0.2926480243252587
+      ]
+    }
+  ]
+}

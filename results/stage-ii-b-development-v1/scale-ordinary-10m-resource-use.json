@@ -1,0 +1,41 @@
+{
+  "scope": "Read-only training-resource audit at the first cap of the single fresh-weight 100M ordinary GPT-2 development calibration.",
+  "checkpoint_sha256": "d18393a576eea97614fb7f1ed84195230d70aa50aab2c6cc14425c3adad347ae",
+  "checkpoint_storage_bytes": 1181335171,
+  "checkpoint": {
+    "file": "emitted-tokens-10000000.pt",
+    "step": 303,
+    "emitted_tokens": 9973132,
+    "progress_unit": "emitted_tokens",
+    "realized_budget": 9973132,
+    "requested_budget": 10000000
+  },
+  "training_elapsed_seconds": 1735.0754535719752,
+  "estimated_operations": {
+    "base_forward": 2048732590431744,
+    "prefix_forward": 0,
+    "target_forward": 0,
+    "predictor_forward": 0,
+    "backward": 4097465180863488,
+    "optimizer_arithmetic": 507008726784,
+    "ema_arithmetic": 0
+  },
+  "training_units": {
+    "emitted_tokens": 9973132,
+    "source_tokens": 9826544,
+    "auxiliary_tokens": 0,
+    "scored_tokens": 9899838,
+    "padded_forward_positions": 10150441,
+    "examples": 73294,
+    "eligible_views": 42869,
+    "source_views": 42869,
+    "record_views": 0,
+    "examples_without_views": 30425,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "source_stream_sha256": "53cde40624613ae5f4aff4a360cfec13d383a5a8eefb1bf9b39095506576ab1e",
+  "view_stream_sha256": "042dc687c29ca065468c949e31a82b173c2cf248ff2c6fd0031dea461bb4e719",
+  "limitations": "Elapsed time measures the live training loop while the reference run shared the same GPU. Dense counts are arithmetic estimates. This elapsed time excludes source preprocessing, schedule planning and checkpoint evaluation."
+}

@@ -1,0 +1,38 @@
+{
+  "arm": "E",
+  "environment": "synthetic",
+  "files": {
+    "evaluation/predictions.jsonl": "ff93bd692ec7ce5cae6ab9f5ff01d102b036a5b48e8ac684cc208d05eb5ae328",
+    "evaluation/summary.json": "2ec8fb5f779bda4112fb1311c9eaf3ccad69840307ce3e9ec7291560f6002bd0",
+    "training/identity.json": "c86c042f0ea24ab7f4d724b13fa5ce226090abfb48f1a88fb8973516d563e7e3",
+    "training/model.pt": "3544570ad4c661c03162ad86deb68d3aea001f51eb5373e4dc91ebfdcc5b7f77",
+    "training/run.json": "bae572c9f88f8e8ff138874d1e9cc45c160dd12f47b64d65cd4aaceffde86b13",
+    "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+    "training/training.jsonl": "2748fc4f77fc2fe62b8adf4df21bf6d705e917c91800ec9f4491c2b7b8515ef6"
+  },
+  "gate": {
+    "one_step_accuracy": {
+      "pass": false,
+      "threshold": 0.8,
+      "value": 0.78
+    },
+    "pair_accuracy": {
+      "pass": false,
+      "threshold": 0.25,
+      "value": 0.0
+    },
+    "shortcut_advantage": {
+      "pass": false,
+      "threshold": 0.1,
+      "value": 0.0
+    },
+    "strict_diagnosis_group_accuracy": {
+      "pass": false,
+      "threshold": 0.15,
+      "value": 0.0
+    }
+  },
+  "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+  "seed": 2731,
+  "state": "completed"
+}

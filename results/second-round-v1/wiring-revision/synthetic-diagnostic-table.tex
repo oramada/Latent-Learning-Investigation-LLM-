@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrr@{}}
+\hline
+Development condition & Correct pairs & Zero-label & Fitted diagnosis \\
+\hline
+Named-source training & 3/320 & 3/64 & 1.04\% \\
+Internal child state & 13/320 & 2/64 & 2.60\% \\
+Child-record fading & 3/320 & 2/64 & 0.00\% \\
+Staged-teacher training & 9/320 & 1/64 & 0.00\% \\
+External staged prompts & 146/320 & 30/64 & 44.79\% \\
+\hline
+\end{tabular}
+\caption{Synthetic development controls on the same held-out rewiring pairs and diagnosis groups. The first four rows use one complete device description. The last row provides external decomposition and uses the named-source checkpoint\textquotesingle s own predicted intermediate distributions. Fitted diagnosis averages three draws of 32 labels.}
+\label{tab:synthetic-development-controls}
+\end{table}

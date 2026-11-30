@@ -1,0 +1,69 @@
+{
+  "interval_coverage": 0.95,
+  "limitations": "Observed values come from two authored-text blocks. Synthetic performance is at floor. No seed count or confirmatory recipe is locked.",
+  "modeled_effect": 0.05,
+  "phase": "development sensitivity only",
+  "precision_target_half_width": 0.05,
+  "scenarios": [
+    {
+      "arms": [
+        "E",
+        "A"
+      ],
+      "endpoint": "composition",
+      "half_width_at_six": 0.030146311706440082,
+      "paired_sd": 0.028726212985703495,
+      "seeds_for_80_percent_marginal_power": 6,
+      "seeds_for_90_percent_marginal_power": 6,
+      "seeds_for_interval_half_width": 6,
+      "source": "authored-faded-uncertainty.json",
+      "source_sha256": "478db1ed2a7fa5d905c42c48b869ce8c3f22ff9214ec034b9187801486b88b54",
+      "training_seed_count": 2
+    },
+    {
+      "arms": [
+        "E",
+        "A"
+      ],
+      "endpoint": "diagnosis",
+      "half_width_at_six": 0.06956841163024635,
+      "paired_sd": 0.06629126073623884,
+      "seeds_for_80_percent_marginal_power": 16,
+      "seeds_for_90_percent_marginal_power": 21,
+      "seeds_for_interval_half_width": 10,
+      "source": "authored-faded-uncertainty.json",
+      "source_sha256": "478db1ed2a7fa5d905c42c48b869ce8c3f22ff9214ec034b9187801486b88b54",
+      "training_seed_count": 2
+    },
+    {
+      "arms": [
+        "C",
+        "A"
+      ],
+      "endpoint": "composition",
+      "half_width_at_six": 0.23653259954283762,
+      "paired_sd": 0.22539028650321205,
+      "seeds_for_80_percent_marginal_power": 162,
+      "seeds_for_90_percent_marginal_power": 216,
+      "seeds_for_interval_half_width": 81,
+      "source": "authored-ordered-uncertainty.json",
+      "source_sha256": "5cc1c3b39d2b1fbd711985dac2c6ade84371be076f980f9f380ee4d415decedc",
+      "training_seed_count": 2
+    },
+    {
+      "arms": [
+        "C",
+        "A"
+      ],
+      "endpoint": "diagnosis",
+      "half_width_at_six": 0.29373329354992905,
+      "paired_sd": 0.2798964342196751,
+      "seeds_for_80_percent_marginal_power": 248,
+      "seeds_for_90_percent_marginal_power": 332,
+      "seeds_for_interval_half_width": 123,
+      "source": "authored-ordered-uncertainty.json",
+      "source_sha256": "5cc1c3b39d2b1fbd711985dac2c6ade84371be076f980f9f380ee4d415decedc",
+      "training_seed_count": 2
+    }
+  ]
+}

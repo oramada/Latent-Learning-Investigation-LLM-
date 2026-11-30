@@ -1,0 +1,1280 @@
+{
+  "authored-text/A-2731": {
+    "arm": "A",
+    "call_id": "fc-01M8MN2HG86GBBK1PYES2CEKS9",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "1290719e9177b02a67fee7da7eeb07c3949882bfb3d1f526799379d34911b320",
+      "evaluation/summary.json": "f16956a6d1f37b41aa7064d0f5ef80565c7458543317c9b6c6ca4d169782defc",
+      "training/identity.json": "7f5fe4cff3c97e28ced92c9d8b1e4104bd42e5d52dca91ef0f4f8777adca7721",
+      "training/model.pt": "ecc9f5016fab9024be922d4f585849023b797162495474efdba3c8737b1f50b7",
+      "training/run.json": "98783557cf6a1ff96d583e1cbdfa5e9a779c9dda17903cfa58ef5b122f415a49",
+      "training/training-audit.json": "8953317dd7a809dcbc12876395041ed6e9595acdbcffaebce31f96f1e10b49e3",
+      "training/training.jsonl": "13ce399e9039301f31697caff4ef16459f8744c3d472a8ee9aa685b432dab7cd"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.885
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989522.0102615
+  },
+  "authored-text/A-4817": {
+    "arm": "A",
+    "call_id": "fc-01M8MN2JW493BYXPPK4XZPYT80",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "c5b06bff3ee4313f3486ddb5dcb2505803ab1dc71fb24914c3ca15b41fd81ad7",
+      "evaluation/summary.json": "2bcd854ecdf029118b63cd3bf95fa5d5175e36b0fbd87ca5d5632629bf79f27b",
+      "training/identity.json": "eda2f667e7ea0e20e54b4aa38ccd226445b0c0701a2c9e1e76136f6e5921fa15",
+      "training/model.pt": "b5d7a75fca4ce0a01a3205aeaac2275cbfc16f53364a547bc8412a7a5d725dbd",
+      "training/run.json": "1159478b5093c9a88f8697ace1949879f865d0d00ed4cc0ac4651fc0203d2ded",
+      "training/training-audit.json": "6cc2323150b8a2a3e8f9d3a3f32686db0d47cb1f4a71cb7dc26d007064d54024",
+      "training/training.jsonl": "97f1db6bc4a6fc70a45c568ceb996c83d413c880ab0ce0f1b5caebddf8980f6a"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.9
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.4258075
+  },
+  "authored-text/B-2731": {
+    "arm": "B",
+    "call_id": "fc-01M8MN2HMCPARSR0PX6J0RC7YA",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "86ae7ff5a3390f458f659197c4c315bb40f9d03ae26867b1bdfb00e5531811bd",
+      "evaluation/summary.json": "e66a8930a753ac0ff47ad1362129815d61d4e7f695cf1dca3cd40fbcab44e53c",
+      "training/identity.json": "335946a8b0f27dad89e67a11fca3958c77b74c41de3742e964cabbb11b91408f",
+      "training/model.pt": "4a0a3eb5642ccb7ae40aafad33ca221cabb911d5c677c5a67e179572f783df73",
+      "training/run.json": "f565e0387af2a711f6778c6e9ac5be1f829bee0e33f8dcc356a0f7e938c39d2f",
+      "training/training-audit.json": "8953317dd7a809dcbc12876395041ed6e9595acdbcffaebce31f96f1e10b49e3",
+      "training/training.jsonl": "29c96c8f67fa935a86929893af49a1122a0d9606436fe54e07665385556f4975"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.86
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989522.1412237
+  },
+  "authored-text/B-4817": {
+    "arm": "B",
+    "call_id": "fc-01M8MN2K15S0Y7R3XKHETK5XQD",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "46369a495450d361dbc88ca316027e59bda9d632eeb7ce680750ff7ec51ef9ce",
+      "evaluation/summary.json": "c3554f1a5e4dc6cb588a7ffe69cc73fd4cc4ed05da658fa178ea22647d498792",
+      "training/identity.json": "912762918252da946be58040d4de7e159c093fe73b010a7d1416d5edd6672410",
+      "training/model.pt": "f14ff722ffd9fcdb477aa43928bb9279905ed071254cb5729da04384e9c97987",
+      "training/run.json": "98b2577efe9dcfba3d560ac1f5950dfa2c3e009ebbe538c770289ea64ee91ce8",
+      "training/training-audit.json": "6cc2323150b8a2a3e8f9d3a3f32686db0d47cb1f4a71cb7dc26d007064d54024",
+      "training/training.jsonl": "7600f7d23679032f041b072d6f38454e0706c74109312208c142f8e420a74a7c"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.895
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.5743763
+  },
+  "authored-text/C-2731": {
+    "arm": "C",
+    "call_id": "fc-01M8MN2HRPHFR9R6S0FW5EKXNE",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "698a12d4b8f25693b11afcf4a9ba858e6cc14c500710bf3cf13ad4310a2bc61e",
+      "evaluation/summary.json": "f5c37a819e4332e74ebafdccd90367a4d7f782d26a11185b540e38ed123916a4",
+      "training/identity.json": "6f185580b24109b3c8fbc24b740e0d6a06c7cc92f1ba66a235558b5d51fa4274",
+      "training/model.pt": "246c1fbab5b8c8d61b2fcf524e96388233dc1a8db12ec48c5ee61a6803caf69c",
+      "training/run.json": "a48e1714687607b59239d45bc5bad57479f4839b3a12f50102b602966f1fcaef",
+      "training/training-audit.json": "8953317dd7a809dcbc12876395041ed6e9595acdbcffaebce31f96f1e10b49e3",
+      "training/training.jsonl": "b2860af6b1581f622df04807d7b00b5f64296ebdb55266ca917f85e9c9e29e2d"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.885
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989522.274708
+  },
+  "authored-text/C-4817": {
+    "arm": "C",
+    "call_id": "fc-01M8MN2K5KXJD8WNWJAY3NTRSC",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "9e932103b7c1e767c0b9b8a068f3865bd747d777fceb7be9d5642c05f2b26a1b",
+      "evaluation/summary.json": "4094791be468cc0888debd46079854664dcff90e8dc16e474affbd5173cc4350",
+      "training/identity.json": "50580f2d249674f6f35671e7c206a8b8036f6dda78bc4e6793d22d3f5bdd8d4f",
+      "training/model.pt": "a4ba12ec39a56f529e1869d2871846b4e9b70ee28e7fe852017ef193b85c0bf8",
+      "training/run.json": "d4967f709669bdbf0fc15da0c7157c6bff1885415032d4d644f69644836fa100",
+      "training/training-audit.json": "6cc2323150b8a2a3e8f9d3a3f32686db0d47cb1f4a71cb7dc26d007064d54024",
+      "training/training.jsonl": "f16bea602ef0bc805ffa69fdad07b84b632b47fcd22271ce0982640b4683c9e2"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.89
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.7138913
+  },
+  "authored-text/D-2731": {
+    "arm": "D",
+    "call_id": "fc-01M8MN2HWY5TYCSP56VESJG9ZB",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "2543e35d59b5996b03c319853e0c407821133f2bab4912e9a5a31252fdaf16a3",
+      "evaluation/summary.json": "cb3ca3589393970bb55f6de034de1bcfaa8cfa858939e6e6af8a4eea26680d54",
+      "training/identity.json": "8e13e52979f1660c0fc6d10f4b06704fe5effc607c48a3baaa7c21b91bba9fac",
+      "training/model.pt": "5c997813c87d7569abf883701c444438b9f0e14e04bed0c4bec626c78d504421",
+      "training/run.json": "0498ed7f2e834ca3e1406a0574f85ad2a1f5aca4a5f8c6e16c51775292bc5474",
+      "training/training-audit.json": "8953317dd7a809dcbc12876395041ed6e9595acdbcffaebce31f96f1e10b49e3",
+      "training/training.jsonl": "d1d1e045f2f590981f3f25d937a429ae372e013b90ab890abfe4b56a317d3d44"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.91
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989522.4151416
+  },
+  "authored-text/D-4817": {
+    "arm": "D",
+    "call_id": "fc-01M8MN2KA7THMKM21NNZVW3ND0",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "c19606f81e63a43c0937ce9a0bb773a2cd580689d939413dbf4aa57ecff9d00a",
+      "evaluation/summary.json": "caa55a23a874ba416ef67cf0ee49cad7b774914bee7a6b2acd053ed02bf773bf",
+      "training/identity.json": "72c1ba4a514359fb01d29d003bcb743a79f494c971793ae07dc087e81ed7004c",
+      "training/model.pt": "5a5a2ecfd8072642edc649db0c8227122151685e14855247833452065f566f74",
+      "training/run.json": "243798d1f12c05d227045dcbbda096ff810f779191e0bd4a9d18d6b408c8c768",
+      "training/training-audit.json": "6cc2323150b8a2a3e8f9d3a3f32686db0d47cb1f4a71cb7dc26d007064d54024",
+      "training/training.jsonl": "0080bdcb72efd4d471815b6bf790766dcc563923932a6b7e22a4d8fd40f69940"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.865
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.8754876
+  },
+  "authored-text/E-2731": {
+    "arm": "E",
+    "call_id": "fc-01M8MN2J0XE20N14PFXX6VGNXM",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "6325e2bb691e71729c2f87b5d21d1bc2d0f6852c58b6e4134fc56c21938a31b9",
+      "evaluation/summary.json": "dce6a3e8e81cfceb06edbd2269d54961b8cfd951119990519aa75a174eb60297",
+      "training/identity.json": "c0674436ce4e27dc722a058373f6f71340d10634aecbc4fa5a6032a749f29d16",
+      "training/model.pt": "47b0e81731d37ce6ecf5337ccd2e82865ee67afd552512335485f128cf735c27",
+      "training/run.json": "4a37997fbea584d92b632d7979176acfadec10f5879bf2c22b06ac55224a4614",
+      "training/training-audit.json": "8953317dd7a809dcbc12876395041ed6e9595acdbcffaebce31f96f1e10b49e3",
+      "training/training.jsonl": "d4ef6b0dd127453e6da02621b593cb4e467c1dc942084b528d450d9f6a707a89"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.885
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989522.540884
+  },
+  "authored-text/E-4817": {
+    "arm": "E",
+    "call_id": "fc-01M8MN2KGWV9TKADF3PYG58SFM",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "74fe11fc4fd86f8abe13b9e0e3ce25da748f4d5c5c9c506caba369ff427d48db",
+      "evaluation/summary.json": "069c111226387e4f82d129049e1728c332df5915dc094b45743410a5936138fd",
+      "training/identity.json": "ec885c7165e9a210937568afb67cea82342245c0b49e95fe5efe784e07c9b4d0",
+      "training/model.pt": "2ac4ce5774f858f39fade63531b5128e1593dbc40ccd189cd46be1ac967f3e11",
+      "training/run.json": "4f68b0547ade97d82da0b8ce26a833e4784671d1f089a8bcfe9edc1fbc498ba2",
+      "training/training-audit.json": "6cc2323150b8a2a3e8f9d3a3f32686db0d47cb1f4a71cb7dc26d007064d54024",
+      "training/training.jsonl": "6db5404440845d68bddbc4bdd67993718572f6db6eb4bc400bacf45c4c8e808a"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.87
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989524.0893245
+  },
+  "authored-text/assay-control-6328": {
+    "arm": "assay-control",
+    "call_id": "fc-01M8MMZHH043XKWKQ9A97HV645",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "7fcafcbfc7e3663f058cc6fb3bb78b6d311c8a9e9cb36c7ef27da8954854b336",
+      "evaluation/summary.json": "9be407aff64ea4a170c17b3d007661b18917921200769422bc9ba8d3bfd3217b",
+      "training/model.pt": "7132c23073eda436ace2dbd1f65b2f2c6315000d8cef6e4b64d5ba469aed6f4d",
+      "training/run.json": "c352e242568284d3596a9eeb526874ff0bea612b448c093238787cf7077053bc",
+      "training/training-audit.json": "3487c63ba62a6de706be4cf7374cb80e5b3ffe2f3bca6caf90857b52ae455f04",
+      "training/training.jsonl": "06039e1b2aced9b6ce76074aa447ce391f18b679f7051b5842408380f7187ff2"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 1.0
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 1.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 1.0
+      }
+    },
+    "plan_sha256": "2dbb0464d918de691f221ad6496a4ebed78f5e07128e92ce353feadac6bc1244",
+    "seed": 6328,
+    "state": "completed",
+    "submitted": 1795989423.7450142
+  },
+  "authored-text/dense-6319": {
+    "arm": "dense",
+    "call_id": "fc-01M8MMF9H787E8M0EYMST07QY5",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "bf28b4f9b84e71352463e1158e9f8f7f756419aff2e92bac7536455ee8efd206",
+      "evaluation/summary.json": "bf3341f1bca40fe6a0583f7449fe9a5500898f8167739c5701d34d644d4006e6",
+      "training/identity.json": "63f8d28f9082cb132161b67ba0f42b072b4279ae56b7089eac58e1970d7991c6",
+      "training/model.pt": "7edfe1a4b0476eee0d0522d48b551e35164671b6f7669e2d246168bb0677ac12",
+      "training/run.json": "41bde4321725594fdf141c38da829ff7011bbe09541ebd06756f53bb619bf5ae",
+      "training/training-audit.json": "a3ce55a5ea6ab4a384e13d161a43b9c496a5a93c68ea4c40a14f0ca4900c9e9d",
+      "training/training.jsonl": "6a63becdfe4cb4d59067066a1c463b754273d72ed9a19538aa9afaa891efd63e"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.8
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "a39f6515fa9546c75b836699fcfe8e11f82d195e274ccaab9f8b681b86d9bfd5",
+    "seed": 6319,
+    "state": "completed",
+    "submitted": 1795988891.2628152
+  },
+  "authored-text/dense-6320": {
+    "arm": "dense",
+    "call_id": "fc-01M8MMQR4EEY30C518H7DQHETS",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "fe7eb7895b7975b867a3c772fca2dbe24ebee86cb386f41b8f7d221dc5684f3a",
+      "evaluation/summary.json": "01ea6ecae390f647d4f786668a65f10f50d5c9696b51958bf6c1f4ac4f965b60",
+      "training/model.pt": "8d3f287e68f3b5ba1eb71d377ff408ddf9e30a6d84015e372036cacbb44e398f",
+      "training/run.json": "4c3156a87e61ef8595c497da16679c733f53f5aa42ce47beaee14615aedc984b",
+      "training/training-audit.json": "30a77289c88cdf6662982692a7bbe1340af85592a79b5505559d1905543fb8f7",
+      "training/training.jsonl": "988af5e2d43158c7918c1985c658f9c35e9b4f3fd06d4217965dcd0a8e7aafb1"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.895
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "947a8be0459b1d5fc9aa7d78f8e3b95da4d37e0cfc743cf759724c6b231a0769",
+    "seed": 6320,
+    "state": "completed",
+    "submitted": 1795989168.3630352
+  },
+  "authored-text/paired-control-6341": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNM5VEY0GQXAMSVZBG00SM",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "006ab3bf4453d767eeb4f84be892758366653a18071cc8dfadb72ac1f6048b16",
+      "evaluation/summary.json": "8bebfdefe0c37aeba24fa7ec09a2250a594d86bac36161cee32b4d6bbc85e695",
+      "training/model.pt": "8f4a4a1063e35d7c9e669f092f03e460a3a8c3e020607eb13dec76cf4293b003",
+      "training/run.json": "7f55a53fda8e7bcfa1908dc3bdc6ac2282fe9ec3eedf768a34ca0389a583ed7a",
+      "training/training-audit.json": "4f9f9a703bfdd8e80f810f45df120c5279254b4ca3273cf0ca88e4184fc87e83",
+      "training/training.jsonl": "1aa7e284009a4b2c81a72356542c6742d0cb7235595965b92284446b96179eca"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 0.325
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 0.2222222222222222
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 0.2222222222222222
+      }
+    },
+    "plan_sha256": "0ab2ddbc6ecd6651831985566987d732442795e66a5629e4ac98fdd5a487d0d3",
+    "role": "paired-control",
+    "seed": 6341,
+    "state": "completed",
+    "submitted": 1795990099.904888
+  },
+  "authored-text/two-node-dense-6337": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNF99QDAZ6AC2PTMNWJNJW",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "d642d5764d19697d2385e14ce245c6e5ca3969aba2c4740bfe5edd1878327635",
+      "evaluation/summary.json": "f45adc6011a5b129633a71aad0d11daebc30523b1960f7efde67e3e79a6f7653",
+      "training/identity.json": "d27555c1f82c11ab36e90c85025161dc2bcec6ceb73b69122ad87b1e2addbd4e",
+      "training/model.pt": "6d48f5423d2b3293633c9ab06e683fc497e6832f1cdc537cec3e3473408ecb96",
+      "training/run.json": "29e55eb133eea2e89ace579a5cba00158573de669c30ef4417fb1ae181ee8a74",
+      "training/training-audit.json": "029dc0c31ce1d90247cdf3d3b95f3f6086b32ad48950c4217845af27020a3877",
+      "training/training.jsonl": "029bb2241a35d424bcb4fb9cce4f3dc109fc19037569002bae9e199b212252bd"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.004166666666666667
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "9f855376a48bd6891fd3cc846a3c021d3f17e010ddb86ad36c562e686926c31f",
+    "role": "two-operation diagnostic",
+    "seed": 6337,
+    "state": "completed",
+    "submitted": 1795989939.5958471
+  },
+  "authored-text/wiring-control-6341": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNVHBBFBPDEXRQ6J32YD9J",
+    "environment": "authored-text",
+    "files": {
+      "evaluation/predictions.jsonl": "4dd8a9900d65f4d57d90a7e118467b7f0e7505df24306e7762b9468bb51a16f8",
+      "evaluation/summary.json": "1cf785ed4d0523f27a5990cd3902ebb3b89587d1dba1ca1da9ee21d08037aad3",
+      "training/model.pt": "46215bd58870dc6547e72f98611cecf9b4e21670f0535e2e8a5ab519241dfc4d",
+      "training/run.json": "ae8b3444ddf59e0c60e69347096432429d2eef76d6cad955daca35cc4e52f0cb",
+      "training/training-audit.json": "f7eb407d67d92c900b2cd869194bf0383686ec6cd7457a99e39ec94a8b58cece",
+      "training/training.jsonl": "bcb8700fc87027c9476a6d7034e31656a31859ca3cb4313c1f5fe7c0cb0ba4f0"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 0.334375
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 0.359375
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 0.359375
+      }
+    },
+    "plan_sha256": "840f1f42b8b383e62a36adad5b718dcd95311096de62cbbed5d98b0de1a55399",
+    "role": "wiring-control",
+    "seed": 6341,
+    "state": "completed",
+    "submitted": 1795990341.0542278
+  },
+  "synthetic/A-2731": {
+    "arm": "A",
+    "call_id": "fc-01M8MN2GVXNAWXDQWGCFZZ5S0D",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "f4727da57b96fd0fe0b169dd1b6573a42cd2d3d8a13a74cca0b9616ad1d90024",
+      "evaluation/summary.json": "b790c228e565642fbecdb2410631b19d5a5f1b0e38f67b20da1670581442cbbd",
+      "training/identity.json": "9b05b5cd247b6db5929ddd012295653e8e217212e58b9db59662506ef4bc8666",
+      "training/model.pt": "96ad78ee65336b0958066c1a128d4285a7978cbe7400ba340361c04a50a7892b",
+      "training/run.json": "832dce4bf82e5e6f1b7b5f10db853b69915a622cca520b3fd7b7f7668b3ca5d8",
+      "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+      "training/training.jsonl": "209e1eb9a94ddcbbe4bc56a4daf56473a57812239d758c25d31c18a56ea489ff"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.605
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.003125
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989521.365444
+  },
+  "synthetic/A-4817": {
+    "arm": "A",
+    "call_id": "fc-01M8MN2J4G4Y7VNT4Y7D1VEYT5",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "184e060b1a7d6a583ed09563d49e0fff35016ae40fefb146e5f91952e5ee8d84",
+      "evaluation/summary.json": "b1009b694504f8ca25a2a13ebe8cc475620c72048cdbdc121b4cbbd401126705",
+      "training/identity.json": "5ff0d20fc2032c2784ec5ad6bf962df08c6ad4b95dc10ddb349a68a3d868c4a6",
+      "training/model.pt": "b9d8aeab084ebc56606b458af8d4dc084500c9a2dc3e6c7c376f899a72cfa189",
+      "training/run.json": "20ce54b2fd2b89b65263a0f38a3f732d1d94266e9700d7d5348f9d0091c0144a",
+      "training/training-audit.json": "b4f143845e263a4b9e82b5604b1e9f80a1a9685f5c834a14aa5809608547f83d",
+      "training/training.jsonl": "13fc6f6a4e2b0c4f6b83b45dc9322d375869a54b84dbd9db3a13ec81049d396a"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.855
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989522.6763031
+  },
+  "synthetic/B-2731": {
+    "arm": "B",
+    "call_id": "fc-01M8MN2GZYWX94PNF69Z86H2X0",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "0f940cb8af79ab6bbd82396e0bd653e306ed999d8f9d08f2ce49cc947ebf9094",
+      "evaluation/summary.json": "780db3c66bec737341531316ce672233a0d1661de560b27c1e6d840999ef5c87",
+      "training/identity.json": "3ca6628dac5a3717d339d4aa9dea345af9eaf61e034dbf04c6077673771acef2",
+      "training/model.pt": "5ad9d62efaccc895cd07a2b83ec7d4733def7861dbb2b77c89ab9e6831acc851",
+      "training/run.json": "651a8fc5ce8d3bc2bc9b15d710e42ec4d76a0341163574f22e95ffd0183779db",
+      "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+      "training/training.jsonl": "f4b4bb6c1348153e434a1b07466bd7e9bf885df4c8be3df2c200face57906efb"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.685
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989521.4852183
+  },
+  "synthetic/B-4817": {
+    "arm": "B",
+    "call_id": "fc-01M8MN2J999GSDEYJE4GBB1E3K",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "163528e93c60838e8da7f1bdde9103275ed931d77c0acce7da17a88f8955ba6b",
+      "evaluation/summary.json": "7c1ecfc68f5ab760f31f5542e325afae3aa9d19980c9c7184f9e94ae7e79339d",
+      "training/identity.json": "183b7a5bc34017417b5c8a758765ddfcef7d332be9b87feec11688d9a5b1d702",
+      "training/model.pt": "68e7cbd0b685c0b98e37cac1f0da2caa0efc46304a9d8e24ff26726b1634827f",
+      "training/run.json": "7e5500b99476c3d00d1c43b22ef8197c0e86019ef86ce4842b172cab48471730",
+      "training/training-audit.json": "b4f143845e263a4b9e82b5604b1e9f80a1a9685f5c834a14aa5809608547f83d",
+      "training/training.jsonl": "e443787719c1ca142b3f6d75316c0cf4ed68e6ccf5f24a5f1965df19f68896fc"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.5
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.00625
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989522.8145382
+  },
+  "synthetic/C-2731": {
+    "arm": "C",
+    "call_id": "fc-01M8MN2H3SRDTYC05075T9EFTZ",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "6bd2d4b14df60006d41c13b244b37d35122f7b0d88fe64cd81bdbabd2709b1f0",
+      "evaluation/summary.json": "461fc7f2bc4809197acf349b41850405eee5ba872f3f9dd26941a51ddd930832",
+      "training/identity.json": "ee1cd1dae0c0c11552b089e7c2b832e53f6c2ce53ece9bd75698aa6d06684a3f",
+      "training/model.pt": "b25e198ef2a7c2173a0abbebe0022b42e5bdbad4260389cc5a4c08e6df001df7",
+      "training/run.json": "bc8430446c5b71f0391e72d4b979888b5b7b6b6eddf076fb6dc27a0a53f70399",
+      "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+      "training/training.jsonl": "a24128017cdffdac402ebaf16dd4e80e9b07a4fe577bb3d98feb9cc08b09487d"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.595
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989521.6159074
+  },
+  "synthetic/C-4817": {
+    "arm": "C",
+    "call_id": "fc-01M8MN2JDJV4SJS3K57260GJ4X",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "31c6dfb13781feccdf347c3a0420f4246c2384836cab155ad4bdde3ef2ed1430",
+      "evaluation/summary.json": "d37c2665cd5fad892155baf2e721047181f72873dd5b4dc02f1557544fcf6ab6",
+      "training/identity.json": "d8170e2961aab3eb67e990e54d6dff28f8957f2b13f7d0e8c67fed703b0e44d1",
+      "training/model.pt": "879d5389ae402da3875bc8046cf8eef93815684e73695b23b1ad0305c456f6a8",
+      "training/run.json": "6c5d012fc30afad2baa130ba3ed53760c9005af883bd657471761140dbe42585",
+      "training/training-audit.json": "b4f143845e263a4b9e82b5604b1e9f80a1a9685f5c834a14aa5809608547f83d",
+      "training/training.jsonl": "1b0032f94545e34bcedcf58ef0fc565b2bf024d27c46202bc7abe0321815253c"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.665
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989522.9498675
+  },
+  "synthetic/D-2731": {
+    "arm": "D",
+    "call_id": "fc-01M8MN2H7QV6Y35W3V5GGEJ4K2",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "07774f7268d30722f0b377c7a36313b4b231cffbf29ca0d482e37749d6cdaa02",
+      "evaluation/summary.json": "ce7a88c588b6dc483e2a68e0a894dd645bec0dfe6f8dc56c237be82a854a76b0",
+      "training/identity.json": "92f2f3181326cde86c40ef29b0b399fea0636fd21db24697260c24b3aed3e02b",
+      "training/model.pt": "dcf6e763f3124f5d101947cd709e8bb6ad88cbb765632868c384cd1b56406574",
+      "training/run.json": "9879281a96c397dc82784cc7e3e83426b16634241660a92d788ad05875605de7",
+      "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+      "training/training.jsonl": "0b2ebb91503d576518e767eb984f05eacf63413dd82d9b51d0db11acbaa951ee"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.395
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989521.7411418
+  },
+  "synthetic/D-4817": {
+    "arm": "D",
+    "call_id": "fc-01M8MN2JJCY92MRSD9TV1MYBAZ",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "3b83dec96caf02b241b871d60ab4da224b17f0c755309946ed7b120816e84b0c",
+      "evaluation/summary.json": "0ed21729f36f89dc39cd8d2f22c19718a1e1d9a0db4bd0e3269da804462c6fa9",
+      "training/identity.json": "9d5bf29c5a198df7735d5093fdba338499985891d6c6d2ab77728d0ee6f19126",
+      "training/model.pt": "365a2e4797ba0e7772ca3b5cf350988ba97bac0ab33c15d2873d3fca2189620d",
+      "training/run.json": "60fd40a8cb879fffeed320639d5b9be997d49704ccbcebeb1960955cb95620c5",
+      "training/training-audit.json": "b4f143845e263a4b9e82b5604b1e9f80a1a9685f5c834a14aa5809608547f83d",
+      "training/training.jsonl": "08dd28e9b82d2a81bbc127fc68283b1fc5f385b24b31954805be4102acc46d55"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.6
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.1052768
+  },
+  "synthetic/E-2731": {
+    "arm": "E",
+    "call_id": "fc-01M8MN2HBXX0Z7G18669F84BR8",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "ff93bd692ec7ce5cae6ab9f5ff01d102b036a5b48e8ac684cc208d05eb5ae328",
+      "evaluation/summary.json": "2ec8fb5f779bda4112fb1311c9eaf3ccad69840307ce3e9ec7291560f6002bd0",
+      "training/identity.json": "c86c042f0ea24ab7f4d724b13fa5ce226090abfb48f1a88fb8973516d563e7e3",
+      "training/model.pt": "3544570ad4c661c03162ad86deb68d3aea001f51eb5373e4dc91ebfdcc5b7f77",
+      "training/run.json": "bae572c9f88f8e8ff138874d1e9cc45c160dd12f47b64d65cd4aaceffde86b13",
+      "training/training-audit.json": "bc1ef9c3666e02559effea1e74225bbb4188d2bb29a14b5e2ba0d5d09e3839fa",
+      "training/training.jsonl": "2748fc4f77fc2fe62b8adf4df21bf6d705e917c91800ec9f4491c2b7b8515ef6"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.78
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 2731,
+    "state": "completed",
+    "submitted": 1795989521.8695912
+  },
+  "synthetic/E-4817": {
+    "arm": "E",
+    "call_id": "fc-01M8MN2JPYE8H0K60S57A91Y33",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "656cc64ef085eba731cac858a2be486a2e51ac47a7cc1ed8b5a24583dc95089d",
+      "evaluation/summary.json": "f08b9cf39d87e29c39d570cb64b3c60738f9281ce15ad979f97b80706b5dbef1",
+      "training/identity.json": "eb5f124b8c40cc8e64dc7bf9a98b88b49f6ca1d5463edefe0d94bb487ba0e9be",
+      "training/model.pt": "e10b48f1749cb021d65bd12d0c0cfd12174fb75cd50aff950fb1f3d7a1671537",
+      "training/run.json": "7407bb39d9a1aadfeb48884bbb00bd38f7fd516cecb3231d4892c9d63235e8a5",
+      "training/training-audit.json": "b4f143845e263a4b9e82b5604b1e9f80a1a9685f5c834a14aa5809608547f83d",
+      "training/training.jsonl": "175bdae2067ad1d6336ddd50fbe1489807d4a465718478ff45698bf7fe2256e1"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.515
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "2e2bd3743f4de5919825c876fa29323f0d4c1f41c2a3edf6d938084951a70e6b",
+    "seed": 4817,
+    "state": "completed",
+    "submitted": 1795989523.280862
+  },
+  "synthetic/assay-control-6328": {
+    "arm": "assay-control",
+    "call_id": "fc-01M8MMZHC7MCEHH26PH53JG1K6",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "438d9864d22a6b6d5c2f4709d2c953ac4375ab2507500f71323bd8e867c74c25",
+      "evaluation/summary.json": "81fd20aca3cdd9532738f646a9d25d747fa7f1816a72b9143e5051a5a2c032d0",
+      "training/model.pt": "f48c259e7c35199624a6746adf6d611b315fd434ee59fee55f11513887b5378a",
+      "training/run.json": "d4f34b0a621f4260a8bdb4bae60df6f9c8b22617d174ab6173d01a3ff1bdf8c0",
+      "training/training-audit.json": "3487c63ba62a6de706be4cf7374cb80e5b3ffe2f3bca6caf90857b52ae455f04",
+      "training/training.jsonl": "2484bf87bd9f5b265ff469ea2a77ae150c28f3e363025a3ead22a32c6ecd88a1"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 1.0
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 1.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 1.0
+      }
+    },
+    "plan_sha256": "2dbb0464d918de691f221ad6496a4ebed78f5e07128e92ce353feadac6bc1244",
+    "seed": 6328,
+    "state": "completed",
+    "submitted": 1795989423.591449
+  },
+  "synthetic/dense-6319": {
+    "arm": "dense",
+    "call_id": "fc-01M8MMF9CXZJSRYV9WRS0YFB43",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "c49015c2b52bbae309c99c3949708c7abbcd8f0d5d5dc7b114f8d91488c64750",
+      "evaluation/summary.json": "bc9b9f6f4c1abbfb0833b78e28c7f4df8ff3454859f0c6391d8d6d4d0197a7a7",
+      "training/identity.json": "b0a994cab4c85ac3e6541286c917627657ee4fe9096d59e29e4ee0ff1351b78d",
+      "training/model.pt": "c8e21468bfcfd6316ff16e9ad0a08233cf151d152be6b471f2c0fc7f22c966e4",
+      "training/run.json": "243f29b09885a711c37738f0d858719f5e009a8be8d096540c3cf57120da3acb",
+      "training/training-audit.json": "dffaf47b17467d0ca7b278bbab990171f40fc196685c229e83a125352052266a",
+      "training/training.jsonl": "99e5d827b55209d9b77ceb4c201af67c5f61c84f87645fae5f85867548c372eb"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.2
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.005208333333333333
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.005208333333333333
+      }
+    },
+    "plan_sha256": "a39f6515fa9546c75b836699fcfe8e11f82d195e274ccaab9f8b681b86d9bfd5",
+    "seed": 6319,
+    "state": "completed",
+    "submitted": 1795988891.1270523
+  },
+  "synthetic/dense-6320": {
+    "arm": "dense",
+    "call_id": "fc-01M8MMQR03ASWF1GNAD85QV0PH",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "e5b3d544c116c4f3bb6ca174210c265c1b5e4f4eb5a15318409bbfd407c9fa88",
+      "evaluation/summary.json": "5ddc772dac131577caacf51bb84de2681d0a19b1fc3a212aeaea762709e445ec",
+      "training/model.pt": "e4b8d723d3939ed7afcab4a9199278854b5b7995b960397d3949fc38d002da57",
+      "training/run.json": "4d92efd3273f9353a4ec7c1ea653a56f7b3d47dce495b55effe7535cf877a8b4",
+      "training/training-audit.json": "7e01385879380016941a4fb3eebb27c6e1a1dc9e4fc9e564cd367ab7243e7068",
+      "training/training.jsonl": "554f6158d288e829db45d50531adc841b8de2f50a3298b7546da381016915d17"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": false,
+        "threshold": 0.8,
+        "value": 0.19
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.003125
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "947a8be0459b1d5fc9aa7d78f8e3b95da4d37e0cfc743cf759724c6b231a0769",
+    "seed": 6320,
+    "state": "completed",
+    "submitted": 1795989168.2239265
+  },
+  "synthetic/paired-control-6341": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNM5PWSPTA20TST96R4XY9",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "d00bb9e731ec140baadb41840a0753a8fa74e65e8694d3d3ce0d7aa671621b5d",
+      "evaluation/summary.json": "d10b0b09e397708ed9174b18ba5e6b5c9a7f21817f50526a807f02b857f82872",
+      "training/model.pt": "d26a3ecc1baef43ba895e2229bf4e69022aad7c25129864e8eefa9eb3b5053e7",
+      "training/run.json": "10b6cd6c94989845e161d67f353a6ddb59b6fb5b879a5852777767f61e1d4cb8",
+      "training/training-audit.json": "5df2c10d74a4e8e1998156ebf261aefe000505fb783430a6d438dc7fb8dafdd9",
+      "training/training.jsonl": "76be0b5529807e435277fa83b5c544cadb29e7f109b4b3e39e98f7ea3bc131f3"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.97
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.016666666666666666
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "0ab2ddbc6ecd6651831985566987d732442795e66a5629e4ac98fdd5a487d0d3",
+    "role": "paired-control",
+    "seed": 6341,
+    "state": "completed",
+    "submitted": 1795990099.7695477
+  },
+  "synthetic/two-node-dense-6337": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNF959V3CWNXJ9TM46JMKX",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "100246ab88dad83b0c9afac19adfa5046997a00cde3fe28f961d164b08093a55",
+      "evaluation/summary.json": "38e61f199e461f66ac150f3af1fb8a1655f5b4ab8b18270c292f406a9fd19740",
+      "training/identity.json": "35b4fdea51277774b3ee968a9c1cb95c5c759f896803e796b328c71f2b6a6fa5",
+      "training/model.pt": "960cd0b1e8b052873cfdb5d7cb65f10a2cfce819e8aef4a9dcd789db18ad610d",
+      "training/run.json": "418d0d7d999bf02c539e5d9a169a27aafa229d88ae6faa06bb845a3e6ff369ed",
+      "training/training-audit.json": "1cca83d2d8c834aaa41d5a1d3a16efbc30fcf95aa31b3a1e3c0f74ce2cd56284",
+      "training/training.jsonl": "d626d032d4bd096cdcf3e4d6a7892664f3dbc5ddb454409293461c5436ce78ab"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.0
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.0
+      }
+    },
+    "plan_sha256": "9f855376a48bd6891fd3cc846a3c021d3f17e010ddb86ad36c562e686926c31f",
+    "role": "two-operation diagnostic",
+    "seed": 6337,
+    "state": "completed",
+    "submitted": 1795989939.4443815
+  },
+  "synthetic/wiring-control-6341": {
+    "arm": "dense",
+    "call_id": "fc-01M8MNVH5JGYFG3AR2KHWXS3D8",
+    "environment": "synthetic",
+    "files": {
+      "evaluation/predictions.jsonl": "8bea9024b2092993d44dc3d3d998ce09d458dad1d402afb9cf23fdf3b3b9a654",
+      "evaluation/summary.json": "84377a3670dc5cadc732cd071e28b4e002128d480a701a89144561cd807a8a3f",
+      "training/model.pt": "036b4885289a82b9785ea4c6758946cca34be7f7d1641eb67b9689372fba3a64",
+      "training/run.json": "3dec1965cb3f9b610df7839b7866eeeb61bb95b0f5dd75ee9f6431481fe021b4",
+      "training/training-audit.json": "9a51769f05329dcdc9d511b88735c09046c2f5caaa13ebf340b7ece698cace1f",
+      "training/training.jsonl": "55f04a2385cb4d4ef123c13e9f7e53a82dc7ffba3ad698e37c45133592342758"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 0.905
+      },
+      "pair_accuracy": {
+        "pass": false,
+        "threshold": 0.25,
+        "value": 0.003125
+      },
+      "shortcut_advantage": {
+        "pass": false,
+        "threshold": 0.1,
+        "value": 0.020833333333333332
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": false,
+        "threshold": 0.15,
+        "value": 0.020833333333333332
+      }
+    },
+    "plan_sha256": "840f1f42b8b383e62a36adad5b718dcd95311096de62cbbed5d98b0de1a55399",
+    "role": "wiring-control",
+    "seed": 6341,
+    "state": "completed",
+    "submitted": 1795990340.8871796
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "development_bundles_sha256": {
+    "authored-text": "186ff5858ac5f2a191f33c5293268cddfe7e00c378d0ad63410fb34c3d4397d6",
+    "synthetic": "e8f6a3a46d63295a4eea8034cdd288f459fdd4cecac9604761b550b689f943e2"
+  },
+  "development_gates_unchanged": {
+    "one_step_accuracy": 0.8,
+    "pair_accuracy": 0.25,
+    "shortcut_advantage": 0.1,
+    "strict_diagnosis_group_accuracy": 0.15
+  },
+  "implementation_sha256": {
+    "second_round_curriculum.py": "bb671e7467648b5caa43bf97e3e10829800fd162c885cfbdf0a18e695415afdf",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "0c1b03cb4a58413b541de83dfd9f81db93428a381ae7e0c9affd6c802f56f05a",
+    "second_round_modal.py": "f1b485f401d8b3e81ba8945b4001ed82feb6af1e06f99047486d1febe009decd",
+    "second_round_train.py": "3b421fa8d423e1a9e3aa5aa12bbbb5cf7a939ec910bc0a52d660180a313832fc"
+  },
+  "one_shot_change": "Independent dense control with 24-fold weight on output digits, explicit one-step and two-node curriculum, and wider 320-dimensional decoder.",
+  "predeclared_recipe": {
+    "environments": [
+      "synthetic",
+      "authored-text"
+    ],
+    "seed": 6320,
+    "stage_updates": [
+      900,
+      2000,
+      4000
+    ]
+  },
+  "prior_diagnostic": {
+    "authored-text": "71d301bad8f7ae685a1b8df5809dc4e66081f0f21d63c0633373a786df695902",
+    "synthetic": "bf2920373d6a378bf2162ac6090049ce5c9a9ae8354fc22f1c4dfbf27da22ef2"
+  },
+  "rationale": "Synthetic is near chance even with familiar one-step formats. Authored text handles one-step questions in familiar formats, then degrades on two-node and three-node execution."
+}

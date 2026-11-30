@@ -1,0 +1,16 @@
+{
+  "scope": "Engineering pilot at the manuscript's approximately 25M-parameter, 10M-token scale. Development outcomes only.",
+  "seed": 42,
+  "release": "stage-ii-b-release-development-v1",
+  "policies": ["O", "T"],
+  "objectives": ["ntp", "hybrid"],
+  "emitted_token_ceiling": 10000000,
+  "batch_size": 16,
+  "learning_rate": 0.00005,
+  "shape": {"layers": 8, "width": 448, "heads": 7},
+  "span_length": 16,
+  "ema": 0.99,
+  "prediction_weight": 0.1,
+  "variance_weight": 0.1,
+  "boundary": "Maximal whole-example prefix of the fixed data order within the emitted token ceiling."
+}

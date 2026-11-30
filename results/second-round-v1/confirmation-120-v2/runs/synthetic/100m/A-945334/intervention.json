@@ -1,0 +1,7 @@
+{
+  "checkpoint_sha256": "c65f990f9b618a0b96cbfeb89b07d6fca9ff62eae7ad977fce1a7d18604fe731",
+  "fixed_site": "child_wiring_boundary",
+  "pair_accuracy": 0.003125,
+  "reason": "below registered composition floor",
+  "scored": false
+}

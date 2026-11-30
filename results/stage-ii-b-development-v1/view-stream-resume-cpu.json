@@ -1,0 +1,147 @@
+{
+  "device": "cpu",
+  "scored_accumulation": true,
+  "checks": {
+    "gpt2-ntp": {
+      "steps": 9,
+      "resumed_from": 2,
+      "backbone_tensors": 29,
+      "latent_tensors": 0,
+      "exact_state": true,
+      "units": {
+        "emitted_tokens": 7558,
+        "source_tokens": 4525,
+        "auxiliary_tokens": 2979,
+        "scored_tokens": 7531,
+        "padded_forward_positions": 9444,
+        "examples": 27,
+        "eligible_views": 27,
+        "source_views": 6,
+        "record_views": 21,
+        "examples_without_views": 0,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "milestones": {
+        "1000": {
+          "file": "tokens-1000.pt",
+          "step": 2,
+          "emitted_tokens": 1659,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 1659
+        },
+        "8000": {
+          "file": "tokens-8000.pt",
+          "step": 9,
+          "emitted_tokens": 7558,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 7558
+        }
+      },
+      "operations": {
+        "base_forward": 23575266816,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 47150533632,
+        "optimizer_arithmetic": 185822784,
+        "ema_arithmetic": 0
+      }
+    },
+    "gpt2-hybrid": {
+      "steps": 9,
+      "resumed_from": 2,
+      "backbone_tensors": 29,
+      "latent_tensors": 37,
+      "exact_state": true,
+      "units": {
+        "emitted_tokens": 7558,
+        "source_tokens": 4525,
+        "auxiliary_tokens": 2979,
+        "scored_tokens": 7531,
+        "padded_forward_positions": 9444,
+        "examples": 27,
+        "eligible_views": 27,
+        "source_views": 6,
+        "record_views": 21,
+        "examples_without_views": 0,
+        "ema_forward_tokens": 432,
+        "auxiliary_examples": 27,
+        "encoder_prefix_positions": 0
+      },
+      "milestones": {
+        "1000": {
+          "file": "tokens-1000.pt",
+          "step": 2,
+          "emitted_tokens": 1659,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 1659
+        },
+        "8000": {
+          "file": "tokens-8000.pt",
+          "step": 9,
+          "emitted_tokens": 7558,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 7558
+        }
+      },
+      "operations": {
+        "base_forward": 23575266816,
+        "prefix_forward": 0,
+        "target_forward": 89358336,
+        "predictor_forward": 22118400,
+        "backward": 47194770432,
+        "optimizer_arithmetic": 248961600,
+        "ema_arithmetic": 33241536
+      }
+    },
+    "bert-hybrid": {
+      "steps": 9,
+      "resumed_from": 2,
+      "backbone_tensors": 44,
+      "latent_tensors": 46,
+      "exact_state": true,
+      "units": {
+        "emitted_tokens": 7558,
+        "source_tokens": 4525,
+        "auxiliary_tokens": 2979,
+        "scored_tokens": 1048,
+        "padded_forward_positions": 9219,
+        "examples": 27,
+        "eligible_views": 27,
+        "source_views": 6,
+        "record_views": 21,
+        "examples_without_views": 0,
+        "ema_forward_tokens": 432,
+        "auxiliary_examples": 27,
+        "encoder_prefix_positions": 5374
+      },
+      "milestones": {
+        "1000": {
+          "file": "tokens-1000.pt",
+          "step": 2,
+          "emitted_tokens": 1659,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 1659
+        },
+        "8000": {
+          "file": "tokens-8000.pt",
+          "step": 9,
+          "emitted_tokens": 7558,
+          "progress_unit": "emitted_tokens",
+          "realized_budget": 7558
+        }
+      },
+      "operations": {
+        "base_forward": 22477839744,
+        "prefix_forward": 1435902976,
+        "target_forward": 61046784,
+        "predictor_forward": 22118400,
+        "backward": 47871722240,
+        "optimizer_arithmetic": 242078589,
+        "ema_arithmetic": 31468608
+      }
+    }
+  }
+}

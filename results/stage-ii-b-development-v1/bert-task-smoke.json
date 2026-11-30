@@ -1,0 +1,151 @@
+{
+  "backend": "masked",
+  "panel_sha256": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65",
+  "model_sha256": "73ba4a362f9d6cfc4b534ab8da7974712bc2c0ed2a254b31ad867919d51f18ec",
+  "developer_smoke_summary": {
+    "candidate-only": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "full": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "primitive": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    },
+    "wiring-ablated": {
+      "gear-transmission": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "hydraulic-relay": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        }
+      },
+      "optical-attenuation": {
+        "composition": {
+          "tested": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "transfer": {
+          "tested": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        }
+      }
+    }
+  }
+}

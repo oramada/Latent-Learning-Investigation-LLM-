@@ -1,0 +1,15 @@
+{
+  "scope": "Published side of the intermediate nominal 100M-word reference check.",
+  "repo": "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict",
+  "revision": "9638c7f9b85b3bc203832e3bf4eb38ff28b50b88",
+  "official_fast_blimp_percent": 68.95,
+  "source_nll": 3.6565582108347594,
+  "source_tokens": 11601,
+  "blimp_items": 13400,
+  "blimp_categories": 67,
+  "identical_candidate_strings": 3,
+  "blimp_predictions_sha256": "9afc0c58c349596406f5d6e3d0d8592e94efadd4d8a9c3495610c61abcf55a08",
+  "weight_sha256": "2bb9aca31a12cab521364cbbcb11f66194af76e3a639971ebb3c5345814742f5",
+  "official_blimp_report_sha256": "a8ef9da95996433bdfc363a352c027269ed76f79bcfc63c752634e3bf9195c8a",
+  "language_report_sha256": "6bc82139cade0d269b0c7df0299b2f40ba040246b96e763d6db02bb1ff00979a"
+}

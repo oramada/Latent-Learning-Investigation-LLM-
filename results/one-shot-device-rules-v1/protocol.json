@@ -1,0 +1,69 @@
+{
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 1583831,
+  "chance": {
+    "device": 0.2,
+    "pair_under_independent_uniform_guessing": 0.04
+  },
+  "checkpoint": {
+    "checkpoint_path": "artifacts/competence-v4/2730-mechanism/checkpoint-003600.pt",
+    "checkpoint_sha256": "8f97a2a96ab4f61bef8dcaed5b0ec05213706e48d4e63aeb118709d5f02c835c",
+    "inference_export_sha256": "857178f1ebb751ae0bb2c3603fa2c4644ea4f60b41eaec7874f37175d31345e0",
+    "run_sha256": "820ffa2519d0c47c57b270e15766fbd0b3cb4f52ae60eb2f782b63891b3f54cf",
+    "weights_verified_tensor_by_tensor": true
+  },
+  "conditions": [
+    "unaided",
+    "recovered_rules",
+    "inapplicable_rules",
+    "simulator"
+  ],
+  "distinct_motifs": 64,
+  "freshness": {
+    "excluded_motif_and_leaf_settings": 12376,
+    "excluded_motif_and_ordered_leaf_values": 14370,
+    "historical_devices_after_candidate_expansion": 16507,
+    "motifs_reserved_from_training": true,
+    "prior_files_sha256": {
+      "held-out-data-v1/synthetic/items.jsonl": "0f84c9a030bdd65e25aae63dc7c4d032f09c5032e819be669de5b8f540fe56bd",
+      "synthetic-development-local-rendering-v5/configuration.json": "4e5c7ded0983b9cd99b8c7917ad052227cca3b81f1ca72450b71842691e016ac",
+      "synthetic-development-local-rendering-v5/development-audit.jsonl": "39b7d2d71acadaa3a47dad9a05fe46483ae23aee78731c082f29bf8e13177b78",
+      "synthetic-development-local-rendering-v5/development-labels.jsonl": "7e0481bdc639af455ae6380685b425b43ca991db52b56c9e40e63c7b820de1e8",
+      "synthetic-development-local-rendering-v5/development-validation.jsonl": "8135d9d680b951ba5e50b7ae1ec461518116d182eb2ba66b6108b99e8e1db301",
+      "synthetic-development-local-rendering-v5/pretraining.jsonl": "d35fdfa682be727c249a5d206a69b2c06a2974686066076daf83a7b6c6670a12",
+      "synthetic-development-local-rendering-v5/training-world.json": "e1fe561ee46ba25dea7d66b918ee7e823abb1f9557b80c54daa312263cbf6a6a",
+      "synthetic-development-role-calibration-v4/configuration.json": "4e5c7ded0983b9cd99b8c7917ad052227cca3b81f1ca72450b71842691e016ac",
+      "synthetic-development-role-calibration-v4/development-audit.jsonl": "39b7d2d71acadaa3a47dad9a05fe46483ae23aee78731c082f29bf8e13177b78",
+      "synthetic-development-role-calibration-v4/development-labels.jsonl": "7e0481bdc639af455ae6380685b425b43ca991db52b56c9e40e63c7b820de1e8",
+      "synthetic-development-role-calibration-v4/development-validation.jsonl": "8135d9d680b951ba5e50b7ae1ec461518116d182eb2ba66b6108b99e8e1db301",
+      "synthetic-development-role-calibration-v4/pretraining.jsonl": "48b33eef11f035bbc5046446fc858eff820a053820656b6c20bdd7338667dfa0",
+      "synthetic-development-role-calibration-v4/training-world.json": "e1fe561ee46ba25dea7d66b918ee7e823abb1f9557b80c54daa312263cbf6a6a",
+      "synthetic-development-v1/configuration.json": "03f6e54973f17b47a20ef8a8e8603d42ecf7635e522e79a8c3127a9c03ec10b0",
+      "synthetic-development-v1/development-audit.jsonl": "39b7d2d71acadaa3a47dad9a05fe46483ae23aee78731c082f29bf8e13177b78",
+      "synthetic-development-v1/development-labels.jsonl": "7e0481bdc639af455ae6380685b425b43ca991db52b56c9e40e63c7b820de1e8",
+      "synthetic-development-v1/development-validation.jsonl": "8135d9d680b951ba5e50b7ae1ec461518116d182eb2ba66b6108b99e8e1db301",
+      "synthetic-development-v1/pretraining.jsonl": "24e5f66a30063b54779ec1b661e181c92af41f30a9245b61b958e0a34ffce24e",
+      "synthetic-development-v1/training-world.json": "e1fe561ee46ba25dea7d66b918ee7e823abb1f9557b80c54daa312263cbf6a6a"
+    }
+  },
+  "generation_seed": 316278193,
+  "gold_labels": "The original Device.state simulator and a direct table execution agree on both distinct final values.",
+  "intervals": "Paired percentile intervals resampling all pairs in each motif as one cluster. Report nominal 95% for all contrasts and Bonferroni 97.5% for each primary contrast.",
+  "pairs": 512,
+  "pairs_per_motif": 8,
+  "panel_sha256": "2ffa8f9ce639581bdad671e7ef4b65e6fd9d498d1cfa0454d32fee8a454da35d",
+  "placebo_comparison": "Compare the inapplicable block with the unaided model descriptively.",
+  "precision_and_scoring": "CUDA BF16 autocast as in the original probe. Take the highest next-token logit among digits 0 to 4, breaking a tie by the lowest digit. Use identical batch size 96 in all model conditions, with no padding or truncation.",
+  "primary": "Fraction of pairs with both devices correct.",
+  "primary_contrasts": [
+    "recovered_rules minus unaided",
+    "recovered_rules minus inapplicable_rules"
+  ],
+  "rewiring": "Redirect one ordered leaf-to-gate port to another existing leaf. The standard tree uses all four leaves. The redirected graph uses one twice and leaves one unused. Randomize member order.",
+  "rule_block": "Prefix the unchanged device description with complete 5x5 tables for the three applicable rules or three distinct inapplicable rules. For each rule, rows index the left input and columns index the right input, both in 0 to 4 order. Rule blocks are shared within each pair.",
+  "rule_table_sha256": "03e18cdaca2c423a9a69de7219737da6e529051775ecb84f30677e503939b4f5",
+  "scope": "One frozen checkpoint and one preregistered synthetic-device diagnostic",
+  "secondary": "Device accuracy and accuracy by the standard or redirected topology.",
+  "smallest_effect_of_interest": 0.05,
+  "tokenizer_sha256": "7a6769077d4026f2e0c800d7c94caabe9f3c73ee2c01728542cca3ea9302d036"
+}

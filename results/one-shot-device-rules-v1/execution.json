@@ -1,0 +1,10 @@
+{
+  "call_id": "fc-01M8MKKT7HT5TN6A87HG3G2XQ5",
+  "metrics_recomputed_locally": true,
+  "protocol_sha256": "34c0476c35099267544c1d2de2e702010bfc70bc2423ea5bd386be6fb8c363ce",
+  "submitted_epoch_seconds": 1795987990.8616927,
+  "verified_modal_outputs": {
+    "predictions.jsonl": "9f783ab7433400bbb8ae8e7af4c6b9f089b483a405c8da11bc7ff52c66c89cba",
+    "summary.json": "6908e9a20a45a370d5ec2b2d60a1984d6c69d9a941569f587654510b7aa085d1"
+  }
+}

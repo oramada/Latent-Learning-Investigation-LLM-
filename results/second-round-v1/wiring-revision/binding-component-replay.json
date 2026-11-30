@@ -1,0 +1,14 @@
+{
+  "answer": {
+    "both_four_source_component_views_correct": 29,
+    "input_sha256": "134f82b4a29ac65dc7d9bb90b6226ff472ee16cbcc32754ac9c3f1ef849eb52b",
+    "original_correct_given_both_component_views_correct": 8,
+    "total_full_devices": 640
+  },
+  "routing": {
+    "both_four_source_component_views_correct": 347,
+    "input_sha256": "5b209eb1b2a852a28869d998ffdfa09f6f735699dc5d5a9e262624c0a441f316",
+    "original_correct_given_both_component_views_correct": 69,
+    "total_full_devices": 640
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "annotation_encounters_per_device": 1,
+  "base_order_sha256": "95d970547fef5be47e7e10403417b5f08bd3fdc2e5994a255b0125bdcf8e2736",
+  "epochs": [
+    {
+      "annotated_documents": 73028,
+      "annotation_tokens": 9712724,
+      "answer_only_documents": 219084,
+      "auxiliary_value_targets": 1241476,
+      "source_tokens": 18550610,
+      "value_targets": 401672
+    },
+    {
+      "annotated_documents": 73028,
+      "annotation_tokens": 9712724,
+      "answer_only_documents": 219084,
+      "auxiliary_value_targets": 1241476,
+      "source_tokens": 18550610,
+      "value_targets": 401672
+    },
+    {
+      "annotated_documents": 73028,
+      "annotation_tokens": 9712724,
+      "answer_only_documents": 219084,
+      "auxiliary_value_targets": 1241476,
+      "source_tokens": 18550610,
+      "value_targets": 401672
+    },
+    {
+      "annotated_documents": 73028,
+      "annotation_tokens": 9712724,
+      "answer_only_documents": 219084,
+      "auxiliary_value_targets": 1241476,
+      "source_tokens": 18550610,
+      "value_targets": 401672
+    }
+  ],
+  "loss_tokens": 45423488,
+  "training_pairs": 146056,
+  "truncations": 0
+}

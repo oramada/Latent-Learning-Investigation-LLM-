@@ -1,0 +1,51 @@
+{
+  "source": "Princeton WordNet 3.1",
+  "source_hashes": {
+    "data.noun": "2cad22fe43461ee7ae61a564ae6a518c57445c8597e53542caddb5c26a6a5d94",
+    "data.verb": "eb1cf196dab6e1b815a1c86fa20c909fb7413b2f34250d7fe60a0fb35ef59e03",
+    "data.adj": "ca1033bf627eb95f6cbb2864f8990be8e6a01a3c182e7d7c7094ccf8ead242cc",
+    "data.adv": "aea301f39ac1b24be9a880dbc6cc6331bc5391f58c7525a1b298a13c922f2ed3"
+  },
+  "link_cap": 3,
+  "pointer_precedence": [
+    "@",
+    "@i",
+    "%p",
+    "#p",
+    "%s",
+    "#s",
+    "%m",
+    "#m",
+    "*",
+    ">",
+    "=",
+    "&",
+    "^",
+    "\\",
+    "$",
+    "~",
+    "~i"
+  ],
+  "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+  "marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388,
+    2
+  ],
+  "records": 117791,
+  "records_sha256": "d1286c5abd70a13db61b3a8584733391be08c2f83f9e67b1783d08bebf3e1cab",
+  "pos_counts": {
+    "n": 82192,
+    "v": 13789,
+    "a": 7468,
+    "s": 10717,
+    "r": 3625
+  },
+  "block_token_range": [
+    18,
+    217
+  ]
+}

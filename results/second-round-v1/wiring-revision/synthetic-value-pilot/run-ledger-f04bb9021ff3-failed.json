@@ -1,0 +1,22 @@
+{
+  "A-2731": {
+    "call_id": "fc-01M8MTM2MR1S5W3DXTRH1BY3TM",
+    "monitor_error": "ValueError(\"expanded pilot source changed: {'second_round_pair_control.py': {'expected': '0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962', 'actual': '7f7197e1e5d5eb88814c095708aac8020d3df82bac62444f38a01a2dc776a6e3'}}\")",
+    "state": "dispatched"
+  },
+  "A-4817": {
+    "call_id": "fc-01M8MTM2Y2D285FTRDXAVND3NF",
+    "monitor_error": "ValueError(\"expanded pilot source changed: {'second_round_pair_control.py': {'expected': '0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962', 'actual': '7f7197e1e5d5eb88814c095708aac8020d3df82bac62444f38a01a2dc776a6e3'}}\")",
+    "state": "dispatched"
+  },
+  "E-2731": {
+    "call_id": "fc-01M8MTM2SEKZR47GY9C3601VDG",
+    "monitor_error": "ValueError(\"expanded pilot source changed: {'second_round_pair_control.py': {'expected': '0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962', 'actual': '7f7197e1e5d5eb88814c095708aac8020d3df82bac62444f38a01a2dc776a6e3'}}\")",
+    "state": "dispatched"
+  },
+  "E-4817": {
+    "call_id": "fc-01M8MTM32XMM5DCCZ0ZY5TWQPM",
+    "monitor_error": "ValueError(\"expanded pilot source changed: {'second_round_pair_control.py': {'expected': '0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962', 'actual': '7f7197e1e5d5eb88814c095708aac8020d3df82bac62444f38a01a2dc776a6e3'}}\")",
+    "state": "dispatched"
+  }
+}

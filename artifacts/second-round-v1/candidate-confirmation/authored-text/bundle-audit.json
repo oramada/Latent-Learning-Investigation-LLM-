@@ -1,0 +1,30 @@
+{
+  "archives": {
+    "evaluation": {
+      "file": "evaluation.tar.gz",
+      "included_records": [
+        "primitives",
+        "fit_diagnosis",
+        "validation_diagnosis",
+        "confirmation_rewiring",
+        "confirmation_diagnosis",
+        "deeper"
+      ],
+      "manifest_sha256": "0c1d964ca3a9204a00ce30a48e7effcb15eaacafa627cad685f2cdf780ed36a7",
+      "sha256": "8eba029cfc5ee4c7598c5639d639a164df88610945cc15c428c9ea1e7346b159"
+    },
+    "training": {
+      "file": "training.tar.gz",
+      "included_records": [
+        "train",
+        "primitives"
+      ],
+      "manifest_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+      "sha256": "62fa1fb07ab5c3832e2d0cdf7e4b77c4ae2e2ee7b20e4bdd5054c6ea8e03e0e3"
+    }
+  },
+  "base_manifest_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+  "depth_manifest_sha256": "c4427440074cfc5e57572775669c277acdc5495fa9719e6d54bc6f7cb578308e",
+  "environment": "authored-text",
+  "phase": "candidate bundles only; confirmation protocol has not been locked"
+}

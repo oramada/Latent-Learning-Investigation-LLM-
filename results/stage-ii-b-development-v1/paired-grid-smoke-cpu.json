@@ -1,0 +1,267 @@
+{
+  "scope": "Reduced CPU validation of two paired development seed blocks on real source text",
+  "grid_identity_sha256": "4ee07d61dca7138e8bd5c0f6b623d164813fcde4ddf441a5dabea2051da89f2e",
+  "cells": {
+    "42": {
+      "O-ntp": {
+        "policy": "O",
+        "objective": "ntp",
+        "seed": 42,
+        "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+        "stream_sha256": "e530a2c72fe72f64da35098594a42bf391845b0259aee9af86e33770eda6f6bf",
+        "checkpoint_sha256": "38a0a3426c4504b578112ea6721a9793d5c8c46a471e543aa4ed88ed7b3bc44b",
+        "units": {
+          "emitted_tokens": 2337,
+          "source_tokens": 2307,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 2322,
+          "padded_forward_positions": 2856,
+          "examples": 15,
+          "eligible_views": 8,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 6966280192,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 13932560384,
+          "optimizer_arithmetic": 61940928,
+          "ema_arithmetic": 0
+        }
+      },
+      "O-hybrid": {
+        "policy": "O",
+        "objective": "hybrid",
+        "seed": 42,
+        "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+        "stream_sha256": "e530a2c72fe72f64da35098594a42bf391845b0259aee9af86e33770eda6f6bf",
+        "checkpoint_sha256": "7e4ca661d1375732df8f6a19127209b5b5bdbfb724fc19c92c333f122450c94b",
+        "units": {
+          "emitted_tokens": 2337,
+          "source_tokens": 2307,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 2322,
+          "padded_forward_positions": 2856,
+          "examples": 15,
+          "eligible_views": 8,
+          "ema_forward_tokens": 128,
+          "auxiliary_examples": 8,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 6966280192,
+          "prefix_forward": 0,
+          "target_forward": 26476544,
+          "predictor_forward": 6553600,
+          "backward": 13945667584,
+          "optimizer_arithmetic": 82987200,
+          "ema_arithmetic": 11080512
+        }
+      },
+      "T-ntp": {
+        "policy": "T",
+        "objective": "ntp",
+        "seed": 42,
+        "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+        "stream_sha256": "7c14d1b97a54944c32d2e8f6d13e341a0f3b46a63d5141f9af137543d3c6ae4a",
+        "checkpoint_sha256": "e9d9b583a2e743ccec3be4e6ea5a2e123015bc0f10d40c1e90ec8ce6f510d246",
+        "units": {
+          "emitted_tokens": 2481,
+          "source_tokens": 1512,
+          "auxiliary_tokens": 951,
+          "scored_tokens": 2472,
+          "padded_forward_positions": 3361,
+          "examples": 9,
+          "eligible_views": 9,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 8411039872,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 16822079744,
+          "optimizer_arithmetic": 61940928,
+          "ema_arithmetic": 0
+        }
+      },
+      "T-hybrid": {
+        "policy": "T",
+        "objective": "hybrid",
+        "seed": 42,
+        "initialization_sha256": "f9bec35e4f141b33b52990148cf04762cb24e10dd82ecc186b73618fb45ed61a",
+        "stream_sha256": "7c14d1b97a54944c32d2e8f6d13e341a0f3b46a63d5141f9af137543d3c6ae4a",
+        "checkpoint_sha256": "7e96fc3825333f414ba27c2cf704fc6dacb4bfc246a316c7f5c60403baf03f55",
+        "units": {
+          "emitted_tokens": 2481,
+          "source_tokens": 1512,
+          "auxiliary_tokens": 951,
+          "scored_tokens": 2472,
+          "padded_forward_positions": 3361,
+          "examples": 9,
+          "eligible_views": 9,
+          "ema_forward_tokens": 144,
+          "auxiliary_examples": 9,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 8411039872,
+          "prefix_forward": 0,
+          "target_forward": 29786112,
+          "predictor_forward": 7372800,
+          "backward": 16836825344,
+          "optimizer_arithmetic": 82987200,
+          "ema_arithmetic": 11080512
+        }
+      }
+    },
+    "401": {
+      "O-ntp": {
+        "policy": "O",
+        "objective": "ntp",
+        "seed": 401,
+        "initialization_sha256": "4ffe12fe8915732f72830063d7a9c5c9b490233ed8d9c1d8225ab4f098c2d456",
+        "stream_sha256": "1aa3f82e9f3fdf212bbee39da9a8d4aa1af69c603b4cd94025e134b149b9e407",
+        "checkpoint_sha256": "5f407f94fc43bfe7624664db8374657e4a5776ee0a71d7233dcf25e6fdeed7f5",
+        "units": {
+          "emitted_tokens": 2421,
+          "source_tokens": 2403,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 2412,
+          "padded_forward_positions": 2823,
+          "examples": 9,
+          "eligible_views": 6,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 6974275456,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 13948550912,
+          "optimizer_arithmetic": 61940928,
+          "ema_arithmetic": 0
+        }
+      },
+      "O-hybrid": {
+        "policy": "O",
+        "objective": "hybrid",
+        "seed": 401,
+        "initialization_sha256": "4ffe12fe8915732f72830063d7a9c5c9b490233ed8d9c1d8225ab4f098c2d456",
+        "stream_sha256": "1aa3f82e9f3fdf212bbee39da9a8d4aa1af69c603b4cd94025e134b149b9e407",
+        "checkpoint_sha256": "ce0778cc7af5c18e1dce78695dc23c1540a141903465a31e88634b67dcf99944",
+        "units": {
+          "emitted_tokens": 2421,
+          "source_tokens": 2403,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 2412,
+          "padded_forward_positions": 2823,
+          "examples": 9,
+          "eligible_views": 6,
+          "ema_forward_tokens": 96,
+          "auxiliary_examples": 6,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 6974275456,
+          "prefix_forward": 0,
+          "target_forward": 19857408,
+          "predictor_forward": 4915200,
+          "backward": 13958381312,
+          "optimizer_arithmetic": 82987200,
+          "ema_arithmetic": 11080512
+        }
+      },
+      "T-ntp": {
+        "policy": "T",
+        "objective": "ntp",
+        "seed": 401,
+        "initialization_sha256": "4ffe12fe8915732f72830063d7a9c5c9b490233ed8d9c1d8225ab4f098c2d456",
+        "stream_sha256": "70d45f796f169292ea3f77469ed190591cf345c0f687135b129447d5a16c217d",
+        "checkpoint_sha256": "819d6d754699bd6f30d583cc543eeefa1fd6c739624063883b631c9c485d7d51",
+        "units": {
+          "emitted_tokens": 2024,
+          "source_tokens": 1463,
+          "auxiliary_tokens": 551,
+          "scored_tokens": 2019,
+          "padded_forward_positions": 2348,
+          "examples": 5,
+          "eligible_views": 5,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 5953367552,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 11906735104,
+          "optimizer_arithmetic": 61940928,
+          "ema_arithmetic": 0
+        }
+      },
+      "T-hybrid": {
+        "policy": "T",
+        "objective": "hybrid",
+        "seed": 401,
+        "initialization_sha256": "4ffe12fe8915732f72830063d7a9c5c9b490233ed8d9c1d8225ab4f098c2d456",
+        "stream_sha256": "70d45f796f169292ea3f77469ed190591cf345c0f687135b129447d5a16c217d",
+        "checkpoint_sha256": "d1932377d55fe920e0a399a9d05d07de1f173c986a80ae250c2c3c5cae1d0296",
+        "units": {
+          "emitted_tokens": 2024,
+          "source_tokens": 1463,
+          "auxiliary_tokens": 551,
+          "scored_tokens": 2019,
+          "padded_forward_positions": 2348,
+          "examples": 5,
+          "eligible_views": 5,
+          "ema_forward_tokens": 80,
+          "auxiliary_examples": 5,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 5953367552,
+          "prefix_forward": 0,
+          "target_forward": 16547840,
+          "predictor_forward": 4096000,
+          "backward": 11914927104,
+          "optimizer_arithmetic": 82987200,
+          "ema_arithmetic": 11080512
+        }
+      }
+    }
+  },
+  "configuration": {
+    "architecture": "gpt2",
+    "policies": [
+      "O",
+      "T"
+    ],
+    "objectives": [
+      "ntp",
+      "hybrid"
+    ],
+    "seeds": [
+      42,
+      401
+    ],
+    "budget": {
+      "unit": "emitted_tokens",
+      "target": 2500
+    },
+    "batch": 2,
+    "accumulate_scored": 1000,
+    "variance_weight": 0,
+    "dry_run_size": true,
+    "deterministic": true,
+    "checkpoint_every": 1
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "gpt2/O/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "gpt2",
+    "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "policy": "O",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 311,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1064137984,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 2128275968
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 20646976,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.0,
+    "counted_flops": {
+      "base_forward": 1064137984,
+      "additional_forward": 0,
+      "backward": 2128275968,
+      "total_forward_backward": 3192413952
+    },
+    "measured_update_seconds": [
+      0.5612507928162813
+    ],
+    "median_tokens_per_second": 557.6829538706002,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "gpt2/O/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "gpt2",
+    "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "policy": "O",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 311,
+    "ema_forward_tokens": 16,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1064137984,
+      "prefix_forward": 0,
+      "target_forward": 3309568,
+      "predictor_forward": 819200,
+      "backward": 2129914368
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 27662400,
+      "ema_arithmetic": 3693504
+    },
+    "relative_dense_total_difference": 4.098497460412477e-05,
+    "counted_flops": {
+      "base_forward": 1064137984,
+      "additional_forward": 3997696,
+      "backward": 2129914368,
+      "total_forward_backward": 3198050048
+    },
+    "measured_update_seconds": [
+      0.24937783693894744
+    ],
+    "median_tokens_per_second": 1255.1235660794848,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "gpt2/T/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "gpt2",
+    "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "policy": "T",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 549,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1673282304,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 3346564608
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 20646976,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.0,
+    "counted_flops": {
+      "base_forward": 1673282304,
+      "additional_forward": 0,
+      "backward": 3346564608,
+      "total_forward_backward": 5019846912
+    },
+    "measured_update_seconds": [
+      0.21822637412697077
+    ],
+    "median_tokens_per_second": 2524.9010446345565,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "gpt2/T/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "gpt2",
+    "shape_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+    "policy": "T",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 549,
+    "ema_forward_tokens": 32,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1673282304,
+      "prefix_forward": 0,
+      "target_forward": 6619136,
+      "predictor_forward": 1638400,
+      "backward": 3349841408
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 27662400,
+      "ema_arithmetic": 3693504
+    },
+    "relative_dense_total_difference": 5.2104510861526206e-05,
+    "counted_flops": {
+      "base_forward": 1673282304,
+      "additional_forward": 7995392,
+      "backward": 3349841408,
+      "total_forward_backward": 5031119104
+    },
+    "measured_update_seconds": [
+      0.3542055538855493
+    ],
+    "median_tokens_per_second": 1555.5939029065557,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "smollm2/O/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "smollm2",
+    "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "policy": "O",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 311,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1042412800,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 2084825600
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 19090048,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.05039496703560345,
+    "counted_flops": {
+      "base_forward": 992403152,
+      "additional_forward": 0,
+      "backward": 1984799232,
+      "total_forward_backward": 2977202384
+    },
+    "measured_update_seconds": [
+      0.15745975589379668
+    ],
+    "median_tokens_per_second": 1987.8095086792334,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "smollm2/O/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "smollm2",
+    "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "policy": "O",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 311,
+    "ema_forward_tokens": 16,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1042412800,
+      "prefix_forward": 0,
+      "target_forward": 2523136,
+      "predictor_forward": 819200,
+      "backward": 2086464000
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 26105472,
+      "ema_arithmetic": 3418752
+    },
+    "relative_dense_total_difference": 0.050356873955085396,
+    "counted_flops": {
+      "base_forward": 992403152,
+      "additional_forward": 3211520,
+      "backward": 1986437632,
+      "total_forward_backward": 2982052304
+    },
+    "measured_update_seconds": [
+      0.2345006763935089
+    ],
+    "median_tokens_per_second": 1334.7509474760047,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "smollm2/T/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "smollm2",
+    "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "policy": "T",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 549,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1639957248,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 3279914496
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 19090048,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.07730332114365256,
+    "counted_flops": {
+      "base_forward": 1522283568,
+      "additional_forward": 0,
+      "backward": 3044556288,
+      "total_forward_backward": 4566839856
+    },
+    "measured_update_seconds": [
+      0.18572972435504198
+    ],
+    "median_tokens_per_second": 2966.676453719951,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "smollm2/T/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "smollm2",
+    "shape_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "policy": "T",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 549,
+    "ema_forward_tokens": 32,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1639957248,
+      "prefix_forward": 0,
+      "target_forward": 5046272,
+      "predictor_forward": 1638400,
+      "backward": 3283191296
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 26105472,
+      "ema_arithmetic": 3418752
+    },
+    "relative_dense_total_difference": 0.07719670738814828,
+    "counted_flops": {
+      "base_forward": 1522283568,
+      "additional_forward": 6422784,
+      "backward": 3047833088,
+      "total_forward_backward": 4576539440
+    },
+    "measured_update_seconds": [
+      0.20033284788951278
+    ],
+    "median_tokens_per_second": 2750.422638148121,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "bert/O/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "bert",
+    "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "policy": "O",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 45,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1043719680,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 2087439360
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 19882197,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.0,
+    "counted_flops": {
+      "base_forward": 1043719680,
+      "additional_forward": 0,
+      "backward": 2087439360,
+      "total_forward_backward": 3131159040
+    },
+    "measured_update_seconds": [
+      0.3565043490380049
+    ],
+    "median_tokens_per_second": 877.9696540718297,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "bert/O/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "bert",
+    "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "policy": "O",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      91,
+      222
+    ],
+    "emitted_tokens": 313,
+    "scored_targets": 45,
+    "ema_forward_tokens": 16,
+    "encoder_prefix_length": 66,
+    "estimated_dense_operations": {
+      "base_forward": 1043719680,
+      "prefix_forward": 10881024,
+      "target_forward": 2260992,
+      "predictor_forward": 819200,
+      "backward": 2110839808
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 26897621,
+      "ema_arithmetic": 3496512
+    },
+    "relative_dense_total_difference": 4.136864944772045e-05,
+    "counted_flops": {
+      "base_forward": 1043719680,
+      "additional_forward": 13830144,
+      "backward": 2110839808,
+      "total_forward_backward": 3168389632
+    },
+    "measured_update_seconds": [
+      0.2883193581365049
+    ],
+    "median_tokens_per_second": 1085.6017508606205,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "bert/T/base": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "bert",
+    "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "policy": "T",
+    "hybrid": false,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 72,
+    "ema_forward_tokens": 0,
+    "encoder_prefix_length": 0,
+    "estimated_dense_operations": {
+      "base_forward": 1639572480,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 3279144960
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 19882197,
+      "ema_arithmetic": 0
+    },
+    "relative_dense_total_difference": 0.0,
+    "counted_flops": {
+      "base_forward": 1639572480,
+      "additional_forward": 0,
+      "backward": 3279144960,
+      "total_forward_backward": 4918717440
+    },
+    "measured_update_seconds": [
+      0.5100420229136944
+    ],
+    "median_tokens_per_second": 1080.3031421848866,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  },
+  "bert/T/hybrid": {
+    "scope": "engineering profile on a fixed real-text batch",
+    "architecture": "bert",
+    "shape_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "policy": "T",
+    "hybrid": true,
+    "reduced_shape": true,
+    "device": "cpu",
+    "context_bucket": [
+      1,
+      512
+    ],
+    "dataset_sha256": "ea812d1bbb797fbf25a66969889a98e77e011490d37b10f26a3fb3e1b819f6d8",
+    "example_ids": [
+      "bnc_spoken.train.txt:152-159:0",
+      "bnc_spoken.train.txt:1176-1183:0"
+    ],
+    "batch_lengths": [
+      211,
+      340
+    ],
+    "emitted_tokens": 551,
+    "scored_targets": 72,
+    "ema_forward_tokens": 32,
+    "encoder_prefix_length": 221,
+    "estimated_dense_operations": {
+      "base_forward": 1639572480,
+      "prefix_forward": 107947008,
+      "target_forward": 4521984,
+      "predictor_forward": 1638400,
+      "backward": 3498315776
+    },
+    "estimated_step_arithmetic": {
+      "optimizer_arithmetic": 26897621,
+      "ema_arithmetic": 3496512
+    },
+    "relative_dense_total_difference": 4.991570874651906e-05,
+    "counted_flops": {
+      "base_forward": 1639572480,
+      "additional_forward": 113845248,
+      "backward": 3498315776,
+      "total_forward_backward": 5251733504
+    },
+    "measured_update_seconds": [
+      1.0367928012274206
+    ],
+    "median_tokens_per_second": 531.4465912067402,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "limitations": "Operation-counter FLOPs omit unsupported kernels and optimizer/EMA arithmetic. Timing includes the optimizer and EMA update and may reflect concurrent work."
+  }
+}

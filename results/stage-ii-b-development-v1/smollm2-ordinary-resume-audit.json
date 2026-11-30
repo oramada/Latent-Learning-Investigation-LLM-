@@ -1,0 +1,26 @@
+{
+  "scope": "Read-only integrity audit of a periodically saved native SmolLM2 restart state.",
+  "snapshot_sha256": "0834eee61daef7c51b495cdd532bbb6d07a4560e778fff8889a489763eddb7f7",
+  "step": 700,
+  "training_units": {
+    "emitted_tokens": 23045430,
+    "source_tokens": 22706616,
+    "auxiliary_tokens": 0,
+    "scored_tokens": 22876023,
+    "padded_forward_positions": 23453134,
+    "examples": 169407,
+    "eligible_views": 98966,
+    "source_views": 98966,
+    "record_views": 0,
+    "examples_without_views": 70441,
+    "ema_forward_tokens": 0,
+    "auxiliary_examples": 0,
+    "encoder_prefix_positions": 0
+  },
+  "state_tensors": 273,
+  "optimizer_parameter_states": 272,
+  "training_seconds": 6493.172687344719,
+  "scheduler_completed_updates": 700,
+  "stream_sha256": "fbefed2905a119766469ed3ffc732d1604abf566875e951f12ad79d96bddcd81",
+  "initialization_sha256": "8d90767c04cfe0315a89a7b9d19e2bbf4dfafd48dc266c1980c2df640dde2830"
+}

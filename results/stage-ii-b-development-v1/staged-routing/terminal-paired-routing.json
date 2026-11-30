@@ -1,0 +1,60 @@
+{
+  "scope": "Paired development routing replays on the same 192 items. Outcomes are descriptive.",
+  "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "report_sha256": {
+    "10000000": "9d5752fbe07d255fc85b345f7947c381b1df96b1bcfd92f7981cc242738c7b65",
+    "30000000": "fb7337915781496e03f55f0e04865eba276862cdedf1c6dc1fe0c08dccb90dd3",
+    "100000000": "f38616440f0c83cca9f8261eb8d24d908d4d3e647702e8a75cae0c18b477a316",
+    "published-final": "06083ad7b84e2605457c38865c682d206fafecbc522d5f09b641b66acb85fa46"
+  },
+  "comparisons": {
+    "direct_30m_vs_100m": {
+      "left": [
+        "30000000",
+        "direct"
+      ],
+      "right": [
+        "100000000",
+        "direct"
+      ],
+      "counts": {
+        "both_wrong": 128,
+        "both_correct": 50,
+        "right_only_correct": 7,
+        "left_only_correct": 7
+      }
+    },
+    "hard_30m_vs_100m": {
+      "left": [
+        "30000000",
+        "hard"
+      ],
+      "right": [
+        "100000000",
+        "hard"
+      ],
+      "counts": {
+        "both_wrong": 128,
+        "both_correct": 49,
+        "right_only_correct": 8,
+        "left_only_correct": 7
+      }
+    },
+    "100m_direct_vs_hard": {
+      "left": [
+        "100000000",
+        "direct"
+      ],
+      "right": [
+        "100000000",
+        "hard"
+      ],
+      "counts": {
+        "both_wrong": 133,
+        "both_correct": 55,
+        "right_only_correct": 2,
+        "left_only_correct": 2
+      }
+    }
+  }
+}

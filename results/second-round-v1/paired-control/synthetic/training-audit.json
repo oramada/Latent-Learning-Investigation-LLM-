@@ -1,0 +1,7 @@
+{
+  "eligible_training_pairs": 11265,
+  "pair_rank_weight": 0.75,
+  "sampled_training_pairs": 153600,
+  "shared_primitives": 115200,
+  "traced_devices": 82226
+}

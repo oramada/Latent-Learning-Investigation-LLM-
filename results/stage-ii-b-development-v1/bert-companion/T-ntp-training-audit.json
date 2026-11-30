@@ -1,0 +1,66 @@
+{
+  "dispatch": {
+    "arm": "T-ntp",
+    "call_id": "fc-01M8JEPVABG5ZNF1GG865VHJ1C",
+    "submitted": 1795915738.512058
+  },
+  "run_sha256": "f7d139404a95f1bfeb0acc3b966d75486f722a7d3ecad431227a669a854f5421",
+  "cloud_execution": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "transformers": "4.57.3",
+    "grid_identity_sha256": "58476452c53c756d4926be12f9ffcea55d298ef2e47d9986ae4d29c746b0c127",
+    "baseline_run_sha256": "cb814fe44b9d8824f95fe9544da35bee8dc268661a495112d5fe4e364be02f1a",
+    "data_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+    "native_cpu_initialization_matches": false,
+    "container_wall_seconds": 3589.213939508,
+    "terminal_run_sha256": "f7d139404a95f1bfeb0acc3b966d75486f722a7d3ecad431227a669a854f5421"
+  },
+  "downloaded_files": {
+    "cloud-execution.json": {
+      "sha256": "0e90adb085cfd22160627b0de1fcb9e3a7f1efa609f0ea1a1899ce8738b905ab",
+      "bytes": 565
+    },
+    "cloud-progress.json": {
+      "sha256": "0189f015aff4b5469033b69b9ee9c2305798fdf3ddaa4b8b13664baebd0850ab",
+      "bytes": 86
+    },
+    "cloud-start.json": {
+      "sha256": "e7da447c13fdb74b4a00eb38f13ce0a321336e7633424c64918b330e66c053e6",
+      "bytes": 382
+    },
+    "emitted-tokens-10000000.pt": {
+      "sha256": "af48bdda54eadfb13856b322c17aca688858be9caa7359b4519793a8acf82a2d",
+      "bytes": 1184008763
+    },
+    "emitted-tokens-100000000.pt": {
+      "sha256": "3bc3a5fc2e4015b60eae612672158f41567f4af7cb92e86accd46fa6b605557c",
+      "bytes": 1184008955
+    },
+    "emitted-tokens-30000000.pt": {
+      "sha256": "1c207838f089a77309e8b2f2d7eabdd30ab702cc8dc2b4cb5640f4d56a3778e0",
+      "bytes": 1184008891
+    },
+    "initial.pt": {
+      "sha256": "f439df24f968f84908ff396f87f118b47df25e95a17da8b1e8dd2363c5d25859",
+      "bytes": 394678311
+    },
+    "last.pt": {
+      "sha256": "4244055f47ad6ab67dc690292884d2b8556815286c7b65b97bceec9aca27b533",
+      "bytes": 394653371
+    },
+    "resume.pt": {
+      "sha256": "3bc3a5fc2e4015b60eae612672158f41567f4af7cb92e86accd46fa6b605557c",
+      "bytes": 1184008955
+    },
+    "run.json": {
+      "sha256": "f7d139404a95f1bfeb0acc3b966d75486f722a7d3ecad431227a669a854f5421",
+      "bytes": 5623
+    },
+    "training.jsonl": {
+      "sha256": "f8e89d93e6f55804beedef6e01a465ad79be40515c968116340219930cb6b68f",
+      "bytes": 41403
+    }
+  }
+}

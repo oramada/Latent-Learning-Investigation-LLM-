@@ -1,0 +1,107 @@
+{
+  "scope": "Early timing for the live 100M-token ordinary GPT-2 development calibration on one NVIDIA GB10. The pinned upstream reproduction shared the GPU over the interval.",
+  "start_after_update": {
+    "step": 10,
+    "loss": 8.819666862487793,
+    "learning_rate": 1.480205e-05,
+    "ntp": 8.819665908813477,
+    "source_nll": 8.821139335632324,
+    "non_source_nll_including_eos": 8.607487678527832,
+    "gradient_norm": 2.9164493083953857,
+    "prediction": null,
+    "variance_penalty": null,
+    "diagnostics": {},
+    "units": {
+      "emitted_tokens": 329029,
+      "source_tokens": 324269,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 326649,
+      "padded_forward_positions": 334737,
+      "examples": 2380,
+      "eligible_views": 1403,
+      "source_views": 1403,
+      "record_views": 0,
+      "examples_without_views": 977,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 67579088850432,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 135158177700864,
+      "optimizer_arithmetic": 16732961280,
+      "ema_arithmetic": 0
+    },
+    "seconds": 57.456668534781784
+  },
+  "end_after_update": {
+    "step": 40,
+    "loss": 7.390423774719238,
+    "learning_rate": 4.999899021181777e-05,
+    "ntp": 7.3904242515563965,
+    "source_nll": 7.421692371368408,
+    "non_source_nll_including_eos": 3.407195568084717,
+    "gradient_norm": 1.4107028245925903,
+    "prediction": null,
+    "variance_penalty": null,
+    "diagnostics": {},
+    "units": {
+      "emitted_tokens": 1316228,
+      "source_tokens": 1297022,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 1306625,
+      "padded_forward_positions": 1339706,
+      "examples": 9603,
+      "eligible_views": 5680,
+      "source_views": 5680,
+      "record_views": 0,
+      "examples_without_views": 3923,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 270427978828800,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 540855957657600,
+      "optimizer_arithmetic": 66931845120,
+      "ema_arithmetic": 0
+    },
+    "seconds": 230.1214619167149
+  },
+  "observed_interval": {
+    "elapsed_seconds": 172.66479338193312,
+    "optimizer_updates": 30,
+    "units": {
+      "emitted_tokens": 987199,
+      "source_tokens": 972753,
+      "auxiliary_tokens": 0,
+      "scored_tokens": 979976,
+      "padded_forward_positions": 1004969,
+      "examples": 7223,
+      "eligible_views": 4277,
+      "source_views": 4277,
+      "record_views": 0,
+      "examples_without_views": 2946,
+      "ema_forward_tokens": 0,
+      "auxiliary_examples": 0,
+      "encoder_prefix_positions": 0
+    },
+    "estimated_operations": {
+      "base_forward": 202848889978368,
+      "prefix_forward": 0,
+      "target_forward": 0,
+      "predictor_forward": 0,
+      "backward": 405697779956736,
+      "optimizer_arithmetic": 50198883840,
+      "ema_arithmetic": 0
+    },
+    "emitted_tokens_per_second": 5717.430755071903
+  },
+  "limitations": "This interval excludes preparation, the first ten optimizer updates, the first periodic checkpoint write and evaluation. Elapsed time does not measure attributable device occupancy or energy on a shared device. Dense operation estimates follow the trainer's arithmetic model."
+}

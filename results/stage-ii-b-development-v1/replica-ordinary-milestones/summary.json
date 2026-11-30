@@ -1,0 +1,180 @@
+{
+  "smollm2": {
+    "10000000": {
+      "state": "verified",
+      "base_objective": "causal NTP",
+      "terminal_step": 303,
+      "emitted_tokens": 9977750,
+      "training_seed": 464495042,
+      "training_checkpoint_sha256": "bae91fc96374a13e40aa4489edc63157fdb0e87ec70d089aa53ce1c4fbb0ef01",
+      "source_loss": {
+        "overall_nats_per_source_token": 5.729989803430284
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3645833333333333,
+        "composition": 0.296875,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "ee8f940651cb82f47d5485c4a9bb8c465c1417c2463f09b7b410b137cc1f5f95",
+      "files_sha256": {
+        "gate.json": "5725b1b4b4601fc8194167c85ea3775af3073457e38716c4a2e3cf82ecb58af3",
+        "language.json": "046b0d1e2ade51a9f42b04e3213c6eed2bd14e749dfea0ac2fedec8bc6b5b2e0",
+        "routing-scores.json.gz": "c54b99d05e622ec44543ebb714f3c4955b404804fc130f239a423850cfb944da",
+        "source-checkpoint.json": "86e3fc99915f0b499673f2074e91af69432fac170e23b89b6cf73342ceb46e82"
+      }
+    },
+    "30000000": {
+      "state": "verified",
+      "base_objective": "causal NTP",
+      "terminal_step": 911,
+      "emitted_tokens": 29991768,
+      "training_seed": 464495042,
+      "training_checkpoint_sha256": "4ace299372ad5937e5fb0bafd230ad326740c419a7d41a4d9d4d60d23bf93aca",
+      "source_loss": {
+        "overall_nats_per_source_token": 4.998755080896599
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3125,
+        "composition": 0.3072916666666667,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "ed97e8e84a544e1f8425267aa1084cfbc43f20feda2395b1ab51fa34c76457d2",
+      "files_sha256": {
+        "gate.json": "41cd74e74ea3b9a3a01d8699e54dee4be219ef133c0a1e951c184eed9efd845a",
+        "language.json": "ad357b0fec7efe4fb3b3f6c08876b6dbc415a76332e60e524a29ab2c0e995f37",
+        "routing-scores.json.gz": "f0be27ebea8cb9170c1ad1d52b8158836493c42b303e287398eb33b8121c5570",
+        "source-checkpoint.json": "720d62c686c1b7fb98289b177f7616bcb22b1b281d684e69b9a49db01b0de76b"
+      }
+    },
+    "100000000": {
+      "state": "verified",
+      "base_objective": "causal NTP",
+      "terminal_step": 3038,
+      "emitted_tokens": 99999966,
+      "training_seed": 464495042,
+      "training_checkpoint_sha256": "03da31d2b0537dd0b60debcd224cf585fc1579bcf74b8783b86cf200781ba82a",
+      "source_loss": {
+        "overall_nats_per_source_token": 4.622173704902485
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3697916666666667,
+        "composition": 0.3229166666666667,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "4141e5b8606243cede9aac5e62f96d17652cee325854b8f4fd0357b7bac484a6",
+      "files_sha256": {
+        "gate.json": "bca68db5f8f1ad2365f9a53fc42541f898612e052110a2184b754ca7c32a2987",
+        "language.json": "447081d8e644e7c3557218ca07d25abad66236e0d14df4d7f61d3bc877dbbd16",
+        "routing-scores.json.gz": "e4a9449c0f0e672d4b4a44ca8a12f7f85d1c0c34987b8503367e9cab0b4d59b2",
+        "source-checkpoint.json": "2dae132cf3cfd94f338f22d2d8def86174f0460662b5c4a23daecad65a209a47"
+      }
+    }
+  },
+  "bert": {
+    "10000000": {
+      "state": "verified",
+      "base_objective": "15% masked-language modeling",
+      "terminal_step": 45,
+      "emitted_tokens": 9969257,
+      "training_seed": 1783756324,
+      "training_checkpoint_sha256": "9afde999430eec21b7f87c90d7e18dc562712ae7cc66b52f064cc4a5373545a1",
+      "source_loss": {
+        "overall_nats_per_masked_source_token": 7.485302903236599
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3125,
+        "composition": 0.2708333333333333,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "b323a52a483b0f5efd48e05dd4f19817d41952d25325ca1f7b0777ae1a18e064",
+      "files_sha256": {
+        "gate.json": "eb06449ee72622b9f1d450377afac1f8aee86b0ab8a2f603b48c60112cbfb9bb",
+        "language.json": "8a671d4fa9ee85691b38a0de581bbd6f7240018e07d2ff56cb53b551e1dbc081",
+        "routing-scores.json.gz": "680905895284bf2bf72dc3ed54d154d9a15ff98d319bcbd075b0cfc697c42dfc",
+        "source-checkpoint.json": "49f8dc101a2447cc0fca83399c43e800290f0fe31d4abe3e939e3318d980a700"
+      }
+    },
+    "30000000": {
+      "state": "verified",
+      "base_objective": "15% masked-language modeling",
+      "terminal_step": 135,
+      "emitted_tokens": 29924374,
+      "training_seed": 1783756324,
+      "training_checkpoint_sha256": "eb26d1f57977215900407232217b9fcecabbc683adf4457031233ef3d89488ec",
+      "source_loss": {
+        "overall_nats_per_masked_source_token": 6.548486396807049
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3385416666666667,
+        "composition": 0.3645833333333333,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "a0609baafc73f098c5874ae780548acdc68ff60826304d836a5434015c43bf3d",
+      "files_sha256": {
+        "gate.json": "34438d4d6488bdabe5c6df47d7a03be69af06c146aadb4468fc3583c14784f7d",
+        "language.json": "61f838b1c6bf520424f367b24446badfc739d95f92ef5007636a1898ea14114c",
+        "routing-scores.json.gz": "4bb0a0132405638cc0047a46508f195019498a3807564d2f54aba592c9ac260b",
+        "source-checkpoint.json": "ed2fc225ac1802831e16d869eb1cde0e83664f83772842b3673add8df277b1a8"
+      }
+    },
+    "100000000": {
+      "state": "verified",
+      "base_objective": "15% masked-language modeling",
+      "terminal_step": 452,
+      "emitted_tokens": 99999917,
+      "training_seed": 1783756324,
+      "training_checkpoint_sha256": "a0c229257c77c52849f219be0b126f2f2629449dd9646708c8f8a7379efb5a11",
+      "source_loss": {
+        "overall_nats_per_masked_source_token": 6.164726894929869
+      },
+      "gate_pass": false,
+      "accuracy": {
+        "primitive": 0.3385416666666667,
+        "composition": 0.3177083333333333,
+        "transfer": {
+          "full": 0.3333333333333333,
+          "candidate-only": 0.3333333333333333,
+          "wiring-ablated": 0.3333333333333333,
+          "simple-input": 0.3333333333333333
+        }
+      },
+      "raw_predictions_sha256": "fb3912cf4e079f66228b56bf313313611db35d30ee3cc7fe4ec628513dd2b597",
+      "files_sha256": {
+        "gate.json": "725986d61441ab16cc61477672cf60731adc807f3d613ba834291260f08ab2f5",
+        "language.json": "15b217050e6f8f563aeada47a9afead81140cdb93a2dda79ce8ef94a4a019492",
+        "routing-scores.json.gz": "8853ad8ebaa600354fcc22bedf51abad64d708700af63575956e7ba80bc8cfeb",
+        "source-checkpoint.json": "043c7591373e222a98e5892fbe99c7fca9de6ab221c9d6be30d986dc9563f6f6"
+      }
+    }
+  }
+}

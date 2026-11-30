@@ -1,0 +1,13 @@
+{
+  "scope": "Ranked exact-length matcher comparison on development-sized generated block-cost vectors",
+  "vectors": 2000,
+  "seed": 120542,
+  "shortlist_size": 64,
+  "budget_range": [
+    0,
+    256
+  ],
+  "identical_ranked_matches": 2000,
+  "dictionary_seconds": 0.8246395699679852,
+  "bitset_seconds": 0.017290931195020676
+}

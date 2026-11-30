@@ -1,0 +1,17 @@
+{
+  "scope": "Reduced CPU hybrid compute-schedule checkpoint and restart check",
+  "milestones": {
+    "18000000000": {
+      "realized_budget": 16788998400,
+      "step": 2,
+      "exact_restart": true
+    },
+    "45000000000": {
+      "realized_budget": 40206124672,
+      "step": 5,
+      "exact_restart": true
+    }
+  },
+  "total_estimated_operations": 40206124672,
+  "steps": 5
+}

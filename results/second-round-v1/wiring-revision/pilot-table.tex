@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\hline
+Arm & Training annotation & Recall & Both outputs & Zero-label & Fitted \\
+ & & (one step) & correct & diagnosis & diagnosis \\
+\hline
+A & Restatements & 100.00\% & 34.22\% & 50.00\% & 45.57\% \\
+B & Linked rules & 100.00\% & 30.16\% & 39.06\% & 35.94\% \\
+C & Ordered traces & 100.00\% & 16.41\% & 17.97\% & 19.01\% \\
+D & Reordered traces & 100.00\% & 33.59\% & 36.72\% & 36.20\% \\
+E & Faded traces & 100.00\% & 35.62\% & 41.41\% & 41.41\% \\
+\hline
+\end{tabular}
+\caption{Authored-text development pilots on held-out wiring motifs. Values are means over two paired seeds. The composition column requires both final outputs to be correct. Diagnosis requires every case in the matched group to be correct. Fitted results average three 32-label draws per checkpoint.}
+\label{tab:worked-execution-wiring-development}
+\end{table}

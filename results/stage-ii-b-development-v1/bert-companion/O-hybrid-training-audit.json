@@ -1,0 +1,119 @@
+{
+  "dispatch": {
+    "arm": "O-hybrid",
+    "call_id": "fc-01M8JV3CBX0E5MPQCK210S8T8W",
+    "training_call_id": "fc-01M8JMCFGDJWN5ZP93Q7QYG6YH",
+    "submitted": 1795928732.0962563,
+    "purpose": "publication recovery only"
+  },
+  "run_sha256": "d5fce60ba6333c27a1dcdfd4c3ceb9fa8654e58ee956f1d24cabc7b3d00657ac",
+  "cloud_execution": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "transformers": "4.57.3",
+    "grid_identity_sha256": "58476452c53c756d4926be12f9ffcea55d298ef2e47d9986ae4d29c746b0c127",
+    "baseline_run_sha256": "cb814fe44b9d8824f95fe9544da35bee8dc268661a495112d5fe4e364be02f1a",
+    "data_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+    "local_handoff": {
+      "step": 200,
+      "emitted_tokens": 44335093,
+      "training_seconds": 7525.140013739001,
+      "launch_arguments": {
+        "data": "/home/omarramadan/Desktop/stanford/rse-lean/artifacts/stage-ii-b-release-development-scale-v1/train.jsonl",
+        "bank_manifest": "/home/omarramadan/Desktop/stanford/rse-lean/artifacts/stage-ii-b-bank-v1/manifest.json",
+        "model_config": "/home/omarramadan/Desktop/stanford/rse-lean/artifacts/stage-ii-b-upstream/architectures/BERT-base/config.json",
+        "policy": "O",
+        "objective": "hybrid",
+        "architecture": "bert",
+        "seed": 1783756324,
+        "steps": null,
+        "tokens": 100000000,
+        "source_tokens": null,
+        "scored_tokens": null,
+        "flops": null,
+        "batch": 8,
+        "accumulate_scored": 32768,
+        "length_bucket": true,
+        "learning_rate": 5e-05,
+        "span": 16,
+        "ema": 0.99,
+        "prediction_weight": 0.1,
+        "variance_weight": 0.0,
+        "source_only": false,
+        "match_control_views": false,
+        "checkpoint_every": 100,
+        "checkpoint_at_tokens": [],
+        "checkpoint_at_budget": [
+          10000000,
+          30000000,
+          100000000
+        ],
+        "deterministic": true,
+        "eligible": [
+          "O",
+          "T"
+        ],
+        "device": "cuda",
+        "dry_run_size": false,
+        "pilot_size": false
+      },
+      "files": {
+        "initial.pt": "1f3ec2aaba5c6b666c59b43ee9dac220c1280a5e6041df0c21e5391eccbf1012",
+        "emitted-tokens-30000000.pt": "da2abc11985f25eaad74baa84af71ecad518548c3132129b939eb29d9a657ecc",
+        "resume.pt": "3db66a3ee91282148814c07abb656eaa771710203063894c54652052d99b0206",
+        "emitted-tokens-10000000.pt": "dc2f1075fc71054dff6b5e2b59e3cf0af4dfc1e3f250f5820cfb8c72f97623cf",
+        "training.jsonl": "1cc93ecf651e2f750ce664f7113314776aa38ae26143d5561542e9a5ee94c258"
+      }
+    },
+    "training_call_id": "fc-01M8JMCFGDJWN5ZP93Q7QYG6YH",
+    "recovered_terminal_publication": true,
+    "terminal_run_sha256": "d5fce60ba6333c27a1dcdfd4c3ceb9fa8654e58ee956f1d24cabc7b3d00657ac"
+  },
+  "downloaded_files": {
+    "cloud-execution.json": {
+      "sha256": "aea996f0b151142b54a3b1570d3f63340eaa43ab9b494f425a87ba806e9a3cea",
+      "bytes": 2418
+    },
+    "cloud-progress.json": {
+      "sha256": "bb21c186d092f51fc41de27593e4ec8a66eb2650e08f95622eccfce54ef7e9b5",
+      "bytes": 86
+    },
+    "cloud-start.json": {
+      "sha256": "8f1a95595840bcbf66e83196bb1ea79e6576b5a702e45e197288cbe88910776d",
+      "bytes": 2228
+    },
+    "emitted-tokens-10000000.pt": {
+      "sha256": "dc2f1075fc71054dff6b5e2b59e3cf0af4dfc1e3f250f5820cfb8c72f97623cf",
+      "bytes": 1584157431
+    },
+    "emitted-tokens-100000000.pt": {
+      "sha256": "45df38c3de5536278f8baf0822dce5fe0d265d640ce3bbf5c05b9b25d06e6d84",
+      "bytes": 1584158391
+    },
+    "emitted-tokens-30000000.pt": {
+      "sha256": "da2abc11985f25eaad74baa84af71ecad518548c3132129b939eb29d9a657ecc",
+      "bytes": 1584157495
+    },
+    "initial.pt": {
+      "sha256": "1f3ec2aaba5c6b666c59b43ee9dac220c1280a5e6041df0c21e5391eccbf1012",
+      "bytes": 790078091
+    },
+    "last.pt": {
+      "sha256": "286465f7b52b819e81b13953a0d0e2601c2a3183be5b287272e83be8f0b4c642",
+      "bytes": 394653371
+    },
+    "resume.pt": {
+      "sha256": "45df38c3de5536278f8baf0822dce5fe0d265d640ce3bbf5c05b9b25d06e6d84",
+      "bytes": 1584158391
+    },
+    "run.json": {
+      "sha256": "d5fce60ba6333c27a1dcdfd4c3ceb9fa8654e58ee956f1d24cabc7b3d00657ac",
+      "bytes": 5685
+    },
+    "training.jsonl": {
+      "sha256": "6989884a37683ee75e1fdd757840fa60781760c6f11c4a3bc88c207a90d12055",
+      "bytes": 47150
+    }
+  }
+}

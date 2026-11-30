@@ -1,0 +1,113 @@
+{
+  "scope": "Paired public development predictions from the pinned fast EWoK decoder.",
+  "items": 1100,
+  "domains": 11,
+  "totals": {
+    "both_correct": 327,
+    "left_only_correct": 209,
+    "right_only_correct": 266,
+    "both_wrong": 298
+  },
+  "correct": {
+    "left": 536,
+    "right": 593
+  },
+  "accuracy_percent": {
+    "left": 48.72727272727273,
+    "right": 53.90909090909091
+  },
+  "by_domain": {
+    "agent-properties": {
+      "both_correct": 18,
+      "left_only_correct": 32,
+      "right_only_correct": 30,
+      "both_wrong": 20
+    },
+    "material-dynamics": {
+      "both_correct": 36,
+      "left_only_correct": 9,
+      "right_only_correct": 26,
+      "both_wrong": 29
+    },
+    "material-properties": {
+      "both_correct": 24,
+      "left_only_correct": 23,
+      "right_only_correct": 25,
+      "both_wrong": 28
+    },
+    "physical-dynamics": {
+      "both_correct": 27,
+      "left_only_correct": 17,
+      "right_only_correct": 33,
+      "both_wrong": 23
+    },
+    "physical-interactions": {
+      "both_correct": 32,
+      "left_only_correct": 17,
+      "right_only_correct": 13,
+      "both_wrong": 38
+    },
+    "physical-relations": {
+      "both_correct": 35,
+      "left_only_correct": 19,
+      "right_only_correct": 19,
+      "both_wrong": 27
+    },
+    "quantitative-properties": {
+      "both_correct": 36,
+      "left_only_correct": 15,
+      "right_only_correct": 22,
+      "both_wrong": 27
+    },
+    "social-interactions": {
+      "both_correct": 30,
+      "left_only_correct": 19,
+      "right_only_correct": 25,
+      "both_wrong": 26
+    },
+    "social-properties": {
+      "both_correct": 34,
+      "left_only_correct": 25,
+      "right_only_correct": 24,
+      "both_wrong": 17
+    },
+    "social-relations": {
+      "both_correct": 26,
+      "left_only_correct": 18,
+      "right_only_correct": 21,
+      "both_wrong": 35
+    },
+    "spatial-relations": {
+      "both_correct": 29,
+      "left_only_correct": 15,
+      "right_only_correct": 28,
+      "both_wrong": 28
+    }
+  },
+  "gold_sha256": {
+    "agent-properties.jsonl": "8e5a6578357ddff25ba40a66b6b18d9df23d8e235ff97a06b0835cd922812d4c",
+    "material-dynamics.jsonl": "bb2ff97ba4bf3d90215451bc4d39a84f9bda2e2f0abafab5a89d764845f47e3d",
+    "material-properties.jsonl": "06563eb680fe7d02f8c865f2218a2e4d84079fbc84b13b8ed3a238905be27aea",
+    "physical-dynamics.jsonl": "51e7256543f268cf4a7ff265d3cda216e8b432cb93e63e288d2eabf4efb947cd",
+    "physical-interactions.jsonl": "bd2c17284fa1376b3080bfbba895fa3b8dd1ddd9bf5b14dc0b138da8986789f5",
+    "physical-relations.jsonl": "5167d9d5dc2835244eecb28c169c649dee76719d7ab3f324737a836ad672d246",
+    "quantitative-properties.jsonl": "1be39f14ea9ab537543d7001378625a9b258f8c9f4039ca85633941f3289bcc6",
+    "social-interactions.jsonl": "9efb0862135abbcfc120412762568f002d9fc97effdf015995d67cd30b243f6b",
+    "social-properties.jsonl": "fbf5f4d5e18405a32070b4145fa91dbc122cc48f2a89922e5cb74c616a0e00b6",
+    "social-relations.jsonl": "3f1f54da2c89b406629748a339a09deedcac1518dc61f0aadbc7b68c3013b5aa",
+    "spatial-relations.jsonl": "c3a65f3f7f589894df52b337c466333f3673c7f4eab77c8b77cf0de435c90d90"
+  },
+  "predictions_sha256": {
+    "left": "b7a7e243713e17e350ead9a8d45f179eb1eda33ca54cc5e879c6aa0340ed9640",
+    "right": "a2808bc30202ef4483e223411bf3456ac40a048dd1dd495349fc412d6dd90cac"
+  },
+  "official_reports_sha256": {
+    "left": "4aa3eecd5c3d65aefcaae5d500bf68a567900819b7d0ae07e3c7c53e2f673fbb",
+    "right": "6f52048f473a3ef6be771d3282bcd5cb936305387ca2291c2383ff85411d72f5"
+  },
+  "checkpoint_labels": {
+    "left": "fresh ordinary 100M emitted tokens",
+    "right": "published full BabyLM reference"
+  },
+  "evaluator_sha256": "1e4b11f53dd71a6203ed7936160774bb634220c54eea605bae70503b57432668"
+}

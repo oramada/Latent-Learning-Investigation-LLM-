@@ -1,0 +1,37 @@
+{
+  "scope": "Independent replay of the pinned official full COMPS development scores.",
+  "items": 91028,
+  "correct": 45942,
+  "macro_accuracy_percent": 50.220739757895764,
+  "micro_accuracy_percent": 50.47018499802259,
+  "by_subset": {
+    "base": {
+      "items": 49340,
+      "correct": 25095,
+      "accuracy_percent": 50.86137008512363
+    },
+    "wugs": {
+      "items": 13896,
+      "correct": 7020,
+      "accuracy_percent": 50.51813471502591
+    },
+    "wugs_dist_before": {
+      "items": 13896,
+      "correct": 6937,
+      "accuracy_percent": 49.92084052964882
+    },
+    "wugs_dist_in_between": {
+      "items": 13896,
+      "correct": 6890,
+      "accuracy_percent": 49.58261370178469
+    }
+  },
+  "gold_sha256": {
+    "comps_base.jsonl": "0e20c242de7321c8ef3745407baaa98008b3fd54b39f050fc49dc103330c8f8b",
+    "comps_wugs.jsonl": "28ad83a6202a69e973901e8875fff104b38b6a6c324c78d37454294225af1168",
+    "comps_wugs_dist-before.jsonl": "0a3adffbeba82581db5562f99fe365adaf199f504eb2a79c71a9481db1e7b8b0",
+    "comps_wugs_dist-in-between.jsonl": "9f82ad76333fd4a23f8c69c313a7eb1da21f1f7e6f8f11361706d7c739ef738c"
+  },
+  "predictions_sha256": "92fe62c97423ae54a95d9811c58abb609147864a47e885c8ab2c4034563fb6e2",
+  "official_report_sha256": "c67a91863a08671c6c5c19684766d2d2b49adb764036ee8ed5fcb26459214fad"
+}

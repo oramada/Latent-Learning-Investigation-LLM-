@@ -1,0 +1,35 @@
+{
+  "scope": "Zero-weight equivalence on paired real-text CPU training",
+  "architectures": {
+    "gpt2": {
+      "steps": 3,
+      "fields_equal": [
+        "step",
+        "model",
+        "optimizer",
+        "scheduler",
+        "cpu_rng",
+        "units",
+        "operations",
+        "stream_sha256",
+        "view_stream_sha256"
+      ],
+      "view_stream_sha256": "12eb536e2a4ccb843c36fc2f4e614e6a01a73266d353e75407d0fedc8821d5e9"
+    },
+    "bert": {
+      "steps": 3,
+      "fields_equal": [
+        "step",
+        "model",
+        "optimizer",
+        "scheduler",
+        "cpu_rng",
+        "units",
+        "operations",
+        "stream_sha256",
+        "view_stream_sha256"
+      ],
+      "view_stream_sha256": "12eb536e2a4ccb843c36fc2f4e614e6a01a73266d353e75407d0fedc8821d5e9"
+    }
+  }
+}

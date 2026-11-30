@@ -1,0 +1,68 @@
+{
+  "scope": "Source-loss evaluation of the single 10M ordinary SmolLM2 development checkpoint.",
+  "training_checkpoint_sha256": "bae91fc96374a13e40aa4489edc63157fdb0e87ec70d089aa53ce1c4fbb0ef01",
+  "raw_source_loss_sha256": "046b0d1e2ade51a9f42b04e3213c6eed2bd14e749dfea0ac2fedec8bc6b5b2e0",
+  "training_emitted_tokens": 9977750,
+  "matched_gpt2_source_loss_nats_per_token": 5.335382993422072,
+  "source_loss": {
+    "scope": "Stage II-B plain-language development, independent of confirmatory tasks",
+    "dataset_sha256": "f8b0f5ab4f46c13e01c355e561a73e943e1ad82dd193fc3b31a6559269bf0ee0",
+    "model_config_sha256": "e2ca3914f50a95064dd32c1e1df6b3394088ab44f18d02125e75f0b8628ac12f",
+    "weights_sha256": "184c95383b67c1cec5a85244ffdd9a6f644f0aa00062bc31c3eda572fcf01924",
+    "cuda": "13.0",
+    "backend": "causal",
+    "device": "cpu",
+    "batches": 8,
+    "padding_positions": 7851,
+    "max_per_source": 16,
+    "source_tokens": 11601,
+    "overall_nats_per_source_token": 5.729989803430284,
+    "overall_perplexity": 307.9661281633052,
+    "source_macro_nats_per_token": 5.481430226037978,
+    "by_source": {
+      "bnc_spoken.train.txt": {
+        "loss": 10152.091720581055,
+        "tokens": 1695,
+        "examples": 16,
+        "nats_per_source_token": 5.989434643410652,
+        "perplexity": 399.1888620655392
+      },
+      "childes.train.txt": {
+        "loss": 4263.263717651367,
+        "tokens": 1104,
+        "examples": 16,
+        "nats_per_source_token": 3.86165191816247,
+        "perplexity": 47.54382504306649
+      },
+      "gutenberg.train.txt": {
+        "loss": 19213.612731933594,
+        "tokens": 3212,
+        "examples": 16,
+        "nats_per_source_token": 5.981822145682937,
+        "perplexity": 396.1615749874282
+      },
+      "open_subtitles.train.txt": {
+        "loss": 9472.959869384766,
+        "tokens": 1406,
+        "examples": 16,
+        "nats_per_source_token": 6.737524800415907,
+        "perplexity": 843.4703923452481
+      },
+      "simple_wiki.train.txt": {
+        "loss": 18137.34310913086,
+        "tokens": 2887,
+        "examples": 16,
+        "nats_per_source_token": 6.28241881161443,
+        "perplexity": 535.081360810254
+      },
+      "switchboard.train.txt": {
+        "loss": 5234.340560913086,
+        "tokens": 1297,
+        "examples": 16,
+        "nats_per_source_token": 4.035729036941469,
+        "perplexity": 56.58415714574327
+      }
+    },
+    "wall_seconds": 94.89243141701445
+  }
+}

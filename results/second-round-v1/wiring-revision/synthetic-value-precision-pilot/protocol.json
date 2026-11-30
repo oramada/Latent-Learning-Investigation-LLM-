@@ -1,0 +1,73 @@
+{
+  "additional_development_seeds": [
+    98745,
+    22925,
+    24465,
+    86896
+  ],
+  "common_warmup_steps": 3000,
+  "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "expanded_archive_sha256": "c971d059bf0c1313ad8cf9db77b4dc9866f587b619507fa39f65a567b1fb00a2",
+  "expanded_configuration_stream_sha256": "33df01351b449c5a92b7e6b81e7ffd0c4ec97176cbb5bb2eda5e4646488f6f57",
+  "jobs": [
+    [
+      "A",
+      98745
+    ],
+    [
+      "E",
+      98745
+    ],
+    [
+      "A",
+      22925
+    ],
+    [
+      "E",
+      22925
+    ],
+    [
+      "A",
+      24465
+    ],
+    [
+      "E",
+      24465
+    ],
+    [
+      "A",
+      86896
+    ],
+    [
+      "E",
+      86896
+    ]
+  ],
+  "parent_development_protocol_sha256": "1faabdea74a19e8a7cec56a92afa5f37a8249760c9655604a1a5688381d172f4",
+  "qualifying_control_summary_sha256": "0b4caa221e91197c09db20cc5f117c29af436b433ea1027b88b112c51f545805",
+  "rationale": "Improve precision of the between-seed variance estimate after the original paired controls had sharply different strict scores. Keep training and evaluation fixed. No confirmation data is scored or available to the jobs.",
+  "recipe_candidate": "E",
+  "recipe_selection_evidence_sha256": "c6275739d7b3df421d52163e175144d25ac6e2f9140011dd515d8cee17815219",
+  "scope": "Four further independent 25M synthetic A/E development seed blocks, using the same objective and datasets",
+  "score_development": "fp32",
+  "source_sha256": {
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+    "second_round_expanded_pilot.py": "e80de858669b7c7e0425e4c551eebc7f6a125cb48025db37aa2309da61986eae",
+    "second_round_pair_control.py": "0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962",
+    "second_round_precision_development.py": "4055d9777cfbd54c2686bd00d0b0fc96ead56626ca7dcd474dd240c557c9226e",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_prefix_control.py": "d9fb9945edb47e154884effa6fdb612aa8d133b05470ff510ae04e45e6bc9882",
+    "second_round_shared_warmup.py": "20bc9e7d62dfb852ba9a8ba47062a577274ace6ca16bcfbb0d4088019dfd4d36",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "second_round_wiring_modal.py": "8829ef01e707873edb9cbaaab9ac7c4f5f4f2483ef784bfb3c087f5cb8dd3a65",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "training": {
+    "epochs": 4,
+    "scale": "25m",
+    "value_focused": true
+  },
+  "unlaunched_five_point_confirmation_plan_sha256": "0d70b4c0c4febd9e51c29937b5985df483e7428cdc0075b25e4a761437013016"
+}

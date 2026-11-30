@@ -1,0 +1,44 @@
+{
+  "configuration": {
+    "policies": [
+      "O"
+    ],
+    "objectives": [
+      "ntp"
+    ],
+    "budget": {
+      "unit": "emitted_tokens",
+      "target": 100000000,
+      "checkpoint_caps": [
+        10000000,
+        30000000,
+        100000000
+      ]
+    },
+    "batch": 8,
+    "accumulate_scored": 32768,
+    "length_bucket": true,
+    "learning_rate": 5e-05,
+    "deterministic": true,
+    "checkpoint_every": 100,
+    "cuda_oom_retries": 3,
+    "architecture": "bert",
+    "seeds": [
+      1783756324
+    ],
+    "scope": "Independent ordinary-text development calibration for the two replication backbones on the same verified BabyLM release. Neither arm uses the latent loss or any held-out task data."
+  },
+  "training_data_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+  "bank_manifest_sha256": "0be221d54eab6b0d820d8d73414121bb3188396988ce24590cdd93588f30a345",
+  "model_config_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+  "device": "cuda",
+  "implementation_sha256": {
+    "stage_ii_b_grid.py": "3e62d548681dd705f4f37a29b8bd9da5fa39455ba81520a82e2318ecd804645b",
+    "stage_ii_b_train.py": "51245e3ed64f9ce3dd9b6e2a4fb5be17138d6f7ff2094b9264445718847a1021",
+    "stage_ii_b_accumulation.py": "e7963626569437e8cec9672cc5c6188863a06d7115dc8651055e8dbf1a7a7129",
+    "stage_ii_b_cost.py": "aecdb72ef1ed629342c97e12f3d90467c8fa15b305fd362ec90dc71333a8c139",
+    "stage_ii_b_replicas.py": "c0e67deedb83a0e192dfa3f28a8eff9dacd046dcb38acd318c1896c489cd3851",
+    "stage_ii_b_objective.py": "7e5e25b7a2563258c060c00000d894aa3f9e61a41004f37caeb5657598f8f0cc",
+    "stage_ii_b_target_controls.py": "f62d5f4579ac1d9e06850e389c7b352d0b8961a0a41cf510fd2658fd1d46b169"
+  }
+}

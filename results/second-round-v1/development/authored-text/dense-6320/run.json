@@ -1,0 +1,46 @@
+{
+  "answer_and_intermediate_target_weight": 24.0,
+  "arm": "dense",
+  "benchmark_sha256": "842dc126c6414b567d025dbfd64fee88c4c000fdcdcc8e3cc503cc3bb5b83ecb",
+  "checkpoint_sha256": "8d3f287e68f3b5ba1eb71d377ff408ddf9e30a6d84015e372036cacbb44e398f",
+  "emphasized_targets": 1287635,
+  "environment": "authored-text",
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      9,
+      0
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "620.70.06",
+    "memory_bytes": 85031190528,
+    "name": "NVIDIA H100 80GB HBM3",
+    "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "initialization_sha256": "9a24616446d7dda1b7a6d0999853fdf4558b70b205f0e735a541b1159bdda6e4",
+  "model": {
+    "context": 384,
+    "heads": 5,
+    "layers": 6,
+    "vocabulary": 113,
+    "width": 320
+  },
+  "peak_bytes": 1634709504,
+  "recipe": "answer-and-intermediate-weighted dense curriculum",
+  "seed": 6320,
+  "steps": 6900,
+  "total_loss_tokens": 71518910,
+  "training_log_sha256": "988af5e2d43158c7918c1985c658f9c35e9b4f3fd06d4217965dcd0a8e7aafb1",
+  "training_seconds": 88.95612358700001
+}

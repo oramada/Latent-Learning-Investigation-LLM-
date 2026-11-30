@@ -1,0 +1,573 @@
+{
+  "scope": "Runtime identity of the BabyLM reference and Stage II-B development environment. This records installed distribution metadata and the pinned upstream requirement inputs.",
+  "platform": {
+    "system": "Linux",
+    "release": "6.17.0-1014-nvidia",
+    "machine": "aarch64",
+    "python": "3.12.3"
+  },
+  "torch_cuda_version": "13.0",
+  "upstream_requirement_sha256": {
+    "reference_training": "14ed59787c47f016ef4405a7ca600f38c37d1445d4188beecc0bc8e1b27d7226",
+    "official_evaluation": "ba534975484bec8e5b3f57eca6018d995e3a702fd105bbd59baa26241e746329"
+  },
+  "effective_distributions": {
+    "accelerate": {
+      "version": "1.13.0",
+      "metadata_sha256": {
+        "METADATA": "513a92b6951d259a4db9cb17dc41618e9525302d950bb2eecd6885df48e4224f",
+        "RECORD": "e9045f7908123cf939cd8883fd195b6c7601fbfc8ddeca5ce5bf0b1499531782"
+      }
+    },
+    "aiohappyeyeballs": {
+      "version": "2.6.2",
+      "metadata_sha256": {
+        "METADATA": "72ab36558f13c04d9eff8aaa9d6e34f528b7b2ebe3f9a33ef1d0a2586d809e09",
+        "RECORD": "fa97d16a0d14d9e65a5ed9c9b218ff263ba5db8b24b5bea583aa282477d7d02d"
+      }
+    },
+    "aiohttp": {
+      "version": "3.13.5",
+      "metadata_sha256": {
+        "METADATA": "c951ddd170c8bae6abe5c8138791192369835c2444794096099f9503a816bd44",
+        "RECORD": "b6b75f9fc9c0bac9faeaea664bb1f53c74d6a6b8e16f4829c92e7747393d6310"
+      }
+    },
+    "aiosignal": {
+      "version": "1.4.0",
+      "metadata_sha256": {
+        "METADATA": "09247ef1da8bc696728d47130e702e4307f6f7d101d6c485bff9f3a71ce7008d",
+        "RECORD": "b9a6cd07dac78298d856613e8140b7da26b20506ed07747802bd513bf9b3ea35"
+      }
+    },
+    "annotated-types": {
+      "version": "0.7.0",
+      "metadata_sha256": {
+        "METADATA": "ee5b6ac64b09274c026051813484025939564067801f485115d9cadc207cf791",
+        "RECORD": "5bb4f1ca72420634ebd566dafd9d5fbce3051b0c1c1d13980f6ceeb5c4dbb843"
+      }
+    },
+    "asttokens": {
+      "installed": false
+    },
+    "attrs": {
+      "version": "26.1.0",
+      "metadata_sha256": {
+        "METADATA": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+        "RECORD": "6b0b326d4b4ee0fac27909ac7cbb066fc4bdf8e93d87031e27e770db059e5a04"
+      }
+    },
+    "certifi": {
+      "version": "2025.11.12",
+      "metadata_sha256": {
+        "METADATA": "fc9a6b1aeff595649d1e5aee44129ca2b5e7adfbc10e1bd7ffa291afc1d06cb7",
+        "RECORD": "1a9f0a4416be9b608160bde2126cdb0fb5f68dc5ec9624d1d0669dff06cfd3e7"
+      }
+    },
+    "charset-normalizer": {
+      "version": "3.4.7",
+      "metadata_sha256": {
+        "METADATA": "2bc94af0bf0b699d5898abd62eddf3124a48c6208e0b9f31361cc542b7d02714",
+        "RECORD": "fd12f547e871d1876b120b2482612f31f12ab8092bd7ec55883921d16405823c"
+      }
+    },
+    "click": {
+      "version": "8.4.1",
+      "metadata_sha256": {
+        "METADATA": "b9600b73b63e2318e3df96a5dc1daa36cc9793ed2d7f9efc62022c2f555b9fdf",
+        "RECORD": "316d198b4fa0a4e21431f0a714c705f50bf1482d7a1efb0b22945f1b1798b743"
+      }
+    },
+    "datasets": {
+      "version": "4.8.4",
+      "metadata_sha256": {
+        "METADATA": "066765653117c77dd5ba4355d0ed8ceb554bd0a6c1b27a319e867c1adf86e4d6",
+        "RECORD": "f5dc1f66bb35f766bdd13cbdf7414696428444c83a008294767a5b767fe8cbed"
+      }
+    },
+    "decorator": {
+      "installed": false
+    },
+    "dill": {
+      "version": "0.4.1",
+      "metadata_sha256": {
+        "METADATA": "040d6c84eddf29c8c14dc2aef214962a919803f557243824dd4f8aa3b49e3868",
+        "RECORD": "0d215a792ff8d2528983006762a8e06e549262867576fb794544ce2cf0dcdbce"
+      }
+    },
+    "docker-pycreds": {
+      "installed": false
+    },
+    "einops": {
+      "version": "0.8.2",
+      "metadata_sha256": {
+        "METADATA": "0bd65db043688a44f4a29608c1cba521c932f7ff76f238bbd869441e15012653",
+        "RECORD": "f5ab2503eead94b7dbb3c722415260439feee273c0b91019e1f0788f041400bc"
+      }
+    },
+    "einops-exts": {
+      "installed": false
+    },
+    "evaluate": {
+      "installed": false
+    },
+    "executing": {
+      "installed": false
+    },
+    "filelock": {
+      "version": "3.29.0",
+      "metadata_sha256": {
+        "METADATA": "21335d1940ca00830e17594e81e9ed7b393211b1e03eda3c411a3507bf59f4b7",
+        "RECORD": "5d956d71e145eb7c04cd4b242c9a4aea7fe0bc9d12cc2112d79f324f7fa6e2e7"
+      }
+    },
+    "frozenlist": {
+      "version": "1.8.0",
+      "metadata_sha256": {
+        "METADATA": "946c22dc9f7e2c76f2d698f00a4306dbe49a820e2b3f1a0e22fe5286cbec35f1",
+        "RECORD": "e21701207a6def14fd81097c7fa0161f729c2b34d655aa9fae13251489363c61"
+      }
+    },
+    "fsspec": {
+      "version": "2026.2.0",
+      "metadata_sha256": {
+        "METADATA": "3f0e9085bc977a0f9e95bd21a563e2411a4078c0ff02927dbdd345a180a7acfb",
+        "RECORD": "57f70591e84df9e6d90a32569027fb7697e2b64c7d2f254d83bff1abf021c13b"
+      }
+    },
+    "gitdb": {
+      "version": "4.0.12",
+      "metadata_sha256": {
+        "METADATA": "9670d2dc866039d6b7c91f52cd81c7f224cd7467f7685c7c29e6c4691d1bf3d9",
+        "RECORD": "43a905544c66c64b47d683d76eb347afb791001674e5a774d51e673f7945f834"
+      }
+    },
+    "GitPython": {
+      "version": "3.1.50",
+      "metadata_sha256": {
+        "METADATA": "dcb85b863c5924f040797d3ce79bc0c95dc4a1decfecbd06950078ab0ea63736",
+        "RECORD": "daac078bd9c7f7e1413d062450e709dec35b9c18617314417e515a901dc911a9"
+      }
+    },
+    "hf-xet": {
+      "version": "1.5.0",
+      "metadata_sha256": {
+        "METADATA": "9224634b9a526f234a5472c3e6961c969f3b3168e29c0c10ae6b8f8ca257f320",
+        "RECORD": "eb5a416e5656846b56fd09aafe9212f2950f6feec1e5e70ea83e98397fdff6a1"
+      }
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "metadata_sha256": {
+        "METADATA": "4dc2b0a3fb27bcba8b091f98bccff4b94369d269c9768aeaecd0b99d970665d9",
+        "RECORD": "e0bef072265f30f526f41641ef37364d144239dacf49283d7c67fda599138ec3"
+      }
+    },
+    "idna": {
+      "version": "3.16",
+      "metadata_sha256": {
+        "METADATA": "b2300f4635c05551876447ca508080098ef973444c4efbafdafceb0d1c50828e",
+        "RECORD": "5088e44e7d978d2c1b99cf62df0d79dd26c9e107cccfcb8ae9a5952f6c8cb079"
+      }
+    },
+    "ipdb": {
+      "installed": false
+    },
+    "ipython": {
+      "installed": false
+    },
+    "ipython_pygments_lexers": {
+      "installed": false
+    },
+    "jedi": {
+      "installed": false
+    },
+    "Jinja2": {
+      "version": "3.1.6",
+      "metadata_sha256": {
+        "METADATA": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+        "RECORD": "4551b3fb657b85a9f01e961c0f8a235da65d758149b619400211964b3ac02bdc"
+      }
+    },
+    "joblib": {
+      "version": "1.5.3",
+      "metadata_sha256": {
+        "METADATA": "cee9c60896ae4e7a965a840fbde50d111d2f8018f61201d1ed2e9fc3dd4883e6",
+        "RECORD": "de09a1190b65801ed7ada8395671b94da2278e33d15356223b2b2d3201180e76"
+      }
+    },
+    "lm-eval": {
+      "installed": false
+    },
+    "MarkupSafe": {
+      "version": "3.0.3",
+      "metadata_sha256": {
+        "METADATA": "12b4cc61a7fa288cf7667ee3f213786d9619db57fb33ff6f934afbcb5c12ec81",
+        "RECORD": "0eb5e46ca49484f83761b17cea56fdb3283e3da8d594063331693ef1774935c8"
+      }
+    },
+    "matplotlib-inline": {
+      "installed": false
+    },
+    "mpmath": {
+      "version": "1.3.0",
+      "metadata_sha256": {
+        "METADATA": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406",
+        "RECORD": "09cbd04e87d0c5ab64aab08291b31883e4ea27e8d2c640710e0beb1995e86b9b"
+      }
+    },
+    "multidict": {
+      "version": "6.7.1",
+      "metadata_sha256": {
+        "METADATA": "4913fdaae936a309c29b89b98c2dbebd237203fb27ab9e68ae5e4ec17ba3024f",
+        "RECORD": "4d058b07c728b4d42a3c14457dd2305a03c1b1cacc64bd1e6f77793c1d4a332d"
+      }
+    },
+    "multiprocess": {
+      "version": "0.70.19",
+      "metadata_sha256": {
+        "METADATA": "24146d46d724ce041d187426babb43dc5a6a4cd5d1acad0d7fc0d12693376fa5",
+        "RECORD": "cf32ca70b937ec97c365006cb6e3559faa1bdec4acbc2cdd81fe3f762325c2d2"
+      }
+    },
+    "networkx": {
+      "version": "3.6.1",
+      "metadata_sha256": {
+        "METADATA": "aca5d94a97d1f70f301d033addb635f6e66be8973a00aba4127637eed2ef316a",
+        "RECORD": "f6833bb525b720a7809dd6280817601af3dbd78efef02d9e55d4b887ec1f52da"
+      }
+    },
+    "nlopt": {
+      "installed": false
+    },
+    "nltk": {
+      "version": "3.9.4",
+      "metadata_sha256": {
+        "METADATA": "bafedd4528da76270b1a56a9aecf02484a6da664445b859edcde6c88d7040754",
+        "RECORD": "37dacdec85630378904d5d5b35ee805d473548539e38eee85b10ea98aec76827"
+      }
+    },
+    "numpy": {
+      "version": "2.4.3",
+      "metadata_sha256": {
+        "METADATA": "621bf875d57eee8673f39344ea98ddc370e944e9c8c36b38b430e290f2b682cf",
+        "RECORD": "36236f740c0c7543563315108fa222a3131f0103d68c3440ff291d13c8efc604"
+      }
+    },
+    "packaging": {
+      "version": "26.2",
+      "metadata_sha256": {
+        "METADATA": "4f9cbcd7933415a4793f7767c98a2b6a512c823fc81c87337815705f230ecabf",
+        "RECORD": "34a791dcc687723f1d7601aa68319f6d51aa00e44d85818995dd33a1b7c5a49c"
+      }
+    },
+    "pandas": {
+      "version": "3.0.2",
+      "metadata_sha256": {
+        "METADATA": "455c6d9fca848660525501efe855e8e8e9c9e5bc86603f575c7fc2e7bb015c89",
+        "RECORD": "990d084af83079647cd973b7ec363b243e1648caa24f48a35b67d83ccfd71659"
+      }
+    },
+    "parso": {
+      "installed": false
+    },
+    "patsy": {
+      "version": "1.0.2",
+      "metadata_sha256": {
+        "METADATA": "c095d948f15b9bd16f13d0a52749da67031aad53bd0565295c5302f193e4cbaf",
+        "RECORD": "52fe5e119973ee0ec77c4994b43a387a4af2d02e2e718a41c859a05772d35da2"
+      }
+    },
+    "peft": {
+      "installed": false
+    },
+    "pexpect": {
+      "installed": false
+    },
+    "pillow": {
+      "version": "12.2.0",
+      "metadata_sha256": {
+        "METADATA": "f921b97ad0d1c94e6e0fe84ac579c998f2c285a8b35f7f934d3fa0c2657e65ab",
+        "RECORD": "51a031708c0c7d23d56db3eb3ce37f9db0b02b50138078e75cb85439b10f3c16"
+      }
+    },
+    "platformdirs": {
+      "version": "4.9.6",
+      "metadata_sha256": {
+        "METADATA": "7dc437d6904fab5d1b6527ac1bdfe03044e9ad53649dadc143471a6f2472927c",
+        "RECORD": "2066c8e57815d4124568be7af2b199cae5e2b31694e15cf925cf7017c598368a"
+      }
+    },
+    "polars": {
+      "installed": false
+    },
+    "prompt_toolkit": {
+      "installed": false
+    },
+    "propcache": {
+      "version": "0.5.2",
+      "metadata_sha256": {
+        "METADATA": "f534495cdd2f915af8e649783d95fddcb1a05a1ac181850f0c973c0a78f7bbae",
+        "RECORD": "cb75786f0b195c63d974e13de9d071814e663b96774d5701ab2e9e2c876c6f5f"
+      }
+    },
+    "protobuf": {
+      "version": "6.33.6",
+      "metadata_sha256": {
+        "METADATA": "6f3b31fd64380f5e60ed10f5a2954699bcc1f6266eb74316f0ba96702d30546f",
+        "RECORD": "b3aa01899d010d8eaca949b8643e7b1575de4c7f39413f1487a51be495df5a5e"
+      }
+    },
+    "psutil": {
+      "version": "7.2.2",
+      "metadata_sha256": {
+        "METADATA": "525f8ba78523cf7bc3759d62a105e7c57fd679ea702402b9449fb0746aa0217f",
+        "RECORD": "3718722fdbf687fa911b8a2d532f3f599c7a553199d331193c4b258550698e0c"
+      }
+    },
+    "ptyprocess": {
+      "installed": false
+    },
+    "pure_eval": {
+      "installed": false
+    },
+    "pyarrow": {
+      "version": "23.0.1",
+      "metadata_sha256": {
+        "METADATA": "f393c62e6cb9715e82dc6e7ca50369517472172bf68e1584e294949496acdbdd",
+        "RECORD": "95e9dae80070a49f5786ca288d3104c7d78679fb8fc1e18715ba3da76d7912f5"
+      }
+    },
+    "pydantic": {
+      "version": "2.13.4",
+      "metadata_sha256": {
+        "METADATA": "d1e56c3412492512fb6b59a9dfc25ab7af2a8204585cd7bca000513023133394",
+        "RECORD": "d0cbe0f34b294885175920bc8f2ece0b3ed6d9874347dc9cfb2caf4931329272"
+      }
+    },
+    "pydantic-core": {
+      "version": "2.46.4",
+      "metadata_sha256": {
+        "METADATA": "135fa8b2f89473e9191c7078c2164e3ec6c8927a61c2379c2fddcc07f11f3bae",
+        "RECORD": "719bae17d5a97ec3570ed12125cf9185a6ed9eaac6a73858408348d0bfe1fa95"
+      }
+    },
+    "pydantic_core": {
+      "version": "2.46.4",
+      "metadata_sha256": {
+        "METADATA": "135fa8b2f89473e9191c7078c2164e3ec6c8927a61c2379c2fddcc07f11f3bae",
+        "RECORD": "719bae17d5a97ec3570ed12125cf9185a6ed9eaac6a73858408348d0bfe1fa95"
+      }
+    },
+    "Pygments": {
+      "version": "2.20.0",
+      "metadata_sha256": {
+        "METADATA": "e0528f51b30427fae94723662ba622f8d8db2a4d8d3f1365698d67a52450a845",
+        "RECORD": "f96eabeb5a8bb392e5d275b7b795662483a683c29092a0f104a80742c801f2a4"
+      }
+    },
+    "pyspellchecker": {
+      "installed": false
+    },
+    "pytablewriter": {
+      "installed": false
+    },
+    "python-dateutil": {
+      "version": "2.9.0.post0",
+      "metadata_sha256": {
+        "METADATA": "a9d436da322be808332f98d88325998e87cb693a678a9969feb4cfad729a6e93",
+        "RECORD": "e15e868a50b9c4e71df17b31369843617780146ac5adb1bbfdcced0ebe501824"
+      }
+    },
+    "pytz": {
+      "version": "2026.2",
+      "metadata_sha256": {
+        "METADATA": "56b1e4933e430bf524cc2cc6621bcd64cda12947ed22978d0ee241cd7f02f588",
+        "RECORD": "adc676b9082d897c0133402d9e9bd5f1b73b12d49ea750dfccee3ca2365d10ca"
+      }
+    },
+    "PyYAML": {
+      "version": "6.0.3",
+      "metadata_sha256": {
+        "METADATA": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34",
+        "RECORD": "88982eb4e78c1d89826bfe71175691f074f35a08a4bfb6ac0f5e49b8e0bc5b61"
+      }
+    },
+    "regex": {
+      "version": "2026.5.9",
+      "metadata_sha256": {
+        "METADATA": "463d12c4755958eaa7a11d0aed2d0e5e629f67d03ef484677ee3c72d70eccf81",
+        "RECORD": "c0cb60da2670bd0ccc6a80b761545fcc08517f7fde649c28aa2c99df72e4110c"
+      }
+    },
+    "requests": {
+      "version": "2.34.2",
+      "metadata_sha256": {
+        "METADATA": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "RECORD": "fc8c5216d0e865d815bd04cc240b5adc5d56f6c3dbe9aef3b4ea3b83d735bdfe"
+      }
+    },
+    "safetensors": {
+      "version": "0.7.0",
+      "metadata_sha256": {
+        "METADATA": "6809326fbf17444dd520ab19f0a55b7a18476dbe52a430466bbf5389967c2aaa",
+        "RECORD": "fe0ba1639951bf25e819f9d1750efbcce4bfce110fa8eaa5b9bcd56f245ffaad"
+      }
+    },
+    "scikit-learn": {
+      "version": "1.8.0",
+      "metadata_sha256": {
+        "METADATA": "95a8f42f4170fc940a71fedfed4fd9353723eb44126130a971a072fe5305d967",
+        "RECORD": "2cb07a8fbcbe5b0cf6cb4505d696b5d0a42c1a965fbc69aaf2467661df0cdc16"
+      }
+    },
+    "scipy": {
+      "version": "1.17.1",
+      "metadata_sha256": {
+        "METADATA": "7cdd5544eb610b86e000b6f0a21e86f84423faf0aacbb99990f3d41f25e1f314",
+        "RECORD": "935efef3abc89895a7543e3b9f780c328431cf85586a92c5b85bce5c222392b8"
+      }
+    },
+    "sentry-sdk": {
+      "version": "2.60.0",
+      "metadata_sha256": {
+        "METADATA": "e67d58127a8efe2fcbae9fa7358f298b5dffe45c63fdf0efd6f6406ca1ac0561",
+        "RECORD": "a88ec6e63bf36566df9d1c99cf5d40c67db0d4bbe0d78e6c7e87c3767bfafa93"
+      }
+    },
+    "setproctitle": {
+      "installed": false
+    },
+    "setuptools": {
+      "version": "70.2.0",
+      "metadata_sha256": {
+        "METADATA": "41eaf58a72526d8da654204684c7a078885598cce74018feaeb91818e01d2f58",
+        "RECORD": "f0e9a8cc90df5ab99c73c7b84e0de59eb223d35279b091205d3a583248b1394b"
+      }
+    },
+    "six": {
+      "version": "1.17.0",
+      "metadata_sha256": {
+        "METADATA": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468",
+        "RECORD": "d16e50f347969b1e1919fb0c88bac4b9c644f5305bcfcfb00f72b646dbd4065d"
+      }
+    },
+    "smmap": {
+      "version": "5.0.3",
+      "metadata_sha256": {
+        "METADATA": "761d62d78dbca38efb80f17b95a5aef5224d8288aedf980ca99c453db95047b9",
+        "RECORD": "e0be5b36472d7e88192f32c26612bf97eb4162bb1e7f76fc7feb8cc671817358"
+      }
+    },
+    "stack-data": {
+      "installed": false
+    },
+    "statsmodels": {
+      "version": "0.14.6",
+      "metadata_sha256": {
+        "METADATA": "cbf436009e40693a0e2811aa5c55808a37baa2dbb6871e6dbf47e55c2bca1336",
+        "RECORD": "f4afbc18a8c9f35b7330c44c8eb0c8edff4557308e3d4c9d9ec30e91357879f8"
+      }
+    },
+    "sympy": {
+      "version": "1.14.0",
+      "metadata_sha256": {
+        "METADATA": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595",
+        "RECORD": "5182aa2f46418a21b22babc8aba04202bdd68c2c1fa4cb87b1482be91eaeeafa"
+      }
+    },
+    "threadpoolctl": {
+      "version": "3.6.0",
+      "metadata_sha256": {
+        "METADATA": "a45df8d07ea1883d772183a501d7d526076aa70dfcfddb276a2cbdc04def5341",
+        "RECORD": "21fd60a7b59ad0785db0d87b7f45a58b9c6961097749168c577efa5b1619e95e"
+      }
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "metadata_sha256": {
+        "METADATA": "15a5ddaf489f592b77e0a934c0eeb46b51130a94064ca129232afdb0a3868efc",
+        "RECORD": "7c6dcc4efa10879468557f4d109b8ca3af93e45597e1dfaac1b613ed15377ee5"
+      }
+    },
+    "torch": {
+      "version": "2.11.0",
+      "metadata_sha256": {
+        "METADATA": "d65e0ab5a65ced0dce799a2f6f32bff57b3d3e9d050069f607ef71eb24dd9976",
+        "RECORD": "56ad1a7359c9e2cebb5deaf61bb36dd0c1db47e99acf189cf88d5e0729380a79"
+      }
+    },
+    "tqdm": {
+      "version": "4.67.3",
+      "metadata_sha256": {
+        "METADATA": "7c0e9a662c19095f339a4b761201eb06cff9c61fb9581535b2f96f44e718ed29",
+        "RECORD": "4f6fb5ea962272a1dc2fb4a5d7f3cebf88777e7531fdc6a6d81fc07072304fd7"
+      }
+    },
+    "traitlets": {
+      "installed": false
+    },
+    "transformers": {
+      "version": "4.57.3",
+      "metadata_sha256": {
+        "METADATA": "ab7bf54a8650a611b6e045af2b681993f261302f7ee4dca8857712de0737c577",
+        "RECORD": "a267b8e22ff611f6b0540d65931a068882c29a5d1e6e878766db7cb997a1b357"
+      }
+    },
+    "typing-inspection": {
+      "version": "0.4.2",
+      "metadata_sha256": {
+        "METADATA": "61096cd0bfe3c7040b6f98c22b02d190fe01936d0ff7616c5134fed02891953a",
+        "RECORD": "96edfd27f64244b308dd9b63a60613ad2a04e5012066fdbd1aeebe85b348ba29"
+      }
+    },
+    "typing_extensions": {
+      "version": "4.15.0",
+      "metadata_sha256": {
+        "METADATA": "c138378fe8f18934ac99de060535c53ec6c13aeed65e94c32641da7ee3192a72",
+        "RECORD": "c42db5851c3a20efb41dbe1a0d03c18db577a5449c7e685f6b139df34b98e62f"
+      }
+    },
+    "tzdata": {
+      "version": "2026.2",
+      "metadata_sha256": {
+        "METADATA": "1f197d996db42bf40a79d3578084963f6204506dfee9809af81586dbb9607061",
+        "RECORD": "e439beb6cef6de137fc0cb32a6723e22bb739032813e4095350791c7d3c46807"
+      }
+    },
+    "urllib3": {
+      "version": "2.7.0",
+      "metadata_sha256": {
+        "METADATA": "66147856d30bbb6bed01c6ce3326d0f48d84ed5f286ac177633a1486b82eace5",
+        "RECORD": "4869c7ca2082c964b4e2bb8244deda15cfa069d93e4543d3a16eca6a63cbb81f"
+      }
+    },
+    "wandb": {
+      "version": "0.25.1",
+      "metadata_sha256": {
+        "METADATA": "bd750355d19c6fefaaaa967c24f4c3ec049ca2228fd85bb2cf147f4d4dbe4772",
+        "RECORD": "eb2b7316813eb5a78cd4e2d92054e90adfb0080182279210022c1c3deef21a22"
+      }
+    },
+    "wcwidth": {
+      "installed": false
+    },
+    "wheel": {
+      "installed": false
+    },
+    "xxhash": {
+      "version": "3.7.0",
+      "metadata_sha256": {
+        "METADATA": "a97d7dd988f3db3ccaf8a00f16a3e00ce32373896aaddc8684035f9c29071b1d",
+        "RECORD": "9b4c3710514c8d037e80c9cba4741d963288aca5ed33dc02d12c03d4b9fcc15a"
+      }
+    },
+    "yarl": {
+      "version": "1.24.2",
+      "metadata_sha256": {
+        "METADATA": "12b3abe92e9854917cbfc98bd9593828a2d1123c874be76cd811abddfd481d3f",
+        "RECORD": "51443d8acc5112b35855d82fbab65b7e30972fb3f839382b034434a748a5ecc7"
+      }
+    }
+  }
+}

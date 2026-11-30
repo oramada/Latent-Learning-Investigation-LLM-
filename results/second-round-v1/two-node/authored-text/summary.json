@@ -1,0 +1,421 @@
+{
+  "benchmark_sha256": "cffd973aced8b039d69a4960853e264b5bf89511ac9a7a5e086cfd8287150df4",
+  "composition": {
+    "group_accuracy": 0.004166666666666667,
+    "groups": 240,
+    "groups_correct": 1,
+    "item_accuracy": 0.375,
+    "items": 480,
+    "items_correct": 180,
+    "ties": 11
+  },
+  "composition_by_motif": {
+    "d2:0,3": {
+      "group_accuracy": 0.0,
+      "groups": 32,
+      "groups_correct": 0,
+      "item_accuracy": 0.375,
+      "items": 64,
+      "items_correct": 24,
+      "ties": 1
+    },
+    "d2:2,0": {
+      "group_accuracy": 0.0,
+      "groups": 35,
+      "groups_correct": 0,
+      "item_accuracy": 0.38571428571428573,
+      "items": 70,
+      "items_correct": 27,
+      "ties": 0
+    },
+    "d2:2,1": {
+      "group_accuracy": 0.0,
+      "groups": 15,
+      "groups_correct": 0,
+      "item_accuracy": 0.3,
+      "items": 30,
+      "items_correct": 9,
+      "ties": 1
+    },
+    "d2:3,4": {
+      "group_accuracy": 0.02631578947368421,
+      "groups": 38,
+      "groups_correct": 1,
+      "item_accuracy": 0.32894736842105265,
+      "items": 76,
+      "items_correct": 25,
+      "ties": 5
+    },
+    "d2:4,5": {
+      "group_accuracy": 0.0,
+      "groups": 25,
+      "groups_correct": 0,
+      "item_accuracy": 0.4,
+      "items": 50,
+      "items_correct": 20,
+      "ties": 1
+    },
+    "d2:4,6": {
+      "group_accuracy": 0.0,
+      "groups": 23,
+      "groups_correct": 0,
+      "item_accuracy": 0.45652173913043476,
+      "items": 46,
+      "items_correct": 21,
+      "ties": 0
+    },
+    "d2:5,7": {
+      "group_accuracy": 0.0,
+      "groups": 28,
+      "groups_correct": 0,
+      "item_accuracy": 0.4642857142857143,
+      "items": 56,
+      "items_correct": 26,
+      "ties": 0
+    },
+    "d2:6,3": {
+      "group_accuracy": 0.0,
+      "groups": 44,
+      "groups_correct": 0,
+      "item_accuracy": 0.3181818181818182,
+      "items": 88,
+      "items_correct": 28,
+      "ties": 3
+    }
+  },
+  "composition_controls": {
+    "constant_0": {
+      "group_accuracy": 0.0,
+      "groups": 240,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 480,
+      "items_correct": 96,
+      "ties": 0
+    },
+    "constant_1": {
+      "group_accuracy": 0.0,
+      "groups": 240,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 480,
+      "items_correct": 96,
+      "ties": 0
+    },
+    "constant_2": {
+      "group_accuracy": 0.0,
+      "groups": 240,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 480,
+      "items_correct": 96,
+      "ties": 0
+    },
+    "constant_3": {
+      "group_accuracy": 0.0,
+      "groups": 240,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 480,
+      "items_correct": 96,
+      "ties": 0
+    },
+    "constant_4": {
+      "group_accuracy": 0.0,
+      "groups": 240,
+      "groups_correct": 0,
+      "item_accuracy": 0.2,
+      "items": 480,
+      "items_correct": 96,
+      "ties": 0
+    },
+    "recovered": {
+      "group_accuracy": 1.0,
+      "groups": 240,
+      "groups_correct": 240,
+      "item_accuracy": 1.0,
+      "items": 480,
+      "items_correct": 480,
+      "ties": 0
+    },
+    "reference": {
+      "group_accuracy": 1.0,
+      "groups": 240,
+      "groups_correct": 240,
+      "item_accuracy": 1.0,
+      "items": 480,
+      "items_correct": 480,
+      "ties": 0
+    }
+  },
+  "deeper": null,
+  "development_gate": {
+    "one_step_accuracy": {
+      "pass": true,
+      "threshold": 0.8,
+      "value": 1.0
+    },
+    "pair_accuracy": {
+      "pass": false,
+      "threshold": 0.25,
+      "value": 0.004166666666666667
+    },
+    "shortcut_advantage": {
+      "pass": false,
+      "threshold": 0.1,
+      "value": 0.0
+    },
+    "strict_diagnosis_group_accuracy": {
+      "pass": false,
+      "threshold": 0.15,
+      "value": 0.0
+    }
+  },
+  "diagnosis": {
+    "candidate_only": {
+      "draws": [
+        {
+          "draw": 15577,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 37289,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 80173,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        }
+      ],
+      "group_accuracy": 0.0,
+      "item_accuracy": 0.3333333333333333
+    },
+    "constant_0": {
+      "group_accuracy": 0.0,
+      "groups": 48,
+      "groups_correct": 0,
+      "item_accuracy": 0.3333333333333333,
+      "items": 144,
+      "items_correct": 48,
+      "ties": 0
+    },
+    "constant_1": {
+      "group_accuracy": 0.0,
+      "groups": 48,
+      "groups_correct": 0,
+      "item_accuracy": 0.3333333333333333,
+      "items": 144,
+      "items_correct": 48,
+      "ties": 0
+    },
+    "constant_2": {
+      "group_accuracy": 0.0,
+      "groups": 48,
+      "groups_correct": 0,
+      "item_accuracy": 0.3333333333333333,
+      "items": 144,
+      "items_correct": 48,
+      "ties": 0
+    },
+    "feature_only": {
+      "draws": [
+        {
+          "draw": 15577,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 37289,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 80173,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        }
+      ],
+      "group_accuracy": 0.0,
+      "item_accuracy": 0.3333333333333333
+    },
+    "readout": {
+      "draws": [
+        {
+          "draw": 15577,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3263888888888889,
+          "items": 144,
+          "items_correct": 47,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 37289,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3402777777777778,
+          "items": 144,
+          "items_correct": 49,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 80173,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3402777777777778,
+          "items": 144,
+          "items_correct": 49,
+          "penalty": 0.1,
+          "ties": 0
+        }
+      ],
+      "group_accuracy": 0.0,
+      "item_accuracy": 0.33564814814814814
+    },
+    "recovered": {
+      "group_accuracy": 1.0,
+      "groups": 48,
+      "groups_correct": 48,
+      "item_accuracy": 1.0,
+      "items": 144,
+      "items_correct": 144,
+      "ties": 0
+    },
+    "reference": {
+      "group_accuracy": 1.0,
+      "groups": 48,
+      "groups_correct": 48,
+      "item_accuracy": 1.0,
+      "items": 144,
+      "items_correct": 144,
+      "ties": 0
+    },
+    "wiring_hidden": {
+      "draws": [
+        {
+          "draw": 15577,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 37289,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        },
+        {
+          "draw": 80173,
+          "group_accuracy": 0.0,
+          "groups": 48,
+          "groups_correct": 0,
+          "item_accuracy": 0.3333333333333333,
+          "items": 144,
+          "items_correct": 48,
+          "penalty": 0.1,
+          "ties": 0
+        }
+      ],
+      "group_accuracy": 0.0,
+      "item_accuracy": 0.3333333333333333
+    },
+    "zero_label": {
+      "group_accuracy": 0.0,
+      "groups": 48,
+      "groups_correct": 0,
+      "item_accuracy": 0.3263888888888889,
+      "items": 144,
+      "items_correct": 47,
+      "ties": 0
+    }
+  },
+  "environment": "authored-text",
+  "phase": "development",
+  "predictions_sha256": "d642d5764d19697d2385e14ce245c6e5ca3969aba2c4740bfe5edd1878327635",
+  "primitive": {
+    "lookup_prompt": {
+      "item_accuracy": 1.0,
+      "items": 200,
+      "items_correct": 200,
+      "ties": 0
+    },
+    "one_step_prompt": {
+      "item_accuracy": 1.0,
+      "items": 200,
+      "items_correct": 200,
+      "ties": 0
+    }
+  },
+  "readout_settings": {
+    "candidate_only": "One-hot changed leaf and replacement level.",
+    "draws": [
+      15577,
+      37289,
+      80173
+    ],
+    "feature_only": "One-hot post-change leaf values, ordered rule IDs, and observed value. No wiring or model features.",
+    "features": "L2-normalized final decoder hidden state at the final prompt token and the probability of the observed value under the five legal outputs.",
+    "fit_labels_per_environment": 32,
+    "penalties": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "tie_scoring": "A tied case is incorrect and cannot contribute to a strictly correct group.",
+    "wiring_hidden": "Same frozen features after removing ordered input clauses."
+  }
+}

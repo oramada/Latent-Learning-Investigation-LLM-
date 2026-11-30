@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "E",
+    "A"
+  ],
+  "benchmark_sha256": "a3c6fbfc34299ee3b915176d1ea04f0a9434a8421a92774ef846d4576fa15df1",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 12819,
+  "coverage": 0.95,
+  "endpoints": {
+    "composition": {
+      "by_seed": {
+        "2731": 0,
+        "4817": 0
+      },
+      "conditional_motif_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "groups": 320,
+      "motifs": 4,
+      "paired_sd": 0.0,
+      "point_estimate": 0,
+      "seed_t_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "diagnosis": {
+      "by_seed": {
+        "2731": -0.005208333333333333,
+        "4817": -0.005208333333333333
+      },
+      "conditional_motif_bootstrap_interval": [
+        -0.00980392156862745,
+        0.0
+      ],
+      "groups": 64,
+      "motifs": 4,
+      "paired_sd": 0.0,
+      "point_estimate": -0.005208333333333333,
+      "seed_t_interval": [
+        -0.005208333333333333,
+        -0.005208333333333333
+      ]
+    }
+  },
+  "environment": "synthetic",
+  "input_hashes": {
+    "A-2731": {
+      "predictions_sha256": "cd3789e2b24124632c0cb502241be8204070db2fd227428b508c0322ba26cfc8",
+      "run_sha256": "c3c614dbfc296b3e8b82dfda14a9aa65bd18b86c40e0a2f5b9a01711bb523362"
+    },
+    "A-4817": {
+      "predictions_sha256": "78a42eaa436a511aaf33af12638a599de079d0989107b208424618da93012d58",
+      "run_sha256": "c1e073f24533afa100116d71c95363088353643bec252ef99d3b8140abade10a"
+    },
+    "E-2731": {
+      "predictions_sha256": "90e28107e6262f452a3b2b03efa4ded761f118233ab81ea5323e0eb052f2fabc",
+      "run_sha256": "84f101fdbfba7f7469684bc054a77d6010fc4578dfa6eb6f34c92da0415ec3ce"
+    },
+    "E-4817": {
+      "predictions_sha256": "8c0703bafee93a092eaa3e72959cb81524ee0251f36f631d440aa0ded9086da4",
+      "run_sha256": "11910f2f5e5ab9a32508bd85f3f1177e43a1dc15acc14a59edf2ceef95e2c721"
+    }
+  },
+  "phase": "development",
+  "uncertainty": "paired t interval across training seeds and separate paired whole-motif bootstrap with training seeds fixed"
+}

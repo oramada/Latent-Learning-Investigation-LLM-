@@ -1,0 +1,44 @@
+{
+  "audit": "independent executor; reserved base motifs; no complete graph or base duplicate across the benchmark",
+  "base_manifest_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+  "base_motifs": {
+    "ports:0,0,3,2": 38,
+    "ports:0,1,0,3": 39,
+    "ports:0,2,0,1": 32,
+    "ports:0,2,0,3": 55,
+    "ports:0,2,3,1": 30,
+    "ports:1,0,2,1": 43,
+    "ports:1,2,0,1": 32,
+    "ports:1,3,0,1": 31
+  },
+  "depth": {
+    "3": 300
+  },
+  "environment": "authored-text",
+  "families": {
+    "0": 78,
+    "1": 65,
+    "2": 81,
+    "3": 76
+  },
+  "labels": {
+    "0": 60,
+    "1": 60,
+    "2": 60,
+    "3": 60,
+    "4": 60
+  },
+  "phase": "sealed confirmation depth extrapolation",
+  "records": {
+    "deeper": {
+      "file": "confirmation-deeper.jsonl",
+      "rows": 300,
+      "sha256": "79142821d4083b314a0a30fe5b343eae81bc33cf5ebfa0b9ffe64f4e2f0ad0ef"
+    }
+  },
+  "seed": 901927,
+  "templates": {
+    "inspection": 158,
+    "service": 142
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "scope": "Reduced real-text CPU tests of budget-matched whole-span and token-permuted controls",
+  "experiments": {
+    "gpt2": {
+      "configuration": {
+        "architecture": "gpt2",
+        "policies": [
+          "T"
+        ],
+        "objectives": [
+          "hybrid",
+          "hybrid-shuffled",
+          "hybrid-token-permuted"
+        ],
+        "seeds": [
+          312
+        ],
+        "budget": {
+          "unit": "estimated_operations",
+          "target": 36000000000
+        },
+        "batch": 1,
+        "accumulate_scored": 1000,
+        "match_control_views": true,
+        "variance_weight": 0,
+        "dry_run_size": true,
+        "deterministic": true,
+        "checkpoint_every": 1
+      },
+      "cells": {
+        "T-hybrid": {
+          "initialization_sha256": "b76ccc9fec62063de74b25fb9b642577b29cd71f597cc99e37ef82f3711620f8",
+          "units": {
+            "emitted_tokens": 4791,
+            "source_tokens": 2684,
+            "auxiliary_tokens": 2069,
+            "scored_tokens": 4772,
+            "padded_forward_positions": 4772,
+            "examples": 19,
+            "eligible_views": 19,
+            "source_views": 6,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 304,
+            "auxiliary_examples": 19,
+            "encoder_prefix_positions": 0
+          },
+          "steps": 6,
+          "checkpoint_sha256": "a879bb45c657f605c6575a0d6519ccc75ed5d0144e85417890b109e57bf4a3c3",
+          "stream_sha256": "4e06698425fbfbfe696b6f09c1d25a3634a122de028b8bef8e40c74a05b60043",
+          "view_stream_sha256": "f0ff2be3a60732783ccc43da1997acb9759529de3cfac6fc9e59228119142e23",
+          "teacher_stream_sha256": "374acbab6d00371dbe050965283a2378d4eae3a4b7b7e1c47ac0ae0c963af890",
+          "estimated_operations": {
+            "base_forward": 11678873088,
+            "prefix_forward": 0,
+            "target_forward": 62881792,
+            "predictor_forward": 15564800,
+            "backward": 23388875776,
+            "optimizer_arithmetic": 165974400,
+            "ema_arithmetic": 22161024
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 35334330880
+        },
+        "T-hybrid-shuffled": {
+          "initialization_sha256": "b76ccc9fec62063de74b25fb9b642577b29cd71f597cc99e37ef82f3711620f8",
+          "units": {
+            "emitted_tokens": 4791,
+            "source_tokens": 2684,
+            "auxiliary_tokens": 2069,
+            "scored_tokens": 4772,
+            "padded_forward_positions": 4772,
+            "examples": 19,
+            "eligible_views": 19,
+            "source_views": 6,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 304,
+            "auxiliary_examples": 19,
+            "encoder_prefix_positions": 0
+          },
+          "steps": 6,
+          "checkpoint_sha256": "50bd63445933b7b9de6c22981d0ca61bf5a8b0f83992ba20de01ea046887aaa8",
+          "stream_sha256": "4e06698425fbfbfe696b6f09c1d25a3634a122de028b8bef8e40c74a05b60043",
+          "view_stream_sha256": "f0ff2be3a60732783ccc43da1997acb9759529de3cfac6fc9e59228119142e23",
+          "teacher_stream_sha256": "e35b1883be256af5a1e387fe7ca24514bf9d18fd7e7dcbef8480be55698b5baf",
+          "estimated_operations": {
+            "base_forward": 11678873088,
+            "prefix_forward": 0,
+            "target_forward": 62881792,
+            "predictor_forward": 15564800,
+            "backward": 23388875776,
+            "optimizer_arithmetic": 165974400,
+            "ema_arithmetic": 22161024
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 35334330880
+        },
+        "T-hybrid-token-permuted": {
+          "initialization_sha256": "b76ccc9fec62063de74b25fb9b642577b29cd71f597cc99e37ef82f3711620f8",
+          "units": {
+            "emitted_tokens": 4791,
+            "source_tokens": 2684,
+            "auxiliary_tokens": 2069,
+            "scored_tokens": 4772,
+            "padded_forward_positions": 4772,
+            "examples": 19,
+            "eligible_views": 19,
+            "source_views": 6,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 304,
+            "auxiliary_examples": 19,
+            "encoder_prefix_positions": 0
+          },
+          "steps": 6,
+          "checkpoint_sha256": "52b95157dc1f03f24571810301b3e5f915f267c9c85af39e5fa4403f67265934",
+          "stream_sha256": "4e06698425fbfbfe696b6f09c1d25a3634a122de028b8bef8e40c74a05b60043",
+          "view_stream_sha256": "f0ff2be3a60732783ccc43da1997acb9759529de3cfac6fc9e59228119142e23",
+          "teacher_stream_sha256": "35c2cb050b6b32f6a8e619b694d4e68ee10e9453b3c8ad4180bbb944814d4116",
+          "estimated_operations": {
+            "base_forward": 11678873088,
+            "prefix_forward": 0,
+            "target_forward": 62881792,
+            "predictor_forward": 15564800,
+            "backward": 23388875776,
+            "optimizer_arithmetic": 165974400,
+            "ema_arithmetic": 22161024
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 35334330880
+        }
+      }
+    },
+    "bert": {
+      "configuration": {
+        "architecture": "bert",
+        "policies": [
+          "T"
+        ],
+        "objectives": [
+          "hybrid",
+          "hybrid-shuffled",
+          "hybrid-token-permuted"
+        ],
+        "seeds": [
+          312
+        ],
+        "budget": {
+          "unit": "estimated_operations",
+          "target": 36000000000
+        },
+        "batch": 1,
+        "accumulate_scored": 150,
+        "match_control_views": true,
+        "variance_weight": 0,
+        "dry_run_size": true,
+        "deterministic": true,
+        "checkpoint_every": 1
+      },
+      "cells": {
+        "T-hybrid": {
+          "initialization_sha256": "4845a2e790ff0040dddd77d78f1c3c60246558f4e6777b40bdb0898b7a23baec",
+          "units": {
+            "emitted_tokens": 4294,
+            "source_tokens": 2400,
+            "auxiliary_tokens": 1860,
+            "scored_tokens": 598,
+            "padded_forward_positions": 4294,
+            "examples": 17,
+            "eligible_views": 17,
+            "source_views": 4,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 272,
+            "auxiliary_examples": 17,
+            "encoder_prefix_positions": 2406
+          },
+          "steps": 5,
+          "checkpoint_sha256": "0c7c90379bd8ef3335f429a88e729012fa58bd0eff48d70fa53dcbcbefdf5041",
+          "stream_sha256": "c5fa41fce675d887f6b237723d26be38ac2dfee4bc71e5ff9903d13dc410925a",
+          "view_stream_sha256": "602adf661bd35ae1a17f51c6cbfb6122aa0527a95a8c8566a722b361759e2aed",
+          "teacher_stream_sha256": "c6c75b7b84230e3ae3deea1d623b3a01bb33e2f4a89e71c41b1b533bb541f1c7",
+          "estimated_operations": {
+            "base_forward": 10274754304,
+            "prefix_forward": 562415616,
+            "target_forward": 38436864,
+            "predictor_forward": 13926400,
+            "backward": 21702192640,
+            "optimizer_arithmetic": 134488105,
+            "ema_arithmetic": 17482560
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 32743696489
+        },
+        "T-hybrid-shuffled": {
+          "initialization_sha256": "4845a2e790ff0040dddd77d78f1c3c60246558f4e6777b40bdb0898b7a23baec",
+          "units": {
+            "emitted_tokens": 4294,
+            "source_tokens": 2400,
+            "auxiliary_tokens": 1860,
+            "scored_tokens": 598,
+            "padded_forward_positions": 4294,
+            "examples": 17,
+            "eligible_views": 17,
+            "source_views": 4,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 272,
+            "auxiliary_examples": 17,
+            "encoder_prefix_positions": 2406
+          },
+          "steps": 5,
+          "checkpoint_sha256": "701090f3439df1c123b88ed5b7b1356b7ed671b5bce997aeb1d1048bdf333662",
+          "stream_sha256": "c5fa41fce675d887f6b237723d26be38ac2dfee4bc71e5ff9903d13dc410925a",
+          "view_stream_sha256": "602adf661bd35ae1a17f51c6cbfb6122aa0527a95a8c8566a722b361759e2aed",
+          "teacher_stream_sha256": "68cc288b561cc67718fd3999079bd0edea5ecfe05f88afe30032a569dca151ca",
+          "estimated_operations": {
+            "base_forward": 10274754304,
+            "prefix_forward": 562415616,
+            "target_forward": 38436864,
+            "predictor_forward": 13926400,
+            "backward": 21702192640,
+            "optimizer_arithmetic": 134488105,
+            "ema_arithmetic": 17482560
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 32743696489
+        },
+        "T-hybrid-token-permuted": {
+          "initialization_sha256": "4845a2e790ff0040dddd77d78f1c3c60246558f4e6777b40bdb0898b7a23baec",
+          "units": {
+            "emitted_tokens": 4294,
+            "source_tokens": 2400,
+            "auxiliary_tokens": 1860,
+            "scored_tokens": 598,
+            "padded_forward_positions": 4294,
+            "examples": 17,
+            "eligible_views": 17,
+            "source_views": 4,
+            "record_views": 13,
+            "examples_without_views": 0,
+            "ema_forward_tokens": 272,
+            "auxiliary_examples": 17,
+            "encoder_prefix_positions": 2406
+          },
+          "steps": 5,
+          "checkpoint_sha256": "8d1039dfdfb5efdc8d0ee25680f022324fda0bbd767390d9c45f94c1ba5949cd",
+          "stream_sha256": "c5fa41fce675d887f6b237723d26be38ac2dfee4bc71e5ff9903d13dc410925a",
+          "view_stream_sha256": "602adf661bd35ae1a17f51c6cbfb6122aa0527a95a8c8566a722b361759e2aed",
+          "teacher_stream_sha256": "a69aee9db52537190eff9585c4261df15e3b4033929074911a5d645ae1a1fde3",
+          "estimated_operations": {
+            "base_forward": 10274754304,
+            "prefix_forward": 562415616,
+            "target_forward": 38436864,
+            "predictor_forward": 13926400,
+            "backward": 21702192640,
+            "optimizer_arithmetic": 134488105,
+            "ema_arithmetic": 17482560
+          },
+          "requested_budget": 36000000000,
+          "realized_budget": 32743696489
+        }
+      }
+    }
+  }
+}

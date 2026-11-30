@@ -1,0 +1,105 @@
+{
+  "scope": "Development label-efficiency curves on independently sampled readout labels from a fixed backbone",
+  "panel_sha256": "ad6ad65653d6f3ab3b26cd3c33324e093945fff2aceaaffbecb967b65a48a649",
+  "model_sha256": "8a87705f05e6788d3964531800d6ca636073033f2eb684ea55876cc96ff006e2",
+  "backend": "causal",
+  "device": "cpu",
+  "groups_per_family": 64,
+  "family_macro_by_draw": {
+    "full": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3263888955116272,
+          0.3402777810891469,
+          0.3333333432674408
+        ]
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3263888955116272
+        ]
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3402777810891469,
+          0.3333333432674408
+        ]
+      }
+    },
+    "candidate-only": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      }
+    },
+    "wiring-ablated": {
+      "3721": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      },
+      "3732": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      },
+      "3743": {
+        "family_macro_accuracy": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408
+        ]
+      }
+    }
+  },
+  "label_caps": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "draw_seeds": [
+    3721,
+    3732,
+    3743
+  ],
+  "search_fits": 324,
+  "accuracy_target": null,
+  "feature_preparation_seconds": 227.00531824678183,
+  "readout_seconds": 5.281222611200064,
+  "records_sha256": "8d59fd53641333f7de11779888711de61f0f20fe9b3d0427b58668a15fff3f44",
+  "validation_label_cost_per_family": 48
+}

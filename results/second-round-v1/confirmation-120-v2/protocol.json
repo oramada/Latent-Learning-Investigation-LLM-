@@ -1,0 +1,794 @@
+{
+  "analysis": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 12819,
+    "case_interval": "whole-motif bootstrap, conditional on the paired checkpoints",
+    "coverage": 0.95,
+    "fit_budget": 32,
+    "fit_draws": [
+      15577,
+      37289,
+      80173
+    ],
+    "penalties": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "precision_rationale": "BF16 rounded many pilot top scores to equality. The choice preserves ordinary strict ties at FP32 and uses the same requalified scoring interface in both environments.",
+    "primitive_endpoint": "one_step_prompt",
+    "primitive_equivalence_scope": "trained rule pairs in the complete-device answer format",
+    "primitive_sensitivity_endpoint": "lookup_prompt",
+    "score_precision": "fp32",
+    "scoring": "five FP32 legal output values, ties incorrect; zero-label and depth outcomes secondary",
+    "seed_interval": "paired two-sided t interval; both co-primary intervals must exclude zero favorably",
+    "shortcuts": [
+      "candidate_only",
+      "wiring_hidden",
+      "feature_only"
+    ]
+  },
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "compute": {
+    "additional_shared_warmups": 12,
+    "estimate_note": "Cross-scale timing uses the measured wider-to-smaller positive-control ratio.",
+    "estimated_training_gpu_hours_excluding_warmups_and_evaluation": 9.968774164584712,
+    "training_cells": 120
+  },
+  "compute_order_sha256": "215d04ee6e48f339779d8038a961dd062c7f4c9cc38c4f5b4664eb1b1cd63431",
+  "confirmation_archive_audit_sha256": "9801d2b264c4317a87993f0112d2862408df4f56fd93c053aab2d16a2b5bafbc",
+  "environment": {
+    "authored-text": {
+      "archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "0c1d964ca3a9204a00ce30a48e7effcb15eaacafa627cad685f2cdf780ed36a7",
+          "sha256": "8eba029cfc5ee4c7598c5639d639a164df88610945cc15c428c9ea1e7346b159"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+          "sha256": "62fa1fb07ab5c3832e2d0cdf7e4b77c4ae2e2ee7b20e4bdd5054c6ea8e03e0e3"
+        }
+      },
+      "base_manifest_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+      "depth_manifest_sha256": "c4427440074cfc5e57572775669c277acdc5495fa9719e6d54bc6f7cb578308e",
+      "development_qualification_sha256": "929b884cb05d5d2640bc4e88117b5cf4fa5eecadb8a401c8e50bdb01cd79c583",
+      "effective_training_pool": {
+        "order_with_template_and_reference_sha256": "2ace6dc2a1f889ed8151606d831710e24dbc95d57633d7d4a6b990845a5dd954",
+        "pairs": 19461,
+        "unique_configs": 38922
+      },
+      "epochs_by_scale": {
+        "100m": 8,
+        "25m": 8
+      },
+      "estimated_gpu_seconds_per_cell": {
+        "100m": 217.4190750182508,
+        "25m": 102.36835475839999
+      },
+      "observed_pilot_loss_token_range": [
+        51137091,
+        51146415
+      ],
+      "scheduled_optimizer_updates_per_cell": 4872
+    },
+    "synthetic": {
+      "archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "1f3003be38a92bfe5471063d9af87f31db46990a195249d62cd61dd974245769",
+          "sha256": "3020df1f6ef5205dcbc734e5c939dc278a4b033246541fc1f00c6d8309304e5c"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+          "sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70"
+        }
+      },
+      "base_manifest_sha256": "a3c6fbfc34299ee3b915176d1ea04f0a9434a8421a92774ef846d4576fa15df1",
+      "depth_manifest_sha256": "48bc774666fd4e180c1bac87812f3cd4863e90832ac60124b284c7d7d543edff",
+      "development_qualification_sha256": "130b3c2be4f9f288607ad2c5811c28e261c188718ac4c280e69904be6fba1994",
+      "effective_training_pool": {
+        "order_with_template_and_reference_sha256": "49a8aafd4d46e6e2eb179a57d5ce6b683ce2978025165d01562403809d7c7311",
+        "pairs": 146056,
+        "unique_configs": 292112
+      },
+      "epochs_by_scale": {
+        "100m": 4,
+        "25m": 4
+      },
+      "estimated_gpu_seconds_per_cell": {
+        "100m": 595.8968177710146,
+        "25m": 280.5686522025
+      },
+      "observed_pilot_loss_token_range": [
+        45423488,
+        45423488
+      ],
+      "primitive_refresh_steps": 0,
+      "scheduled_optimizer_updates_per_cell": 18260,
+      "single_gate_warmup_steps": 3000,
+      "value_focused": true
+    }
+  },
+  "first_round_predictions_sha256": "9f783ab7433400bbb8ae8e7af4c6b9f089b483a405c8da11bc7ff52c66c89cba",
+  "first_round_summary_sha256": "6908e9a20a45a370d5ec2b2d60a1984d6c69d9a941569f587654510b7aa085d1",
+  "implementation_sha256": {
+    "challenge.py": "2cc39a238e6b609e1947875f853e321310c105f119f87d2aeb966d6aa21917cd",
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_analysis.py": "fd37a01d4a402fbef6d8a2f7f2eadb75b5d8b768af663ee1e9ec7019b09f8dcf",
+    "second_round_archive_audit.py": "bb3f58e7879f3649efc215ee1d5a7587be8e25781a2d53777ec68d8f57a29593",
+    "second_round_bundles.py": "098e677ede2e071a6e5d8a9decdfb8c8f9e722d8e4a187cd45f1592452e3f638",
+    "second_round_confirmation.py": "2edfacca6e3294fa4199533416cd95a036a3c02c93b2ea51e3e5a66456c97b71",
+    "second_round_confirmation_report.py": "f4b10373eadef47503aa17689106c58569f4770a51717627cd8e78bf1ac17074",
+    "second_round_confirmation_submit.py": "2095b9952f085169daed70865b6f41e7c2128b199f401481ce9f0ae5a272f88e",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_expanded_corpus.py": "63a95a54b8670a093bd2e6c8fd3dfbe1fcfc23e698cad73a7518ca6dbbb428cb",
+    "second_round_freeze.py": "ddacc8dd398aa2ad5eb433035a2651a3f89f41c2caa77183e064299743327df5",
+    "second_round_pair_control.py": "0b08a920b3b7e712fa8ab51635228ac7e847db8732eb4bfd0a1c02dee121b962",
+    "second_round_paired.py": "79b6370dad5daea0b54983289114b137697b019297533deef8993063d75b9028",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_prefix_control.py": "d9fb9945edb47e154884effa6fdb612aa8d133b05470ff510ae04e45e6bc9882",
+    "second_round_recall_refresh.py": "f95d34835475a4f3ade815ee8a800722e8c4ee7a740c5b07ffac6974bf1b664a",
+    "second_round_shared_warmup.py": "20bc9e7d62dfb852ba9a8ba47062a577274ace6ca16bcfbb0d4088019dfd4d36",
+    "second_round_synthetic_intervention.py": "f130450f9a5142b096f3840d20de9066c18fcdc4bf828a84193d3831d9f023a1",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "second_round_wiring.py": "f15de3e1be45d83bbbe683897b459174768aa6a45bb93ae042ac0c831ae2570b",
+    "second_round_wiring_modal.py": "8829ef01e707873edb9cbaaab9ac7c4f5f4f2483ef784bfb3c087f5cb8dd3a65",
+    "synthetic.py": "fedc9cc57842bbf0104bd9f6091cf5ae75af967874add0c93197d2350977bbfb",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "locked_at": "2026-11-29T23:58:16.802300+00:00",
+  "matched_development_evidence": {
+    "authored_text": {
+      "authored-text/2731": {
+        "annotated_documents": 77844,
+        "annotation_encounters_per_device": 2,
+        "annotation_tokens": 15335268,
+        "answer_only_documents": 233532,
+        "base_order_sha256": "5e4c175a5492014f6d071fe192894dd9a7c4f52644b0d53fd3516cbc200e43aa",
+        "benchmark_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+        "explicit_law_exposures": {
+          "absolute difference": 2425,
+          "capped adder": 2495,
+          "capped multiplier": 2354,
+          "first selector": 2419,
+          "high selector": 2340,
+          "low selector": 2419,
+          "mean floor": 2448,
+          "second selector": 2422
+        },
+        "initialization_sha256": "b50f579db85dc33933ae8695fdcda66c0a6777eade60ae1485e037cfcad5ad67",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "primitive_encounters": 116928,
+        "primitive_loss_tokens": 4987403,
+        "source_tokens_per_epoch": [
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358
+        ],
+        "steps": 4872,
+        "total_loss_tokens": 51146415,
+        "training_manifest_sha256": "ad4a89a7f15bc59c1e81e1b676653a790fd2742807a9604f9d9a610706314c9f",
+        "training_pairs": 19461,
+        "truncations": 0,
+        "verified_arms": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "authored-text/4817": {
+        "annotated_documents": 77844,
+        "annotation_encounters_per_device": 2,
+        "annotation_tokens": 15335268,
+        "answer_only_documents": 233532,
+        "base_order_sha256": "3adac0271040054947829c6dcb7ca57790e0b1f10dc34926726e88a284b3cd86",
+        "benchmark_sha256": "82e648fe31429c0ebfa55ceec51cce8eaadc8da5a03de7fb45172d35b7130cbd",
+        "explicit_law_exposures": {
+          "absolute difference": 2454,
+          "capped adder": 2434,
+          "capped multiplier": 2368,
+          "first selector": 2408,
+          "high selector": 2367,
+          "low selector": 2448,
+          "mean floor": 2421,
+          "second selector": 2411
+        },
+        "initialization_sha256": "1288596d84f6af1ef9a15c7b23f16ca2030a3b20989fa462f11ba59ef1189541",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "primitive_encounters": 116928,
+        "primitive_loss_tokens": 4978079,
+        "source_tokens_per_epoch": [
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358,
+          3658358
+        ],
+        "steps": 4872,
+        "total_loss_tokens": 51137091,
+        "training_manifest_sha256": "ad4a89a7f15bc59c1e81e1b676653a790fd2742807a9604f9d9a610706314c9f",
+        "training_pairs": 19461,
+        "truncations": 0,
+        "verified_arms": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      }
+    },
+    "original_20_exposure_audit_sha256": "c0905b3186fad69c8dc6368fea0d070842d4ad062ae70fa35767fbbe7f5f1707",
+    "synthetic_value_focused": {
+      "synthetic/22925": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "2c22f45b64bbe5f83aff4667054963a33b70655171bdaa6a73646431a956eae2",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "2d17952b77aaf45aa859749c626bd00e700f77564dc2d8f6069ce214f65448d3",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "ee8f32e5de071d50a576bab79731c944c2bd647ddce110c41fe1f6682731075a",
+        "warmup_counts": {
+          "input_tokens": 17926518,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      },
+      "synthetic/24465": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "cd599fe976178a51240dc72a356da46717a3ea588898738fed622cbae84f710f",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "7c10a880843277399a123ed8a22ba20f722cd0e6075a209ea34b7eec989d3763",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "7341634c93f0146bc69d2ec892d7450276d8b5a239332ce6d6cd1bc0430c8dd4",
+        "warmup_counts": {
+          "input_tokens": 17930611,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      },
+      "synthetic/2731": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "b020fd4fd7cafbc6df60d2c7c639958124c08586cf328bdc18a42d6106219051",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "9c6a2d62dda8b914c6e52e46a3a179b52bb4c630e77f06b00d6d8f858129eb20",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "2b32aa8db0eaf28285ef4ecb1b4cf7c7fd8080a1d9df66326107c3d9defbd5a2",
+        "warmup_counts": {
+          "input_tokens": 17937941,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      },
+      "synthetic/4817": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "ce03a07f4e98c0123b981b361c8b9f0da6694b479e93a8c22152d75bda9e904c",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "29ca72fcf12dda00b0009268336c99bf20214c429d79091a2f30e46cbb319f29",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "509be903afc25f1a2acdb7e31ce0dd2655c0c8320f943cc9038ad6e30631bde1",
+        "warmup_counts": {
+          "input_tokens": 17925802,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      },
+      "synthetic/86896": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "184c21493c058ab74a081ee4f465bf5d9468e7f73b69843557acfe093adbf47c",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "ce60d246ba6b57030198e7302492949afb8d32ce5d21914a9346dde3b2dc4611",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "6dd49712f7899d8deb1d44c664c0c99156e67d7dd135b782bb6dde38a2cb7e1b",
+        "warmup_counts": {
+          "input_tokens": 17930758,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      },
+      "synthetic/98745": {
+        "annotated_documents": 292112,
+        "annotation_encounters_per_device": 1,
+        "annotation_tokens": 38850896,
+        "answer_only_documents": 876336,
+        "auxiliary_value_targets": 4965904,
+        "base_order_sha256": "29298cb37ee8187172a21a26bb1b4097fbf55d43b37498423ca6df97043f4ba6",
+        "benchmark_sha256": "dddb58bce9c34cd2e97d669cbede9aab28308fdf87db62bfc01f4bb830493b2f",
+        "initialization_sha256": "e632c6c9fa2ac899d4280395aea4bd669f1370646eb94b50ecc010a2bc992476",
+        "model": {
+          "context": 384,
+          "heads": 8,
+          "layers": 8,
+          "vocabulary": 113,
+          "width": 512
+        },
+        "objective": "legal final values, common visible-source targets, matched child assignment slots, and annotation token likelihood",
+        "primitive_encounters": 438240,
+        "primitive_loss_tokens": 438240,
+        "source_tokens_per_epoch": [
+          18550610,
+          18550610,
+          18550610,
+          18550610
+        ],
+        "steps": 18260,
+        "total_loss_tokens": 45423488,
+        "training_pairs": 146056,
+        "truncations": 0,
+        "value_targets": 1606688,
+        "verified_arms": [
+          "A",
+          "E"
+        ],
+        "warm_start_sha256": "a650c604e6cbfd43bba7762933c4483f233b6139378d53d0f2c108e6cd4a3002",
+        "warmup_counts": {
+          "input_tokens": 17920736,
+          "node_value_targets": 312000,
+          "paired_devices": 0,
+          "primitive": 72000,
+          "single_gate": 312000,
+          "source_value_targets": 624000,
+          "traced_devices": 0
+        }
+      }
+    }
+  },
+  "mechanistic": {
+    "arms": [
+      "A",
+      "E"
+    ],
+    "controls": [
+      "same_child_value_at_boundary",
+      "changed_donor_at_unchanged_root_operand"
+    ],
+    "development_evidence_sha256": "86af1e31efc6e96add9bb21cc62a184c3c831c841f30c5fccd6174e03f3cc6fd",
+    "environment": "synthetic",
+    "layer_index": 10,
+    "minimum_pair_accuracy": 0.25,
+    "scale": "100m",
+    "site": "child_wiring_boundary"
+  },
+  "phase": "confirmation",
+  "primary": {
+    "arm": "E",
+    "control": "A",
+    "endpoints": [
+      "strict_composition",
+      "strict_readout_diagnosis"
+    ],
+    "environment": "synthetic",
+    "scale": "25m"
+  },
+  "primary_development_protocol_sha256": "1faabdea74a19e8a7cec56a92afa5f37a8249760c9655604a1a5688381d172f4",
+  "primary_development_protocols_sha256": [
+    "1faabdea74a19e8a7cec56a92afa5f37a8249760c9655604a1a5688381d172f4",
+    "5edd2738dd1fb7f3bb3ae9dda114aeaed1e9cc16474ff8f2449737c45c6c5cf6"
+  ],
+  "primary_development_recall": [
+    {
+      "arm": "A",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 2731
+    },
+    {
+      "arm": "A",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 4817
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 2731
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 4817
+    },
+    {
+      "arm": "A",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 22925
+    },
+    {
+      "arm": "A",
+      "lookup_recall": 0.205,
+      "one_step_recall": 1.0,
+      "seed": 24465
+    },
+    {
+      "arm": "A",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 86896
+    },
+    {
+      "arm": "A",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 98745
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 22925
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 24465
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 86896
+    },
+    {
+      "arm": "E",
+      "lookup_recall": 1.0,
+      "one_step_recall": 1.0,
+      "seed": 98745
+    }
+  ],
+  "primary_fp32_development_effects": {
+    "effects": {
+      "composition_pair_accuracy": {
+        "mean": 0.43645833333333334,
+        "sample_sd": 0.4248283967282162
+      },
+      "strict_readout_diagnosis": {
+        "mean": 0.3871527777777778,
+        "sample_sd": 0.41109116881061075
+      }
+    },
+    "paired_seeds": {
+      "22925": {
+        "composition_pair_accuracy": 0.0,
+        "strict_readout_diagnosis": 0.0
+      },
+      "24465": {
+        "composition_pair_accuracy": 0.940625,
+        "strict_readout_diagnosis": 0.9166666666666666
+      },
+      "2731": {
+        "composition_pair_accuracy": 0.884375,
+        "strict_readout_diagnosis": 0.84375
+      },
+      "4817": {
+        "composition_pair_accuracy": 0.21875,
+        "strict_readout_diagnosis": 0.15104166666666663
+      },
+      "86896": {
+        "composition_pair_accuracy": 0.0,
+        "strict_readout_diagnosis": 0.0
+      },
+      "98745": {
+        "composition_pair_accuracy": 0.575,
+        "strict_readout_diagnosis": 0.41145833333333337
+      }
+    }
+  },
+  "recall_format_diagnostic_sha256": "107ffa3d940e1e4d774db16f14db6558fe1988376c7df34ec22f8d2dcccf5570",
+  "recipe_selection_sha256": "b1e233e471efbf2fdb77fdecd3441ab13d54f86e8e1e27596ecfaca1cb217491",
+  "scales": [
+    "25m",
+    "100m"
+  ],
+  "seed_precision_rationale": {
+    "assumed_true_effect": 0.3,
+    "by_endpoint": {
+      "composition_pair_accuracy": {
+        "marginal_power_at_planning_effect": 0.21698227215806584,
+        "nominal_interval_half_width": 0.4458300603664608,
+        "pilot_sd": 0.4248283967282162,
+        "planning_sd": 0.4248283967282162,
+        "six_seed_half_width": 0.4458300603664608
+      },
+      "strict_readout_diagnosis": {
+        "marginal_power_at_planning_effect": 0.22850398422668367,
+        "nominal_interval_half_width": 0.4314137237963515,
+        "pilot_sd": 0.41109116881061075,
+        "planning_sd": 0.41109116881061075,
+        "six_seed_half_width": 0.4314137237963515
+      }
+    },
+    "development_seed_count": 6,
+    "fixed_width_sizing_comparison": {
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "nominal_interval_half_width": 0.04997705165085919,
+          "pilot_sd": 0.4248283967282162,
+          "planning_sd": 0.4248283967282162,
+          "six_seed_half_width": 0.4458300603664608
+        },
+        "strict_readout_diagnosis": {
+          "nominal_interval_half_width": 0.04836099642840895,
+          "pilot_sd": 0.41109116881061075,
+          "planning_sd": 0.41109116881061075,
+          "six_seed_half_width": 0.4314137237963515
+        }
+      },
+      "development_seed_count": 6,
+      "floor_paired_sd": 0.04,
+      "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+      "paired_seeds": 280,
+      "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+      "target_half_width": 0.05
+    },
+    "floor_paired_sd": 0.04,
+    "joint_power_lower_bound": 0.0,
+    "joint_power_upper_bound": 0.21698227215806584,
+    "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+    "paired_seeds": 6,
+    "powered_seed_count": 33,
+    "practical_margin": 0.05,
+    "rule": "fixed compute budget, with expected precision and detectable effects reported",
+    "target_marginal_power": 0.9
+  },
+  "seeds": [
+    439727,
+    806951,
+    891319,
+    338151,
+    945334,
+    943994
+  ],
+  "thresholds": {
+    "minimum_composition_gain": 0.05,
+    "minimum_diagnosis_gain": 0.05,
+    "minimum_primitive_recall": 0.9,
+    "recall_equivalence_margin": 0.03,
+    "shortcut_advantage": 0.1
+  },
+  "training": {
+    "100m": [
+      768,
+      14,
+      12
+    ],
+    "25m": [
+      512,
+      8,
+      8
+    ],
+    "architecture": "decoder Transformer",
+    "batch": 88,
+    "checkpoint_selection": "final optimizer update",
+    "learning_rate": {
+      "authored-text": 0.00045,
+      "synthetic": 0.00023
+    },
+    "loss": {
+      "authored-text": "next-token cross entropy with weighted final-answer targets and shared pair ranking",
+      "synthetic": "five-value final prediction, visible-source value targets, equal child assignment slots when annotated, and annotation token likelihood"
+    },
+    "shared_pair_loss": "softplus ranking of the two possible paired outputs"
+  }
+}

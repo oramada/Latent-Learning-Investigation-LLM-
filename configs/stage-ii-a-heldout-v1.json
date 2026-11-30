@@ -1,0 +1,45 @@
+{
+  "split": "held-out",
+  "root_seed": 107085803,
+  "purpose": "Compare fixed predictors on independent masked worlds with exact pretraining-free gaps, paired behavioral outcomes, and an independent loss-budget audit.",
+  "scope": "Calibration under the declared finite law. Use the fixed last checkpoint and retain every target, objective, block, label budget and certificate, including abstentions.",
+  "run": {
+    "blocks": [0, 1, 2],
+    "audit_n": 16384,
+    "test_n": 16384,
+    "finite_n": 4096,
+    "alpha": 0.05,
+    "equivalence_margin": 0.02,
+    "training": {"steps": 3200, "batch_size": 64}
+  },
+  "layouts": {
+    "local-versus-distributed": [
+      [null, [2, 0], [2, 1], [1, 0], [1, 1], [3, 0], [3, 1], [0, 0], [0, 1], null],
+      [null, [2, 0], [1, 0], [3, 0], [0, 0], [2, 1], [1, 1], [3, 1], [0, 1], null]
+    ],
+    "competing": [
+      [[0, 0], [0, 1], [1, 0], [2, 0], [3, 0], [1, 1], [2, 1], [3, 1]],
+      [[2, 0], [2, 1], [1, 0], [0, 0], [3, 0], [1, 1], [0, 1], [3, 1]]
+    ],
+    "mixed-arity": [
+      [[2, 0], [0, 0], [0, 1], [0, 2], [3, 0], [3, 1], [3, 2], [1, 0], [1, 1]],
+      [[0, 0], [3, 0], [1, 0], [0, 1], [3, 1], [2, 0], [0, 2], [1, 1], [3, 2]]
+    ]
+  },
+  "targets": [
+    {"name": "heldout-local", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "local-versus-distributed", "budgets": [0, 1, 2, 4]},
+    {"name": "heldout-reversed", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "competing", "weights": ["1/8", "1/8", "3/4", "0"], "budgets": [0, 1, 2, 4]},
+    {"name": "heldout-tie", "panel": "balanced", "q": 2, "d": 4, "n": 4, "width": 2,
+      "layout_pair": "competing", "budgets": [0, 1, 2, 4]},
+    {"name": "heldout-full-context", "panel": "saturation", "q": 2, "d": 4, "n": 1, "width": 12,
+      "layout_pair": "competing", "budgets": [0, 1, 2, 4]},
+    {"name": "heldout-hyperedge", "panel": "hyperedge", "q": 5, "d": 4, "n": 4, "width": 3,
+      "layout_pair": "mixed-arity", "share_counts": [3, 2, 1, 3], "budgets": [0, 1, 2, 4]},
+    {"name": "heldout-random-eight", "panel": "random-layout", "q": 5, "d": 8, "n": 4, "width": 5,
+      "layout_seeds": [409082115, 382614179], "budgets": [0, 1, 2, 4, 8]},
+    {"name": "heldout-random-sixteen", "panel": "random-layout", "q": 2, "d": 16, "n": 4, "width": 8,
+      "layout_seeds": [79200111, 707392007], "budgets": [0, 1, 2, 4, 8, 16]}
+  ]
+}

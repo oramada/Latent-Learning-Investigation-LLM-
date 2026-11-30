@@ -1,0 +1,94 @@
+{
+  "A-338151": {
+    "pair_accuracy": 0.05,
+    "state": "below_gate"
+  },
+  "A-439727": {
+    "pair_accuracy": 0.0375,
+    "state": "below_gate"
+  },
+  "A-806951": {
+    "pair_accuracy": 0.10625,
+    "state": "below_gate"
+  },
+  "A-891319": {
+    "pair_accuracy": 0.05,
+    "state": "below_gate"
+  },
+  "A-943994": {
+    "pair_accuracy": 0.028125,
+    "state": "below_gate"
+  },
+  "A-945334": {
+    "pair_accuracy": 0.146875,
+    "state": "below_gate"
+  },
+  "E-338151": {
+    "pair_accuracy": 0.171875,
+    "state": "below_gate"
+  },
+  "E-439727": {
+    "call_id": "fc-01M8N1YAXZQRP08QJG5JQK4GZS",
+    "cell": [
+      "synthetic",
+      "100m",
+      "E",
+      439727
+    ],
+    "files": {
+      "intervention.json": "4e861afa7549a60885073b610c8fe7dcf3170521067197f7933ad3081afc07d9"
+    },
+    "pair_accuracy": 1.0,
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "familiar_intervention_scored"
+  },
+  "E-806951": {
+    "call_id": "fc-01M8N1YB2CNK4R5G07GBR6YJGZ",
+    "cell": [
+      "synthetic",
+      "100m",
+      "E",
+      806951
+    ],
+    "files": {
+      "intervention.json": "5a16743b7f336969a68d2403a85e9330e2410e07dbb95449c70262f175ce150f"
+    },
+    "pair_accuracy": 0.89375,
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "familiar_intervention_scored"
+  },
+  "E-891319": {
+    "pair_accuracy": 0.0375,
+    "state": "below_gate"
+  },
+  "E-943994": {
+    "call_id": "fc-01M8N1YBCSNZDNMC7JAG9K7JSY",
+    "cell": [
+      "synthetic",
+      "100m",
+      "E",
+      943994
+    ],
+    "files": {
+      "intervention.json": "b9e2c0a359bc878895f8ff6e880ea1c26665a54924e05ca5f9ccca2ac161a9b8"
+    },
+    "pair_accuracy": 1.0,
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "familiar_intervention_scored"
+  },
+  "E-945334": {
+    "call_id": "fc-01M8N1YB7B3Z8N9PD1M86AT4CY",
+    "cell": [
+      "synthetic",
+      "100m",
+      "E",
+      945334
+    ],
+    "files": {
+      "intervention.json": "78945139f7fc8f6d5d4c59891563e10898ed61e94842aec6998916281bdd245c"
+    },
+    "pair_accuracy": 1.0,
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "familiar_intervention_scored"
+  }
+}

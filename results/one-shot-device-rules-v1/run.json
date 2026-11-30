@@ -1,0 +1,48 @@
+{
+  "arm": "mechanism",
+  "corpus_manifest_sha256": "87aabffb2b0f4e107265d79195cb336b011a3a8874a0aa74108d73525a4553f8",
+  "hardware": {
+    "bf16": true,
+    "capability": [
+      12,
+      1
+    ],
+    "cuda_runtime": "13.0",
+    "device": "cuda",
+    "driver": "580.142",
+    "memory_bytes": 130663821312,
+    "name": "NVIDIA GB10",
+    "os": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu130",
+    "torch_architectures": [
+      "sm_80",
+      "sm_90",
+      "sm_100",
+      "sm_110",
+      "sm_120"
+    ]
+  },
+  "model": {
+    "context": 192,
+    "expansion": 4,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 159,
+    "width": 512
+  },
+  "parameter_count": 25362944,
+  "profile_sha256": "645d3ae48746a28b7ff3b1fbd263d1941c660fe870696389d858f6efd1d1db85",
+  "purpose": "synthetic development",
+  "training": {
+    "batch": 64,
+    "checkpoint_every": 600,
+    "learning_rate": 0.0005,
+    "pad_multiple": 16,
+    "primitive_per_batch": 32,
+    "primitive_warmup_steps": 2400,
+    "seed": 2730,
+    "steps": 3600,
+    "warmup_steps": 20
+  }
+}

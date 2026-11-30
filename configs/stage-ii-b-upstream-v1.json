@@ -1,0 +1,37 @@
+{
+  "baseline_code": {
+    "repo": "https://github.com/babylm-org/babylm-baselines",
+    "revision": "127d0a55def41e878afcfbd7dd85eb6732c2abdf",
+    "directory": "strict-gpt2"
+  },
+  "evaluation_code": {
+    "repo": "https://github.com/babylm-org/babylm-eval",
+    "revision": "6f825c291e2c4c78ad33b1935fd64d45f52642dc",
+    "directory": "strict"
+  },
+  "primary_corpus": {
+    "repo": "BabyLM-community/BabyLM-2026-Strict",
+    "revision": "9e57baaaa91ac3c638746be14d1d5fa6c789f4cf",
+    "source_bytes": {
+      "bnc_spoken.train.txt": 39534314,
+      "childes.train.txt": 152297628,
+      "gutenberg.train.txt": 141116557,
+      "open_subtitles.train.txt": 121187495,
+      "simple_wiki.train.txt": 87947184,
+      "switchboard.train.txt": 1219017
+    }
+  },
+  "replication_corpus_candidate": {
+    "repo": "HuggingFaceFW/fineweb-edu",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "status": "Metadata pinned for later replication design. Shard sampling must be registered separately."
+  },
+  "reference_run": {
+    "seed": 42,
+    "words_per_epoch": 100000000,
+    "n_epochs": 10,
+    "batch_size": 16,
+    "datapoint_length": 512,
+    "local_experiment": "rse-strict-reference-seed42"
+  }
+}

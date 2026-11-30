@@ -1,0 +1,26 @@
+{
+  "scope": "prospective resource replay only; training results are separate",
+  "release_sha256": "9e2b1457416b1d70e793be57263a105a8287eb7a1d329e98d2bc7afae6778465",
+  "policies": {
+    "O": {
+      "steps": 4587,
+      "last_batch_size": 12,
+      "stream_sha256": "69ad58170bc2148496fb28dbd484b4911352ba2bf9d66c4b98c4de50ae4f5bbd",
+      "examples": 73378,
+      "emitted": 9999836,
+      "source": 9853080,
+      "auxiliary": 0,
+      "repeated_examples": 39847
+    },
+    "T": {
+      "steps": 1704,
+      "last_batch_size": 11,
+      "stream_sha256": "30a4c77c53086391843d9853aa66ac6c4d7437f27426f6f60e39adbff7b944af",
+      "examples": 27259,
+      "emitted": 9999603,
+      "source": 3662032,
+      "auxiliary": 6283053,
+      "repeated_examples": 0
+    }
+  }
+}

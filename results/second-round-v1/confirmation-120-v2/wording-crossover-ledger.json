@@ -1,0 +1,32 @@
+{
+  "authored-text-25m": {
+    "call_id": "fc-01M8N1PRC64EZBR61ZK8PGZMGF",
+    "files": {
+      "predictions.jsonl": "dbf408c765ec2b4e64078b4ef6258a0968d304bc015971e1b24f556bbb623bd0",
+      "summary.json": "2a1d0d230d37bda7a64d6e43e41229b1cba6190c822511fc260b9bec719583af"
+    },
+    "label": "authored-text-25m",
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "crossover_scored"
+  },
+  "synthetic-100m": {
+    "call_id": "fc-01M8N1PR5BMY5Z1DWQ1ZEY995K",
+    "files": {
+      "predictions.jsonl": "5e235e8693b4b8400a4e67824ebb242b28b0b7f68db739caf1207e2955f85bd5",
+      "summary.json": "f8f4c19ff2a759966ee1a96724eb9d9d094bf54390bfc3f7f6f3b89d288b2ee7"
+    },
+    "label": "synthetic-100m",
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "crossover_scored"
+  },
+  "synthetic-25m": {
+    "call_id": "fc-01M8N1PR0ZSKCFGJFYWF59HQG0",
+    "files": {
+      "predictions.jsonl": "23e9e87bde79be49500a5745228f2e890ba66e7fad1abeabdb4b6001b6778ba4",
+      "summary.json": "d44f4de59b307e0774b36d8ff905c44d42484139b2c9beac819ae188066a0a5d"
+    },
+    "label": "synthetic-25m",
+    "protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+    "state": "crossover_scored"
+  }
+}

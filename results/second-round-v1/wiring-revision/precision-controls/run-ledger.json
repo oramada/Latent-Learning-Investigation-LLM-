@@ -1,0 +1,98 @@
+{
+  "authored-text-25m": {
+    "call_id": "fc-01M8MT0Y9MNM8FD9E1EX05WWJB",
+    "checkpoint_sha256": "46215bd58870dc6547e72f98611cecf9b4e21670f0535e2e8a5ab519241dfc4d",
+    "files": {
+      "predictions.jsonl": "302a1b4fa56eb7aa54e23441563ae3e8c9ef9220560b43a5bcb5e3cf2e827afc",
+      "summary.json": "929b884cb05d5d2640bc4e88117b5cf4fa5eecadb8a401c8e50bdb01cd79c583"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 0.3375
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 0.359375
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 0.359375
+      }
+    },
+    "label": "authored-text-25m",
+    "state": "rescored"
+  },
+  "synthetic-100m": {
+    "call_id": "fc-01M8MT0XYS35BMVHWR49EPHSH5",
+    "checkpoint_sha256": "329b1d2d25dddc264c3b6bb1c9a69eabc7866bba131ba2baf73e982e345878cc",
+    "files": {
+      "predictions.jsonl": "a149593b9defc9bc297c20e6f44d55df08516175f0c273c525723f31ac5595cd",
+      "summary.json": "130b3c2be4f9f288607ad2c5811c28e261c188718ac4c280e69904be6fba1994"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 1.0
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 1.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 1.0
+      }
+    },
+    "label": "synthetic-100m",
+    "state": "rescored"
+  },
+  "synthetic-25m": {
+    "call_id": "fc-01M8MT0Y4K2GRFYMM47VRW04HD",
+    "checkpoint_sha256": "af7c31f291ebb507aa00fce80fd9fb438235bfb8861abbd7727f3def914ba914",
+    "files": {
+      "predictions.jsonl": "2625a241c06fe0b04a4120f42b7910fd569ffd66ae38233a29475e85d401ba02",
+      "summary.json": "39f685ac682a21d7e77bf5496dff440177191f9d85e820e6f4f980aaad5f4d6a"
+    },
+    "gate": {
+      "one_step_accuracy": {
+        "pass": true,
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "pair_accuracy": {
+        "pass": true,
+        "threshold": 0.25,
+        "value": 1.0
+      },
+      "shortcut_advantage": {
+        "pass": true,
+        "threshold": 0.1,
+        "value": 1.0
+      },
+      "strict_diagnosis_group_accuracy": {
+        "pass": true,
+        "threshold": 0.15,
+        "value": 1.0
+      }
+    },
+    "label": "synthetic-25m",
+    "state": "rescored"
+  }
+}

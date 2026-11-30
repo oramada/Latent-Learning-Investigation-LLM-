@@ -1,0 +1,400 @@
+{
+  "scope": "Common-document eligibility of prospective Stage II-B contrasts on the verified development release. No confirmation cells or held-out questions are registered here.",
+  "training_release_sha256": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+  "overall": {
+    "examples": 251026,
+    "source_tokens": 33684905
+  },
+  "contrasts": {
+    "primary_OT": {
+      "policies": [
+        "O",
+        "T"
+      ],
+      "pooled": {
+        "examples": 251026,
+        "source_tokens": 33684905,
+        "O_emitted_tokens": 34186957,
+        "T_emitted_tokens": 91967581
+      },
+      "eligible_fraction": 1.0,
+      "eligible_id_sha256": "19a2358c9e35a30f74b07ef4dd8ba0743027597db392961cb2a6d8ad468a34e7",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 14495,
+          "source_tokens": 1341872,
+          "O_emitted_tokens": 1370862,
+          "T_emitted_tokens": 4726783,
+          "eligibility_fraction": 1.0
+        },
+        "childes.train.txt": {
+          "examples": 53161,
+          "source_tokens": 3666201,
+          "O_emitted_tokens": 3772523,
+          "T_emitted_tokens": 15524175,
+          "eligibility_fraction": 1.0
+        },
+        "gutenberg.train.txt": {
+          "examples": 87503,
+          "source_tokens": 16534063,
+          "O_emitted_tokens": 16709069,
+          "T_emitted_tokens": 37158928,
+          "eligibility_fraction": 1.0
+        },
+        "open_subtitles.train.txt": {
+          "examples": 42317,
+          "source_tokens": 2904819,
+          "O_emitted_tokens": 2989453,
+          "T_emitted_tokens": 12763966,
+          "eligibility_fraction": 1.0
+        },
+        "simple_wiki.train.txt": {
+          "examples": 53126,
+          "source_tokens": 9196899,
+          "O_emitted_tokens": 9303151,
+          "T_emitted_tokens": 21656006,
+          "eligibility_fraction": 1.0
+        },
+        "switchboard.train.txt": {
+          "examples": 424,
+          "source_tokens": 41051,
+          "O_emitted_tokens": 41899,
+          "T_emitted_tokens": 137723,
+          "eligibility_fraction": 1.0
+        }
+      }
+    },
+    "subtree_restatement_TR": {
+      "policies": [
+        "T",
+        "R"
+      ],
+      "pooled": {
+        "examples": 164025,
+        "source_tokens": 19816382,
+        "T_emitted_tokens": 57564114,
+        "R_emitted_tokens": 57564114
+      },
+      "eligible_fraction": 0.6534183710053939,
+      "eligible_id_sha256": "496a032401596c06e8f2ba03bb69a59de8b8ed9aff6aa97abad076688ac53fba",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 10522,
+          "source_tokens": 833427,
+          "T_emitted_tokens": 3281610,
+          "R_emitted_tokens": 3281610,
+          "eligibility_fraction": 0.7259054846498793
+        },
+        "childes.train.txt": {
+          "examples": 48713,
+          "source_tokens": 3314985,
+          "T_emitted_tokens": 14164282,
+          "R_emitted_tokens": 14164282,
+          "eligibility_fraction": 0.9163296401497338
+        },
+        "gutenberg.train.txt": {
+          "examples": 36278,
+          "source_tokens": 7487783,
+          "T_emitted_tokens": 15986363,
+          "R_emitted_tokens": 15986363,
+          "eligibility_fraction": 0.4145914997200096
+        },
+        "open_subtitles.train.txt": {
+          "examples": 39452,
+          "source_tokens": 2645194,
+          "T_emitted_tokens": 11828113,
+          "R_emitted_tokens": 11828113,
+          "eligibility_fraction": 0.9322967129049791
+        },
+        "simple_wiki.train.txt": {
+          "examples": 28776,
+          "source_tokens": 5508081,
+          "T_emitted_tokens": 12211099,
+          "R_emitted_tokens": 12211099,
+          "eligibility_fraction": 0.5416556864811957
+        },
+        "switchboard.train.txt": {
+          "examples": 284,
+          "source_tokens": 26912,
+          "T_emitted_tokens": 92647,
+          "R_emitted_tokens": 92647,
+          "eligibility_fraction": 0.6698113207547169
+        }
+      }
+    },
+    "canonical_recursion_direct_CD": {
+      "policies": [
+        "C",
+        "D"
+      ],
+      "pooled": {
+        "examples": 250692,
+        "source_tokens": 33668090,
+        "C_emitted_tokens": 91928524,
+        "D_emitted_tokens": 91928524
+      },
+      "eligible_fraction": 0.9986694605339685,
+      "eligible_id_sha256": "1c157844aa277bfca10e9cfd8012f1cf4fd0ce6e5cc8bca0ce12ae3c8575b63a",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 14482,
+          "source_tokens": 1340882,
+          "C_emitted_tokens": 4724240,
+          "D_emitted_tokens": 4724240,
+          "eligibility_fraction": 0.9991031390134529
+        },
+        "childes.train.txt": {
+          "examples": 53018,
+          "source_tokens": 3657038,
+          "C_emitted_tokens": 15510386,
+          "D_emitted_tokens": 15510386,
+          "eligibility_fraction": 0.9973100581253175
+        },
+        "gutenberg.train.txt": {
+          "examples": 87448,
+          "source_tokens": 16532239,
+          "C_emitted_tokens": 37153022,
+          "D_emitted_tokens": 37153022,
+          "eligibility_fraction": 0.9993714501217101
+        },
+        "open_subtitles.train.txt": {
+          "examples": 42263,
+          "source_tokens": 2902067,
+          "C_emitted_tokens": 12758608,
+          "D_emitted_tokens": 12758608,
+          "eligibility_fraction": 0.9987239171018739
+        },
+        "simple_wiki.train.txt": {
+          "examples": 53057,
+          "source_tokens": 9194813,
+          "C_emitted_tokens": 21644545,
+          "D_emitted_tokens": 21644545,
+          "eligibility_fraction": 0.998701200918571
+        },
+        "switchboard.train.txt": {
+          "examples": 424,
+          "source_tokens": 41051,
+          "C_emitted_tokens": 137723,
+          "D_emitted_tokens": 137723,
+          "eligibility_fraction": 1.0
+        }
+      }
+    },
+    "subtree_level_TL": {
+      "policies": [
+        "T",
+        "L"
+      ],
+      "pooled": {
+        "examples": 251026,
+        "source_tokens": 33684905,
+        "T_emitted_tokens": 91967581,
+        "L_emitted_tokens": 91967581
+      },
+      "eligible_fraction": 1.0,
+      "eligible_id_sha256": "19a2358c9e35a30f74b07ef4dd8ba0743027597db392961cb2a6d8ad468a34e7",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 14495,
+          "source_tokens": 1341872,
+          "T_emitted_tokens": 4726783,
+          "L_emitted_tokens": 4726783,
+          "eligibility_fraction": 1.0
+        },
+        "childes.train.txt": {
+          "examples": 53161,
+          "source_tokens": 3666201,
+          "T_emitted_tokens": 15524175,
+          "L_emitted_tokens": 15524175,
+          "eligibility_fraction": 1.0
+        },
+        "gutenberg.train.txt": {
+          "examples": 87503,
+          "source_tokens": 16534063,
+          "T_emitted_tokens": 37158928,
+          "L_emitted_tokens": 37158928,
+          "eligibility_fraction": 1.0
+        },
+        "open_subtitles.train.txt": {
+          "examples": 42317,
+          "source_tokens": 2904819,
+          "T_emitted_tokens": 12763966,
+          "L_emitted_tokens": 12763966,
+          "eligibility_fraction": 1.0
+        },
+        "simple_wiki.train.txt": {
+          "examples": 53126,
+          "source_tokens": 9196899,
+          "T_emitted_tokens": 21656006,
+          "L_emitted_tokens": 21656006,
+          "eligibility_fraction": 1.0
+        },
+        "switchboard.train.txt": {
+          "examples": 424,
+          "source_tokens": 41051,
+          "T_emitted_tokens": 137723,
+          "L_emitted_tokens": 137723,
+          "eligibility_fraction": 1.0
+        }
+      }
+    },
+    "organizer_subtree_PT": {
+      "policies": [
+        "P",
+        "T"
+      ],
+      "pooled": {
+        "examples": 251026,
+        "source_tokens": 33684905,
+        "P_emitted_tokens": 91967581,
+        "T_emitted_tokens": 91967581
+      },
+      "eligible_fraction": 1.0,
+      "eligible_id_sha256": "19a2358c9e35a30f74b07ef4dd8ba0743027597db392961cb2a6d8ad468a34e7",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 14495,
+          "source_tokens": 1341872,
+          "P_emitted_tokens": 4726783,
+          "T_emitted_tokens": 4726783,
+          "eligibility_fraction": 1.0
+        },
+        "childes.train.txt": {
+          "examples": 53161,
+          "source_tokens": 3666201,
+          "P_emitted_tokens": 15524175,
+          "T_emitted_tokens": 15524175,
+          "eligibility_fraction": 1.0
+        },
+        "gutenberg.train.txt": {
+          "examples": 87503,
+          "source_tokens": 16534063,
+          "P_emitted_tokens": 37158928,
+          "T_emitted_tokens": 37158928,
+          "eligibility_fraction": 1.0
+        },
+        "open_subtitles.train.txt": {
+          "examples": 42317,
+          "source_tokens": 2904819,
+          "P_emitted_tokens": 12763966,
+          "T_emitted_tokens": 12763966,
+          "eligibility_fraction": 1.0
+        },
+        "simple_wiki.train.txt": {
+          "examples": 53126,
+          "source_tokens": 9196899,
+          "P_emitted_tokens": 21656006,
+          "T_emitted_tokens": 21656006,
+          "eligibility_fraction": 1.0
+        },
+        "switchboard.train.txt": {
+          "examples": 424,
+          "source_tokens": 41051,
+          "P_emitted_tokens": 137723,
+          "T_emitted_tokens": 137723,
+          "eligibility_fraction": 1.0
+        }
+      }
+    },
+    "all_seven_policies": {
+      "policies": [
+        "O",
+        "R",
+        "D",
+        "C",
+        "T",
+        "L",
+        "P"
+      ],
+      "pooled": {
+        "examples": 163825,
+        "source_tokens": 19804733,
+        "O_emitted_tokens": 20132383,
+        "R_emitted_tokens": 57543826,
+        "D_emitted_tokens": 57543826,
+        "C_emitted_tokens": 57543826,
+        "T_emitted_tokens": 57543826,
+        "L_emitted_tokens": 57543826,
+        "P_emitted_tokens": 57543826
+      },
+      "eligible_fraction": 0.6526216407862134,
+      "eligible_id_sha256": "417b3ea08c898565b957a1d50fdfa92f365275b4d2c00ad6da67723660883d71",
+      "by_source": {
+        "bnc_spoken.train.txt": {
+          "examples": 10512,
+          "source_tokens": 832879,
+          "O_emitted_tokens": 853903,
+          "R_emitted_tokens": 3280172,
+          "D_emitted_tokens": 3280172,
+          "C_emitted_tokens": 3280172,
+          "T_emitted_tokens": 3280172,
+          "L_emitted_tokens": 3280172,
+          "P_emitted_tokens": 3280172,
+          "eligibility_fraction": 0.7252155915833046
+        },
+        "childes.train.txt": {
+          "examples": 48589,
+          "source_tokens": 3307126,
+          "O_emitted_tokens": 3404304,
+          "R_emitted_tokens": 14152400,
+          "D_emitted_tokens": 14152400,
+          "C_emitted_tokens": 14152400,
+          "T_emitted_tokens": 14152400,
+          "L_emitted_tokens": 14152400,
+          "P_emitted_tokens": 14152400,
+          "eligibility_fraction": 0.9139971031395195
+        },
+        "gutenberg.train.txt": {
+          "examples": 36270,
+          "source_tokens": 7487361,
+          "O_emitted_tokens": 7559901,
+          "R_emitted_tokens": 15985338,
+          "D_emitted_tokens": 15985338,
+          "C_emitted_tokens": 15985338,
+          "T_emitted_tokens": 15985338,
+          "L_emitted_tokens": 15985338,
+          "P_emitted_tokens": 15985338,
+          "eligibility_fraction": 0.41450007428316743
+        },
+        "open_subtitles.train.txt": {
+          "examples": 39402,
+          "source_tokens": 2642713,
+          "O_emitted_tokens": 2721517,
+          "R_emitted_tokens": 11823587,
+          "D_emitted_tokens": 11823587,
+          "C_emitted_tokens": 11823587,
+          "T_emitted_tokens": 11823587,
+          "L_emitted_tokens": 11823587,
+          "P_emitted_tokens": 11823587,
+          "eligibility_fraction": 0.9311151546659735
+        },
+        "simple_wiki.train.txt": {
+          "examples": 28768,
+          "source_tokens": 5507742,
+          "O_emitted_tokens": 5565278,
+          "R_emitted_tokens": 12209682,
+          "D_emitted_tokens": 12209682,
+          "C_emitted_tokens": 12209682,
+          "T_emitted_tokens": 12209682,
+          "L_emitted_tokens": 12209682,
+          "P_emitted_tokens": 12209682,
+          "eligibility_fraction": 0.5415051010804502
+        },
+        "switchboard.train.txt": {
+          "examples": 284,
+          "source_tokens": 26912,
+          "O_emitted_tokens": 27480,
+          "R_emitted_tokens": 92647,
+          "D_emitted_tokens": 92647,
+          "C_emitted_tokens": 92647,
+          "T_emitted_tokens": 92647,
+          "L_emitted_tokens": 92647,
+          "P_emitted_tokens": 92647,
+          "eligibility_fraction": 0.6698113207547169
+        }
+      }
+    }
+  },
+  "wall_seconds": 34.69594298209995,
+  "counting": "Emitted counts include one BOS per document, as in the trainer, and the EOS already present in each serialized token sequence."
+}

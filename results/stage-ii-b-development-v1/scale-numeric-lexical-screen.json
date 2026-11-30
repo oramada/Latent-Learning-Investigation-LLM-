@@ -1,0 +1,38 @@
+{
+  "scope": "Development lexical screening on plain sources, bank definitions and emitted restatement evidence",
+  "panel_rows": 1440,
+  "distinct_screened_fragments": 1369,
+  "minimum_fragment_words": 12,
+  "exact_shingle_size": 12,
+  "lexical_shingle_size": 5,
+  "lexical_minimum_shared": 4,
+  "lexical_minimum_fraction": 0.4,
+  "input_sha256": {
+    "train": "7497818618baecac9262cc8febc1701ef43f5f8c09e2d173f145c19d0e02287a",
+    "bank": "d1286c5abd70a13db61b3a8584733391be08c2f83f9e67b1783d08bebf3e1cab",
+    "tokenizer": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+    "panel": "19be13ead4dcffbd186a9d13523e9773b095382ead8615ff4f3456ed898f7a65"
+  },
+  "corpus_counts": {
+    "plain_source": {
+      "scanned": 251026,
+      "exact_hit_documents": 0,
+      "lexical_hit_documents": 0,
+      "distinct_fragment_matches": 0
+    },
+    "restatement": {
+      "scanned": 2255585,
+      "exact_hit_documents": 0,
+      "lexical_hit_documents": 0,
+      "distinct_fragment_matches": 0
+    },
+    "bank_definition": {
+      "scanned": 117791,
+      "exact_hit_documents": 0,
+      "lexical_hit_documents": 0,
+      "distinct_fragment_matches": 0
+    }
+  },
+  "example_hits": [],
+  "seconds": 59.625659266952425
+}

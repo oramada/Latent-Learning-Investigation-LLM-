@@ -1,0 +1,18 @@
+{
+  "untrained": true,
+  "source_run_sha256": null,
+  "source_checkpoint_sha256": "2447b797920fb2dd21ef958c2dd3b96ef26586edec638970d555949fa17ab2ee",
+  "initialization_sha256": "ce17593c0de54f8a5a4d8912065c980114f1a3d515b4f107759754a0542868de",
+  "initialization_seed": 356365880,
+  "step": 0,
+  "model_sha256": "64dc845debc7da73a103f20f9ec6b67035bb5f68e0ffd99a0a53a4bbed3e411a",
+  "tokenizer_sha256": "5e85e5a310590a7b1e802c19385c267b010c38b9d251a7385a639fa1d7507da2",
+  "base_vocab_size": 16384,
+  "record_marker_ids": [
+    16384,
+    16385,
+    16386,
+    16387,
+    16388
+  ]
+}

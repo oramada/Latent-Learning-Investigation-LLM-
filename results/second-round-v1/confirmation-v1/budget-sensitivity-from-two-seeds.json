@@ -1,0 +1,311 @@
+{
+  "scenarios": [
+    {
+      "assumed_true_effect": 0.2,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.9212777357778721,
+          "nominal_interval_half_width": 0.08733457587988101,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.9000481300238785,
+          "nominal_interval_half_width": 0.0908880953992502,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 181.5473309354023,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 2280,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 114,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    },
+    {
+      "assumed_true_effect": 0.25,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.9213291318887572,
+          "nominal_interval_half_width": 0.11662580791368958,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.9001110990235854,
+          "nominal_interval_half_width": 0.12137114595086633,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 103.51382904211535,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 1300,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 65,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    },
+    {
+      "assumed_true_effect": 0.3,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.9254044780304014,
+          "nominal_interval_half_width": 0.14485021505801382,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.9048088974659118,
+          "nominal_interval_half_width": 0.15074396402751047,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 68.47837921247631,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 860,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 43,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    },
+    {
+      "assumed_true_effect": 0.35,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.9212331475130081,
+          "nominal_interval_half_width": 0.17575030136363431,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.900023970066602,
+          "nominal_interval_half_width": 0.18290133084008894,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 47.77561340405324,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 600,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 30,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    },
+    {
+      "assumed_true_effect": 0.4,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.9260227569446274,
+          "nominal_interval_half_width": 0.20353208473462164,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.9055587338747857,
+          "nominal_interval_half_width": 0.21181351541239968,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 36.62797027644082,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 460,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 23,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    },
+    {
+      "assumed_true_effect": 0.45,
+      "by_endpoint": {
+        "composition_pair_accuracy": {
+          "marginal_power_at_planning_effect": 0.924436477989875,
+          "nominal_interval_half_width": 0.23405766566588349,
+          "pilot_sd": 0.4706679512272957,
+          "planning_sd": 0.4706679512272957,
+          "six_seed_half_width": 0.49393572257474905
+        },
+        "strict_readout_diagnosis": {
+          "marginal_power_at_planning_effect": 0.9037635700238351,
+          "nominal_interval_half_width": 0.24358113876027,
+          "pilot_sd": 0.4898187598844314,
+          "planning_sd": 0.4898187598844314,
+          "six_seed_half_width": 0.5140332637123759
+        }
+      },
+      "development_seed_count": 2,
+      "estimated_h100_training_hours": 28.665368042431943,
+      "fixed_width_sizing_comparison": {
+        "by_endpoint": {
+          "composition_pair_accuracy": {
+            "nominal_interval_half_width": 0.04798553501551997,
+            "pilot_sd": 0.4706679512272957,
+            "planning_sd": 0.4706679512272957,
+            "six_seed_half_width": 0.49393572257474905
+          },
+          "strict_readout_diagnosis": {
+            "nominal_interval_half_width": 0.04993799809909355,
+            "pilot_sd": 0.4898187598844314,
+            "planning_sd": 0.4898187598844314,
+            "six_seed_half_width": 0.5140332637123759
+          }
+        },
+        "development_seed_count": 2,
+        "floor_paired_sd": 0.04,
+        "limitation": "estimates from a small development cohort are uncertain; nominal widths are planning assumptions",
+        "paired_seeds": 372,
+        "rule": "smallest n of at least six with nominal 95% paired t interval half-width at most the meaningful gain on both synthetic endpoints",
+        "target_half_width": 0.05
+      },
+      "floor_paired_sd": 0.04,
+      "joint_power_lower_bound": 0.8,
+      "limitation": "power is conditional on the planning effect, paired variance, and t model; small gains may remain unresolved",
+      "matrix_training_runs": 360,
+      "minimum_marginal_power": 0.9,
+      "paired_seeds": 18,
+      "practical_margin": 0.05,
+      "rule": "smallest n of at least six with at least 90% marginal power per endpoint for the lower two-sided paired t interval bound to exceed the practical margin"
+    }
+  ],
+  "status": "development-only planning; neither protocol nor approval"
+}

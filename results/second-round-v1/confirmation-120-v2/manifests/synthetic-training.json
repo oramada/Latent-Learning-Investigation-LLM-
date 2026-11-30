@@ -1,0 +1,172 @@
+{
+  "audited_reference": true,
+  "base_manifest_sha256": "a3c6fbfc34299ee3b915176d1ea04f0a9434a8421a92774ef846d4576fa15df1",
+  "bundle_phase": "training",
+  "canonical_motif": "Root orientation and the unchanged ordered leaf ports. Keep all options for the edited port in one split.",
+  "environment": "synthetic",
+  "expanded_training_configurations_sha256": "33df01351b449c5a92b7e6b81e7ffd0c4ec97176cbb5bb2eda5e4646488f6f57",
+  "motifs": {
+    "confirmation": [
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "development": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "train": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "operations": 2,
+  "paired_training_port": [
+    0,
+    1
+  ],
+  "records": {
+    "primitives": {
+      "file": "primitives.jsonl",
+      "rows": 200,
+      "sha256": "96d424454bddbb909addde745043d5214206b60ebfd44f973684ac0f701ad097"
+    },
+    "train": {
+      "file": "train.jsonl",
+      "rows": 200000,
+      "sha256": "11583cf602d99afa5bc28f5729443a31921882348d9903444779d86d473325b7"
+    }
+  },
+  "reserved_configurations_including_candidate_variants": {
+    "confirmation": 1408,
+    "development": 2944
+  },
+  "scope": "Connectivity-held-out development revision with shared primitive and operator inventories",
+  "seed": 785221,
+  "source_sha256": "f15de3e1be45d83bbbe683897b459174768aa6a45bb93ae042ac0c831ae2570b",
+  "templates": {
+    "confirmation": [
+      "inspection",
+      "service"
+    ],
+    "train_and_development": [
+      "bench",
+      "worksheet"
+    ]
+  },
+  "train_devices": 200000,
+  "train_operator_sequences": 56
+}

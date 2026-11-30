@@ -1,0 +1,121 @@
+{
+  "calls": {
+    "A-2731": {
+      "call_id": "fc-01M8MSPXTM6YVKF58AATR798JW",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "A-4817": {
+      "call_id": "fc-01M8MSPYGH41Z9AK467WDZE4DP",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "B-2731": {
+      "call_id": "fc-01M8MSPXZ4WVHP5NC3SEVJP8Q5",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "B-4817": {
+      "call_id": "fc-01M8MSPYMYCSA2F31KHN799VXR",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "C-2731": {
+      "call_id": "fc-01M8MSPY3JAMC2738QYG8XQRWS",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "C-4817": {
+      "call_id": "fc-01M8MSPYS8NYV4TS4PAKM09FWP",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "D-2731": {
+      "call_id": "fc-01M8MSPY7W3B7646BNA70J5XV6",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "D-4817": {
+      "call_id": "fc-01M8MSPYX933H1ZY9HFS991X5Z",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "E-2731": {
+      "call_id": "fc-01M8MSPYCMXB89R00Y2MC3VW2W",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    },
+    "E-4817": {
+      "call_id": "fc-01M8MSPZ29CV69SYZTDNGY410K",
+      "monitor_error": "ValueError('unregistered job or source')",
+      "state": "dispatched"
+    }
+  },
+  "protocol": {
+    "common_warmup_steps": 3000,
+    "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+    "expanded_archive_sha256": "c971d059bf0c1313ad8cf9db77b4dc9866f587b619507fa39f65a567b1fb00a2",
+    "expanded_configuration_stream_sha256": "33df01351b449c5a92b7e6b81e7ffd0c4ec97176cbb5bb2eda5e4646488f6f57",
+    "jobs": [
+      [
+        "A",
+        2731
+      ],
+      [
+        "B",
+        2731
+      ],
+      [
+        "C",
+        2731
+      ],
+      [
+        "D",
+        2731
+      ],
+      [
+        "E",
+        2731
+      ],
+      [
+        "A",
+        4817
+      ],
+      [
+        "B",
+        4817
+      ],
+      [
+        "C",
+        4817
+      ],
+      [
+        "D",
+        4817
+      ],
+      [
+        "E",
+        4817
+      ]
+    ],
+    "qualifying_control_summary_sha256": "0b4caa221e91197c09db20cc5f117c29af436b433ea1027b88b112c51f545805",
+    "recipe_candidate": "E",
+    "recipe_selection_evidence_sha256": "c6275739d7b3df421d52163e175144d25ac6e2f9140011dd515d8cee17815219",
+    "scope": "corrected synthetic 25M matched five-arm development matrix",
+    "source_sha256": {
+      "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+      "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+      "second_round_eval.py": "849468ad47500dd091d0c53686ba88789c5923194ff07f953749b649854da30d",
+      "second_round_expanded_pilot.py": "8f56bd471749e1fa98f56b52d699390126bd6aada279f738e1c70d729a8a6bb3",
+      "second_round_pair_control.py": "b60b8cdc5e4959ff13db62fe2961fcf153b1d679259786be8a392a814e6424f6",
+      "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+      "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+    },
+    "training": {
+      "epochs": 4,
+      "scale": "25m"
+    }
+  },
+  "protocol_sha256": "489199d0c7bb5895703c03e12d83efb7d3c089667d9bb56510735a778b643fbc",
+  "resolution": "separate Modal app for 25M with explicit source mismatch diagnostics"
+}

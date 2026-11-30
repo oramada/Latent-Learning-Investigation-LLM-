@@ -1,0 +1,210 @@
+{
+  "scope": "Full-size GPT-2 ordinary-text development training resources at the emitted-token cap checkpoints.",
+  "checkpoint_caps": [
+    10000000,
+    30000000,
+    100000000
+  ],
+  "initialization_sha256": "ce17593c0de54f8a5a4d8912065c980114f1a3d515b4f107759754a0542868de",
+  "limitations": "Elapsed training-loop time includes GPU sharing with the pinned BabyLM reference and excludes schedule planning, preprocessing, and evaluation. Operation counts are the trainer's dense arithmetic estimates.",
+  "milestones": {
+    "10000000": {
+      "checkpoint": {
+        "file": "emitted-tokens-10000000.pt",
+        "step": 303,
+        "emitted_tokens": 9973132,
+        "progress_unit": "emitted_tokens",
+        "realized_budget": 9973132
+      },
+      "checkpoint_sha256": "d18393a576eea97614fb7f1ed84195230d70aa50aab2c6cc14425c3adad347ae",
+      "checkpoint_storage_bytes": 1181335171,
+      "training_elapsed_seconds": 1735.0754535719752,
+      "training_units": {
+        "emitted_tokens": 9973132,
+        "source_tokens": 9826544,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 9899838,
+        "padded_forward_positions": 10150441,
+        "examples": 73294,
+        "eligible_views": 42869,
+        "source_views": 42869,
+        "record_views": 0,
+        "examples_without_views": 30425,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "estimated_operations": {
+        "base_forward": 2048732590431744,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 4097465180863488,
+        "optimizer_arithmetic": 507008726784,
+        "ema_arithmetic": 0
+      },
+      "stream_sha256": "53cde40624613ae5f4aff4a360cfec13d383a5a8eefb1bf9b39095506576ab1e",
+      "view_stream_sha256": "042dc687c29ca065468c949e31a82b173c2cf248ff2c6fd0031dea461bb4e719",
+      "interval_since_previous_cap": {
+        "training_elapsed_seconds": 1735.0754535719752,
+        "training_units": {
+          "emitted_tokens": 9973132,
+          "source_tokens": 9826544,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 9899838,
+          "padded_forward_positions": 10150441,
+          "examples": 73294,
+          "eligible_views": 42869,
+          "source_views": 42869,
+          "record_views": 0,
+          "examples_without_views": 30425,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 2048732590431744,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 4097465180863488,
+          "optimizer_arithmetic": 507008726784,
+          "ema_arithmetic": 0
+        },
+        "emitted_tokens_per_elapsed_second": 5747.9529086002885
+      }
+    },
+    "30000000": {
+      "checkpoint": {
+        "file": "emitted-tokens-30000000.pt",
+        "step": 911,
+        "emitted_tokens": 29987882,
+        "progress_unit": "emitted_tokens",
+        "realized_budget": 29987882
+      },
+      "checkpoint_sha256": "61db227ff5612ed464e3b9af73c3b64423d6eaa9d6342e9014a1065660f59b2b",
+      "checkpoint_storage_bytes": 1181335299,
+      "training_elapsed_seconds": 5279.415461553726,
+      "training_units": {
+        "emitted_tokens": 29987882,
+        "source_tokens": 29547294,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 29767588,
+        "padded_forward_positions": 30522256,
+        "examples": 220294,
+        "eligible_views": 128782,
+        "source_views": 128782,
+        "record_views": 0,
+        "examples_without_views": 91512,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "estimated_operations": {
+        "base_forward": 6160600519483392,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 12321201038966784,
+        "optimizer_arithmetic": 1524372772608,
+        "ema_arithmetic": 0
+      },
+      "stream_sha256": "f321f087358c382f494c7321739446737bbea04a02e6a30a85d104f36fe1255a",
+      "view_stream_sha256": "0a8df544a6788421168ac93f897d0366c8c98bba28b8ed0b423e840f136e09a9",
+      "interval_since_previous_cap": {
+        "training_elapsed_seconds": 3544.340007981751,
+        "training_units": {
+          "emitted_tokens": 20014750,
+          "source_tokens": 19720750,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 19867750,
+          "padded_forward_positions": 20371815,
+          "examples": 147000,
+          "eligible_views": 85913,
+          "source_views": 85913,
+          "record_views": 0,
+          "examples_without_views": 61087,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 4111867929051648,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 8223735858103296,
+          "optimizer_arithmetic": 1017364045824,
+          "ema_arithmetic": 0
+        },
+        "emitted_tokens_per_elapsed_second": 5646.961057609417
+      }
+    },
+    "100000000": {
+      "checkpoint": {
+        "file": "emitted-tokens-100000000.pt",
+        "step": 3038,
+        "emitted_tokens": 99999773,
+        "progress_unit": "emitted_tokens",
+        "realized_budget": 99999773
+      },
+      "checkpoint_sha256": "424e0080d12848ff55de13942fb6ba5ffe0beb08b21f570210e6c6d277f03473",
+      "checkpoint_storage_bytes": 1181335363,
+      "training_elapsed_seconds": 19227.379311098717,
+      "training_units": {
+        "emitted_tokens": 99999773,
+        "source_tokens": 98531381,
+        "auxiliary_tokens": 0,
+        "scored_tokens": 99265577,
+        "padded_forward_positions": 101777263,
+        "examples": 734196,
+        "eligible_views": 429374,
+        "source_views": 429374,
+        "record_views": 0,
+        "examples_without_views": 304822,
+        "ema_forward_tokens": 0,
+        "auxiliary_examples": 0,
+        "encoder_prefix_positions": 0
+      },
+      "estimated_operations": {
+        "base_forward": 20542969158898176,
+        "prefix_forward": 0,
+        "target_forward": 0,
+        "predictor_forward": 0,
+        "backward": 41085938317796352,
+        "optimizer_arithmetic": 5083473636864,
+        "ema_arithmetic": 0
+      },
+      "stream_sha256": "731955d66b958896b296e102e8c642889fa8fb4738b5e91a7457cf54ccc020dc",
+      "view_stream_sha256": "ec28ff295b6f24bf85b712fda1cec01f52b4b30a1be03c09fb9c7b11d92d3556",
+      "interval_since_previous_cap": {
+        "training_elapsed_seconds": 13947.96384954499,
+        "training_units": {
+          "emitted_tokens": 70011891,
+          "source_tokens": 68984087,
+          "auxiliary_tokens": 0,
+          "scored_tokens": 69497989,
+          "padded_forward_positions": 71255007,
+          "examples": 513902,
+          "eligible_views": 300592,
+          "source_views": 300592,
+          "record_views": 0,
+          "examples_without_views": 213310,
+          "ema_forward_tokens": 0,
+          "auxiliary_examples": 0,
+          "encoder_prefix_positions": 0
+        },
+        "estimated_operations": {
+          "base_forward": 14382368639414784,
+          "prefix_forward": 0,
+          "target_forward": 0,
+          "predictor_forward": 0,
+          "backward": 28764737278829568,
+          "optimizer_arithmetic": 3559100864256,
+          "ema_arithmetic": 0
+        },
+        "emitted_tokens_per_elapsed_second": 5019.50619855413
+      }
+    }
+  }
+}

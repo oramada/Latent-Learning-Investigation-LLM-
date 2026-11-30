@@ -1,0 +1,65 @@
+{
+  "scope": "Whole-release structural verification and source-stratified deterministic replay. No independent test questions were opened.",
+  "release_manifest_sha256": "d13dff3adc4b02865232ba44c36c4fbef77c8742c38e6f800a4d689a2ed84b1b",
+  "bank_records_sha256": "d1286c5abd70a13db61b3a8584733391be08c2f83f9e67b1783d08bebf3e1cab",
+  "verification_code_sha256": "066377e19254799100a96b6b967c10620f115fe559e8d39bad3ecbcb5cf95e62",
+  "structural_checks": {
+    "development": {
+      "O_eligible": 1480,
+      "O_emitted_tokens": 199390,
+      "examples": 1480,
+      "source_tokens": 196430
+    },
+    "train": {
+      "O_eligible": 33531,
+      "O_emitted_tokens": 4569391,
+      "C_eligible": 33531,
+      "C_emitted_tokens": 12295411,
+      "T_eligible": 33531,
+      "T_emitted_tokens": 12295411,
+      "L_eligible": 33531,
+      "L_emitted_tokens": 12295411,
+      "P_eligible": 33531,
+      "P_emitted_tokens": 12295411,
+      "D_eligible": 33488,
+      "D_emitted_tokens": 12291389,
+      "R_eligible": 21854,
+      "R_emitted_tokens": 7672423,
+      "records_pos_v": 21034,
+      "records_depth_1": 93838,
+      "records_pos_n": 80504,
+      "records_depth_2": 42756,
+      "changed_tree_level": 27993,
+      "changed_tree_organizer": 20151,
+      "no_auxiliary_records": 547,
+      "unmatched_restatement": 11677,
+      "unmatched_direct": 43,
+      "examples": 33531,
+      "source_tokens": 4502329,
+      "records_pos_s": 14240,
+      "records_pos_a": 10552,
+      "records_pos_r": 16490,
+      "records_depth_3": 6226
+    }
+  },
+  "exact_replay_by_source": {
+    "development": {
+      "bnc_spoken.train.txt": 64,
+      "childes.train.txt": 64,
+      "gutenberg.train.txt": 64,
+      "open_subtitles.train.txt": 64,
+      "simple_wiki.train.txt": 64,
+      "switchboard.train.txt": 64
+    },
+    "train": {
+      "bnc_spoken.train.txt": 64,
+      "childes.train.txt": 64,
+      "gutenberg.train.txt": 64,
+      "open_subtitles.train.txt": 64,
+      "simple_wiki.train.txt": 64,
+      "switchboard.train.txt": 57
+    }
+  },
+  "selected_sample_sha256": "92ce351f2c1903f5f319d5829c015c3f80ccb99ab8184039ce22fa062753694f",
+  "seconds": 39.49870145460591
+}

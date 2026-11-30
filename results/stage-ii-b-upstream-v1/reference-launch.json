@@ -1,0 +1,142 @@
+{
+  "setup": {
+    "baseline_code": {
+      "repo": "https://github.com/babylm-org/babylm-baselines",
+      "revision": "127d0a55def41e878afcfbd7dd85eb6732c2abdf",
+      "directory": "strict-gpt2"
+    },
+    "evaluation_code": {
+      "repo": "https://github.com/babylm-org/babylm-eval",
+      "revision": "6f825c291e2c4c78ad33b1935fd64d45f52642dc",
+      "directory": "strict"
+    },
+    "primary_corpus": {
+      "repo": "BabyLM-community/BabyLM-2026-Strict",
+      "revision": "9e57baaaa91ac3c638746be14d1d5fa6c789f4cf",
+      "source_bytes": {
+        "bnc_spoken.train.txt": 39534314,
+        "childes.train.txt": 152297628,
+        "gutenberg.train.txt": 141116557,
+        "open_subtitles.train.txt": 121187495,
+        "simple_wiki.train.txt": 87947184,
+        "switchboard.train.txt": 1219017
+      }
+    },
+    "replication_corpus_candidate": {
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "status": "Metadata pinned for later replication design. Shard sampling must be registered separately."
+    },
+    "reference_run": {
+      "seed": 42,
+      "words_per_epoch": 100000000,
+      "n_epochs": 10,
+      "batch_size": 16,
+      "datapoint_length": 512,
+      "local_experiment": "rse-strict-reference-seed42"
+    }
+  },
+  "official_config_sha256": "5ef4518db784b3a8682379e1353d90c31cc33d6b92ccbbff9fce4f44dffc6394",
+  "raw_sources": {
+    "bnc_spoken.train.txt": {
+      "bytes": 39534314,
+      "sha256": "4f6cc76f656d5666941852196e35fb5f060bcbb8abebb0b70fe17c3802428a0c"
+    },
+    "childes.train.txt": {
+      "bytes": 152297628,
+      "sha256": "d6c0e39e2c283bfa5489cde80031a4fb9237ca8065a8301580df10e3b6843a98"
+    },
+    "gutenberg.train.txt": {
+      "bytes": 141116557,
+      "sha256": "ee404a84c2f42e0cd52bdaa0366cf398328be1b038ede33d07851f69ea1c2837"
+    },
+    "open_subtitles.train.txt": {
+      "bytes": 121187495,
+      "sha256": "9aa48a9448ce6450238868537e4aab43065cca5dae94c948a189e5b802911929"
+    },
+    "simple_wiki.train.txt": {
+      "bytes": 87947184,
+      "sha256": "b7cd8fd945d3986c673bf92fa28df44bf8e4ea655c37c2cacd97cdd8a9146cf2"
+    },
+    "switchboard.train.txt": {
+      "bytes": 1219017,
+      "sha256": "2cb1ed1b47300893b29254081830899c80ac174278b1c1abcade2887821265b1"
+    }
+  },
+  "cleaned_sources": {
+    "bnc_spoken.train.txt": "5faeb263a858bbaeb0b7e405348488e773ba6cfee9d261268585df4a7a0bb23c",
+    "childes.train.txt": "c5644070fa56d4c0b8ed9fa3d77b82b1cf1aeded2e17c254af0e41bd8e070ed5",
+    "gutenberg.train.txt": "48e6098e00cfd5379490487d3c4c442f75b481907e5af09f5c2777ea6cca4b53",
+    "open_subtitles.train.txt": "227316b91977ec9ea342ce70e0cf28957bd2ac6f33bc84c74340076b2dde8916",
+    "simple_wiki.train.txt": "34d1ec65e3d365de1a16b45c58dcc1bdd1625d4ce9af372640d39c17eb399ea0",
+    "switchboard.train.txt": "0ea96d15dd652ac79dcbe059651cbab55a6bb70db7edde740a1085e3c2394773"
+  },
+  "tokenizer_sha256": "54f77bceaca75bc8cc053018b9fe91ba4b6f3482ee67456657b0c30c4c2dfa80",
+  "model_config_sha256": "ed48034fcca18ccbe5ac22d10a4c10879c11cacd9a5d9b469ea7f7d8a1583474",
+  "model_config": {
+    "activation_function": "gelu_new",
+    "architectures": [
+      "GPT2LMHeadModel"
+    ],
+    "attn_pdrop": 0.1,
+    "bos_token_id": 1,
+    "embd_pdrop": 0.1,
+    "eos_token_id": 2,
+    "initializer_range": 0.02,
+    "layer_norm_epsilon": 1e-05,
+    "model_type": "gpt2",
+    "n_ctx": 1024,
+    "n_embd": 768,
+    "n_head": 12,
+    "n_inner": null,
+    "n_layer": 12,
+    "n_positions": 1024,
+    "reorder_and_upcast_attn": false,
+    "resid_pdrop": 0.1,
+    "scale_attn_by_inverse_layer_idx": false,
+    "scale_attn_weights": true,
+    "summary_activation": null,
+    "summary_first_dropout": 0.1,
+    "summary_proj_to_labels": true,
+    "summary_type": "cls_index",
+    "summary_use_proj": true,
+    "task_specific_params": {
+      "text-generation": {
+        "do_sample": true,
+        "max_length": 50
+      }
+    },
+    "use_cache": true,
+    "vocab_size": 16384
+  },
+  "packages": {
+    "torch": "2.11.0",
+    "numpy": "2.4.3",
+    "pandas": "3.0.2",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2",
+    "wandb": "0.25.1"
+  },
+  "telemetry": "disabled",
+  "training": "unmodified pinned upstream training.py from fresh model parameters",
+  "arguments": [
+    "training.py",
+    "--dataset",
+    "BabyLM-2026-Strict",
+    "--base_folder",
+    "/home/omarramadan/Desktop/stanford/rse-lean/artifacts/stage-ii-b-upstream/reference-experiments",
+    "--experiment_name",
+    "rse-strict-reference-seed42",
+    "--seed",
+    "42",
+    "--words_per_epoch",
+    "100000000",
+    "--n_epochs",
+    "10",
+    "--batch_size",
+    "16",
+    "--datapoint_length",
+    "512"
+  ]
+}

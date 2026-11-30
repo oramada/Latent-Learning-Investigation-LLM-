@@ -1,0 +1,53 @@
+{
+  "scope": "Paired public fast entity tracking at 30M emitted tokens and the published full BabyLM reference.",
+  "data_sha256": "47382f53407b245cf1fdaa37e19b7eddadb796ebb555fc83ff9ef68bb705969e",
+  "predictions_sha256": {
+    "ordinary-30M": "23beef48403b5ecb5da80aa85c152829648b270db9729394ae8dacd16739ea21",
+    "published-final": "11faa1db026278affd4f0a29be09653f6279635fb2a3ebfbe274f5ac86b5c856"
+  },
+  "items": 2238,
+  "by_operation_count": {
+    "regular_0_ops": {
+      "both_wrong": 287,
+      "both_correct": 28,
+      "published_only_correct": 148,
+      "30m_only_correct": 54
+    },
+    "regular_1_ops": {
+      "both_wrong": 284,
+      "30m_only_correct": 61,
+      "published_only_correct": 51,
+      "both_correct": 13
+    },
+    "regular_2_ops": {
+      "both_wrong": 293,
+      "30m_only_correct": 71,
+      "published_only_correct": 31,
+      "both_correct": 10
+    },
+    "regular_3_ops": {
+      "both_wrong": 320,
+      "published_only_correct": 37,
+      "30m_only_correct": 52,
+      "both_correct": 16
+    },
+    "regular_4_ops": {
+      "both_wrong": 287,
+      "published_only_correct": 43,
+      "30m_only_correct": 52,
+      "both_correct": 6
+    },
+    "regular_5_ops": {
+      "both_wrong": 65,
+      "30m_only_correct": 16,
+      "published_only_correct": 12,
+      "both_correct": 1
+    }
+  },
+  "totals": {
+    "both_wrong": 1536,
+    "both_correct": 74,
+    "published_only_correct": 322,
+    "30m_only_correct": 306
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "code": "ea0017c654ad917066ff32afc88276bea8ca5f7e",
+  "model": "allenai/OLMo-2-0425-1B-Instruct",
+  "model_revision": "48d788eca847d4d7548f375ad03d3c9312f6139e",
+  "training_rows": [
+    381,
+    452,
+    699,
+    700,
+    777,
+    965,
+    1445,
+    1530,
+    1889,
+    2496,
+    2582,
+    2712,
+    2754,
+    3486,
+    3825,
+    3937,
+    4395,
+    4740,
+    5022,
+    5054,
+    5205,
+    5512,
+    5902,
+    6144,
+    6158,
+    6238,
+    6476,
+    6640,
+    6818,
+    6907,
+    7145,
+    7246
+  ],
+  "subset_rng_seed": 1516,
+  "checkpoint_rng_seed": 82,
+  "subset_sha256": "217e20c349f796f058827edea505ef71817cae5eb9323ef90236445f37ee8edc",
+  "scope": "Upstream method-path demonstration, independent of the fresh-weight BabyLM factorial.",
+  "regular": {
+    "steps": 4,
+    "metrics": {
+      "train_runtime": 40.7029,
+      "train_samples_per_second": 0.786,
+      "train_steps_per_second": 0.098,
+      "train_loss": 2.015196293592453,
+      "epoch": 1.0
+    },
+    "weights_file_bytes": 2969362704
+  },
+  "jepa": {
+    "steps": 4,
+    "metrics": {
+      "train_runtime": 103.9553,
+      "train_samples_per_second": 0.308,
+      "train_steps_per_second": 0.038,
+      "train_loss": 9.655279397964478,
+      "epoch": 1.0
+    },
+    "weights_file_bytes": 2969362704
+  }
+}
