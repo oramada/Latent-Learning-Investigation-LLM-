@@ -1,0 +1,90 @@
+{
+  "synthetic/100m/C/338151": {
+    "call_id": "fc-01M8QCV8G79T1YPAEB579FFC1M",
+    "checkpoint_sha256": "f315e4345cc1422053c2b2e7d1b12f4ee08495ea432c60d58fe50550562751f7",
+    "counts": {
+      "interventions": 8448,
+      "predictions": 1920,
+      "probes": 9216
+    },
+    "fit_sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/100m/C/338151",
+    "measured_seconds": 19.877917509,
+    "panel_sha256": "e74a64e293e3d2f24c30939c2a9b26f1f9d4b8fd654c6d21b91a9099d00c5c02",
+    "predictions_sha256": "f937f40de61a102f26412c079f0279352b9fa0c83dfbc7741e82d72a245fa2ca",
+    "previous_attempt": {
+      "call_id": "fc-01M8QCSJ5H5AQJAFXATM98SH99",
+      "error": "ValueError('Expected SHA-256 does not match /opt/second-round/research/original_frozen_localize.py')",
+      "state": "failed"
+    },
+    "protocol_sha256": "900d6ed733a24ac1a1f7d6c67972d768675bd041775ec02711e051574cd9efc6",
+    "state": "scored"
+  },
+  "synthetic/100m/C/439727": {
+    "call_id": "fc-01M8QCV8NP77MMRPS2PRA62S7T",
+    "checkpoint_sha256": "4f072cf6bca47ca9cf795771d714623b067d1744a1210dfd8b80270ddebb1f8f",
+    "counts": {
+      "interventions": 8448,
+      "predictions": 1920,
+      "probes": 9216
+    },
+    "fit_sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/100m/C/439727",
+    "measured_seconds": 16.601554409,
+    "panel_sha256": "e74a64e293e3d2f24c30939c2a9b26f1f9d4b8fd654c6d21b91a9099d00c5c02",
+    "predictions_sha256": "4cab864fcee2139519a80fdd58f5586ae2b08c56e4d05d9ca9b46ee9ec07c97c",
+    "previous_attempt": {
+      "call_id": "fc-01M8QCSJAD3S160304K9V14E13",
+      "error": "ValueError('Expected SHA-256 does not match /opt/second-round/research/original_frozen_localize.py')",
+      "state": "failed"
+    },
+    "protocol_sha256": "900d6ed733a24ac1a1f7d6c67972d768675bd041775ec02711e051574cd9efc6",
+    "state": "scored"
+  },
+  "synthetic/25m/E/338151": {
+    "call_id": "fc-01M8QCV8T2NY9EXC0V4F488QRA",
+    "checkpoint_sha256": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "counts": {
+      "interventions": 8448,
+      "predictions": 1920,
+      "probes": 9216
+    },
+    "fit_sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/338151",
+    "measured_seconds": 14.927349744,
+    "panel_sha256": "e74a64e293e3d2f24c30939c2a9b26f1f9d4b8fd654c6d21b91a9099d00c5c02",
+    "predictions_sha256": "6ec009e494ab3fd6b80605282b09105235c2390898b51d6ee625b8646830a7e1",
+    "previous_attempt": {
+      "call_id": "fc-01M8QCSJERGVS3G5DXGKSVVK3M",
+      "error": "ValueError('Expected SHA-256 does not match /opt/second-round/research/original_frozen_localize.py')",
+      "state": "failed"
+    },
+    "protocol_sha256": "900d6ed733a24ac1a1f7d6c67972d768675bd041775ec02711e051574cd9efc6",
+    "state": "scored"
+  },
+  "synthetic/25m/E/439727": {
+    "call_id": "fc-01M8QCV8ZAQH7115ZBEBEC0RAS",
+    "checkpoint_sha256": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "counts": {
+      "interventions": 8448,
+      "predictions": 1920,
+      "probes": 9216
+    },
+    "fit_sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/439727",
+    "measured_seconds": 12.866990871999999,
+    "panel_sha256": "e74a64e293e3d2f24c30939c2a9b26f1f9d4b8fd654c6d21b91a9099d00c5c02",
+    "predictions_sha256": "7be119a97d06f8435cc7ead2316b1b70e01c6725ab55bfd8a44fc9a23794d7aa",
+    "previous_attempt": {
+      "call_id": "fc-01M8QCSJJXY847GB7GATZ454SN",
+      "error": "ValueError('Expected SHA-256 does not match /opt/second-round/research/original_frozen_localize.py')",
+      "state": "failed"
+    },
+    "protocol_sha256": "900d6ed733a24ac1a1f7d6c67972d768675bd041775ec02711e051574cd9efc6",
+    "state": "scored"
+  }
+}

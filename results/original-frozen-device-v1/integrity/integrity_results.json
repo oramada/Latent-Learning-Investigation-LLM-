@@ -1,0 +1,62 @@
+{
+  "aggregate": {
+    "C": {
+      "familiar": 1,
+      "unfamiliar": 0.004166666666666667
+    },
+    "E": {
+      "familiar": 1,
+      "unfamiliar": 0.0067708333333333336
+    }
+  },
+  "checkpoints": {
+    "synthetic/25m/C/338151": {
+      "familiar": 1,
+      "unfamiliar": 0.003125
+    },
+    "synthetic/25m/C/439727": {
+      "familiar": 1,
+      "unfamiliar": 0.00625
+    },
+    "synthetic/25m/C/806951": {
+      "familiar": 1,
+      "unfamiliar": 0.003125
+    },
+    "synthetic/25m/C/891319": {
+      "familiar": 1,
+      "unfamiliar": 0.00625
+    },
+    "synthetic/25m/C/943994": {
+      "familiar": 1,
+      "unfamiliar": 0.003125
+    },
+    "synthetic/25m/C/945334": {
+      "familiar": 1,
+      "unfamiliar": 0.003125
+    },
+    "synthetic/25m/E/338151": {
+      "familiar": 1,
+      "unfamiliar": 0.00625
+    },
+    "synthetic/25m/E/439727": {
+      "familiar": 1,
+      "unfamiliar": 0.003125
+    },
+    "synthetic/25m/E/806951": {
+      "familiar": 1,
+      "unfamiliar": 0
+    },
+    "synthetic/25m/E/891319": {
+      "familiar": 1,
+      "unfamiliar": 0
+    },
+    "synthetic/25m/E/943994": {
+      "familiar": 1,
+      "unfamiliar": 0.01875
+    },
+    "synthetic/25m/E/945334": {
+      "familiar": 1,
+      "unfamiliar": 0.0125
+    }
+  }
+}

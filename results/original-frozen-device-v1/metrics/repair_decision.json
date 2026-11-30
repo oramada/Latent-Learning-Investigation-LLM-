@@ -1,0 +1,10 @@
+{
+  "25m": {
+    "any_author_regression": true,
+    "branch_qualified": false,
+    "familiar_regression": false,
+    "repair_target_met": false,
+    "worst_author": "A3",
+    "worst_author_gain": -0.26614583333333336
+  }
+}

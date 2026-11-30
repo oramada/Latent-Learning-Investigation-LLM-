@@ -1,0 +1,500 @@
+{
+  "additional_prior_paths": {
+    "artifacts/latent-learning-program-v1/activation/prior-familiar-intervention.json": {
+      "file_sha256": "4e861afa7549a60885073b610c8fe7dcf3170521067197f7933ad3081afc07d9",
+      "id_literals": 798
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-fit.jsonl": {
+      "file_sha256": "ee164d390ac24251b76418c17a74154d7a4fc446af81a73cce377ef28a95b8c2",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-primary.jsonl": {
+      "file_sha256": "e82574092072e31da54cf02e1e97804a17bcb82b0e7a4b1223be0e80117e1a02",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-replication.jsonl": {
+      "file_sha256": "427c599762b6c0aac806123ce48f8c876c7ee4384f399138bb4a07de9097a29a",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-validation.jsonl": {
+      "file_sha256": "79655b1ca95ed9f48da62c922be1dbf4a8b3d57d0a8278b01267413863dced71",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-fit.jsonl": {
+      "file_sha256": "20bf957cf8265b8134e9c8f9845ec0338f96cda4c97a0db24fd4ff6aea1a182b",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-test.jsonl": {
+      "file_sha256": "6c90d34e4bfaa1d6f8f63e3b300ad2c94235a13fc4c03bc69a2970f594695f11",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-validation.jsonl": {
+      "file_sha256": "ef9de4a3e3c33096a0e40239ec415ff19635e0f23d03d18e70b02108610a1bce",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/diagnosis-fit.jsonl": {
+      "file_sha256": "ee164d390ac24251b76418c17a74154d7a4fc446af81a73cce377ef28a95b8c2",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/diagnosis-primary.jsonl": {
+      "file_sha256": "e82574092072e31da54cf02e1e97804a17bcb82b0e7a4b1223be0e80117e1a02",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/diagnosis-replication.jsonl": {
+      "file_sha256": "427c599762b6c0aac806123ce48f8c876c7ee4384f399138bb4a07de9097a29a",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/diagnosis-validation.jsonl": {
+      "file_sha256": "79655b1ca95ed9f48da62c922be1dbf4a8b3d57d0a8278b01267413863dced71",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/intervention-fit.jsonl": {
+      "file_sha256": "7303922c303cf45581566ebd3e68e2106640076ce73d61e6c46b7849d7cdb2f1",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/intervention-test.jsonl": {
+      "file_sha256": "beed86bcc01e3bb9af67d5594cccf9769cedb20c19dffe5e5321d317d05bb8d7",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/exposure-panels/intervention-validation.jsonl": {
+      "file_sha256": "dadfbe744516b727f9c4721bccbbb2b23e211601b94cced33cd8ca216d4d64d1",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/feasibility/fit.jsonl": {
+      "file_sha256": "3ee2a89bc7c1c696f10aba172f6af9b0ae8ddd9c16a41993f912a85cd7e7ac19",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/feasibility/pilot.jsonl": {
+      "file_sha256": "7cbe41916d08b4983b27366e436540c42e301c763be4766123eadf152c8fdc33",
+      "id_literals": 480
+    },
+    "artifacts/latent-learning-program-v1/feasibility/replication-familiar.jsonl": {
+      "file_sha256": "3334d55626e9838807d79caddc009d964d3490a389710ffa346bc62df45c368b",
+      "id_literals": 240
+    },
+    "artifacts/latent-learning-program-v1/feasibility/replication-unfamiliar.jsonl": {
+      "file_sha256": "78d7da31e029402cb78e0d8a7d56f697cbe393b33e7ffaffcf775089e4c0ed00",
+      "id_literals": 240
+    },
+    "artifacts/latent-learning-program-v1/feasibility/test-familiar.jsonl": {
+      "file_sha256": "14b63d289d1d3a18bc64f5fefa08de0a631e0d0ae708a00585075020c3981dd1",
+      "id_literals": 480
+    },
+    "artifacts/latent-learning-program-v1/feasibility/test-unfamiliar.jsonl": {
+      "file_sha256": "439abb71d6b94b5dadd5cc0c3658e63113a755e88f632b9d5a5cab9e2d95855f",
+      "id_literals": 480
+    },
+    "artifacts/latent-learning-program-v1/feasibility/validation.jsonl": {
+      "file_sha256": "ace0512958bf783367e1428dbde2f97deffa18ae0720ff161cccb9ef82219f72",
+      "id_literals": 480
+    },
+    "artifacts/latent-learning-program-v1/panels/fit.jsonl": {
+      "file_sha256": "f5470669c938db76dccbafcd7ed802934d44cf155f197ceb7f1e698381f8ace6",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/panels/pilot.jsonl": {
+      "file_sha256": "4ba01bb82a8bcb6d127f93e623e3036764b3cf032e3fa8ae93e22a84e2516a05",
+      "id_literals": 960
+    },
+    "artifacts/latent-learning-program-v1/panels/replication-familiar.jsonl": {
+      "file_sha256": "8f7d851912b4a47c39b9ee4ed447b02e845c4f4f0033523f74c1273090a0536f",
+      "id_literals": 1920
+    },
+    "artifacts/latent-learning-program-v1/panels/replication-unfamiliar.jsonl": {
+      "file_sha256": "20f2de033864d2eb3c2f042a40924771223a38d96ca1e5819d92c83f85283891",
+      "id_literals": 1920
+    },
+    "artifacts/latent-learning-program-v1/panels/test-familiar.jsonl": {
+      "file_sha256": "ac3cd3de92798ae1ca959bcb6b2e0a37f3f538d939b697f3aaa1813b6c70feb7",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/panels/test-unfamiliar.jsonl": {
+      "file_sha256": "0179348c47cfaa59432ddae0d59c3cfa0f9610eebdc9030cf36b970c65948ce5",
+      "id_literals": 3840
+    },
+    "artifacts/latent-learning-program-v1/panels/validation.jsonl": {
+      "file_sha256": "78eb811af7e630f18e2f326374745bf943db50805fbfa42cc46111d8072bcbd2",
+      "id_literals": 960
+    },
+    "results/final-crossed-test-v1/authored-text.jsonl": {
+      "file_sha256": "545705845996afc43803ebe900bbd31e7bb1a21f4efd0a57930f316fb6a8ab17",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/338151/predictions.jsonl": {
+      "file_sha256": "7bd253c37c772f0d6ca7539ecce8ce01a44f092bc43e8d251f4b7db5db62acc6",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/439727/predictions.jsonl": {
+      "file_sha256": "09cfa29da38a343beb4ea192063643d76942312e49d0bb785e996e162dd271a4",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/806951/predictions.jsonl": {
+      "file_sha256": "aa7b6acda3fb84e09e6c2decff696501dd1dd3538c458c5a76d15b351881326a",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/891319/predictions.jsonl": {
+      "file_sha256": "53df7ea09a0b7dcb5bd502a5988e218ec7f73f55918d754f284a3688c8d6c470",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/943994/predictions.jsonl": {
+      "file_sha256": "820c5335201b210fd7ae8b96eb9c72611facf5b010c340682bd5f8e7ed762040",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/A/945334/predictions.jsonl": {
+      "file_sha256": "d534e231a83b7ac53e6174d9e9583cbc8c78a5ddc3f407de4125eafbda3444e2",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/338151/predictions.jsonl": {
+      "file_sha256": "72759398cb54d36eb09fc2fa981fc894c946d2bd8ca17674faeb2e92dc010458",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/439727/predictions.jsonl": {
+      "file_sha256": "8c417bb3de8d12adc786e4254c291c1644849eb4f3df96bffc79a41f8e23c60f",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/806951/predictions.jsonl": {
+      "file_sha256": "691569d587558d13ed374688a5099efd9b06a8a2ff69c614b450deffbd97994f",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/891319/predictions.jsonl": {
+      "file_sha256": "b541e1239395fbd019432b2035265248f50b0d820a3604fffd6e12916dc5544d",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/943994/predictions.jsonl": {
+      "file_sha256": "c44e66fb17db19337541d075086ca5587d5ddcaadd825d8102f45a50d090e9d4",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/100m/E/945334/predictions.jsonl": {
+      "file_sha256": "3c76af7626a53b9058bbe70ad5e783011d715c6b0e8f2e46741954d16b4a78c4",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/338151/predictions.jsonl": {
+      "file_sha256": "368901c9bdb8657f409cd0518cec02c857b1b4fc472b05805e29167be40e76f0",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/439727/predictions.jsonl": {
+      "file_sha256": "819349428e43ee8438c911f5ffb4ae4276352041eb312c1916f0c6768e706c1b",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/806951/predictions.jsonl": {
+      "file_sha256": "e79847dbd90bec3516cefb68959a73c33823a56c8706d8a073cd0152e6a21c37",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/891319/predictions.jsonl": {
+      "file_sha256": "ee6c941499b4b66f7879374a486b442af4db3fa7affeb9e7079d45e63ecb4dee",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/943994/predictions.jsonl": {
+      "file_sha256": "c3187de6240558f7384af90dfa3e63fc1278a511d6b9fd23d0e71fafc0d15e66",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/A/945334/predictions.jsonl": {
+      "file_sha256": "9a146edbc95d925051ac73429f26f4b342678c602b6e668effa7bac1a5fb220d",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/338151/predictions.jsonl": {
+      "file_sha256": "904785b73a05d383f8403ee2d3265905b8e627b23c10df521c3faa8dbb8362c4",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/439727/predictions.jsonl": {
+      "file_sha256": "278f4087c37ffd3b602d5338884db4677e51dfee832374a7b1a0023df460c324",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/806951/predictions.jsonl": {
+      "file_sha256": "681cc02ec00ecc53d90052ed81c4c6eb1301c0500b3ec6d659355b030b154ebb",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/891319/predictions.jsonl": {
+      "file_sha256": "3770459722ab53d2f7e1f907abaafbfae49137ea593d332c0ca37f5f7b0fc5a7",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/943994/predictions.jsonl": {
+      "file_sha256": "dddf0c27d7a3632fbcc329f86612dcd2b4739cc664e8d77d97d91cab44d945d8",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/authored-text/25m/E/945334/predictions.jsonl": {
+      "file_sha256": "3aaa9d4b89ba4c9e89431816d0456cee7a199762d65f5aff2ecc81dd3643453a",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/338151/predictions.jsonl": {
+      "file_sha256": "5d0f9ba48c97f6892e13c292ecf070942c033366353606e7bad6d08558fb38e9",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/439727/predictions.jsonl": {
+      "file_sha256": "4cd7c29241aa7a79eb1d4fe55ed18c8b52533aa385be7fcbc0f52215e96ca6ca",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/806951/predictions.jsonl": {
+      "file_sha256": "ae627f72173968e39d2f3257c01084e02e9e265201ac2cb649e8a18529a7568c",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/891319/predictions.jsonl": {
+      "file_sha256": "f7f326995d271c6a9d34e92aaaffb40c4a59c348a8ab8b4639e6e5c028d6a4f4",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/943994/predictions.jsonl": {
+      "file_sha256": "6e1281fbf3c85e473cb2e4d47c901db452e2145b14ad0a45a2b516fa7057cd41",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/A/945334/predictions.jsonl": {
+      "file_sha256": "6ca97a372f1b70633c150365f394750854c2c7967eaa42b8647c047379e9434f",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/338151/predictions.jsonl": {
+      "file_sha256": "644164286a600836663e6e258dc80c0c0f1fa505082d358d4f711bdadd42b97b",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/439727/predictions.jsonl": {
+      "file_sha256": "babc22f226ad49bfb7323467c13bbbf370645dc98759260e97ae2c3eaaf51395",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/806951/predictions.jsonl": {
+      "file_sha256": "1887251c5c2fbb20d8856adac39fe1ec323df6ff34f520e2a90197a65d5889ae",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/891319/predictions.jsonl": {
+      "file_sha256": "e730bfed6e793074258dec5a0053104483dbfe05cd89c741641a4f1feeb1c4e0",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/943994/predictions.jsonl": {
+      "file_sha256": "8f6ed10e1e89b6ac691e8cb92d6c0be893f2114d49a92b17cfd97f97d6d91aaf",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/100m/E/945334/predictions.jsonl": {
+      "file_sha256": "136f73c23cfb43e4fedb84a7b1beebd02734c7e5bcb402921e3bea7ac8341a77",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/338151/predictions.jsonl": {
+      "file_sha256": "b5315bcc6b2483c9190ad7960664a2c37acae04b9b13042a6583adba35c84333",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/439727/predictions.jsonl": {
+      "file_sha256": "cc67418d0fe74b09c2692a60c90646ba1a202463dd8329b0621a2989156fa7ec",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/806951/predictions.jsonl": {
+      "file_sha256": "63816eef86d3fd8f5efde4d992c53a879ccc16c634d8034c708a36a12724c993",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/891319/predictions.jsonl": {
+      "file_sha256": "cfb2fe74f9463ba7449a98fd7a39d9ce0aabc9968252323fada06a6f6c600f32",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/943994/predictions.jsonl": {
+      "file_sha256": "5db4900825b38bda6ed205ce6820a3fad937edf14cc9f40c43891b271ffaa506",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/A/945334/predictions.jsonl": {
+      "file_sha256": "52560e346f2d10c0fd55c7bf45b1ed879d2ea017dbc679138829f9b4f52a470c",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/338151/predictions.jsonl": {
+      "file_sha256": "61951a9347bbd7d50b758d984e273ab02085e2d0e2514a65ef4a060f08493c3d",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/439727/predictions.jsonl": {
+      "file_sha256": "bcc98909e73636e27d37d6312ee33c72d467d890de73481f8064beaf54c36638",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/806951/predictions.jsonl": {
+      "file_sha256": "798b478c0d8e17d7b496c1dc86657def80d0e3dfc31caf49da7537e90eaad87c",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/891319/predictions.jsonl": {
+      "file_sha256": "5f3735d2b669ff3b3b6844c4b60de02ed96bba5e912a04ead54214741ef116ba",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/943994/predictions.jsonl": {
+      "file_sha256": "92be637e2bde3c1e8323f9a8eee50481ba56ef1a9e91ea68c8a4db005fb03c88",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/runs/synthetic/25m/E/945334/predictions.jsonl": {
+      "file_sha256": "610900fde665aaca1a0ab966d1a0d449694800ec429a98a0a18d053967438406",
+      "id_literals": 1280
+    },
+    "results/final-crossed-test-v1/synthetic.jsonl": {
+      "file_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+      "id_literals": 1280
+    },
+    "results/frozen-learner-neurips-v1/panels/device-dev.jsonl": {
+      "file_sha256": "f42464e04043e68a252e919edeb8ab5b939376eb3d81a17dcf2d8075d342a283",
+      "id_literals": 512
+    },
+    "results/frozen-learner-neurips-v1/panels/device-fit.jsonl": {
+      "file_sha256": "33d64820820f083471756eca5daf8a10ea7fc28c14d2a2356bc435c4a75484ac",
+      "id_literals": 576
+    },
+    "results/frozen-learner-neurips-v1/panels/device-repair-test.jsonl": {
+      "file_sha256": "6b4d3c6b5da224271a833d6e704fe0892f997364827b70180ec0e09b0efef497",
+      "id_literals": 1280
+    },
+    "results/frozen-learner-neurips-v1/panels/device-test.jsonl": {
+      "file_sha256": "97253a0ea260ea79e76f2b0566025b0ad6f05267efed1f5e54283f0ba75a4026",
+      "id_literals": 2560
+    },
+    "results/frozen-learner-neurips-v1/panels/device-train.jsonl": {
+      "file_sha256": "91935e4ea9b8350163234af241cdb934db1d05466031b7a4142fd1f164dd6e90",
+      "id_literals": 14346
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/diagnosis-fit.jsonl": {
+      "file_sha256": "b99ee9dab077f7a9cecf3fc0c801117eba84b1ac644017c796118600fb6d7c30",
+      "id_literals": 3840
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/diagnosis-test.jsonl": {
+      "file_sha256": "c24ca943b62ed342f7a477248d6e4ab6c1337464dd146f4ea829ef30482a1764",
+      "id_literals": 3840
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/diagnosis-validation.jsonl": {
+      "file_sha256": "ee504540d86357ca922001e28849ebc52a9b2d9a6d9e07fd0c3c6e05234d72cd",
+      "id_literals": 960
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/intervention-fit.jsonl": {
+      "file_sha256": "f16fdc02a966bc55fbf5091643846062b1eb988fdb7dcf559fb9183175178270",
+      "id_literals": 3840
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/intervention-test.jsonl": {
+      "file_sha256": "d1eb348fb78ac8664c93c4478688897240d4f9e424830678524f65452d800a42",
+      "id_literals": 3840
+    },
+    "results/latent-learning-program-v1/stage-3/replication-100m/splits/intervention-validation.jsonl": {
+      "file_sha256": "3c226dae474a179f4104f921d6855d7a3195837b4d7bfa886d32e915d8462a5f",
+      "id_literals": 960
+    },
+    "results/latent-learning-program-v1/stage-5/activation/cases.json": {
+      "file_sha256": "d799997a52e973ebeae53595d112e31079d4b66de344ed63f69ad8485c5598e6",
+      "id_literals": 582
+    },
+    "results/latent-learning-program-v1/stage-5/activation/predictions-439727.json": {
+      "file_sha256": "f4b61cbc8717bfee6182a6a4bdaebc236e23ea1dd34755b28ee6bd3f544a81f3",
+      "id_literals": 582
+    },
+    "results/latent-learning-program-v1/stage-5/activation/predictions-806951.json": {
+      "file_sha256": "708045334847aee566b0f6555e2a759c124e060cf2b6cd5e940cf9bed563ec6e",
+      "id_literals": 582
+    },
+    "results/latent-learning-program-v1/stage-5/activation/predictions-943994.json": {
+      "file_sha256": "8e374ced149db2f71479ddd79214e269243376da9ec940f918a1970270b68142",
+      "id_literals": 582
+    },
+    "results/latent-learning-program-v1/stage-5/activation/predictions-945334.json": {
+      "file_sha256": "9c9c40e5d265e1716d255dc8ac7ffa758843463e13fa52c25c073fac7dbe2135",
+      "id_literals": 582
+    },
+    "results/latent-learning-program-v1/stage-5/discovery-panel.jsonl": {
+      "file_sha256": "21920ef35935af582447b6618f0f9d6cb67df87d9368997ae6bf67d6fdaff44d",
+      "id_literals": 320
+    },
+    "results/latent-learning-program-v1/stage-5/final-panel.jsonl": {
+      "file_sha256": "027cc18b7677e3d3aba886c4b1b619a548099384960344d1738893e8a4745098",
+      "id_literals": 960
+    }
+  },
+  "allocated_pairs": {
+    "confirmation": {
+      "balance": {
+        "exact_graph_ids": 960,
+        "motifs": {
+          "ports:0,2,0": 40,
+          "ports:1,1,0": 40,
+          "ports:1,1,2": 40,
+          "ports:1,2,1": 40
+        },
+        "ordered_gate_input": "alpha second",
+        "sources": {
+          "0": 79,
+          "1": 81,
+          "2": 79,
+          "3": 81
+        },
+        "unordered_output_pairs": {
+          "0/1": 16,
+          "0/2": 16,
+          "0/3": 16,
+          "0/4": 16,
+          "1/2": 16,
+          "1/3": 16,
+          "1/4": 16,
+          "2/3": 16,
+          "2/4": 16,
+          "3/4": 16
+        }
+      },
+      "file": "confirmation-graphs.jsonl",
+      "pairs": 160,
+      "rows": 160,
+      "sha256": "072f4e9c0b4e1fd0deddaba2f11c76590e98725e3a5ede807c8ae4335f193e29"
+    },
+    "development-fit": {
+      "balance": {
+        "exact_graph_ids": 768,
+        "motifs": {
+          "ports:0,0,2": 32,
+          "ports:0,2,1": 32,
+          "ports:0,2,3": 32,
+          "ports:0,3,1": 32
+        },
+        "ordered_gate_input": "alpha second",
+        "sources": {
+          "0": 63,
+          "1": 66,
+          "2": 63,
+          "3": 64
+        },
+        "unordered_output_pairs": {
+          "0/1": 13,
+          "0/2": 13,
+          "0/3": 13,
+          "0/4": 13,
+          "1/2": 13,
+          "1/3": 13,
+          "1/4": 13,
+          "2/3": 13,
+          "2/4": 12,
+          "3/4": 12
+        }
+      },
+      "file": "development-fit-graphs.jsonl",
+      "pairs": 128,
+      "rows": 128,
+      "sha256": "727c89644e4c6e2b03f8756d15758d73c16658ec5dc6348b6f614a884de58265"
+    },
+    "development-validation": {
+      "balance": {
+        "exact_graph_ids": 384,
+        "motifs": {
+          "ports:0,0,2": 16,
+          "ports:0,2,1": 16,
+          "ports:0,2,3": 16,
+          "ports:0,3,1": 16
+        },
+        "ordered_gate_input": "alpha second",
+        "sources": {
+          "0": 35,
+          "1": 31,
+          "2": 30,
+          "3": 32
+        },
+        "unordered_output_pairs": {
+          "0/1": 7,
+          "0/2": 7,
+          "0/3": 7,
+          "0/4": 7,
+          "1/2": 6,
+          "1/3": 6,
+          "1/4": 6,
+          "2/3": 6,
+          "2/4": 6,
+          "3/4": 6
+        }
+      },
+      "file": "development-validation-graphs.jsonl",
+      "pairs": 64,
+      "rows": 64,
+      "sha256": "22b244dc728f447cb3bc6a77489fc434628658b8190d8ca42088fd17d42b7004"
+    }
+  },
+  "effective_training_ids": 292112,
+  "generator_sha256": "6a9a56cf55b24c49baefeb794a819af04e2774f1952aaa3eab11de987b35d0b4",
+  "prior_ids": 416254,
+  "status": "Graph allocation only. Final prompts and author assignments are not sealed."
+}

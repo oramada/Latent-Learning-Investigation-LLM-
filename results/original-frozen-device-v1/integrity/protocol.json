@@ -1,0 +1,66 @@
+{
+  "checkpoints": {
+    "synthetic/25m/C/338151": "3920fcc828da55d0fde9ed4957c2ec47b1504b3792c75deff8db07edf719a9a2",
+    "synthetic/25m/C/439727": "3c1de8b34f9a987596cbe0361786ae900c59ff0f200f920fe9497c640e5e52bb",
+    "synthetic/25m/C/806951": "7a2c162783078e8a534ec52f1b12c166faf1f0d58f0e920098a28e054e4e5938",
+    "synthetic/25m/C/891319": "14ea7b1c4b5ca8e7e2626af5c3c419fc5c210de3903f918a270848994ed472d4",
+    "synthetic/25m/C/943994": "102e0622e5eded09a0098bd79f6ce34642bb86e458be59d4eb74a465e713ca92",
+    "synthetic/25m/C/945334": "3515574039a59cc6f836e43bc2c980c5c1e6d39470031b262be7b0f266d71288",
+    "synthetic/25m/E/338151": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "synthetic/25m/E/439727": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "synthetic/25m/E/806951": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "synthetic/25m/E/891319": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "synthetic/25m/E/943994": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "synthetic/25m/E/945334": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e"
+  },
+  "panel": {
+    "audited_renders": 2560,
+    "crossed_template_counts": {
+      "familiar/bench/inspection": 80,
+      "familiar/bench/service": 80,
+      "familiar/worksheet/inspection": 80,
+      "familiar/worksheet/service": 80,
+      "unfamiliar/bench/inspection": 80,
+      "unfamiliar/bench/service": 80,
+      "unfamiliar/worksheet/inspection": 80,
+      "unfamiliar/worksheet/service": 80
+    },
+    "effective_training_devices": 292112,
+    "excluded_prior_device_ids": 338202,
+    "file": "synthetic.jsonl",
+    "motif_counts": {
+      "ports:0,0,1": 20,
+      "ports:0,0,3": 20,
+      "ports:0,1,0": 20,
+      "ports:0,1,2": 20,
+      "ports:0,1,3": 20,
+      "ports:0,2,0": 80,
+      "ports:0,3,0": 20,
+      "ports:0,3,2": 20,
+      "ports:1,0,1": 20,
+      "ports:1,0,2": 20,
+      "ports:1,0,3": 20,
+      "ports:1,1,0": 80,
+      "ports:1,1,2": 80,
+      "ports:1,1,3": 20,
+      "ports:1,2,0": 20,
+      "ports:1,2,1": 80,
+      "ports:1,2,3": 20,
+      "ports:1,3,0": 20,
+      "ports:1,3,1": 20,
+      "ports:1,3,2": 20
+    },
+    "pairs_per_wiring_stratum": 320,
+    "rows": 640,
+    "sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17"
+  },
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "worker_sources": {
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "original_frozen_score.py": "d78c7e4282d185345dadec40f5118bebda641352dc3b94282b037d48b2f4da2b",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  }
+}

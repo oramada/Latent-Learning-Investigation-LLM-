@@ -1,0 +1,11 @@
+{
+  "call_id": "fc-01M8QCYYPK8QFRCC33WSDQ5TKC",
+  "checkpoint_sha256": "61acbaf14e2a9b880a70d05f90f80f9f806b583d3b904e1d23498b41ca6c4840",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "key": "synthetic/25m/A/439727",
+  "protocol_sha256": "0c82bc48d51526973e41dbe0340472712fa4d3901f2e22b785ff80e95a725c29",
+  "rows": 2880,
+  "seconds": 0.934101482,
+  "sha256": "a9cf9a5d8f1edc354372679e34c87d8d2d5e456690329670797925c195bc6350",
+  "source_sha256": "2bde4bbf3067c4b7a64653bed8f5624dce63593567d937fe14971e6ef7098583"
+}

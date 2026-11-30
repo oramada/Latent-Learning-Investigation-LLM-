@@ -1,0 +1,757 @@
+{
+  "author_packet_sha256": "fe57e2f78a54377bfc977f18dc4727fc20f72e4f5bb85a71d82525300c0e3ae6",
+  "causal_hurdles": {
+    "maximum_foil_regression": 0.05,
+    "minimum_over_width_matched": 0.05,
+    "minimum_port_preservation": "0.95",
+    "minimum_strict_pair_over_sham": 0.05,
+    "minimum_wire_target_rate": 0.65
+  },
+  "checkpoints": {
+    "synthetic/100m/C/338151": "f315e4345cc1422053c2b2e7d1b12f4ee08495ea432c60d58fe50550562751f7",
+    "synthetic/100m/C/439727": "4f072cf6bca47ca9cf795771d714623b067d1744a1210dfd8b80270ddebb1f8f",
+    "synthetic/100m/C/806951": "d077c8b0d422b1a264fb23f72b5444f21044a76cf00f4f0537493bb30bdf5ecb",
+    "synthetic/100m/C/891319": "2263dea2ad6d1d862ac95d3f411e54d9e67c179354d53e6833c0fbb1c991d59a",
+    "synthetic/100m/C/943994": "da91b42646ee4765fcf4130fa7a4434668e9b1b85a1c6f8d99763e0988b50387",
+    "synthetic/100m/C/945334": "a545cc9c79083f9f0dba0dce0c8efef2133ff3ffaaa7f915040f363ef77c8725",
+    "synthetic/25m/A/338151": "0359dbb133a11ce6e5cf91364f972b6f843a8727d110b39325dfeebbefc330e3",
+    "synthetic/25m/A/439727": "61acbaf14e2a9b880a70d05f90f80f9f806b583d3b904e1d23498b41ca6c4840",
+    "synthetic/25m/A/806951": "1ed9f592bb4410cd2791c398cc6c26f3fb9d991e68f29a191c672abc8ca82459",
+    "synthetic/25m/A/891319": "a4c1339b42a546e208b37d3ec222a89eed7045489e7a1b35464c09d44c9797c0",
+    "synthetic/25m/A/943994": "5c2cfb87df6e01ef4f05e8a7fec7c9e0d05c6eb6b687fdcc8d8e5348c0f144b9",
+    "synthetic/25m/A/945334": "a414895bb5715cee649c06c477fe8f69b48f810ab0e8a7fddab9136260ec0945",
+    "synthetic/25m/C/338151": "3920fcc828da55d0fde9ed4957c2ec47b1504b3792c75deff8db07edf719a9a2",
+    "synthetic/25m/C/439727": "3c1de8b34f9a987596cbe0361786ae900c59ff0f200f920fe9497c640e5e52bb",
+    "synthetic/25m/C/806951": "7a2c162783078e8a534ec52f1b12c166faf1f0d58f0e920098a28e054e4e5938",
+    "synthetic/25m/C/891319": "14ea7b1c4b5ca8e7e2626af5c3c419fc5c210de3903f918a270848994ed472d4",
+    "synthetic/25m/C/943994": "102e0622e5eded09a0098bd79f6ce34642bb86e458be59d4eb74a465e713ca92",
+    "synthetic/25m/C/945334": "3515574039a59cc6f836e43bc2c980c5c1e6d39470031b262be7b0f266d71288",
+    "synthetic/25m/E/338151": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "synthetic/25m/E/439727": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "synthetic/25m/E/806951": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "synthetic/25m/E/891319": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "synthetic/25m/E/943994": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "synthetic/25m/E/945334": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e"
+  },
+  "contrast_threshold": 0.05,
+  "development_selection_sha256": "aabfeb6e5232d4c6cbc4f85a466fb01d4b18dcda7f39c4d06f548aa7d60cd0fe",
+  "fit": {
+    "file": "development-fit.jsonl",
+    "rows": 128,
+    "sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669"
+  },
+  "fit_budget_pairs": 128,
+  "fit_families": [
+    "familiar",
+    "D1F1",
+    "D1F2"
+  ],
+  "fit_members": 256,
+  "locked_utc": "2026-11-30T23:33:36.733176+00:00",
+  "mode": "confirmation",
+  "order_sha256": "2969b31c3653e239df8693f1aff132f301b7d62b2a0c6484406c796a56cc3324",
+  "panel": {
+    "file": "confirmation.jsonl",
+    "rows": 160,
+    "sha256": "2adf673c9964273e28f273b8de7e9d338cf311f353ab2c7def2b1fd95b46e8c5"
+  },
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "repair_regression_tolerance": 0.05,
+  "scales": {
+    "100m": {
+      "alternatives": [
+        {
+          "layer": 1,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.25390625
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2421875
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 1,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.25
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2421875
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2578125
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        },
+        {
+          "layer": 7,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.24609375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.25
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2421875
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 7,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.23828125
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.25
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        },
+        {
+          "layer": 12,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.26953125
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2734375
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 12,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.21484375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.25
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/100m/C/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.1796875
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        }
+      ],
+      "intervention": {
+        "layer": 12,
+        "mean": {
+          "foil_baseline": 1,
+          "foil_loss": 0,
+          "foil_swap": 1,
+          "gain_over_sham": 0,
+          "gain_over_width": 0,
+          "sham": 0,
+          "swap": 0,
+          "unchanged_protected_ports": 1,
+          "width": 0,
+          "wire_target": 0.26953125
+        },
+        "per_seed": [
+          {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "key": "synthetic/100m/C/338151",
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.265625
+          },
+          {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "key": "synthetic/100m/C/439727",
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.2734375
+          }
+        ],
+        "qualified": false,
+        "site": "connection_end"
+      },
+      "primary_patch_eligibility": "All confirmation pairs. Secondary subsets require both original members incorrect or both familiar donor predictions correct.",
+      "qualified_on": "both development seeds passed all directional and specificity thresholds.",
+      "readout": {
+        "layer": 12,
+        "site": "connection_end"
+      },
+      "repair": {
+        "comparator": "alignment_baseline",
+        "method": "learned_slot_alignment",
+        "validation_strict": {
+          "alignment_baseline": 1,
+          "deterministic": 0.0078125,
+          "learned_slot_alignment": 1,
+          "oracle_graph": 1,
+          "unmodified": 0.0078125
+        }
+      }
+    },
+    "25m": {
+      "alternatives": [
+        {
+          "layer": 1,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.24609375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.265625
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 1,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.26953125
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.2734375
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        },
+        {
+          "layer": 4,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.2734375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.265625
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.28125
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 4,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.2734375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.296875
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.25
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        },
+        {
+          "layer": 6,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.2109375
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.1875
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.234375
+            }
+          ],
+          "qualified": false,
+          "site": "connection_end"
+        },
+        {
+          "layer": 6,
+          "mean": {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.203125
+          },
+          "per_seed": [
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/338151",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.1875
+            },
+            {
+              "foil_baseline": 1,
+              "foil_loss": 0,
+              "foil_swap": 1,
+              "gain_over_sham": 0,
+              "gain_over_width": 0,
+              "key": "synthetic/25m/E/439727",
+              "sham": 0,
+              "swap": 0,
+              "unchanged_protected_ports": 1,
+              "width": 0,
+              "wire_target": 0.21875
+            }
+          ],
+          "qualified": false,
+          "site": "pre_answer"
+        }
+      ],
+      "intervention": {
+        "layer": 4,
+        "mean": {
+          "foil_baseline": 1,
+          "foil_loss": 0,
+          "foil_swap": 1,
+          "gain_over_sham": 0,
+          "gain_over_width": 0,
+          "sham": 0,
+          "swap": 0,
+          "unchanged_protected_ports": 1,
+          "width": 0,
+          "wire_target": 0.2734375
+        },
+        "per_seed": [
+          {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "key": "synthetic/25m/E/338151",
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.265625
+          },
+          {
+            "foil_baseline": 1,
+            "foil_loss": 0,
+            "foil_swap": 1,
+            "gain_over_sham": 0,
+            "gain_over_width": 0,
+            "key": "synthetic/25m/E/439727",
+            "sham": 0,
+            "swap": 0,
+            "unchanged_protected_ports": 1,
+            "width": 0,
+            "wire_target": 0.28125
+          }
+        ],
+        "qualified": false,
+        "site": "connection_end"
+      },
+      "primary_patch_eligibility": "All confirmation pairs. Secondary subsets require both original members incorrect or both familiar donor predictions correct.",
+      "qualified_on": "both development seeds passed all directional and specificity thresholds.",
+      "readout": {
+        "layer": 4,
+        "site": "connection_end"
+      },
+      "repair": {
+        "comparator": "alignment_baseline",
+        "method": "learned_slot_alignment",
+        "validation_strict": {
+          "alignment_baseline": 1,
+          "deterministic": 0.00390625,
+          "learned_slot_alignment": 1,
+          "oracle_graph": 1,
+          "unmodified": 0.00390625
+        }
+      }
+    }
+  },
+  "semantic_sites": [
+    "connection_end",
+    "pre_answer"
+  ],
+  "statistics": {
+    "fixed_author_case_ci": "bootstrap whole pairs stratified by motif",
+    "fixed_pair_seed_ci": "paired seed t interval",
+    "wording": "average families within author, then equal weight over four authors"
+  },
+  "worker_sources": {
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "original_frozen_assay.py": "7bf559931f1a4790226d94d54f3a9e00aea2d34d0dd5a71013eee0b6ec9c3ee7",
+    "original_frozen_localize.py": "292c11558749994f8f4e6bb32b54272f71f892abda70945cffbe137d6e6693d7",
+    "original_frozen_render.py": "b183c4b67a4dd1301ae279c631bc2eae68d4ea771dc66a4ae41912d258926650",
+    "original_frozen_repair.py": "c8ea8c0a94b3dfe43aea6b703347e46afd69612b0978b8f891b2cfdbe91fabb8",
+    "original_frozen_run.py": "89723fa28de988d82a9e06314adeb107617f23259917ff8a238f2724879e9969",
+    "original_frozen_score.py": "d78c7e4282d185345dadec40f5118bebda641352dc3b94282b037d48b2f4da2b",
+    "original_frozen_selection.py": "4c97fbf28ae6fe2e6f194fc270de25a49a10a8235e96dc8e1c81b21428a34afe",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  }
+}

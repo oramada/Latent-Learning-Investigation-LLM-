@@ -1,0 +1,254 @@
+{
+  "synthetic/25m/C/338151": {
+    "call_id": "fc-01M8QC8VB4QHS6BHRNPNEZF1CC",
+    "checkpoint_sha256": "3920fcc828da55d0fde9ed4957c2ec47b1504b3792c75deff8db07edf719a9a2",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/338151",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "072f2b02ca06a7755cffc3005f7babbef0ba8806e43aef464fc9732bdba3116b"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.7730700490000002,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/C/439727": {
+    "call_id": "fc-01M8QC8VFVHZ9TAQM9WVVWQ59Q",
+    "checkpoint_sha256": "3c1de8b34f9a987596cbe0361786ae900c59ff0f200f920fe9497c640e5e52bb",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/439727",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "b89b2450200d288f7fa13e28ea7d0abcc51c76180951e38fa7db63c4e3f9bdac"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.3901108719999993,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/C/806951": {
+    "call_id": "fc-01M8QC8VMQCS5PV6PA0C1TC682",
+    "checkpoint_sha256": "7a2c162783078e8a534ec52f1b12c166faf1f0d58f0e920098a28e054e4e5938",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/806951",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "7a0ab201d9cfd5b10ef77f627b089a2ccba6befa093a38d354a1d20683d980cb"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.3721643850000014,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/C/891319": {
+    "call_id": "fc-01M8QC8VT135KN1GZJCXSFDM6X",
+    "checkpoint_sha256": "14ea7b1c4b5ca8e7e2626af5c3c419fc5c210de3903f918a270848994ed472d4",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/891319",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "22af7e6040af16c4c2ae3d1e8acef19edc00fbbdff7aedd62c4a26632eb79cad"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.3726243890000003,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/C/943994": {
+    "call_id": "fc-01M8QC8VYT0BD4WQR1ST8QJ6T2",
+    "checkpoint_sha256": "102e0622e5eded09a0098bd79f6ce34642bb86e458be59d4eb74a465e713ca92",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/943994",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "646e9d0ba0d41f3753c22c24f1948dff2365c68a16857dbfb82fea9d58d23d3e"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.3831981889999998,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/C/945334": {
+    "call_id": "fc-01M8QC8W3D7W193TEQ91ZKFFPR",
+    "checkpoint_sha256": "3515574039a59cc6f836e43bc2c980c5c1e6d39470031b262be7b0f266d71288",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/C/945334",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "b66b5dea3e5c7f949e1869765d0f0d86b9ec944da875a1a1a0dc681733de563d"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.5925139679999996,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/338151": {
+    "call_id": "fc-01M8QC8W7Y7PKSBZYP7VBF1QJ6",
+    "checkpoint_sha256": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/338151",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "61951a9347bbd7d50b758d984e273ab02085e2d0e2514a65ef4a060f08493c3d"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.6246052210000004,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/439727": {
+    "call_id": "fc-01M8QC8WCCEWTYE0ZV7RQ8W9NK",
+    "checkpoint_sha256": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/439727",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "bcc98909e73636e27d37d6312ee33c72d467d890de73481f8064beaf54c36638"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.7214451749999995,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/806951": {
+    "call_id": "fc-01M8QC8WHCQNAA5D0EQEDXF1N5",
+    "checkpoint_sha256": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/806951",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "798b478c0d8e17d7b496c1dc86657def80d0e3dfc31caf49da7537e90eaad87c"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.649263833,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/891319": {
+    "call_id": "fc-01M8QC8WP7D69KKSX222M30NR5",
+    "checkpoint_sha256": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/891319",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "5f3735d2b669ff3b3b6844c4b60de02ed96bba5e912a04ead54214741ef116ba"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.3774051510000014,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/943994": {
+    "call_id": "fc-01M8QC8WV28QSXY7SYJ4YP36QX",
+    "checkpoint_sha256": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/943994",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "92be637e2bde3c1e8323f9a8eee50481ba56ef1a9e91ea68c8a4db005fb03c88"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.6229196430000004,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  },
+  "synthetic/25m/E/945334": {
+    "call_id": "fc-01M8QC8WZS1TPWQAFZT624E2X2",
+    "checkpoint_sha256": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "synthetic/25m/E/945334",
+    "panel_sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "predictions": {
+      "file": "predictions.jsonl",
+      "rows": 2560,
+      "sha256": "610900fde665aaca1a0ab966d1a0d449694800ec429a98a0a18d053967438406"
+    },
+    "protocol_sha256": "6851b1d2d8c2ce8b56c1bf4808ca613bdb6855710b9c2716f68c4eb9746159c6",
+    "seconds": 0.37229937000000035,
+    "state": "scored",
+    "tokenizer_audit": {
+      "context": 384,
+      "max_tokens": 75,
+      "roundtripped_prompts": 2560,
+      "unknown_tokens": 0
+    }
+  }
+}

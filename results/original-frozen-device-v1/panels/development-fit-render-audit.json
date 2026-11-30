@@ -1,0 +1,41 @@
+{
+  "data": {
+    "file": "development-fit.jsonl",
+    "rows": 128,
+    "sha256": "9fc9fca15d29a3832b2ae9fe42847713719af638ca84507f7ae70d8cfefb2669"
+  },
+  "distinct_configurations": 768,
+  "exclusions": [],
+  "families": [
+    "D1F1",
+    "D1F2"
+  ],
+  "length_counts": {
+    "D1F1": {
+      "81": 768
+    },
+    "D1F2": {
+      "66": 768
+    },
+    "familiar": {
+      "64": 384,
+      "71": 384
+    }
+  },
+  "oov_final": 0,
+  "pairs": 128,
+  "roles": [
+    "amber",
+    "blue",
+    "copper",
+    "green",
+    "alpha_rule",
+    "beta_rule",
+    "alpha_first",
+    "alpha_second",
+    "beta_first",
+    "beta_second"
+  ],
+  "source_graphs_sha256": "727c89644e4c6e2b03f8756d15758d73c16658ec5dc6348b6f614a884de58265",
+  "tokenizer_preflight_sha256": "8f80224051c14e0ae1a78a50a60258b0e293c7cc9828bd9530901b3648425890"
+}

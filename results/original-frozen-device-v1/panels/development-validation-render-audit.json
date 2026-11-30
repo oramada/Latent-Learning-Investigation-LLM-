@@ -1,0 +1,41 @@
+{
+  "data": {
+    "file": "development-validation.jsonl",
+    "rows": 64,
+    "sha256": "e74a64e293e3d2f24c30939c2a9b26f1f9d4b8fd654c6d21b91a9099d00c5c02"
+  },
+  "distinct_configurations": 384,
+  "exclusions": [],
+  "families": [
+    "D1F1",
+    "D1F2"
+  ],
+  "length_counts": {
+    "D1F1": {
+      "81": 384
+    },
+    "D1F2": {
+      "66": 384
+    },
+    "familiar": {
+      "64": 192,
+      "71": 192
+    }
+  },
+  "oov_final": 0,
+  "pairs": 64,
+  "roles": [
+    "amber",
+    "blue",
+    "copper",
+    "green",
+    "alpha_rule",
+    "beta_rule",
+    "alpha_first",
+    "alpha_second",
+    "beta_first",
+    "beta_second"
+  ],
+  "source_graphs_sha256": "22b244dc728f447cb3bc6a77489fc434628658b8190d8ca42088fd17d42b7004",
+  "tokenizer_preflight_sha256": "8f80224051c14e0ae1a78a50a60258b0e293c7cc9828bd9530901b3648425890"
+}

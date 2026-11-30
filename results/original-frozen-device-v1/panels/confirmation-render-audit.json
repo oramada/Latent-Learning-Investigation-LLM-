@@ -1,0 +1,65 @@
+{
+  "data": {
+    "file": "confirmation.jsonl",
+    "rows": 160,
+    "sha256": "2adf673c9964273e28f273b8de7e9d338cf311f353ab2c7def2b1fd95b46e8c5"
+  },
+  "distinct_configurations": 960,
+  "exclusions": [],
+  "families": [
+    "A1F1",
+    "A1F2",
+    "A2F1",
+    "A2F2",
+    "A3F1",
+    "A3F2",
+    "A4F1",
+    "A4F2"
+  ],
+  "length_counts": {
+    "A1F1": {
+      "66": 960
+    },
+    "A1F2": {
+      "72": 960
+    },
+    "A2F1": {
+      "103": 960
+    },
+    "A2F2": {
+      "81": 960
+    },
+    "A3F1": {
+      "75": 960
+    },
+    "A3F2": {
+      "79": 960
+    },
+    "A4F1": {
+      "72": 960
+    },
+    "A4F2": {
+      "81": 960
+    },
+    "familiar": {
+      "64": 480,
+      "71": 480
+    }
+  },
+  "oov_final": 0,
+  "pairs": 160,
+  "roles": [
+    "amber",
+    "blue",
+    "copper",
+    "green",
+    "alpha_rule",
+    "beta_rule",
+    "alpha_first",
+    "alpha_second",
+    "beta_first",
+    "beta_second"
+  ],
+  "source_graphs_sha256": "072f4e9c0b4e1fd0deddaba2f11c76590e98725e3a5ede807c8ae4335f193e29",
+  "tokenizer_preflight_sha256": "8f80224051c14e0ae1a78a50a60258b0e293c7cc9828bd9530901b3648425890"
+}

@@ -1,0 +1,62 @@
+{
+  "all_distinct_graphs": 2112,
+  "max_absolute_secondary_probability_difference": 2.384185791015625e-07,
+  "renderer_counts": {
+    "confirmation": {
+      "A1F1": 960,
+      "A1F2": 960,
+      "A2F1": 960,
+      "A2F2": 960,
+      "A3F1": 960,
+      "A3F2": 960,
+      "A4F1": 960,
+      "A4F2": 960,
+      "familiar": 960
+    },
+    "development-fit": {
+      "D1F1": 768,
+      "D1F2": 768,
+      "familiar": 768
+    },
+    "development-validation": {
+      "D1F1": 384,
+      "D1F2": 384,
+      "familiar": 384
+    }
+  },
+  "secondary_decision_mismatches": 0,
+  "secondary_raw_logit_records": {
+    "synthetic/100m/C/338151": 2880,
+    "synthetic/100m/C/439727": 2880,
+    "synthetic/100m/C/806951": 2880,
+    "synthetic/100m/C/891319": 2880,
+    "synthetic/100m/C/943994": 2880,
+    "synthetic/100m/C/945334": 2880,
+    "synthetic/25m/A/338151": 2880,
+    "synthetic/25m/A/439727": 2880,
+    "synthetic/25m/A/806951": 2880,
+    "synthetic/25m/A/891319": 2880,
+    "synthetic/25m/A/943994": 2880,
+    "synthetic/25m/A/945334": 2880,
+    "synthetic/25m/C/338151": 2880,
+    "synthetic/25m/C/439727": 2880,
+    "synthetic/25m/C/806951": 2880,
+    "synthetic/25m/C/891319": 2880,
+    "synthetic/25m/C/943994": 2880,
+    "synthetic/25m/C/945334": 2880
+  },
+  "worker_sources_verified": {
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "original_frozen_assay.py": "7bf559931f1a4790226d94d54f3a9e00aea2d34d0dd5a71013eee0b6ec9c3ee7",
+    "original_frozen_localize.py": "292c11558749994f8f4e6bb32b54272f71f892abda70945cffbe137d6e6693d7",
+    "original_frozen_render.py": "b183c4b67a4dd1301ae279c631bc2eae68d4ea771dc66a4ae41912d258926650",
+    "original_frozen_repair.py": "c8ea8c0a94b3dfe43aea6b703347e46afd69612b0978b8f891b2cfdbe91fabb8",
+    "original_frozen_run.py": "89723fa28de988d82a9e06314adeb107617f23259917ff8a238f2724879e9969",
+    "original_frozen_score.py": "d78c7e4282d185345dadec40f5118bebda641352dc3b94282b037d48b2f4da2b",
+    "original_frozen_selection.py": "4c97fbf28ae6fe2e6f194fc270de25a49a10a8235e96dc8e1c81b21428a34afe",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  }
+}

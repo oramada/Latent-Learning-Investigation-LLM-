@@ -1,0 +1,12 @@
+phase,unit,status,reason,disposition
+authoring,A1F2,revised,Original literal as outside the fixed vocabulary,Author supplied revised wording before rendering lock
+authoring,A2F2,revised,Original literal each outside the fixed vocabulary,Author supplied revised wording before rendering lock
+authoring,A3F2,revised,Original literal it outside the fixed vocabulary,Author supplied revised wording before rendering lock
+development-preliminary,input_only,replaced,Raw input feature hash space had higher dimensionality than the hidden comparator,Replayed development at identical feature width
+development,first four deployed calls,failed_preflight,Immutable digest guard rejected stale source snapshot,Retried on distinct Modal deployment before opening confirmation
+development,25m-E causal branch,failed_positive_control,Zero strict bidirectional switches at all tested sites,Closed branch without held-out edits
+development,100m-C causal branch,failed_positive_control,Zero strict bidirectional switches at all tested sites,Closed second-scale mechanism branch and retained behavioral replication
+confirmation,all seeds families and pairs,included,All locked graph hashes and behavioral scores verified,No confirmation exclusions
+confirmation,learned repair,missed_decision_criteria,Mean improvement below five points and one author negative beyond five points,Retained registered result
+confirmation fallback,first bundled image,failed_preflight,Source digest mismatch in supplemental extraction image,Rebuilt and verified all six model receipts
+confirmation fallback,closed-class hidden graph readers,limited_support,The development vocabulary lacked a beta second-slot target in every final configuration,Reported the locked diagnostic as pipeline-limited and kept the oracle and registered repair

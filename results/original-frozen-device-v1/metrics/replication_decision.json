@@ -1,0 +1,21 @@
+{
+  "all_author_deficits_positive": true,
+  "criterion_met": true,
+  "primary": {
+    "cohort": "25m/E",
+    "device": 0.20442708333333334,
+    "estimate": 0.9832031249999998,
+    "familiar": 1.0,
+    "families": 8,
+    "identical": 0.7127604166666667,
+    "motif_matched_shuffle": 0.01387890625,
+    "pair_high": 0.9859375,
+    "pair_low": 0.9803385416666666,
+    "pairs": 160,
+    "scope": "author_equal",
+    "seed_high": 0.9932411126256511,
+    "seed_low": 0.9731651373743486,
+    "seeds": 6,
+    "strict": 0.016796875
+  }
+}

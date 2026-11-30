@@ -1,0 +1,62 @@
+# Final execution order for the original frozen device models
+
+**Research question.** When rewording breaks execution on the same device, can the original model still represent the decisive ordered connection, and can changing access to that connection restore the model’s own behavior?
+
+**Scope.** Run one study with three outputs: replication across independent authors, a causal test inside the original model, and evaluation of one learned repair. Use the completed twin-world, learned-maze, ordered-trace, and corrected-remapping results as supporting evidence. Every new result should answer the question above.
+
+## 0. Identify the checkpoints and verify the scorer
+
+- Start from the [completed twin-world results](https://drive.google.com/file/d/1AriESvWQr77Z5cgGuTmKjZGfuxvyCzRo/view), code commit `6ede652e7a7f30aeea06ddc1bf1101a2a6a45456`. Use the archived original crossed-panel protocol at commit `4c96e62acaba8a099c7b551cc42e7f5b3ee7f095` to locate and verify the original checkpoint hashes. Historical ordered traces are arm **C**, faded traces **E**, and restatements **A**.
+- Primary cohort: the original **synthetic 25M E** checkpoints at seeds **338151, 439727, 806951, 891319, 943994, and 945334**. Secondary behavioral comparisons: **25M A and C** with the same seeds. Use **100M C** as the prespecified second-scale replication if the existing weights and intervention controls are available. Its original familiar-wording score was already known when selecting it. Record that selection.
+- Use the original tokenizer, FP32 five-digit scorer, tie handling, and checkpoint receipts. Reproduce the original 25M E and C scores on the pinned held-out wiring panel as an integrity check. The archived old scores were **100% → 0.68%** for E and **100% → 0.42%** for C. Reuse `research/final_crossed_modal.py` and `research/final_crossed_report.py` as implementation references. Keep the new worker, locks, and outputs separate from both archived releases.
+- The original tokenizer has a **fixed vocabulary** and raises on unknown tokens. Test this on development prompts before commissioning final descriptions. Give authors the allowed vocabulary, the supported prompt length, graph semantics, and the required answer cue. Distinguish fresh wording **within that vocabulary** from any separate open-vocabulary extension. Never silently drop, replace, or map unknown words. Log all failures and resolve incompatibilities before sealing the panel.
+
+## 1. Seal the independent-author evaluation
+
+1. Generate **160 fresh held-out-wiring pairs** using the original synthetic graph generator. Each pair changes one ordered connection, preserves the other graph fields, and changes the simulator’s correct output. Reserve separate development items and at least one independent development writing source. Audit both members against training, prior evaluation, and donor pools. Balance decisive port, source identity, motif, and output where feasible. Record the realized balance.
+2. Engage **four independent final authors**, each supplying **two independently written description families**. Give them the graph specification and alphabet, without model outputs, original template texts, or repair examples. Each family must express the same graph with both constituent devices and preserve the order of inputs to each operator. Check semantics independently of model predictions with a second annotator or an audited per-family parser. Resolve exclusions and revisions before scoring. Record author and family IDs and the complete coverage ledger.
+3. Evaluate **the same pairs under every new family** and one known familiar rendering. The familiar prompts provide the competence ceiling on these exact cases. Freeze the item IDs, all prompts, simulator outputs, canonical graph records, author assignments, endpoint definitions, and scoring hashes before inference. Keep the author panel out of intervention selection and repair tuning.
+4. Score strict exact-pair accuracy as primary. Both digits must be uniquely correct. Return single-device accuracy, identical-answer rate, and the motif-matched shuffle comparison as secondary. For each author, equally weight the two families. Report each family, each author, the author-equal mean, and a leave-one-author-out sensitivity analysis. Recompute familiar scores on the same pairs and checkpoint seeds.
+
+**Replication decision.** Call the failure replicated if the familiar-minus-reworded deficit is positive for each author, the equal-author estimate is at least five percentage points, and its paired 95% interval is above zero on the fixed panel. A single strong or weak author effect should be visible in the main table. Treat these four authors as the tested set and qualify any claim about broader language.
+
+## 2. Test the critical connection in the original model
+
+### 2.1 Recoverability on the same cases
+
+For each graph, query the identity of the source at the **specific ordered input changed in the matched pair**. Examine frozen representations at a small, preregistered set of semantically aligned locations. Consider the end of the decisive connection clause and a common pre-answer location. Annotate token spans by graph role and verify that each site is unambiguous under every renderer. Use the same readout and fit budget on familiar and reworded inputs.
+
+- Primary readout: small supervised classifier over frozen hidden states, trained on development graphs and wordings only. Compare with input-only and untrained-feature readouts at the same fitting budget and capacity, plus a frequency baseline. Keep a verified graph parser as a separately reported oracle reference. Use balanced source identities and a held-out label audit.
+- Score exact slot accuracy per item and both members correct per pair. Join recovery with the original forward answers on identical item IDs. Include counts for **correct wire with incorrect final answer**, and the converse. Use the full panel as primary and a predeclared baseline-failure stratum as secondary. Record raw readout probabilities and alternative-layer results from development.
+- Select one site and an intervention rule on development only. Use `research/second_round_wiring_probe.py`, `research/second_round_binding_probe.py`, and `research/latent_activation.py` as references. The old patcher assumes equal prompt lengths and indexes token positions within familiar renderings. Align sites by annotated semantic role and audit lengths separately for each new wording.
+
+### 2.2 Selective swap, restoration, and controls
+
+1. **Qualify on development.** Show that exchanging the connection information changes the original model’s own digit in the direction predicted by the simulator on familiar wording. Select a site and feature edit by its ability to manipulate the source identity, with the expected digit used for evaluation. Lock the site, method, magnitude, eligibility, and donors before confirmation. Avoid choosing the edit direction by optimizing the final digit logit on the final panel.
+2. **Run both directions on held-out pairs.** Build matched donors whose decisive connection differs and whose other fields are the same. A wrong-wire swap should steer toward the correct counterfactual output. Add back the true connection at the same site and test recovery of the factual output. Include within-wording controls and the familiar-to-reworded transfer. Also test a solver-verified foil query where the same connection edit should preserve the answer.
+3. **Match the controls.** Record unpatched output, identity sham, same-value donor, irrelevant-site or irrelevant-field donor, and norm- or width-matched feature controls as applicable. Verify the decoder-visible edit and report whether unrelated ports and output behavior change. Archive answer logits, not just top digits. Compare directional switch success to matched controls, with strict both-directions success as the main pair metric. Report overall and separately within the predeclared unpatched-failure stratum and any prespecified donor-competent subset.
+
+**Interpretation.** A selective bidirectional effect supports causal use at the tested site in the original model. An oracle graph fed through a new parser shows what information can enable behavior and is a separate control. If the development positive control fails, record the failed control and stop the corresponding patch branch. If the wire probe fails, the frozen state’s information content remains unresolved. In that case, measure exact graph extraction and execution after re-rendering the model-derived versus oracle graph to test a behavioral extraction bottleneck.
+
+## 3. Evaluate one repair against a strong matched baseline
+
+- Use development results to choose one repair and freeze it. For an extraction bottleneck, use a learned graph or slot canonicalizer whose output renders in the model’s verified familiar format. For a downstream access bottleneck, test one small learned alignment or adapter at the selected site. A deployed repair must derive its input from the prompt or frozen states. The simulator supplies evaluation labels and oracle controls.
+- Compare with the unmodified frozen model and a strong rewriting-to-familiar baseline. Match access to labeled examples, token inputs, allowed external tools, and applicable inference compute, and report any remaining differences. Include a simple deterministic baseline when the supported grammar makes it feasible. Report the verified graph oracle separately.
+- Prespecify the fit budget and the strongest comparator on development data. Use the final independent-author panel to evaluate the locked method. The comparison on the same sealed pairs should use **at least a five-point gain** in strict pair accuracy over the matched baseline as the practical target, with a paired 95% interval above zero. Prespecify a regression tolerance of **five percentage points** for familiar wording and each author. Report the weakest author’s result and all regression outcomes. The prior averaged improvement hid a large loss on one wording family.
+- Keep intervention and repair decisions locked before inspecting confirmation output. If using the same final panel for both, score both versions under one lock. A revised repair needs a new independent test panel.
+
+## Statistics and return package
+
+Use the exact simulator answers. Keep pair members, renderings, and controls aligned in analysis. Report paired training-seed intervals conditional on the fixed panel, pair-clustered uncertainty conditional on the authors, and equal-weighted author results. Show leave-one-author-out effects and the effective counts of authors, families, pairs, and checkpoints. Report point estimates and intervals for the **wording deficit**, the **selective intervention versus sham** contrast, and the **repair versus matched baseline** contrast. Treat thresholds as project decision criteria. Report inconclusive effects and fixed-panel uncertainty explicitly.
+
+Return these three tables with a one-page interpretation:
+
+| Table | Required contents |
+|---|---|
+| **Independent-author replication** | Familiar and new-wording strict accuracy, identical-answer rate, and paired estimates by author, family, and arm |
+| **Original-model localization** | Port recovery × forward correctness, per-site validation, both-direction swap and restoration, specificity and sham controls |
+| **Held-out repair** | Absolute scores, paired gain over matched baseline, worst-author and familiar-wording regressions, costs and label budgets |
+
+Also return the data manifests, author separation and tokenizer audits, protocol lock, scorer and worker diff, per-item predictions and logits, checkpoint and run receipts, statistical scripts, and compute ledger. Send the independent-author table first once scored. Complete the study by returning the other two tables or a precise failed-control record and its supported conclusion.
+
+**Submission decision.** An independent replication, a specific causal result in the original model, and a repair that generalizes make up the intended main-track result. A reproducible extraction failure with a successful learned repair supports a narrower paper. A fragile repair or an inconclusive intervention should be reported as such, and the registered result should close the study.
