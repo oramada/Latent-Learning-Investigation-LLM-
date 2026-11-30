@@ -1,0 +1,235 @@
+{
+  "analysis_sources": {
+    "final_crossed_modal.py": "99614b1de084dbd21731588b6c1efc8121c5b7d7d7098726d8d7dfe4d186313c",
+    "final_crossed_report.py": "65938a1537ac1a19a410a8768605452c173454c80a1380180214e6aa8d4d99e0",
+    "final_crossed_test.py": "d2a502559770ba98a0cf624d1aad16c49f59a0f6cfb1141efb71ce93d6a0b618"
+  },
+  "checkpoints": {
+    "authored-text/100m/A/338151": "de901c8168b8afc63ebfb4fb8fae16f51830b518f08905aaa99596796bb867d0",
+    "authored-text/100m/A/439727": "5b6f198d4f7567872da4a2e550b507796ffbe15ed85099923606051e293ed5cb",
+    "authored-text/100m/A/806951": "64a95208e89c56e01dd3fe45369885e73a0b680051e5e55241cc65a020e18c8e",
+    "authored-text/100m/A/891319": "7cd4a09aef340fd35393de17e3b3794bc1973cfad0780ab2ab3ba50b16559256",
+    "authored-text/100m/A/943994": "9825f15cca17f0439bbab2aa604bf877ff6372a8d682b573b6729856e97e3f87",
+    "authored-text/100m/A/945334": "8f0a565dea516e642ac150e246cdc800b6c0ab5d909c486a90c3d2cbf0596e16",
+    "authored-text/100m/E/338151": "d0a827abe25fb3822317e64e4d6a53187a1dacf4102a74997c558aec33413e13",
+    "authored-text/100m/E/439727": "61521a6d9683058798cdd7372642c244873344f32d12d7014064232ecf0c5d33",
+    "authored-text/100m/E/806951": "738c76f322f5fbae45d2ad90b8643583b087ab8c200e1dd83743224faa4ada60",
+    "authored-text/100m/E/891319": "d8cbc5f4f6389c5939b2d816478b6bffc9d9ecac56288d01e448970cee6a6bf8",
+    "authored-text/100m/E/943994": "5545e598f042b5ed491a8465357fd5cb86e02ae2371679cc1f31783f71d3112a",
+    "authored-text/100m/E/945334": "edf8054bcc148075d38c2980632707a2cc021cc3ca5f58b587e8069be0b3261e",
+    "authored-text/25m/A/338151": "75f0ae699e70a017bf4448279c885b20e44aef5cc29ba568134f2cae80874ed5",
+    "authored-text/25m/A/439727": "620c6e53d16edf399f696ba73eb2e237737214133d1ccd5c45021b5d3f7633f3",
+    "authored-text/25m/A/806951": "25644e7fb1db18c8d7bb895fa8fca8f9916955b07ebdc014e57403d03d396c3c",
+    "authored-text/25m/A/891319": "57ff9652d171153f3cb5a2f68c343253da97a9ef755c03ce406f7979e6807430",
+    "authored-text/25m/A/943994": "1d51d99ed36d0597fdb5de70de0209261f8bdc4ab2be26cacee71cf3e397e74a",
+    "authored-text/25m/A/945334": "6d18f2e98f56abbf86bac24d8232c846e6dfc2e7ffe811d091fcdfd9902473d7",
+    "authored-text/25m/E/338151": "7fb6890bbd2d27ad18c0d2c10181ebdd0ece7ee293dde3db4618fe2f27eae49c",
+    "authored-text/25m/E/439727": "e79bf99e2a0b2019808e52e7ec223bcae2f4753b2046eee101efcdbdc694ae39",
+    "authored-text/25m/E/806951": "1837d739932008706e4055e3e54253ce7d18cf7821868702c9f3d64eb902a9d9",
+    "authored-text/25m/E/891319": "c45ec56d35e4e6dfe6b709e3c91663ca8a66798510d370763978f51965698215",
+    "authored-text/25m/E/943994": "31c7f6e6e6fd94c6beec848f0193c661e51016ab5ec488ccacb2140a2b11bf55",
+    "authored-text/25m/E/945334": "9e99ab07025c5dc2f085cb23f53ee018d6b404eb625a6c1cfd58ba248db03cc3",
+    "synthetic/100m/A/338151": "7a494b9262f8456b27f0d88ce227de28b9fe17edb4d4e2b0a1a39885dc910cc5",
+    "synthetic/100m/A/439727": "951cab92bd292208af409822273523f15f6a3f7a151207089059bde842efba48",
+    "synthetic/100m/A/806951": "b3b51ab80fc7facda862020b94fc135785cee9e44742cdb7a3871f311f40751b",
+    "synthetic/100m/A/891319": "a217c3f9b00f53886111f7fbf859bb5908ef36330a92a2fd9be89cb084dbbe67",
+    "synthetic/100m/A/943994": "fc1b045c599a694cc3dfbf91d2941900a0a699ef2b2c505b80a0bc1f2f2d4df4",
+    "synthetic/100m/A/945334": "c65f990f9b618a0b96cbfeb89b07d6fca9ff62eae7ad977fce1a7d18604fe731",
+    "synthetic/100m/E/338151": "adc09ba24731038e7be6ccd51a4b3ee4ef4e1631c50cfe469bcb036ae2386c95",
+    "synthetic/100m/E/439727": "60c44496c842bbba97f78c16e50c6e8b9d7f43d821130d27ff195b025637a8f1",
+    "synthetic/100m/E/806951": "a75dda42801b213e62421b68234cf2739bd83dbf87f9546989d21595c196e5cf",
+    "synthetic/100m/E/891319": "815ea16f5e0be881bfa4d98ebcd264dc3bdf64ed2d5a2e0d22f3ec67b369aff7",
+    "synthetic/100m/E/943994": "061aa88413750420a31fe51a9a5ca59858d6bcb576c385e9f971b0593ad3afa1",
+    "synthetic/100m/E/945334": "3376c2a2424a3ba8f6fa00a99607def3ee93058617073835c5ed70e5c4d7ae5d",
+    "synthetic/25m/A/338151": "0359dbb133a11ce6e5cf91364f972b6f843a8727d110b39325dfeebbefc330e3",
+    "synthetic/25m/A/439727": "61acbaf14e2a9b880a70d05f90f80f9f806b583d3b904e1d23498b41ca6c4840",
+    "synthetic/25m/A/806951": "1ed9f592bb4410cd2791c398cc6c26f3fb9d991e68f29a191c672abc8ca82459",
+    "synthetic/25m/A/891319": "a4c1339b42a546e208b37d3ec222a89eed7045489e7a1b35464c09d44c9797c0",
+    "synthetic/25m/A/943994": "5c2cfb87df6e01ef4f05e8a7fec7c9e0d05c6eb6b687fdcc8d8e5348c0f144b9",
+    "synthetic/25m/A/945334": "a414895bb5715cee649c06c477fe8f69b48f810ab0e8a7fddab9136260ec0945",
+    "synthetic/25m/E/338151": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "synthetic/25m/E/439727": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "synthetic/25m/E/806951": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "synthetic/25m/E/891319": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "synthetic/25m/E/943994": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "synthetic/25m/E/945334": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e"
+  },
+  "contrast_1": "E minus A under familiar wording, averaging the two wiring strata equally",
+  "contrast_2": "(E minus A under unfamiliar wording) minus (E minus A under familiar wording), equally averaged over wiring",
+  "data_seed": 317209,
+  "endpoint": "strict rewiring pair accuracy, both five-way FP32 predictions correct, ties incorrect",
+  "interpretation": "uses previously analyzed checkpoints and existing template families; fresh devices, no new training or recipe selection",
+  "locked_at": "2026-11-30T01:53:05.827948+00:00",
+  "panels": {
+    "authored-text": {
+      "audited_renders": 2560,
+      "crossed_template_counts": {
+        "familiar/bench/inspection": 80,
+        "familiar/bench/service": 80,
+        "familiar/worksheet/inspection": 80,
+        "familiar/worksheet/service": 80,
+        "unfamiliar/bench/inspection": 80,
+        "unfamiliar/bench/service": 80,
+        "unfamiliar/worksheet/inspection": 80,
+        "unfamiliar/worksheet/service": 80
+      },
+      "effective_training_devices": 38922,
+      "excluded_prior_device_ids": 72294,
+      "file": "authored-text.jsonl",
+      "motif_counts": {
+        "ports:0,0,1,2": 10,
+        "ports:0,0,1,3": 10,
+        "ports:0,0,2,1": 10,
+        "ports:0,0,3,1": 10,
+        "ports:0,0,3,2": 40,
+        "ports:0,1,0,2": 10,
+        "ports:0,1,0,3": 40,
+        "ports:0,1,2,0": 10,
+        "ports:0,1,2,3": 10,
+        "ports:0,1,3,0": 10,
+        "ports:0,2,0,1": 40,
+        "ports:0,2,0,3": 40,
+        "ports:0,2,1,0": 10,
+        "ports:0,2,1,3": 10,
+        "ports:0,2,3,0": 10,
+        "ports:0,2,3,1": 40,
+        "ports:0,3,0,1": 10,
+        "ports:0,3,0,2": 10,
+        "ports:0,3,1,0": 10,
+        "ports:0,3,2,0": 10,
+        "ports:0,3,2,1": 10,
+        "ports:1,0,1,2": 10,
+        "ports:1,0,1,3": 10,
+        "ports:1,0,2,1": 40,
+        "ports:1,0,2,3": 10,
+        "ports:1,1,0,2": 10,
+        "ports:1,1,0,3": 10,
+        "ports:1,1,2,0": 10,
+        "ports:1,1,2,3": 10,
+        "ports:1,1,3,0": 10,
+        "ports:1,1,3,2": 10,
+        "ports:1,2,0,1": 40,
+        "ports:1,2,0,3": 10,
+        "ports:1,2,1,0": 10,
+        "ports:1,2,1,3": 10,
+        "ports:1,2,3,0": 10,
+        "ports:1,2,3,1": 10,
+        "ports:1,3,0,1": 40,
+        "ports:1,3,1,2": 10,
+        "ports:1,3,2,1": 10
+      },
+      "pairs_per_wiring_stratum": 320,
+      "rows": 640,
+      "sha256": "545705845996afc43803ebe900bbd31e7bb1a21f4efd0a57930f316fb6a8ab17"
+    },
+    "synthetic": {
+      "audited_renders": 2560,
+      "crossed_template_counts": {
+        "familiar/bench/inspection": 80,
+        "familiar/bench/service": 80,
+        "familiar/worksheet/inspection": 80,
+        "familiar/worksheet/service": 80,
+        "unfamiliar/bench/inspection": 80,
+        "unfamiliar/bench/service": 80,
+        "unfamiliar/worksheet/inspection": 80,
+        "unfamiliar/worksheet/service": 80
+      },
+      "effective_training_devices": 292112,
+      "excluded_prior_device_ids": 338202,
+      "file": "synthetic.jsonl",
+      "motif_counts": {
+        "ports:0,0,1": 20,
+        "ports:0,0,3": 20,
+        "ports:0,1,0": 20,
+        "ports:0,1,2": 20,
+        "ports:0,1,3": 20,
+        "ports:0,2,0": 80,
+        "ports:0,3,0": 20,
+        "ports:0,3,2": 20,
+        "ports:1,0,1": 20,
+        "ports:1,0,2": 20,
+        "ports:1,0,3": 20,
+        "ports:1,1,0": 80,
+        "ports:1,1,2": 80,
+        "ports:1,1,3": 20,
+        "ports:1,2,0": 20,
+        "ports:1,2,1": 80,
+        "ports:1,2,3": 20,
+        "ports:1,3,0": 20,
+        "ports:1,3,1": 20,
+        "ports:1,3,2": 20
+      },
+      "pairs_per_wiring_stratum": 320,
+      "rows": 640,
+      "sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17"
+    }
+  },
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "primary": "synthetic/25m",
+  "seeds": [
+    439727,
+    806951,
+    891319,
+    338151,
+    945334,
+    943994
+  ],
+  "sources": {
+    "authored-text": {
+      "development_archive_sha256": "c5898cd7cf0ccf6b9df5cb731be654a80497fd0fdb5d57f70d4fa1aa5f72251a",
+      "registered_archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "0c1d964ca3a9204a00ce30a48e7effcb15eaacafa627cad685f2cdf780ed36a7",
+          "sha256": "8eba029cfc5ee4c7598c5639d639a164df88610945cc15c428c9ea1e7346b159"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+          "sha256": "62fa1fb07ab5c3832e2d0cdf7e4b77c4ae2e2ee7b20e4bdd5054c6ea8e03e0e3"
+        }
+      }
+    },
+    "synthetic": {
+      "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+      "registered_archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "1f3003be38a92bfe5471063d9af87f31db46990a195249d62cd61dd974245769",
+          "sha256": "3020df1f6ef5205dcbc734e5c939dc278a4b033246541fc1f00c6d8309304e5c"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+          "sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70"
+        }
+      }
+    }
+  },
+  "uncertainty": "two-sided 95% paired training-seed t intervals, conditional on the locked devices; secondary strata and environment/scale descriptive",
+  "wiring_population": "equally weighted familiar and unfamiliar wiring strata, with fresh exact configurations in both"
+}
