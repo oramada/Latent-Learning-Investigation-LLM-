@@ -1,0 +1,235 @@
+{
+  "arms": [
+    "coherent_map",
+    "no_exposure",
+    "disrupted_map",
+    "passive_map",
+    "intrinsic_map",
+    "successor",
+    "episodic",
+    "early_known_goal",
+    "true_map"
+  ],
+  "batches": [
+    {
+      "family": "depth_first",
+      "phase": "development",
+      "seeds": [
+        149316,
+        151934,
+        782356,
+        617500
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "development",
+      "seeds": [
+        295035,
+        315140,
+        616369,
+        74517
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "depth_first",
+      "phase": "primary",
+      "seeds": [
+        41244,
+        504714,
+        323304,
+        722129,
+        827529,
+        384489,
+        836944,
+        68942
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "depth_first",
+      "phase": "primary",
+      "seeds": [
+        936257,
+        892966,
+        647867,
+        257277,
+        871111,
+        914755,
+        402031,
+        601791
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "depth_first",
+      "phase": "primary",
+      "seeds": [
+        923825,
+        122351,
+        617006,
+        901212,
+        623531,
+        591717,
+        763507,
+        660460
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "depth_first",
+      "phase": "primary",
+      "seeds": [
+        279828,
+        744427,
+        329198,
+        181612,
+        889039,
+        191187,
+        395651,
+        351381
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "replication",
+      "seeds": [
+        843743,
+        856121,
+        753908,
+        101908,
+        325697,
+        289545,
+        202034,
+        977075
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "replication",
+      "seeds": [
+        266952,
+        265343,
+        529684,
+        269555,
+        313645,
+        657010,
+        320392,
+        87846
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "replication",
+      "seeds": [
+        309338,
+        139327,
+        220579,
+        121984,
+        556114,
+        76257,
+        501643,
+        83150
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "replication",
+      "seeds": [
+        403475,
+        599118,
+        538284,
+        887720,
+        995509,
+        656163,
+        684152,
+        37258
+      ],
+      "task": "reach"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension",
+      "seeds": [
+        843743,
+        856121,
+        753908,
+        101908,
+        325697,
+        289545,
+        202034,
+        977075
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension",
+      "seeds": [
+        266952,
+        265343,
+        529684,
+        269555,
+        313645,
+        657010,
+        320392,
+        87846
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension",
+      "seeds": [
+        309338,
+        139327,
+        220579,
+        121984,
+        556114,
+        76257,
+        501643,
+        83150
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension",
+      "seeds": [
+        403475,
+        599118,
+        538284,
+        887720,
+        995509,
+        656163,
+        684152,
+        37258
+      ],
+      "task": "avoid_region"
+    }
+  ],
+  "feedback_steps": [
+    0,
+    24,
+    72,
+    144,
+    288
+  ],
+  "goal_randomization": "sealed late-goal candidate selection v1",
+  "locked_at": "2026-11-30T07:47:02.336782+00:00",
+  "primary": "coherent_map minus no_exposure on first pre-feedback reach-goal trajectory",
+  "sources": {
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "latent_maze.py": "fd27630459a8c7d6499b6b36d393763b5f44d10f08574986719c23ba8723ad9c",
+    "latent_maze_modal.py": "58cc613f5a6dc107ad5086739beadedc2f675fcc10775fe7234860be2376cd56"
+  },
+  "starts_per_maze": 4,
+  "structural_secondary": "coherent_map minus disrupted_map at identical exposure counts",
+  "uncertainty": "paired maze t intervals, averaging starts within maze, separate primary and replication families"
+}

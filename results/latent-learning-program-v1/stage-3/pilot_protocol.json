@@ -1,0 +1,52 @@
+{
+  "batch": 96,
+  "forward_development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "jobs": [
+    [
+      "coherent",
+      439727
+    ],
+    [
+      "coherent",
+      806951
+    ],
+    [
+      "disrupted",
+      439727
+    ],
+    [
+      "disrupted",
+      806951
+    ],
+    [
+      "remapped",
+      439727
+    ],
+    [
+      "remapped",
+      806951
+    ]
+  ],
+  "locked_at": "2026-11-30T07:46:46.540177+00:00",
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "phase": "development",
+  "primitive_per_step": 16,
+  "purpose": "Estimate matched optimizer throughput, observed forward competence and loss difficulty before new late-task inference.",
+  "rows_per_value": 4000,
+  "sources": {
+    "latent_exposure_submit.py": "73285ddd994ffeb40f0c340fa6ef70c567c7c6f9b06f7a5ded49b78f6a34c3fa",
+    "latent_exposure_train.py": "9c47e62a673ce5eebdc6f9811005fae9dac27edd3e1360cbd86c617e26773796",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "stage_2_final_lock_sha256": "62bc24ecad32efd388b8569ed4f8927ce1e170953667899597f42615f8f71caa",
+  "steps": 2500,
+  "training_archive_sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70",
+  "warmups": {
+    "439727": "d0708c57326d02b1f214cc2cb41328f38785581bcaa4ed367a13c52ed7152d8a",
+    "806951": "70a5a5e89c062e2a8d4b7d65297408066d384e223069d6824a93f01418add86a"
+  }
+}
