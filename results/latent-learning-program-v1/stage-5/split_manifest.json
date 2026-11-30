@@ -1,0 +1,21 @@
+{
+  "both_wordings": true,
+  "earlier_split_hashes": {
+    "exposure-panels-audited": "904b7de440de895d592ddabbe230ccccb0e63a1bffd74e97264b2a88a40cc895",
+    "panels": "828a8627171d0c6a90069f1e3f84dceab754602b83b5a17ca75a92a086d263b6"
+  },
+  "final_pairs": 480,
+  "fitting_pairs": 160,
+  "records": {
+    "discovery": {
+      "file": "discovery-panel.jsonl",
+      "rows": 160,
+      "sha256": "21920ef35935af582447b6618f0f9d6cb67df87d9368997ae6bf67d6fdaff44d"
+    },
+    "final": {
+      "file": "final-panel.jsonl",
+      "rows": 480,
+      "sha256": "027cc18b7677e3d3aba886c4b1b619a548099384960344d1738893e8a4745098"
+    }
+  }
+}

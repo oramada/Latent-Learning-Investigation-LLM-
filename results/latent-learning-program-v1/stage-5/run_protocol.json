@@ -1,0 +1,51 @@
+{
+  "checkpoints": {
+    "338151": "97e8c4da593c56a28283c0504c7be0f52832c1021a4bdc66128c9a6784998a4e",
+    "439727": "c3a78bec80186d4512082f6eb3bf1373b0ccac5d6d4ce754b901731a4d19d2eb",
+    "806951": "0a592530d00f13e0a7c94390bc577bede078d5a82d140db13737eb0cdd01bf0f",
+    "891319": "6844937e410b602d6fd11c06a503b85fec5a696491d0eaf181b2bbbc8d773a6c",
+    "943994": "bc92431ceb7a06871958ff1e94882539fdeca948402a988b5fc35d2f8b269150",
+    "945334": "affe688cf76955bccb50e1900545496e6d91c82a81c35c8591c9f39943d0902e"
+  },
+  "control": "Mate wiring or mate intermediate gives a matched-length incompatible context. Intermediate analysis separates cases where the two values differ.",
+  "interval": "95% paired t across six saved seeds conditional on shared cases and authored templates",
+  "locked_at": "2026-11-30T07:52:15.552306+00:00",
+  "panels": {
+    "discovery": {
+      "file": "discovery-panel.jsonl",
+      "rows": 160,
+      "sha256": "21920ef35935af582447b6618f0f9d6cb67df87d9368997ae6bf67d6fdaff44d"
+    },
+    "final": {
+      "file": "final-panel.jsonl",
+      "rows": 480,
+      "sha256": "027cc18b7677e3d3aba886c4b1b619a548099384960344d1738893e8a4745098"
+    }
+  },
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "primary": {
+    "conditions": [
+      "trained_canonical",
+      "trained_canonical_control"
+    ],
+    "metric": "strict pair accuracy",
+    "wiring": "unfamiliar",
+    "wording": "unfamiliar"
+  },
+  "probe": "Familiar-wording ridge penalty 0.1 on normalized final-token features; labels are the ordered changed leaf.",
+  "secondary": [
+    "canonical versus plain",
+    "intermediate control and plain",
+    "retrieval interaction",
+    "edge probes"
+  ],
+  "sources": {
+    "latent_diagnosis_modal.py": "85a4d33e135919e1c9c0854790cca51e26d780bf6e241772117b5242c0826ed5",
+    "latent_storage_data.py": "d96f6e162ea4b7170ecd1ed22cbeaa6138f991f232ecf059d0e5e786f3638f0b",
+    "latent_storage_modal.py": "ef3c62ea5c97653ce59208e3ba93f5668f4d7d4ac3aeb2103cd70866f208155d",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  }
+}
