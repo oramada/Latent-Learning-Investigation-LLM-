@@ -43,8 +43,8 @@ def lock_pilot():
         'sources':{name:file_hash(Path('research')/name) for name in SOURCES}})
 
 
-def submit(phase):
-    root=ROOT/phase
+def submit(phase, root=None, panels=None):
+    root=ROOT/phase if root is None else root
     file=root/'run_protocol.json'
     digest=file_hash(file)
     plan=json.loads(file.read_text())
@@ -52,7 +52,8 @@ def submit(phase):
     log=root/'run-ledger.json'
     ledger=json.loads(log.read_text()) if log.exists() else {}
     if not ledger:
-        panels=ASSETS/('panels' if phase=='readout-pilot' else 'exposure-panels-audited')
+        if panels is None:
+            panels=ASSETS/('panels' if phase=='readout-pilot' else 'exposure-panels-audited')
         for entry in plan['panels'].values():
             stage_file(panels/entry['file'],f'{remote}/{entry["file"]}',entry['sha256'])
         stage_file(file,f'{remote}/run_protocol.json',digest)

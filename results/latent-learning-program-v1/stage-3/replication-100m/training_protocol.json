@@ -1,0 +1,125 @@
+{
+  "batch": 96,
+  "budget_cases": 96,
+  "budget_groups": 32,
+  "control_scope": "A coherent remapped arm changes the learned convention, so native-goal contrast is descriptive. Disrupted targets also alter optimization difficulty.",
+  "development_paired_sd": 0.02357022603955158,
+  "development_readout_sha256": "d3f5aef8be549c5e7e758765f7ed6c253357bedff44b535d7fceff81d72afc24",
+  "forward_development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "jobs": [
+    [
+      "coherent",
+      338151
+    ],
+    [
+      "coherent",
+      891319
+    ],
+    [
+      "coherent",
+      943994
+    ],
+    [
+      "coherent",
+      945334
+    ],
+    [
+      "disrupted",
+      338151
+    ],
+    [
+      "disrupted",
+      891319
+    ],
+    [
+      "disrupted",
+      943994
+    ],
+    [
+      "disrupted",
+      945334
+    ],
+    [
+      "remapped",
+      338151
+    ],
+    [
+      "remapped",
+      891319
+    ],
+    [
+      "remapped",
+      943994
+    ],
+    [
+      "remapped",
+      945334
+    ]
+  ],
+  "locked_at": "2026-11-30T18:55:43.067348+00:00",
+  "nominal_four_seed_halfwidth": 0.03750022962892657,
+  "panel_manifest_sha256": "7b7406cc1bc79785e9273a317999474381206bede197b501e8ec456fe4fd9c55",
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "phase": "cross-scale replication",
+  "pilot_sha256": "309df3d3304b581c842b6f1bd3649874dbed0376f7ce41a58337e37e92bda8de",
+  "practical_margin": 0.05,
+  "precision_note": "Planning only. The two-seed pilot estimates variance imprecisely. Four independently initialized pairs remain available after excluding development runs.",
+  "primary": {
+    "comparison": [
+      "coherent",
+      "disrupted"
+    ],
+    "decision": "Paired interval excludes zero with at least a five point gain.",
+    "endpoint": "strict group accuracy",
+    "note": "Four scale-specific initializations share seed labels with 25M by design. Do not pool scales.",
+    "objective": "diagnosis",
+    "panel": "primary",
+    "uncertainty": "Paired Student t interval across independent training seeds, conditional on the fixed cases and template families.",
+    "wording": "familiar"
+  },
+  "primitive_per_step": 16,
+  "prior_25m_protocol_sha256": "1d9821baaa55d41537139c810d41683b994902a6dfe3e11d44ae55add2d7d2ea",
+  "prior_pilot_sha256": "78ee1d8f99848a82cdd3556033beec8b51564bc3fb09787c3ea83efd8cac5ac6",
+  "purpose": "Qualify shared source-binding and matched intermediate supervision after forward-only development was near chance.",
+  "rows_per_value": 20000,
+  "scale_millions": 100,
+  "secondary": {
+    "compound": "New source-value and wiring-change goal on separate held-out devices.",
+    "label_budgets": [
+      8,
+      32,
+      128,
+      256
+    ],
+    "wording": "Same test devices in unfamiliar wording."
+  },
+  "seeds": [
+    338151,
+    891319,
+    943994,
+    945334
+  ],
+  "sources": {
+    "latent_diagnosis_data.py": "a2c17fc793625d7e806e243ee10a6ad82c83a6ae523baf200089672832f0a22f",
+    "latent_exposure_confirmation.py": "9fd6ceecc1a3e5d5eb29ba68df2d5da018553964d0f7d0742a00ebe0d37420b1",
+    "latent_exposure_data.py": "a59681c082ba6fbdf8ff08f1a6dcc6cf3b2ea744221b9cbf33232c772f2e0844",
+    "latent_exposure_scale.py": "ea732d00d303abe3b7a6ddfcb5c43242df520a3e5774b8fd5b1c976c80223dd4",
+    "latent_exposure_submit_v2.py": "11185824d8935358188e66c9e3273839ea41de1a0c377c5e82c43b56a20d2a45",
+    "latent_exposure_train_v2.py": "74ba78239e03647ac08b4cace75d2149f8a0152956531d81882df8bfc4a51b75",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_prefix_control.py": "d9fb9945edb47e154884effa6fdb612aa8d133b05470ff510ae04e45e6bc9882",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "stage_2_final_lock_sha256": "62bc24ecad32efd388b8569ed4f8927ce1e170953667899597f42615f8f71caa",
+  "steps": 9000,
+  "training_archive_sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70",
+  "warmups": {
+    "338151": "5554621b45123508abea626ed851c83a5ede8dff9ba0c9b84110d822df12ddaf",
+    "891319": "38871455c093dece78c867efa017e46325d732f2c5f8cb4897ad9b776be05447",
+    "943994": "6979440c89d802d7ce6efda7ab9e7c78073f2e4b249139d211529ca75a0f1db5",
+    "945334": "654aec23e51f32d5cf6c9e49736ae83ab8c2fcecba6d24054877237234686ca3"
+  }
+}

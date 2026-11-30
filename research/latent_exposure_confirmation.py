@@ -62,16 +62,17 @@ def lock():
     write_json(OUT/'training_protocol.json',p)
 
 
-def train():
-    file=OUT/'training_protocol.json'
+def train(directory=OUT, app_name=APP, function_name="train"):
+    out=directory
+    file=out/'training_protocol.json'
     digest=file_hash(file)
     p=json.loads(file.read_text())
     remote=f'{REMOTE}/{digest[:16]}'
-    led=OUT/'run-ledger.json'
+    led=out/'run-ledger.json'
     ledger=json.loads(led.read_text()) if led.exists() else {}
     if not ledger:
         stage_file(file,f'{remote}/run_protocol.json',digest)
-    worker=modal.Function.from_name(APP,'train')
+    worker=modal.Function.from_name(app_name,function_name)
     for arm,seed in p['jobs']:
         key=f'{arm}-{seed}'
         if key not in ledger or ledger[key]['state']=='failed':
@@ -86,7 +87,7 @@ def train():
         receipt=modal.FunctionCall.from_id(ledger[key]['call_id']).get()
         if (receipt['key'],receipt['protocol_sha256'])!=(key,digest):
             raise ValueError('Unexpected confirmation training receipt')
-        retrieve(receipt,OUT/'runs'/key,f'{remote}/runs/{key}')
+        retrieve(receipt,out/'runs'/key,f'{remote}/runs/{key}')
         return receipt
     with ThreadPoolExecutor(max_workers=8) as pool:
         pending={pool.submit(receive,key):key for key,row in ledger.items() if row['state']=='dispatched'}
@@ -99,7 +100,7 @@ def train():
             write_json(led,ledger)
             print(key,ledger[key]['state'],ledger[key].get('error',''),flush=True)
     for seed in p['seeds']:
-        audits=[(OUT/'runs'/f'{arm}-{seed}'/'exposure_audit.json').read_bytes() for arm in ARMS]
+        audits=[(out/'runs'/f'{arm}-{seed}'/'exposure_audit.json').read_bytes() for arm in ARMS]
         if len(set(audits))!=1:
             raise ValueError(f'Matched exposure failed for {seed}')
 

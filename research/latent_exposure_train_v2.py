@@ -17,6 +17,7 @@ from .second_round_wiring_modal import immutable_image, volume
 APP='rse-latent-structural-exposure-v2'
 REMOTE='/latent-learning-program-v1/exposure-v2'
 app=modal.App(APP)
+scale_app=modal.App('rse-latent-exposure-scale-v1')
 image=immutable_image()
 
 
@@ -90,8 +91,7 @@ def body_rows(archive,tokenizer,seed,per_value):
     return prompts,alternatives,alternate_aux,audit
 
 
-@app.function(image=image,gpu='H100!',cpu=8,memory=24576,timeout=1800,max_containers=6,volumes={'/rse':volume})
-def train(protocol_hash,arm,seed):
+def train_checkpoint(protocol_hash,arm,seed):
     import torch
     from torch.nn import functional as F
 
@@ -118,7 +118,8 @@ def train(protocol_hash,arm,seed):
     if (out/'receipt.json').is_file():
         return json.loads((out/'receipt.json').read_text())
     parent=Path('/rse/second-round-execution-v1/confirmation')/p['parent_protocol_sha256'][:16]
-    warmup=parent/'warmup/synthetic/25m'/str(seed)/'model.pt'
+    scale=p.get('scale_millions',25)
+    warmup=parent/'warmup/synthetic'/f'{scale}m'/str(seed)/'model.pt'
     archive=parent/'inputs/synthetic/training.tar.gz'
     development=Path('/rse/second-round-execution-v1/wiring-revision/inputs/synthetic.tar.gz')
     if (file_hash(warmup)!=p['warmups'][str(seed)] or file_hash(archive)!=p['training_archive_sha256'] or
@@ -136,7 +137,7 @@ def train(protocol_hash,arm,seed):
     device=torch.device('cuda')
     torch.set_num_threads(2)
     torch.set_float32_matmul_precision('highest')
-    width,layers,heads=SCALES[25]
+    width,layers,heads=SCALES[scale]
     model_config={'vocabulary':len(tokenizer.vocabulary),'context':384,'width':width,'layers':layers,'heads':heads}
     settings=TrainConfig(seed=seed,batch=p['batch'],steps=p['steps'],warmup_steps=128,learning_rate=.00023)
     model,optimizer=initialize(ModelConfig(**model_config),settings,device)
@@ -196,3 +197,13 @@ def train(protocol_hash,arm,seed):
     write_json(out/'receipt.json',receipt)
     volume.commit()
     return receipt
+
+
+@app.function(image=image,gpu='H100!',cpu=8,memory=24576,timeout=1800,max_containers=6,volumes={'/rse':volume})
+def train(protocol_hash,arm,seed):
+    return train_checkpoint(protocol_hash,arm,seed)
+
+
+@scale_app.function(image=image,gpu='H100!',cpu=8,memory=24576,timeout=2400,max_containers=8,volumes={'/rse':volume})
+def train_at_scale(protocol_hash,arm,seed):
+    return train_checkpoint(protocol_hash,arm,seed)

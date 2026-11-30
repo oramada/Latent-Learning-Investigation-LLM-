@@ -1,0 +1,103 @@
+{
+  "earlier_panels": {
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-fit.jsonl": "ee164d390ac24251b76418c17a74154d7a4fc446af81a73cce377ef28a95b8c2",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-primary.jsonl": "e82574092072e31da54cf02e1e97804a17bcb82b0e7a4b1223be0e80117e1a02",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-replication.jsonl": "427c599762b6c0aac806123ce48f8c876c7ee4384f399138bb4a07de9097a29a",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/diagnosis-validation.jsonl": "79655b1ca95ed9f48da62c922be1dbf4a8b3d57d0a8278b01267413863dced71",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-fit.jsonl": "20bf957cf8265b8134e9c8f9845ec0338f96cda4c97a0db24fd4ff6aea1a182b",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-test.jsonl": "6c90d34e4bfaa1d6f8f63e3b300ad2c94235a13fc4c03bc69a2970f594695f11",
+    "artifacts/latent-learning-program-v1/exposure-panels-audited/intervention-validation.jsonl": "ef9de4a3e3c33096a0e40239ec415ff19635e0f23d03d18e70b02108610a1bce",
+    "artifacts/latent-learning-program-v1/panels/fit.jsonl": "f5470669c938db76dccbafcd7ed802934d44cf155f197ceb7f1e698381f8ace6",
+    "artifacts/latent-learning-program-v1/panels/pilot.jsonl": "4ba01bb82a8bcb6d127f93e623e3036764b3cf032e3fa8ae93e22a84e2516a05",
+    "artifacts/latent-learning-program-v1/panels/replication-familiar.jsonl": "8f7d851912b4a47c39b9ee4ed447b02e845c4f4f0033523f74c1273090a0536f",
+    "artifacts/latent-learning-program-v1/panels/replication-unfamiliar.jsonl": "20f2de033864d2eb3c2f042a40924771223a38d96ca1e5819d92c83f85283891",
+    "artifacts/latent-learning-program-v1/panels/test-familiar.jsonl": "ac3cd3de92798ae1ca959bcb6b2e0a37f3f538d939b697f3aaa1813b6c70feb7",
+    "artifacts/latent-learning-program-v1/panels/test-unfamiliar.jsonl": "0179348c47cfaa59432ddae0d59c3cfa0f9610eebdc9030cf36b970c65948ce5",
+    "artifacts/latent-learning-program-v1/panels/validation.jsonl": "78eb811af7e630f18e2f326374745bf943db50805fbfa42cc46111d8072bcbd2",
+    "results/final-crossed-test-v1/synthetic.jsonl": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17",
+    "results/latent-learning-program-v1/stage-5/activation/cases.json": "d799997a52e973ebeae53595d112e31079d4b66de344ed63f69ad8485c5598e6",
+    "results/latent-learning-program-v1/stage-5/discovery-panel.jsonl": "21920ef35935af582447b6618f0f9d6cb67df87d9368997ae6bf67d6fdaff44d",
+    "results/latent-learning-program-v1/stage-5/final-panel.jsonl": "027cc18b7677e3d3aba886c4b1b619a548099384960344d1738893e8a4745098"
+  },
+  "excluded_prior_configuration_count": 378270,
+  "records": {
+    "diagnosis-fit": {
+      "cases": 960,
+      "file": "diagnosis-fit.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,0,2": 92,
+        "ports:0,2,1": 79,
+        "ports:0,2,3": 69,
+        "ports:0,3,1": 80
+      },
+      "rows": 320,
+      "sha256": "b99ee9dab077f7a9cecf3fc0c801117eba84b1ac644017c796118600fb6d7c30"
+    },
+    "diagnosis-test": {
+      "cases": 960,
+      "file": "diagnosis-test.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,2,0": 78,
+        "ports:1,1,0": 96,
+        "ports:1,1,2": 73,
+        "ports:1,2,1": 73
+      },
+      "rows": 320,
+      "sha256": "c24ca943b62ed342f7a477248d6e4ab6c1337464dd146f4ea829ef30482a1764"
+    },
+    "diagnosis-validation": {
+      "cases": 240,
+      "file": "diagnosis-validation.jsonl",
+      "groups": 80,
+      "motifs": {
+        "ports:0,0,2": 19,
+        "ports:0,2,1": 25,
+        "ports:0,2,3": 19,
+        "ports:0,3,1": 17
+      },
+      "rows": 80,
+      "sha256": "ee504540d86357ca922001e28849ebc52a9b2d9a6d9e07fd0c3c6e05234d72cd"
+    },
+    "intervention-fit": {
+      "cases": 960,
+      "file": "intervention-fit.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,0,2": 75,
+        "ports:0,2,1": 82,
+        "ports:0,2,3": 90,
+        "ports:0,3,1": 73
+      },
+      "rows": 320,
+      "sha256": "f16fdc02a966bc55fbf5091643846062b1eb988fdb7dcf559fb9183175178270"
+    },
+    "intervention-test": {
+      "cases": 960,
+      "file": "intervention-test.jsonl",
+      "groups": 320,
+      "motifs": {
+        "ports:0,2,0": 81,
+        "ports:1,1,0": 84,
+        "ports:1,1,2": 83,
+        "ports:1,2,1": 72
+      },
+      "rows": 320,
+      "sha256": "d1eb348fb78ac8664c93c4478688897240d4f9e424830678524f65452d800a42"
+    },
+    "intervention-validation": {
+      "cases": 240,
+      "file": "intervention-validation.jsonl",
+      "groups": 80,
+      "motifs": {
+        "ports:0,0,2": 25,
+        "ports:0,2,1": 13,
+        "ports:0,2,3": 20,
+        "ports:0,3,1": 22
+      },
+      "rows": 80,
+      "sha256": "3c226dae474a179f4104f921d6855d7a3195837b4d7bfa886d32e915d8462a5f"
+    }
+  }
+}
