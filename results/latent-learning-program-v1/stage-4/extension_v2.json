@@ -1,0 +1,95 @@
+{
+  "arms": [
+    "coherent_map",
+    "no_exposure",
+    "disrupted_map",
+    "passive_map",
+    "intrinsic_map",
+    "successor",
+    "episodic",
+    "early_known_goal",
+    "true_map"
+  ],
+  "batches": [
+    {
+      "family": "frontier",
+      "phase": "extension-v2",
+      "seeds": [
+        843743,
+        856121,
+        753908,
+        101908,
+        325697,
+        289545,
+        202034,
+        977075
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension-v2",
+      "seeds": [
+        266952,
+        265343,
+        529684,
+        269555,
+        313645,
+        657010,
+        320392,
+        87846
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension-v2",
+      "seeds": [
+        309338,
+        139327,
+        220579,
+        121984,
+        556114,
+        76257,
+        501643,
+        83150
+      ],
+      "task": "avoid_region"
+    },
+    {
+      "family": "frontier",
+      "phase": "extension-v2",
+      "seeds": [
+        403475,
+        599118,
+        538284,
+        887720,
+        995509,
+        656163,
+        684152,
+        37258
+      ],
+      "task": "avoid_region"
+    }
+  ],
+  "deviation": "The first region-mask extension encountered an unreachable goal set. This extension resamples only masks with no eligible goal, using the original seeds and frozen pre-reward snapshots. The scored reach-goal cohorts retain their original protocol.",
+  "feedback_steps": [
+    0,
+    24,
+    72,
+    144,
+    288
+  ],
+  "goal_randomization": "sealed late-goal candidate selection v1",
+  "locked_at": "2026-11-30T07:50:03.114603+00:00",
+  "original_protocol_sha256": "0c4443ce1058660784ede0c84fb241302e5366bf3c2aec6bc3c6201946f1285a",
+  "primary": "coherent_map minus no_exposure on first pre-feedback reach-goal trajectory",
+  "sources": {
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "latent_maze.py": "5137114c05f827776a64db018b7a3c6c6987be10d273231d5821d82afbb4b558",
+    "latent_maze_modal.py": "4a59d1552091db492b80e1c197dbb8ef691b6e1f03e4ac09cde6bea286d7fc52"
+  },
+  "starts_per_maze": 4,
+  "structural_secondary": "coherent_map minus disrupted_map at identical exposure counts",
+  "uncertainty": "paired maze t intervals, averaging starts within maze, separate primary and replication families"
+}

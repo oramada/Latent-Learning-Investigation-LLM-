@@ -203,13 +203,16 @@ def evaluate(seed,family,plan):
     goal_rng=Random(f"{plan['goal_randomization']}/{seed}/{family}")
     goals={}
     for start in sorted(starts):
-        blocked=frozenset()
-        if plan['task']=='avoid_region':
-            blocked=frozenset(state for state in goal_rng.sample(list(world),8) if state not in starts)
-        eligible=[target for target in world if target not in starts and target not in blocked and
-                  (d:=distance(start,{target},world,blocked)) is not None and 4<=d<=HORIZON]
-        if not eligible:
-            raise ValueError('No eligible late goal')
+        for _ in range(64):
+            blocked=frozenset()
+            if plan['task']=='avoid_region':
+                blocked=frozenset(state for state in goal_rng.sample(list(world),8) if state not in starts)
+            eligible=[target for target in world if target not in starts and target not in blocked and
+                      (d:=distance(start,{target},world,blocked)) is not None and 4<=d<=HORIZON]
+            if eligible:
+                break
+        else:
+            raise ValueError('No eligible late goal after conditional region sampling')
         goals[start]=(goal_rng.choice(eligible),blocked)
     reveals={'event':1,'task':plan['task'],'goal_by_start':{s:[g,sorted(b)] for s,(g,b) in goals.items()},
              'snapshot_event_sha256':key(snapshot_event)}

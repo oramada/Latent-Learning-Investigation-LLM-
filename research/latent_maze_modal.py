@@ -60,7 +60,8 @@ def lock():
 
 
 def submit(phase):
-    plan=json.loads((ROOT/'maze_splits.json').read_text())
+    lock_name='extension_v2.json' if phase=='extension-v2' else 'maze_splits.json'
+    plan=json.loads((ROOT/lock_name).read_text())
     batches=[(str(i),batch) for i,batch in enumerate(plan['batches']) if batch['phase']==phase]
     worker=modal.Function.from_name(APP,'run')
     directory=ROOT/phase
@@ -89,7 +90,7 @@ def submit(phase):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('phase',choices=('lock','development','primary','replication','extension'))
+    p.add_argument('phase',choices=('lock','development','primary','replication','extension','extension-v2'))
     phase=p.parse_args().phase
     if phase=='lock':
         lock()
