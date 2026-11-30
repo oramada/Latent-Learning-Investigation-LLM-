@@ -1,0 +1,56 @@
+{
+  "analysis": "exploratory fixed-memory readout",
+  "budgets": [
+    0,
+    36,
+    72,
+    144,
+    288
+  ],
+  "endpoint": "Success and normalized loss gap versus a true-map agent using the same planner, horizon, starts, and goals.",
+  "files": {
+    "stage-4/extension-v2/batch-0.json": {
+      "file_sha256": "8621f26f0a4e88c13f8458917fb53042216aaa5762166427851dca2f950eb5b2",
+      "records_sha256": "1b6b4add874ebd07c47319d99c65bfbd7b5aca9164d9929a8940e68990cc9528"
+    },
+    "stage-4/extension-v2/batch-1.json": {
+      "file_sha256": "c6dd779de4bbbf1a1648e2996e6453e12967f81743fea9fe008480896bc697b4",
+      "records_sha256": "e663e4ca0ad96a7428956e3e0aabf6ee42347766d1f05e7315d61285e91a9cc4"
+    },
+    "stage-4/extension-v2/batch-2.json": {
+      "file_sha256": "62d710c12a5b2876896763cae73511f56594a308a3efd64fb31772ca8954745e",
+      "records_sha256": "988cc84321515094115850d499a537295b4830ea7fe834dde51d412d9a3981a9"
+    },
+    "stage-4/extension-v2/batch-3.json": {
+      "file_sha256": "dbf128995a034686ee6c48aca005b6871916822d513d36cd8ea62a6be8ee8e19",
+      "records_sha256": "d8ce3c53233e69eef58cc2a91ad71c1515b0779a4bb6c8844174c48c865ff810"
+    },
+    "stage-4/replication/batch-6.json": {
+      "file_sha256": "6d94df408c8df9ef568713e9cf0e794abbdd44bc59dc626dbc9d7fc99c4c678f",
+      "records_sha256": "b9b420b4a644f436e3b62e07ea1b3503fe2df82d4508c1d45bc2de363be5eff4"
+    },
+    "stage-4/replication/batch-7.json": {
+      "file_sha256": "9379a2c4cea779ce4069604c3fbb55f9e113c3ba3986db2eaeae244b03a134f5",
+      "records_sha256": "ed55b5de80f8c0f47e1134026fe085b9c416e1d4b44e3a2b4b69d2c4fd1d1aa1"
+    },
+    "stage-4/replication/batch-8.json": {
+      "file_sha256": "c4c37522bb353130e3c90fe1a15a3b314c3cc143ab8e07a9700142bcdbddf3be",
+      "records_sha256": "8261e61c663edeedb8b87813e6575fdac8b92fdcea4cd281bf8702ae6d25ad7f"
+    },
+    "stage-4/replication/batch-9.json": {
+      "file_sha256": "643a499bd441aeeb442de1f0f359b6224b39cf74c494d1f7e662349b189b174e",
+      "records_sha256": "2f5759da9eccd299e54f7d89459728ba93df70b4f94272c9fc9b64d5989826d6"
+    }
+  },
+  "locked_at": "2026-11-30T07:55:41.032368+00:00",
+  "representation": "First B chronological zero-reward transitions, chosen before reveal, with no goal-dependent compression.",
+  "sources": {
+    "latent_maze.py": "5137114c05f827776a64db018b7a3c6c6987be10d273231d5821d82afbb4b558",
+    "latent_maze_budget.py": "c02ff3555a1dfc1a7e53ad310e1f3505a5a418f77026301dcf7f1a1e0d83dce0"
+  },
+  "task_roles": {
+    "extension-v2": "avoid_region",
+    "replication": "reach"
+  },
+  "uncertainty": "Paired spread across independent mazes; both objectives share maze IDs and archived exposure."
+}
