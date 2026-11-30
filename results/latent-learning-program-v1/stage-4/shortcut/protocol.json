@@ -1,0 +1,50 @@
+{
+  "batches": {
+    "primary/batch-2.json": {
+      "archive_sha256": "7d0a005622ab0922ab016ba3a679970c5c61079137f474cbdb26dd69febab379",
+      "data_sha256": "c1b351f13f948b82545fdd17628b4c45fae92506bb6cc01c7f024afe1b1a1143"
+    },
+    "primary/batch-3.json": {
+      "archive_sha256": "844f98142e12fb4a0b8f9aef5a8e2dccf125f73146dd002a473c719b79a6a81c",
+      "data_sha256": "5068ed7857c1cbb5c3d53f573b4e5d242f7c88e9ab8a34e105c0e825fd27326a"
+    },
+    "primary/batch-4.json": {
+      "archive_sha256": "e5fedbb51569dd7f3f00b9e75886c38513614668e046e1276e188aaa7c7d9754",
+      "data_sha256": "cb61c45c758b47ad5b1bcf03fda7694aa659bbe2b93fb86a79663607f6cf8b20"
+    },
+    "primary/batch-5.json": {
+      "archive_sha256": "58627f03e7733a1c90de0d46d028f0f11d2655fdfcac6a62cd243c07dd83bba6",
+      "data_sha256": "4d3cec10bdaa5214c358ba8812829bc4736c6a6c9747f0110a031602477e473b"
+    },
+    "replication/batch-6.json": {
+      "archive_sha256": "6d94df408c8df9ef568713e9cf0e794abbdd44bc59dc626dbc9d7fc99c4c678f",
+      "data_sha256": "b9b420b4a644f436e3b62e07ea1b3503fe2df82d4508c1d45bc2de363be5eff4"
+    },
+    "replication/batch-7.json": {
+      "archive_sha256": "9379a2c4cea779ce4069604c3fbb55f9e113c3ba3986db2eaeae244b03a134f5",
+      "data_sha256": "ed55b5de80f8c0f47e1134026fe085b9c416e1d4b44e3a2b4b69d2c4fd1d1aa1"
+    },
+    "replication/batch-8.json": {
+      "archive_sha256": "c4c37522bb353130e3c90fe1a15a3b314c3cc143ab8e07a9700142bcdbddf3be",
+      "data_sha256": "8261e61c663edeedb8b87813e6575fdac8b92fdcea4cd281bf8702ae6d25ad7f"
+    },
+    "replication/batch-9.json": {
+      "archive_sha256": "643a499bd441aeeb442de1f0f359b6224b39cf74c494d1f7e662349b189b174e",
+      "data_sha256": "2f5759da9eccd299e54f7d89459728ba93df70b4f94272c9fc9b64d5989826d6"
+    }
+  },
+  "contrast": [
+    "open_announced",
+    "open_unannounced"
+  ],
+  "endpoint": "First-trajectory success and normalized regret, conditional on shortcut eligibility.",
+  "feedback_steps": 0,
+  "locked_at": "2026-11-30T07:52:50.726792+00:00",
+  "selection": "In an already frozen world, uniformly draw one originally closed bidirectional edge that shortens the true route by at least two steps, after goal and snapshot exist. Exclude starts without an eligible edge.",
+  "sources": {
+    "corpus.py": "4d22fd8118f273574004a1094c2c2426059b40439179872aed15c18032ae39e6",
+    "latent_maze.py": "5137114c05f827776a64db018b7a3c6c6987be10d273231d5821d82afbb4b558",
+    "latent_maze_shortcut.py": "52bc4da32395430479985cc1da2e1479e5b9e3cf21ce75d5965d2e87feec3872"
+  },
+  "uncertainty": "Paired maze t intervals within each family; no claims about cases where no useful edge exists."
+}
