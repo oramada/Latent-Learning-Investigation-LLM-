@@ -1,0 +1,13 @@
+{
+  "arm": "coherent",
+  "checkpoint_sha256": "248c205dbb3915fb8ac1b378368d76b1b77e733213a7f2f22dd6648204f0e7c0",
+  "model": {
+    "context": 384,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 113,
+    "width": 512
+  },
+  "seed": 806951,
+  "training_gpu_seconds": 92.513511589
+}

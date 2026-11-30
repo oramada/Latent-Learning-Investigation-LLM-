@@ -1,0 +1,72 @@
+[
+  {
+    "input_tokens": 1434168,
+    "loss": 1.6058369874954224,
+    "native_forward_accuracy": 0.19062499701976776,
+    "step": 250,
+    "training_world_forward_accuracy": 0.19062499701976776
+  },
+  {
+    "input_tokens": 2868511,
+    "loss": 1.6178394556045532,
+    "native_forward_accuracy": 0.20937499403953552,
+    "step": 500,
+    "training_world_forward_accuracy": 0.20937499403953552
+  },
+  {
+    "input_tokens": 4302525,
+    "loss": 1.6154537200927734,
+    "native_forward_accuracy": 0.20624999701976776,
+    "step": 750,
+    "training_world_forward_accuracy": 0.20624999701976776
+  },
+  {
+    "input_tokens": 5736875,
+    "loss": 1.6039239168167114,
+    "native_forward_accuracy": 0.21562500298023224,
+    "step": 1000,
+    "training_world_forward_accuracy": 0.21562500298023224
+  },
+  {
+    "input_tokens": 7172289,
+    "loss": 1.604453444480896,
+    "native_forward_accuracy": 0.18125000596046448,
+    "step": 1250,
+    "training_world_forward_accuracy": 0.18125000596046448
+  },
+  {
+    "input_tokens": 8605820,
+    "loss": 1.574655532836914,
+    "native_forward_accuracy": 0.2109375,
+    "step": 1500,
+    "training_world_forward_accuracy": 0.2109375
+  },
+  {
+    "input_tokens": 10039820,
+    "loss": 1.5509973764419556,
+    "native_forward_accuracy": 0.18906250596046448,
+    "step": 1750,
+    "training_world_forward_accuracy": 0.18906250596046448
+  },
+  {
+    "input_tokens": 11474471,
+    "loss": 1.5194190740585327,
+    "native_forward_accuracy": 0.20000000298023224,
+    "step": 2000,
+    "training_world_forward_accuracy": 0.20000000298023224
+  },
+  {
+    "input_tokens": 12908135,
+    "loss": 1.4093202352523804,
+    "native_forward_accuracy": 0.20624999701976776,
+    "step": 2250,
+    "training_world_forward_accuracy": 0.20624999701976776
+  },
+  {
+    "input_tokens": 14341876,
+    "loss": 1.3619171380996704,
+    "native_forward_accuracy": 0.19843749701976776,
+    "step": 2500,
+    "training_world_forward_accuracy": 0.19843749701976776
+  }
+]

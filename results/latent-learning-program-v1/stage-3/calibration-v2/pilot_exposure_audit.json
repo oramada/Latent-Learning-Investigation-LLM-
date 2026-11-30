@@ -1,0 +1,40 @@
+{
+  "439727": {
+    "auxiliary_value_targets": 4320000,
+    "candidate_record_count": 100000,
+    "disrupted_changed_targets": 79626,
+    "initialization_tensor_sha256": "98016ec3534262b7c756716e5ff522e53f6dfe1d8cecf47c4372cda47f4ee124",
+    "input_tokens": 51619366,
+    "loss_bearing_targets": 864000,
+    "observed_label_frequencies": {
+      "0": 20000,
+      "1": 20000,
+      "2": 20000,
+      "3": 20000,
+      "4": 20000
+    },
+    "optimizer_updates": 9000,
+    "primitive_targets": 144000,
+    "shared_document_ids_sha256": "2cd1065269f52b88d8040cfb49d0d34dba2eafe576bc3c7a15693c9fe8b066d3",
+    "within_stratum_marginals_matched": true
+  },
+  "806951": {
+    "auxiliary_value_targets": 4320000,
+    "candidate_record_count": 100000,
+    "disrupted_changed_targets": 79661,
+    "initialization_tensor_sha256": "aa12c48b4ffc47a1d49e640845282cfaa5872a92e930d00625785277f5492142",
+    "input_tokens": 51638987,
+    "loss_bearing_targets": 864000,
+    "observed_label_frequencies": {
+      "0": 20000,
+      "1": 20000,
+      "2": 20000,
+      "3": 20000,
+      "4": 20000
+    },
+    "optimizer_updates": 9000,
+    "primitive_targets": 144000,
+    "shared_document_ids_sha256": "3274a909c56cca43bff36ab6c2ce2a222f416347c228f51de927addb84602eab",
+    "within_stratum_marginals_matched": true
+  }
+}

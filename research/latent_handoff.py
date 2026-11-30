@@ -2,10 +2,13 @@
 
 import argparse
 import csv
+from hashlib import sha256
 from datetime import datetime,timezone
 from io import StringIO
 import json
 from pathlib import Path
+from posixpath import relpath
+import re
 import subprocess
 from zipfile import ZIP_DEFLATED,ZipFile,ZipInfo
 
@@ -143,27 +146,51 @@ def source_files(stages):
         yield path,Path('reproduction/code/research')/path.name
 
 
+def formatted_document(path,destination,destinations):
+    document=path.read_text()
+    if path.name=='COMPUTE-ORDER.md' or not path.resolve().is_relative_to(ROOT.resolve()):
+        return document
+
+    def relocate(link):
+        source=link[1]
+        if source.startswith(('https:','http:','mailto:','#','/')):
+            return link[0]
+        name,marker,anchor=source.partition('#')
+        target=destinations.get((path.parent/name).resolve())
+        return ']('+relpath(target,destination.parent)+marker+anchor+')' if target else link[0]
+
+    return re.sub(r'\]\(([^()\s]+)\)',relocate,document)
+
+
 def pack(stages,output,summary):
     sources=list(source_files(stages))
+    destinations={path.resolve():name for path,name in sources}
+    documents={str(name):formatted_document(path,name,destinations) for path,name in sources if path.suffix=='.md'}
+
     manifest={'experiment_id':'latent-learning-program-v1','stages':stages,'created_at':datetime.now(timezone.utc).isoformat(),
               'repository_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
               'verbatim_order_sha256':file_hash(ROOT/'COMPUTE-ORDER.md'),
               'details':'Task-level protocols enumerate paired seeds, split hashes, trained checkpoint hashes, budgets and scoring.',
               'files':{str(name):{'sha256':file_hash(path),'bytes':path.stat().st_size} for path,name in sources}}
-    text={'manifest.json':json.dumps(manifest,indent=2)+'\n','protocol.md':(ROOT/'protocol.md').read_text(),
-          'run_summary.md':summary.read_text(),'metrics/primary_contrasts.csv':csv_text(contrasts(stages)),
+    text={'protocol.md':formatted_document(ROOT/'protocol.md',Path('protocol.md'),destinations),
+          'run_summary.md':formatted_document(summary,Path('run_summary.md'),destinations),'metrics/primary_contrasts.csv':csv_text(contrasts(stages)),
           'metrics/exclusions_and_failures.csv':csv_text(failures(stages))}
     table=[]
     for path,name in sources:
         if any(fragment in path.name for fragment in ('by_seed','per_seed','per_maze','metrics_by_docket')):
             table.append({'file':name,'stage_folder':path.parent.name})
     text['metrics/per_seed_or_cluster.csv']=csv_text(table)
+    for name,content in (documents|text).items():
+        encoded=content.encode()
+        manifest['files'][name]={'sha256':sha256(encoded).hexdigest(),'bytes':len(encoded)}
+    text['manifest.json']=json.dumps(manifest,indent=2)+'\n'
     output.parent.mkdir(parents=True,exist_ok=True)
     temporary=output.with_suffix('.tmp')
     with ZipFile(temporary,'w',compression=ZIP_DEFLATED,compresslevel=5) as archive:
         for path,name in sources:
-            archive.write(path,name)
-        for name,content in text.items():
+            if str(name) not in documents:
+                archive.write(path,name)
+        for name,content in (documents|text).items():
             entry=ZipInfo(name)
             entry.external_attr=0o100444<<16
             archive.writestr(entry,content,compress_type=ZIP_DEFLATED)

@@ -1,0 +1,13 @@
+{
+  "arm": "disrupted",
+  "checkpoint_sha256": "21cf47995c7301638718e8cdbed58b56daef72bf5e7c934f5a9cb5d82b9a5eb6",
+  "model": {
+    "context": 384,
+    "heads": 8,
+    "layers": 8,
+    "vocabulary": 113,
+    "width": 512
+  },
+  "seed": 338151,
+  "training_gpu_seconds": 84.04311519200002
+}

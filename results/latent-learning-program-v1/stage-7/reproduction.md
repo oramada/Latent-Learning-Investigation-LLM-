@@ -12,6 +12,8 @@ uv run --no-project --python 3.12 --with pyarrow==19.0.1 --with scipy python -m 
 uv run --no-project --python 3.12 --with scipy python -m research.latent_followup_report activation
 uv run --no-project --python 3.12 --with scipy python -m research.latent_followup_report shortcut
 uv run --no-project --python 3.12 --with scipy python -m research.latent_followup_report budget
+uv run --no-project --python 3.12 --with pyarrow==19.0.1 --with scipy python -m research.latent_exposure_motifs
+uv run --no-project --python 3.12 --with pyarrow==19.0.1 python -m research.latent_maze_sensitivity
 uv run --no-project --python 3.12 --with numpy --with matplotlib python -m research.latent_docket_report
 ```
 

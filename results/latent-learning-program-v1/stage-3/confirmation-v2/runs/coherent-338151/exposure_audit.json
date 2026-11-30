@@ -1,0 +1,19 @@
+{
+  "auxiliary_value_targets": 4320000,
+  "candidate_record_count": 100000,
+  "disrupted_changed_targets": 79594,
+  "initialization_tensor_sha256": "f708e4389d2aa70be35bdba783af8bab3e2d78a62df8c302886199eebcce3367",
+  "input_tokens": 51632421,
+  "loss_bearing_targets": 864000,
+  "observed_label_frequencies": {
+    "0": 20000,
+    "1": 20000,
+    "2": 20000,
+    "3": 20000,
+    "4": 20000
+  },
+  "optimizer_updates": 9000,
+  "primitive_targets": 144000,
+  "shared_document_ids_sha256": "ab7bd83c0c8f7f11b0d1446334a7d8c148cfef1cb4d4ff56f5b34a9d7fbba45f",
+  "within_stratum_marginals_matched": true
+}
