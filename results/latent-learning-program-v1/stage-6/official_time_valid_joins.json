@@ -38,6 +38,7 @@
       "eligible_final_documents": [
         "AMS-FGIS-20-0001-0004"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2021-04-01",
       "pipeline_comment_count": 2,
       "posted": "2021-03-02",
@@ -73,6 +74,7 @@
       "eligible_final_documents": [
         "AMS-FTPP-21-0015-0008"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 3,
       "official_cutoff": "2022-06-06",
       "pipeline_comment_count": 6,
       "posted": "2022-05-05",
@@ -108,6 +110,7 @@
       "eligible_final_documents": [
         "AMS-LP-18-0095-0006"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 1,
       "official_cutoff": "2019-05-24",
       "pipeline_comment_count": 4,
       "posted": "2019-03-25",
@@ -142,6 +145,7 @@
       "eligible_final_documents": [
         "AMS-LP-19-0113-0007"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2020-06-08",
       "pipeline_comment_count": 5,
       "posted": "2020-05-07",
@@ -165,6 +169,7 @@
       "eligible_final_documents": [
         "AMS-LP-20-0085-0013"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2021-06-14",
       "pipeline_comment_count": 11,
       "posted": "2021-04-15",
@@ -199,6 +204,7 @@
       "eligible_final_documents": [
         "AMS-LP-22-0032-0005"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2022-08-19",
       "pipeline_comment_count": 3,
       "posted": "2022-07-20",
@@ -253,10 +259,11 @@
       },
       "cutoff_document": "2020-14581",
       "docket_id": "AMS-NOP-17-0065",
-      "eligible_claims": 3595,
+      "eligible_claims": 3575,
       "eligible_final_documents": [
         "AMS-NOP-17-0065-1535"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 131,
       "official_cutoff": "2020-10-05",
       "pipeline_comment_count": 1525,
       "posted": "2020-08-05",
@@ -265,7 +272,7 @@
       "proposed_fr": "2020-14581",
       "provisional_cutoff": "2020-10-06",
       "units_with_a_link": 63,
-      "verified_candidate_response_links": 41
+      "verified_candidate_response_links": 40
     },
     {
       "agency": "ams",
@@ -292,6 +299,7 @@
       "eligible_final_documents": [
         "AMS-NOP-18-0051-0015"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 6,
       "official_cutoff": "2019-04-16",
       "pipeline_comment_count": 13,
       "posted": "2019-02-15",
@@ -316,6 +324,7 @@
       "eligible_final_documents": [
         "AMS-NOP-19-0023-0046"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 34,
       "official_cutoff": "2019-12-17",
       "pipeline_comment_count": 44,
       "posted": "2019-10-18",
@@ -340,6 +349,7 @@
       "eligible_final_documents": [
         "AMS-NOP-19-0053-0022"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 11,
       "official_cutoff": "2020-08-07",
       "pipeline_comment_count": 20,
       "posted": "2020-06-08",
@@ -364,6 +374,7 @@
       "eligible_final_documents": [
         "AMS-NOP-19-0102-0008"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 3,
       "official_cutoff": "2021-05-24",
       "pipeline_comment_count": 6,
       "posted": "2021-03-25",
@@ -388,6 +399,7 @@
       "eligible_final_documents": [
         "AMS-NOP-19-0106-0062"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 7,
       "official_cutoff": "2021-10-25",
       "pipeline_comment_count": 60,
       "posted": "2021-08-24",
@@ -423,6 +435,7 @@
       "eligible_final_documents": [
         "AMS-NOP-21-0060-0047"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 4,
       "official_cutoff": "2022-04-04",
       "pipeline_comment_count": 45,
       "posted": "2022-02-01",
@@ -567,6 +580,7 @@
       "eligible_final_documents": [
         "AMS-SC-18-0009-0010"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2019-03-13",
       "pipeline_comment_count": 8,
       "posted": "2019-02-11",
@@ -635,6 +649,7 @@
       "eligible_final_documents": [
         "AMS-SC-18-0062-0006"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 3,
       "official_cutoff": "2020-04-20",
       "pipeline_comment_count": 4,
       "posted": "2020-02-19",
@@ -658,6 +673,7 @@
       "eligible_final_documents": [
         "AMS-SC-18-0072-0007"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2019-05-13",
       "pipeline_comment_count": 5,
       "posted": "2019-04-12",
@@ -682,6 +698,7 @@
       "eligible_final_documents": [
         "AMS-SC-18-0075-0007"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 1,
       "official_cutoff": "2019-05-16",
       "pipeline_comment_count": 6,
       "posted": "2019-04-16",
@@ -716,6 +733,7 @@
       "eligible_final_documents": [
         "AMS-SC-19-0026-0003"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2019-07-01",
       "pipeline_comment_count": 1,
       "posted": "2019-05-30",
@@ -750,6 +768,7 @@
       "eligible_final_documents": [
         "AMS-SC-19-0073-0006"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2020-01-02",
       "pipeline_comment_count": 4,
       "posted": "2019-12-02",
@@ -786,6 +805,7 @@
       "eligible_final_documents": [
         "AMS-SC-19-0109-0013"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 4,
       "official_cutoff": "2020-05-27",
       "pipeline_comment_count": 11,
       "posted": "2020-04-27",
@@ -810,6 +830,7 @@
       "eligible_final_documents": [
         "AMS-SC-20-0013-0056"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 5,
       "official_cutoff": "2020-11-23",
       "pipeline_comment_count": 54,
       "posted": "2020-09-22",
@@ -833,6 +854,7 @@
       "eligible_final_documents": [
         "AMS-SC-20-0014-0031"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2020-10-13",
       "pipeline_comment_count": 29,
       "posted": "2020-08-13",
@@ -878,6 +900,7 @@
       "eligible_final_documents": [
         "AMS-SC-21-0098-0005"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 3,
       "exclusion": "no joined cutoff-valid claims or proposed provisions",
       "official_cutoff": "2022-08-16",
       "pipeline_comment_count": 3,
@@ -991,6 +1014,7 @@
       "eligible_final_documents": [
         "AMS-ST-19-0004-0008"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 2,
       "official_cutoff": "2019-09-10",
       "pipeline_comment_count": 6,
       "posted": "2019-07-12",
@@ -1014,6 +1038,7 @@
       "eligible_final_documents": [
         "AMS-ST-19-0039-0011"
       ],
+      "excluded_mixed_or_unknown_date_clusters": 0,
       "official_cutoff": "2020-03-27",
       "pipeline_comment_count": 8,
       "posted": "2020-01-27",

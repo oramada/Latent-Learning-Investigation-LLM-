@@ -16,7 +16,7 @@ from .corpus import file_hash,write_json
 from .lexicon import lexemes
 from .second_round_wiring_modal import immutable_image,volume
 
-APP='rse-latent-docket-menu-cpu-v1'
+APP='rse-latent-docket-menu-cutoff-v2'
 MODEL='sentence-transformers/all-MiniLM-L6-v2'
 MODEL_REVISION='1110a243fdf4706b3f48f1d95db1a4f5529b4d41'
 OUT=Path('results/latent-learning-program-v1/stage-6')
@@ -72,6 +72,8 @@ def lock():
         'locked_at':datetime.now(timezone.utc).isoformat(),'phase':'single-agency feasibility',
         'device':'Modal CPU, equivalent scoring after L4 capacity wait',
         'original_l4_lock_sha256':file_hash(OUT/'selector_protocol_l4.json'),
+        'superseded_cpu_lock_sha256':file_hash(OUT/'selector_protocol_before_campaign_cutoff_audit.json'),
+        'campaign_cutoff':'Retain only observed clusters with every member cutoff-valid. Recompute frequency from those member IDs and exclude unknown member dates.',
         'budget_tokens':BUDGET,'tokenizer':'research.lexicon.lexemes, whole claim records, ceiling applies to text only',
         'label_budget_provisions':LABEL_BUDGET,
         'primary':'Docket-macro Brier difference for coverage versus frequency on modified versus survived aligned provisions.',

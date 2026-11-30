@@ -115,8 +115,12 @@ def audit(root, output, audited_cutoffs=None):
                 reason='eligible'
                 eligible[c['document_id']]=c
             comment_counts[reason]+=1
+        members=defaultdict(set)
+        for r in clusters[name]:
+            members[r['cluster_key']].add(r['document_id'])
+        clean={key for key,docs in members.items() if docs and docs.issubset(eligible)}
         representatives={r['cluster_key']:r for r in clusters[name] if r['is_representative']
-                         and r['document_id'] in eligible}
+                         and r['document_id'] in eligible and r['cluster_key'] in clean}
         inventory={r['claim_key']:r for r in claims[name] if r['document_id'] in eligible
                    and r['cluster_key'] in representatives and r['is_cluster_representative']
                    and r['document_id']==representatives[r['cluster_key']]['document_id'] and r['claim_text']}
@@ -129,7 +133,7 @@ def audit(root, output, audited_cutoffs=None):
         response_claims=defaultdict(set)
         for link in rk[name]:
             claim=inventory.get(link['claim_key'])
-            if claim and link['response_key'] in response and link['document_id'] in eligible:
+            if claim and link['response_key'] in response and link['document_id'] in members[claim['cluster_key']]:
                 response_claims[link['claim_key']].add(link['response_key'])
         outcome={}
         for key, options in index(fk[name],'proposed_unit_id').items():
@@ -142,6 +146,7 @@ def audit(root, output, audited_cutoffs=None):
                 'claim_keys':sorted(claim_links[u['unit_id']]),'outcome':outcome.get(u['unit_id'])}
                for u in proposed[name] if u['document_id']==proposal['document_id'] and u['obligation_text']]
         report.update(comment_counts=dict(comment_counts), eligible_claims=len(inventory),
+                      excluded_mixed_or_unknown_date_clusters=len(members)-len(clean),
                       verified_candidate_response_links=len(response_claims), aligned_units=len(outcome),
                       units_with_a_link=sum(bool(u['claim_keys']) for u in units),
                       eligible_final_documents=sorted(final_docs),
@@ -151,7 +156,7 @@ def audit(root, output, audited_cutoffs=None):
             continue
         bundle.append({'docket_id':name,'agency':docket['agency'],'cutoff':cutoff.isoformat(),'proposal':proposal,
             'claims':[{'claim_id':key,'document_id':r['document_id'],'cluster_key':r['cluster_key'],
-                       'cluster_size':representatives[r['cluster_key']]['cluster_size'],
+                       'cluster_size':len(members[r['cluster_key']]),
                        'posted':str(eligible[r['document_id']]['posted_date']),
                        'received':str(eligible[r['document_id']]['received_date']),'text':r['claim_text']}
                       for key,r in sorted(inventory.items())],

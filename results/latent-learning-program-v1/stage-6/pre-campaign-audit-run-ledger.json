@@ -1,0 +1,5 @@
+{
+  "call_id": "fc-01M8NQAYYGYF4S9GR31WRB0QGR",
+  "state": "cancelled-before-review",
+  "reason": "Published full-partition cluster counts could include later comments. Rebuild with closed, fully cutoff-valid observed clusters. No endpoint results were reviewed."
+}

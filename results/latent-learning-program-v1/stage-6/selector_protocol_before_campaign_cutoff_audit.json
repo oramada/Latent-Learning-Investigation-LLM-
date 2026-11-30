@@ -1,0 +1,27 @@
+{
+  "budget_tokens": 256,
+  "comparison": "Random, frequency, semantic, diversity/coverage, fitted goal-agnostic link coverage. Full context and proposal-only references. Goal-aware selector trained for final-provision change only and reported separately.",
+  "device": "Modal CPU, equivalent scoring after L4 capacity wait",
+  "fold_roles": "Test i, validation (i+1)%4, and train the remaining two folds. Specific training labels shared across readouts. Report cross-validated estimates as feasibility.",
+  "input_sha256": "4b2b3ef32d790188c6e1c55456418f10d5858afa14d0346cbe3addbfc8f63d01",
+  "label_budget_provisions": 96,
+  "locked_at": "2026-11-30T07:56:54.304887+00:00",
+  "minimum_interpretation": "Provision forecasts and observed positive link retrieval in this scoped cohort. Response labels lack verified negatives. Agency-held-out and prospective inference require another scoped dataset.",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "original_l4_lock_sha256": "63ca9c158e431d620ad5290bb3c15129d41e7f04978128f3fbdcae7869a1147c",
+  "outcomes": "Modified and survived aligned final provisions. Removed, missing, ambiguous and unaligned units do not enter binary scoring.",
+  "phase": "single-agency feasibility",
+  "primary": "Docket-macro Brier difference for coverage versus frequency on modified versus survived aligned provisions.",
+  "readout": "L2 logistic, C=.2, same 96 fitting labels where available. Platt scaling from disjoint validation dockets when both labels are available.",
+  "secondary": "Observed linked response claim retrieval. Only documented positive link candidates enter the denominator. Unmatched claims remain unknown.",
+  "source_provenance": "Pinned DOCKET machine-extracted claims, matching, and alignments. Official Federal Register dates, cutoff-valid posted and received comments. Link accuracy is audited separately.",
+  "sources": {
+    "latent_docket_inventory.py": "aa7ac6db22753b0386c90ee7109b0a02b51f5cd69f72b70877229e1ceddb0ef9",
+    "latent_docket_menu.py": "5c06044f8a0300f8211b6a1837fb32bc0976759f034a539ca9cbbd9c5bb43045",
+    "lexicon.py": "2787d41c0dfe452f523db749d301ce0e897a37fa3317ea14d0b6bfbeb675587d"
+  },
+  "splits_sha256": "8e07a2643c88d8ffe9bd2ddc4d933dd940c43da807f085db4608c80027d4d7f6",
+  "tokenizer": "research.lexicon.lexemes, whole claim records, ceiling applies to text only",
+  "unit_grouping": "Whole dockets, grouped by shared RIN, normalized proposal title, and identical normalized campaign claim strings of at least 40 lexical tokens."
+}
