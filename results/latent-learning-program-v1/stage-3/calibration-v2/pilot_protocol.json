@@ -1,0 +1,54 @@
+{
+  "batch": 96,
+  "forward_development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+  "jobs": [
+    [
+      "coherent",
+      439727
+    ],
+    [
+      "coherent",
+      806951
+    ],
+    [
+      "disrupted",
+      439727
+    ],
+    [
+      "disrupted",
+      806951
+    ],
+    [
+      "remapped",
+      439727
+    ],
+    [
+      "remapped",
+      806951
+    ]
+  ],
+  "locked_at": "2026-11-30T07:49:56.752751+00:00",
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "phase": "development",
+  "primitive_per_step": 16,
+  "prior_pilot_sha256": "78ee1d8f99848a82cdd3556033beec8b51564bc3fb09787c3ea83efd8cac5ac6",
+  "purpose": "Qualify shared source-binding and matched intermediate supervision after forward-only development was near chance.",
+  "rows_per_value": 20000,
+  "sources": {
+    "latent_exposure_submit_v2.py": "11185824d8935358188e66c9e3273839ea41de1a0c377c5e82c43b56a20d2a45",
+    "latent_exposure_train_v2.py": "c185243e31395bc81b7e3281ff7239e08a164c7c3212465cb2e6b3164cd3bc0c",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_prefix_control.py": "d9fb9945edb47e154884effa6fdb612aa8d133b05470ff510ae04e45e6bc9882",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5",
+    "train.py": "d649ffaabf1effad78bcc748ec44bda946fda3325b2ecd754c7289d55f989c0e"
+  },
+  "stage_2_final_lock_sha256": "62bc24ecad32efd388b8569ed4f8927ce1e170953667899597f42615f8f71caa",
+  "steps": 9000,
+  "training_archive_sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70",
+  "warmups": {
+    "439727": "d0708c57326d02b1f214cc2cb41328f38785581bcaa4ed367a13c52ed7152d8a",
+    "806951": "70a5a5e89c062e2a8d4b7d65297408066d384e223069d6824a93f01418add86a"
+  }
+}
