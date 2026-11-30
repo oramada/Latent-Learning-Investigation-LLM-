@@ -1,0 +1,9 @@
+{
+  "checkpoint_receipts_sha256": "368a3d9f1adbb514caccbe0b0611b8186e52a525b70d61d1c116c465e384bd62",
+  "crossed_commit": "4c96e62acaba8a099c7b551cc42e7f5b3ee7f095",
+  "crossed_protocol_sha256": "f5c562f54925c83baf69d7ffcbbb04e561c1a3a62c3e20e3a11c6a14dda0361e",
+  "release_commit": "c33791edd712442ffdc603619ee63f91b29da85a",
+  "release_zip_sha256": "f3296a6bf517a7230fe352cda2f3c42f7b83572e18566dd7dcf5e28c5d4bf783",
+  "verbatim_order_sha256": "3cccab5d95a0f0f0eeb5140a4214c90f20eba48878f1da76fdd579edd511b3c5",
+  "verified_release_reproduction_member": "reproduction/stage-7/reproduction.md"
+}

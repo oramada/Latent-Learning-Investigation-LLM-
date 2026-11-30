@@ -1,0 +1,95 @@
+{
+  "data": {
+    "device-dev": {
+      "file": "device-dev.jsonl",
+      "pairs": 64,
+      "rows": 64,
+      "sha256": "f42464e04043e68a252e919edeb8ab5b939376eb3d81a17dcf2d8075d342a283",
+      "strata": {
+        "development": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 128,
+          "family_counts": {
+            "ports:0,0,2": 22,
+            "ports:0,2,1": 13,
+            "ports:0,2,3": 13,
+            "ports:0,3,1": 16
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 35,
+            "1": 32,
+            "2": 28,
+            "3": 33
+          }
+        }
+      }
+    },
+    "device-train": {
+      "file": "device-train.jsonl",
+      "pairs": 1800,
+      "rows": 1800,
+      "sha256": "91935e4ea9b8350163234af241cdb934db1d05466031b7a4142fd1f164dd6e90",
+      "strata": {
+        "train": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 2070,
+          "family_counts": {
+            "ports:0,0,1": 108,
+            "ports:0,0,3": 117,
+            "ports:0,1,0": 115,
+            "ports:0,1,2": 115,
+            "ports:0,1,3": 110,
+            "ports:0,3,0": 114,
+            "ports:0,3,2": 118,
+            "ports:1,0,1": 97,
+            "ports:1,0,2": 105,
+            "ports:1,0,3": 121,
+            "ports:1,1,3": 115,
+            "ports:1,2,0": 89,
+            "ports:1,2,3": 142,
+            "ports:1,3,0": 96,
+            "ports:1,3,1": 123,
+            "ports:1,3,2": 115
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 896,
+            "1": 890,
+            "2": 891,
+            "3": 923
+          }
+        }
+      }
+    }
+  },
+  "jobs": [
+    [
+      "device",
+      17017
+    ],
+    [
+      "device",
+      22621
+    ]
+  ],
+  "learner": {
+    "device": {
+      "batch": 72,
+      "layers": 2,
+      "rule_conditioned": true,
+      "steps": 2200,
+      "width": 96
+    }
+  },
+  "panel_manifest_sha256": "0af63302cc4fbce92d4cea95bbb073ef174fc0cac68e4dfd86ebc92ab4eca0e8",
+  "phase": "pilot-structured",
+  "protocol_md_sha256": "cae20b97ac6d5f1a1382a03124680d41577c337fe9c68f525837ec0017c5832e",
+  "sealed_at": "2026-11-30T22:45:37.932152+00:00",
+  "source_hashes": {
+    "frozen_learner.py": "460eadd16992ebc52f72df5bb64094f710c45de1647ae9ec453529d372fc8ffd",
+    "frozen_renderer.py": "8a508761059069c3f78a3acf4d806d83dfbd6abd9935772613fe31c5c27cffe4",
+    "frozen_twin_modal.py": "026e31e720c584d1542db83b17aca2a6b83e43449ea5fbb9c7d475a809d58b12",
+    "frozen_twins.py": "9b52e31ec23f83a19690b75883f82db2d7601cbcaa805a1ed78c30abac254648"
+  }
+}

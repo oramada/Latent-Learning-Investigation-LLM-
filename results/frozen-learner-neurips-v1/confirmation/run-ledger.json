@@ -1,0 +1,110 @@
+{
+  "device-24697": {
+    "call_id": "fc-01M8QABDQ8RT1RZYJ97Y8MGWEP",
+    "checkpoint_sha256": "6eaf5616fd8b96f4d4d6d9eaa4a46f467546b35bf6c30a6d98a54ccbaf79da1f",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 24697,
+    "state": "trained",
+    "training_sha256": "24cf6bcd9cb696c0437f3ba07856ba5fa6ca012baf7dfc7aac9d88e42db137aa"
+  },
+  "device-31033": {
+    "call_id": "fc-01M8QABDV7GG23CTP4PCXEMFVV",
+    "checkpoint_sha256": "6a0acaea43ebde85a543196e05e64fb560c24bf124a5cf6fa3069f035ae7bd6b",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 31033,
+    "state": "trained",
+    "training_sha256": "9eaa5321602abb82a5cf5d5d6dbf4068d152e52a442746a92023f55221b17598"
+  },
+  "device-37307": {
+    "call_id": "fc-01M8QABE04MZZQWAJX9G1R0EYH",
+    "checkpoint_sha256": "79b7d6d1072fc050e05819043665b19cca7c3b48ce09ecec43d39019bec1f724",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 37307,
+    "state": "trained",
+    "training_sha256": "7f8b15c79aac54d63f3898d564d91691bebf0023612c9ebae5dd0fe1bc71593e"
+  },
+  "device-42463": {
+    "call_id": "fc-01M8QABE4J10GK27BEF3H3V2N5",
+    "checkpoint_sha256": "6f00f9ae7922cf3e90511f1f1e2ebec00f015db137f72bd0cb28079ba719de24",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 42463,
+    "state": "trained",
+    "training_sha256": "b1896d7b9324cbd452dba6bc959742b1626a1736f69eb99e40fd1b3bad12c8dd"
+  },
+  "device-55733": {
+    "call_id": "fc-01M8QABE91MNBA9WAF350J7ZTH",
+    "checkpoint_sha256": "91322b38a1bd839416ec5c3260fd458a4e65a8a5dd49c389302a3009cc79e96e",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 55733,
+    "state": "trained",
+    "training_sha256": "3ae9e904e41bf5d54690d3f11eb7fc7b80b7e63aa06a30df7c9aa5d59fb5a18e"
+  },
+  "device-65071": {
+    "call_id": "fc-01M8QABEDGYH84MJVBN3Y718VF",
+    "checkpoint_sha256": "d363e79ad42b60e00920c9d41e18b053cf984a63d17ba2f87fb10cff56bceb2b",
+    "domain": "device",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 65071,
+    "state": "trained",
+    "training_sha256": "d23e43cb403ce323d76739d066d7be4ae53b4318ab1d0157653be1fed059bcc9"
+  },
+  "maze-24697": {
+    "call_id": "fc-01M8QABEJ5P3Z75WMJ5MEY75EC",
+    "checkpoint_sha256": "01b34fbe5606b368e77abc420203f7c2d8d21024bc9f00abf28d5849a3d802e4",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 24697,
+    "state": "trained",
+    "training_sha256": "59c4b7a2d8233660c54a51920ea5331f3b4e262029a2d2702b519a7586db14af"
+  },
+  "maze-31033": {
+    "call_id": "fc-01M8QABEPVQ6WAVRDSQ0E2GPN2",
+    "checkpoint_sha256": "4159e46f9f378c460f7c1c516f97853c8f6baa31c05a7a58140c926001cbf42c",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 31033,
+    "state": "trained",
+    "training_sha256": "5eb8ba3ea176199b9dfa390c901ea90b8c149c019fecefc1b01754770f3c1d91"
+  },
+  "maze-37307": {
+    "call_id": "fc-01M8QABEW04V71XXBVDN2QG57S",
+    "checkpoint_sha256": "9ee243ce130a4b320d421331d7a8d939684003398957e064aa840eff4f3fb525",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 37307,
+    "state": "trained",
+    "training_sha256": "f856bda54907b20a652f77d0449652a4944c7ff010dd828a837651fee3795465"
+  },
+  "maze-42463": {
+    "call_id": "fc-01M8QABEZZT09H35YW9B777FCT",
+    "checkpoint_sha256": "ce7a9e30e797bd6933b138cfd05b8c236b9e5512dd636b4a6bb2bf232462f4d7",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 42463,
+    "state": "trained",
+    "training_sha256": "9d06f60c6b70622be5d075ab7cd7ceedc5622f44873069b7a4c7aae15639e615"
+  },
+  "maze-55733": {
+    "call_id": "fc-01M8QABF4V3J2ATE2AF3XAR4DN",
+    "checkpoint_sha256": "e32cef1dff1d80ddddc2381689bc46c2f221882839dd8500af23493965f14715",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 55733,
+    "state": "trained",
+    "training_sha256": "ea7c25e309516587195080878dc9497ed184cf9bd40141407f93e47c977dceed"
+  },
+  "maze-65071": {
+    "call_id": "fc-01M8QABF9KH9T5VCS7G8AF1E91",
+    "checkpoint_sha256": "fe0a0d7faf974bfbd85b34edf1dcaa4fbdb2a9747c7f1e730a1a59ebfb2532cc",
+    "domain": "maze",
+    "protocol_sha256": "d62c4d257f2632e7f1cd8e70191f5bd17600513fb73a6f05c89ee909e396032f",
+    "seed": 65071,
+    "state": "trained",
+    "training_sha256": "b0ea5ad9833e3d5cf8219e3533ca3fce8f2b6969346c9669d62f1ee6b5969ccd"
+  }
+}

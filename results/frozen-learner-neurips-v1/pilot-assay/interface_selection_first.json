@@ -1,0 +1,3747 @@
+{
+  "development_items": [
+    {
+      "dev_text": "The copper setting is 2. Set amber to 0; set green to 4; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        3,
+        2,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          0,
+          4,
+          3
+        ],
+        "familiar_only": [
+          2,
+          0,
+          4,
+          3
+        ],
+        "repair": [
+          0,
+          4,
+          2,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00000"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 3; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          3,
+          1
+        ],
+        "familiar_only": [
+          2,
+          3,
+          3,
+          1
+        ],
+        "repair": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00001"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 3; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "familiar_only": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "repair": [
+          2,
+          3,
+          3,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00002"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 3; set green to 1; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          3,
+          1,
+          3
+        ],
+        "familiar_only": [
+          0,
+          3,
+          1,
+          3
+        ],
+        "repair": [
+          3,
+          1,
+          0,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00003"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 2; set green to 4; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        1,
+        2,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          2,
+          4,
+          1
+        ],
+        "familiar_only": [
+          2,
+          2,
+          4,
+          1
+        ],
+        "repair": [
+          2,
+          4,
+          2,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00004"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 1; set green to 4; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          1,
+          4,
+          2
+        ],
+        "familiar_only": [
+          4,
+          1,
+          4,
+          2
+        ],
+        "repair": [
+          1,
+          4,
+          4,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00005"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 2; set green to 2; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          2,
+          2,
+          3
+        ],
+        "familiar_only": [
+          4,
+          2,
+          2,
+          3
+        ],
+        "repair": [
+          2,
+          2,
+          4,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00006"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 3; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        4,
+        3,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          3,
+          0,
+          4
+        ],
+        "familiar_only": [
+          3,
+          3,
+          0,
+          4
+        ],
+        "repair": [
+          3,
+          0,
+          3,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00007"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 3; set green to 4; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        2,
+        4,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "familiar_only": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "repair": [
+          3,
+          4,
+          4,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00008"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 3; set green to 4; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        2,
+        4,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "familiar_only": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "repair": [
+          3,
+          4,
+          4,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00009"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 1; set green to 3; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        4,
+        1,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "familiar_only": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "repair": [
+          1,
+          3,
+          1,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00010"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 2; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "familiar_only": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "repair": [
+          3,
+          2,
+          2,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00011"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 0; set green to 2; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "familiar_only": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "repair": [
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00012"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 4; set green to 1; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          4,
+          1,
+          2
+        ],
+        "familiar_only": [
+          2,
+          4,
+          1,
+          2
+        ],
+        "repair": [
+          4,
+          1,
+          2,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00013"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 4; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          4,
+          0,
+          4
+        ],
+        "familiar_only": [
+          0,
+          4,
+          0,
+          4
+        ],
+        "repair": [
+          4,
+          0,
+          0,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00014"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 3; set green to 1; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        3,
+        4,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          3,
+          1,
+          3
+        ],
+        "familiar_only": [
+          4,
+          3,
+          1,
+          3
+        ],
+        "repair": [
+          3,
+          1,
+          4,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00015"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 4; set green to 2; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "familiar_only": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "repair": [
+          4,
+          2,
+          1,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00016"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 3; set green to 1; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          3,
+          1,
+          1
+        ],
+        "familiar_only": [
+          0,
+          3,
+          1,
+          1
+        ],
+        "repair": [
+          3,
+          1,
+          0,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00017"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 0; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          0,
+          3,
+          0
+        ],
+        "familiar_only": [
+          1,
+          0,
+          3,
+          0
+        ],
+        "repair": [
+          0,
+          3,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00018"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 0; set green to 0; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          0,
+          0,
+          1
+        ],
+        "familiar_only": [
+          4,
+          0,
+          0,
+          1
+        ],
+        "repair": [
+          0,
+          0,
+          4,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00019"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 2; set green to 3; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "familiar_only": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "repair": [
+          2,
+          3,
+          1,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00020"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 0; set green to 3; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          0,
+          3,
+          2
+        ],
+        "familiar_only": [
+          2,
+          0,
+          3,
+          2
+        ],
+        "repair": [
+          0,
+          3,
+          2,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00021"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 2; set green to 2; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        4,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          2,
+          2,
+          4
+        ],
+        "familiar_only": [
+          1,
+          2,
+          2,
+          4
+        ],
+        "repair": [
+          2,
+          2,
+          1,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00022"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 1; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          1,
+          3,
+          0
+        ],
+        "familiar_only": [
+          1,
+          1,
+          3,
+          0
+        ],
+        "repair": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00023"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 2; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        0,
+        3,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          2,
+          0
+        ],
+        "familiar_only": [
+          3,
+          2,
+          2,
+          0
+        ],
+        "repair": [
+          2,
+          2,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00024"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 0; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          0,
+          3,
+          0
+        ],
+        "familiar_only": [
+          2,
+          0,
+          3,
+          0
+        ],
+        "repair": [
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00025"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        0,
+        3,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          3,
+          0
+        ],
+        "familiar_only": [
+          3,
+          2,
+          3,
+          0
+        ],
+        "repair": [
+          2,
+          3,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00026"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 0; set green to 0; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "familiar_only": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "repair": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00027"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 0; set green to 1; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          0,
+          1,
+          1
+        ],
+        "familiar_only": [
+          3,
+          0,
+          1,
+          1
+        ],
+        "repair": [
+          0,
+          1,
+          3,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00028"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 1; set green to 0; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "familiar_only": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "repair": [
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00029"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 1; set green to 3; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        3,
+        0,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "familiar_only": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "repair": [
+          1,
+          3,
+          0,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00030"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 0; set green to 3; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        4,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          0,
+          3,
+          4
+        ],
+        "familiar_only": [
+          2,
+          0,
+          3,
+          4
+        ],
+        "repair": [
+          0,
+          3,
+          2,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00031"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 4; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        4,
+        3,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          4,
+          0,
+          4
+        ],
+        "familiar_only": [
+          3,
+          4,
+          0,
+          4
+        ],
+        "repair": [
+          4,
+          0,
+          3,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00032"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 3; set green to 2; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "familiar_only": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "repair": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00033"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 0; set green to 0; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "familiar_only": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "repair": [
+          0,
+          0,
+          4,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00034"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 1; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "familiar_only": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "repair": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00035"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 4; set green to 0; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        0,
+        1,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          4,
+          0,
+          0
+        ],
+        "familiar_only": [
+          1,
+          4,
+          0,
+          0
+        ],
+        "repair": [
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00036"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 3; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        0,
+        1,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          3,
+          3,
+          0
+        ],
+        "familiar_only": [
+          1,
+          3,
+          3,
+          0
+        ],
+        "repair": [
+          3,
+          3,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00037"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 4; set green to 1; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          4,
+          1,
+          0
+        ],
+        "familiar_only": [
+          3,
+          4,
+          1,
+          0
+        ],
+        "repair": [
+          4,
+          1,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00038"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 4; set green to 2; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        0,
+        2,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          4,
+          2,
+          0
+        ],
+        "familiar_only": [
+          2,
+          4,
+          2,
+          0
+        ],
+        "repair": [
+          4,
+          2,
+          2,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00039"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 1; set green to 2; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        4,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "familiar_only": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "repair": [
+          1,
+          2,
+          1,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00040"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 1; set green to 3; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          1,
+          3,
+          2
+        ],
+        "familiar_only": [
+          2,
+          1,
+          3,
+          2
+        ],
+        "repair": [
+          1,
+          3,
+          2,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00041"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 0; set green to 1; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        4,
+        2,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          0,
+          1,
+          4
+        ],
+        "familiar_only": [
+          2,
+          0,
+          1,
+          4
+        ],
+        "repair": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00042"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 1; set green to 2; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "familiar_only": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "repair": [
+          1,
+          2,
+          0,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00043"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 3; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          3,
+          2
+        ],
+        "familiar_only": [
+          2,
+          3,
+          3,
+          2
+        ],
+        "repair": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00044"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 3; set green to 4; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        1,
+        3,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          3,
+          4,
+          1
+        ],
+        "familiar_only": [
+          3,
+          3,
+          4,
+          1
+        ],
+        "repair": [
+          3,
+          4,
+          3,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00045"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 1; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "familiar_only": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "repair": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00046"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 1; set blue to 1. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        1,
+        2,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          1,
+          1
+        ],
+        "familiar_only": [
+          2,
+          3,
+          1,
+          1
+        ],
+        "repair": [
+          3,
+          1,
+          2,
+          1
+        ]
+      },
+      "pair": "device/dev/development/00047"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 4; set green to 1; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        2,
+        0,
+        1
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          4,
+          1,
+          2
+        ],
+        "familiar_only": [
+          0,
+          4,
+          1,
+          2
+        ],
+        "repair": [
+          4,
+          1,
+          0,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00048"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 3; set green to 4; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        2,
+        0,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          3,
+          4,
+          2
+        ],
+        "familiar_only": [
+          0,
+          3,
+          4,
+          2
+        ],
+        "repair": [
+          3,
+          4,
+          0,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00049"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 4; set green to 3; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        3,
+        2,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          4,
+          3,
+          3
+        ],
+        "familiar_only": [
+          2,
+          4,
+          3,
+          3
+        ],
+        "repair": [
+          4,
+          3,
+          2,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00050"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 2; set green to 4; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        0,
+        1,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          2,
+          4,
+          0
+        ],
+        "familiar_only": [
+          1,
+          2,
+          4,
+          0
+        ],
+        "repair": [
+          2,
+          4,
+          1,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00051"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 1; set green to 4; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "familiar_only": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "repair": [
+          1,
+          4,
+          3,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00052"
+    },
+    {
+      "dev_text": "The copper setting is 4. Set amber to 3; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        4,
+        4,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          3,
+          0,
+          4
+        ],
+        "familiar_only": [
+          4,
+          3,
+          0,
+          4
+        ],
+        "repair": [
+          3,
+          0,
+          4,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00053"
+    },
+    {
+      "dev_text": "The copper setting is 0. Set amber to 0; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "familiar_only": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "repair": [
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00054"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 3; set green to 0; set blue to 3. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        3,
+        3,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          3,
+          0,
+          3
+        ],
+        "familiar_only": [
+          3,
+          3,
+          0,
+          3
+        ],
+        "repair": [
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "pair": "device/dev/development/00055"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 1; set green to 3; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        1,
+        0,
+        3,
+        3
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          1,
+          3,
+          0
+        ],
+        "familiar_only": [
+          3,
+          1,
+          3,
+          0
+        ],
+        "repair": [
+          1,
+          3,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00056"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 0; set green to 2; set blue to 2. Read the meter.",
+      "domain": "device",
+      "expected": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "familiar_only": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "repair": [
+          0,
+          2,
+          1,
+          2
+        ]
+      },
+      "pair": "device/dev/development/00057"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 3; set green to 4; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        3,
+        4,
+        2,
+        4
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          3,
+          4,
+          4
+        ],
+        "familiar_only": [
+          2,
+          3,
+          4,
+          4
+        ],
+        "repair": [
+          3,
+          4,
+          2,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00058"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 2; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        4,
+        3,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          2,
+          4
+        ],
+        "familiar_only": [
+          3,
+          2,
+          2,
+          4
+        ],
+        "repair": [
+          2,
+          2,
+          3,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00059"
+    },
+    {
+      "dev_text": "The copper setting is 1. Set amber to 2; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        4,
+        1,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          2,
+          0,
+          4
+        ],
+        "familiar_only": [
+          1,
+          2,
+          0,
+          4
+        ],
+        "repair": [
+          2,
+          0,
+          1,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00060"
+    },
+    {
+      "dev_text": "The copper setting is 2. Set amber to 4; set green to 0; set blue to 4. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        4,
+        2,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          4,
+          0,
+          4
+        ],
+        "familiar_only": [
+          2,
+          4,
+          0,
+          4
+        ],
+        "repair": [
+          4,
+          0,
+          2,
+          4
+        ]
+      },
+      "pair": "device/dev/development/00061"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 4; set green to 2; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        4,
+        0,
+        3,
+        2
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          4,
+          2,
+          0
+        ],
+        "familiar_only": [
+          3,
+          4,
+          2,
+          0
+        ],
+        "repair": [
+          4,
+          2,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00062"
+    },
+    {
+      "dev_text": "The copper setting is 3. Set amber to 2; set green to 0; set blue to 0. Read the meter.",
+      "domain": "device",
+      "expected": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "familiar_only": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "repair": [
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      "pair": "device/dev/development/00063"
+    },
+    {
+      "dev_text": "Your destination is s07. Keep none off the route. The departure cell is s13.",
+      "domain": "maze",
+      "expected": [
+        13,
+        7,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          7,
+          16,
+          13
+        ],
+        "familiar_only": [
+          7,
+          16,
+          13
+        ],
+        "repair": [
+          16,
+          7,
+          13
+        ]
+      },
+      "pair": "maze/dev/depth_first/00000"
+    },
+    {
+      "dev_text": "Your destination is s03. Keep none off the route. The departure cell is s10.",
+      "domain": "maze",
+      "expected": [
+        10,
+        3,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          16,
+          10
+        ],
+        "familiar_only": [
+          3,
+          16,
+          10
+        ],
+        "repair": [
+          16,
+          3,
+          10
+        ]
+      },
+      "pair": "maze/dev/depth_first/00001"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          9
+        ],
+        "familiar_only": [
+          12,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          12,
+          9
+        ]
+      },
+      "pair": "maze/dev/depth_first/00002"
+    },
+    {
+      "dev_text": "Your destination is s00. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        0,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          16,
+          2
+        ],
+        "familiar_only": [
+          0,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          0,
+          2
+        ]
+      },
+      "pair": "maze/dev/depth_first/00003"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          1
+        ],
+        "familiar_only": [
+          12,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          12,
+          1
+        ]
+      },
+      "pair": "maze/dev/depth_first/00004"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s12.",
+      "domain": "maze",
+      "expected": [
+        12,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          12
+        ],
+        "familiar_only": [
+          10,
+          16,
+          12
+        ],
+        "repair": [
+          16,
+          10,
+          12
+        ]
+      },
+      "pair": "maze/dev/depth_first/00005"
+    },
+    {
+      "dev_text": "Your destination is s04. Keep none off the route. The departure cell is s05.",
+      "domain": "maze",
+      "expected": [
+        5,
+        4,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          16,
+          5
+        ],
+        "familiar_only": [
+          4,
+          16,
+          5
+        ],
+        "repair": [
+          16,
+          4,
+          5
+        ]
+      },
+      "pair": "maze/dev/depth_first/00006"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s00.",
+      "domain": "maze",
+      "expected": [
+        0,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          0
+        ],
+        "familiar_only": [
+          2,
+          16,
+          0
+        ],
+        "repair": [
+          16,
+          2,
+          0
+        ]
+      },
+      "pair": "maze/dev/depth_first/00007"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          6
+        ],
+        "familiar_only": [
+          2,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          2,
+          6
+        ]
+      },
+      "pair": "maze/dev/depth_first/00008"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          2
+        ],
+        "familiar_only": [
+          11,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          11,
+          2
+        ]
+      },
+      "pair": "maze/dev/depth_first/00009"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          1
+        ],
+        "familiar_only": [
+          11,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          11,
+          1
+        ]
+      },
+      "pair": "maze/dev/depth_first/00010"
+    },
+    {
+      "dev_text": "Your destination is s09. Keep none off the route. The departure cell is s11.",
+      "domain": "maze",
+      "expected": [
+        11,
+        9,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          9,
+          16,
+          11
+        ],
+        "familiar_only": [
+          9,
+          16,
+          11
+        ],
+        "repair": [
+          16,
+          9,
+          11
+        ]
+      },
+      "pair": "maze/dev/depth_first/00011"
+    },
+    {
+      "dev_text": "Your destination is s04. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        4,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          16,
+          9
+        ],
+        "familiar_only": [
+          4,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          4,
+          9
+        ]
+      },
+      "pair": "maze/dev/depth_first/00012"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          9
+        ],
+        "familiar_only": [
+          2,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          2,
+          9
+        ]
+      },
+      "pair": "maze/dev/depth_first/00013"
+    },
+    {
+      "dev_text": "Your destination is s08. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        8,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          8,
+          16,
+          6
+        ],
+        "familiar_only": [
+          8,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          8,
+          6
+        ]
+      },
+      "pair": "maze/dev/depth_first/00014"
+    },
+    {
+      "dev_text": "Your destination is s08. Keep none off the route. The departure cell is s03.",
+      "domain": "maze",
+      "expected": [
+        3,
+        8,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          8,
+          16,
+          3
+        ],
+        "familiar_only": [
+          8,
+          16,
+          3
+        ],
+        "repair": [
+          16,
+          8,
+          3
+        ]
+      },
+      "pair": "maze/dev/depth_first/00015"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s03.",
+      "domain": "maze",
+      "expected": [
+        3,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          3
+        ],
+        "familiar_only": [
+          12,
+          16,
+          3
+        ],
+        "repair": [
+          16,
+          12,
+          3
+        ]
+      },
+      "pair": "maze/dev/depth_first/00016"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s13.",
+      "domain": "maze",
+      "expected": [
+        13,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          13
+        ],
+        "familiar_only": [
+          11,
+          16,
+          13
+        ],
+        "repair": [
+          16,
+          11,
+          13
+        ]
+      },
+      "pair": "maze/dev/depth_first/00017"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s12.",
+      "domain": "maze",
+      "expected": [
+        12,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          12
+        ],
+        "familiar_only": [
+          2,
+          16,
+          12
+        ],
+        "repair": [
+          16,
+          2,
+          12
+        ]
+      },
+      "pair": "maze/dev/depth_first/00018"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          9
+        ],
+        "familiar_only": [
+          15,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          15,
+          9
+        ]
+      },
+      "pair": "maze/dev/depth_first/00019"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          1
+        ],
+        "familiar_only": [
+          11,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          11,
+          1
+        ]
+      },
+      "pair": "maze/dev/depth_first/00020"
+    },
+    {
+      "dev_text": "Your destination is s06. Keep none off the route. The departure cell is s13.",
+      "domain": "maze",
+      "expected": [
+        13,
+        6,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          6,
+          16,
+          13
+        ],
+        "familiar_only": [
+          6,
+          16,
+          13
+        ],
+        "repair": [
+          16,
+          6,
+          13
+        ]
+      },
+      "pair": "maze/dev/depth_first/00021"
+    },
+    {
+      "dev_text": "Your destination is s14. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        14,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          14,
+          16,
+          2
+        ],
+        "familiar_only": [
+          14,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          14,
+          2
+        ]
+      },
+      "pair": "maze/dev/depth_first/00022"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s15.",
+      "domain": "maze",
+      "expected": [
+        15,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          15
+        ],
+        "familiar_only": [
+          10,
+          16,
+          15
+        ],
+        "repair": [
+          16,
+          10,
+          15
+        ]
+      },
+      "pair": "maze/dev/depth_first/00023"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s00.",
+      "domain": "maze",
+      "expected": [
+        0,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          0
+        ],
+        "familiar_only": [
+          10,
+          16,
+          0
+        ],
+        "repair": [
+          16,
+          10,
+          0
+        ]
+      },
+      "pair": "maze/dev/depth_first/00024"
+    },
+    {
+      "dev_text": "Your destination is s06. Keep none off the route. The departure cell is s04.",
+      "domain": "maze",
+      "expected": [
+        4,
+        6,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          6,
+          16,
+          4
+        ],
+        "familiar_only": [
+          6,
+          16,
+          4
+        ],
+        "repair": [
+          16,
+          6,
+          4
+        ]
+      },
+      "pair": "maze/dev/depth_first/00025"
+    },
+    {
+      "dev_text": "Your destination is s04. Keep none off the route. The departure cell is s07.",
+      "domain": "maze",
+      "expected": [
+        7,
+        4,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          16,
+          7
+        ],
+        "familiar_only": [
+          4,
+          16,
+          7
+        ],
+        "repair": [
+          16,
+          4,
+          7
+        ]
+      },
+      "pair": "maze/dev/depth_first/00026"
+    },
+    {
+      "dev_text": "Your destination is s01. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        1,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          16,
+          6
+        ],
+        "familiar_only": [
+          1,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          1,
+          6
+        ]
+      },
+      "pair": "maze/dev/depth_first/00027"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s11.",
+      "domain": "maze",
+      "expected": [
+        11,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          11
+        ],
+        "familiar_only": [
+          12,
+          16,
+          11
+        ],
+        "repair": [
+          16,
+          12,
+          11
+        ]
+      },
+      "pair": "maze/dev/depth_first/00028"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          2
+        ],
+        "familiar_only": [
+          10,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          10,
+          2
+        ]
+      },
+      "pair": "maze/dev/depth_first/00029"
+    },
+    {
+      "dev_text": "Your destination is s01. Keep none off the route. The departure cell is s11.",
+      "domain": "maze",
+      "expected": [
+        11,
+        1,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          16,
+          11
+        ],
+        "familiar_only": [
+          1,
+          16,
+          11
+        ],
+        "repair": [
+          16,
+          1,
+          11
+        ]
+      },
+      "pair": "maze/dev/depth_first/00030"
+    },
+    {
+      "dev_text": "Your destination is s07. Keep none off the route. The departure cell is s08.",
+      "domain": "maze",
+      "expected": [
+        8,
+        7,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          7,
+          16,
+          8
+        ],
+        "familiar_only": [
+          7,
+          16,
+          8
+        ],
+        "repair": [
+          16,
+          7,
+          8
+        ]
+      },
+      "pair": "maze/dev/depth_first/00031"
+    },
+    {
+      "dev_text": "Your destination is s04. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        4,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          16,
+          9
+        ],
+        "familiar_only": [
+          4,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          4,
+          9
+        ]
+      },
+      "pair": "maze/dev/kruskal/00000"
+    },
+    {
+      "dev_text": "Your destination is s07. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        7,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          7,
+          16,
+          2
+        ],
+        "familiar_only": [
+          7,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          7,
+          2
+        ]
+      },
+      "pair": "maze/dev/kruskal/00001"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s05.",
+      "domain": "maze",
+      "expected": [
+        5,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          5
+        ],
+        "familiar_only": [
+          15,
+          16,
+          5
+        ],
+        "repair": [
+          16,
+          15,
+          5
+        ]
+      },
+      "pair": "maze/dev/kruskal/00002"
+    },
+    {
+      "dev_text": "Your destination is s01. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        1,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          16,
+          6
+        ],
+        "familiar_only": [
+          1,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          1,
+          6
+        ]
+      },
+      "pair": "maze/dev/kruskal/00003"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          1
+        ],
+        "familiar_only": [
+          15,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          15,
+          1
+        ]
+      },
+      "pair": "maze/dev/kruskal/00004"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s10.",
+      "domain": "maze",
+      "expected": [
+        10,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          10
+        ],
+        "familiar_only": [
+          15,
+          16,
+          10
+        ],
+        "repair": [
+          16,
+          15,
+          10
+        ]
+      },
+      "pair": "maze/dev/kruskal/00005"
+    },
+    {
+      "dev_text": "Your destination is s03. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        3,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          16,
+          6
+        ],
+        "familiar_only": [
+          3,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          3,
+          6
+        ]
+      },
+      "pair": "maze/dev/kruskal/00006"
+    },
+    {
+      "dev_text": "Your destination is s04. Keep none off the route. The departure cell is s10.",
+      "domain": "maze",
+      "expected": [
+        10,
+        4,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          4,
+          16,
+          10
+        ],
+        "familiar_only": [
+          4,
+          16,
+          10
+        ],
+        "repair": [
+          16,
+          4,
+          10
+        ]
+      },
+      "pair": "maze/dev/kruskal/00007"
+    },
+    {
+      "dev_text": "Your destination is s14. Keep none off the route. The departure cell is s09.",
+      "domain": "maze",
+      "expected": [
+        9,
+        14,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          14,
+          16,
+          9
+        ],
+        "familiar_only": [
+          14,
+          16,
+          9
+        ],
+        "repair": [
+          16,
+          14,
+          9
+        ]
+      },
+      "pair": "maze/dev/kruskal/00008"
+    },
+    {
+      "dev_text": "Your destination is s00. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        0,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          0,
+          16,
+          2
+        ],
+        "familiar_only": [
+          0,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          0,
+          2
+        ]
+      },
+      "pair": "maze/dev/kruskal/00009"
+    },
+    {
+      "dev_text": "Your destination is s14. Keep none off the route. The departure cell is s12.",
+      "domain": "maze",
+      "expected": [
+        12,
+        14,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          14,
+          16,
+          12
+        ],
+        "familiar_only": [
+          14,
+          16,
+          12
+        ],
+        "repair": [
+          16,
+          14,
+          12
+        ]
+      },
+      "pair": "maze/dev/kruskal/00010"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          6
+        ],
+        "familiar_only": [
+          15,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          15,
+          6
+        ]
+      },
+      "pair": "maze/dev/kruskal/00011"
+    },
+    {
+      "dev_text": "Your destination is s09. Keep none off the route. The departure cell is s14.",
+      "domain": "maze",
+      "expected": [
+        14,
+        9,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          9,
+          16,
+          14
+        ],
+        "familiar_only": [
+          9,
+          16,
+          14
+        ],
+        "repair": [
+          16,
+          9,
+          14
+        ]
+      },
+      "pair": "maze/dev/kruskal/00012"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s14.",
+      "domain": "maze",
+      "expected": [
+        14,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          14
+        ],
+        "familiar_only": [
+          12,
+          16,
+          14
+        ],
+        "repair": [
+          16,
+          12,
+          14
+        ]
+      },
+      "pair": "maze/dev/kruskal/00013"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s14.",
+      "domain": "maze",
+      "expected": [
+        14,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          14
+        ],
+        "familiar_only": [
+          2,
+          16,
+          14
+        ],
+        "repair": [
+          16,
+          2,
+          14
+        ]
+      },
+      "pair": "maze/dev/kruskal/00014"
+    },
+    {
+      "dev_text": "Your destination is s03. Keep none off the route. The departure cell is s04.",
+      "domain": "maze",
+      "expected": [
+        4,
+        3,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          16,
+          4
+        ],
+        "familiar_only": [
+          3,
+          16,
+          4
+        ],
+        "repair": [
+          16,
+          3,
+          4
+        ]
+      },
+      "pair": "maze/dev/kruskal/00015"
+    },
+    {
+      "dev_text": "Your destination is s05. Keep none off the route. The departure cell is s00.",
+      "domain": "maze",
+      "expected": [
+        0,
+        5,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          5,
+          16,
+          0
+        ],
+        "familiar_only": [
+          5,
+          16,
+          0
+        ],
+        "repair": [
+          16,
+          5,
+          0
+        ]
+      },
+      "pair": "maze/dev/kruskal/00016"
+    },
+    {
+      "dev_text": "Your destination is s01. Keep none off the route. The departure cell is s02.",
+      "domain": "maze",
+      "expected": [
+        2,
+        1,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          1,
+          16,
+          2
+        ],
+        "familiar_only": [
+          1,
+          16,
+          2
+        ],
+        "repair": [
+          16,
+          1,
+          2
+        ]
+      },
+      "pair": "maze/dev/kruskal/00017"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s11.",
+      "domain": "maze",
+      "expected": [
+        11,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          11
+        ],
+        "familiar_only": [
+          2,
+          16,
+          11
+        ],
+        "repair": [
+          16,
+          2,
+          11
+        ]
+      },
+      "pair": "maze/dev/kruskal/00018"
+    },
+    {
+      "dev_text": "Your destination is s06. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        6,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          6,
+          16,
+          1
+        ],
+        "familiar_only": [
+          6,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          6,
+          1
+        ]
+      },
+      "pair": "maze/dev/kruskal/00019"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s04.",
+      "domain": "maze",
+      "expected": [
+        4,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          4
+        ],
+        "familiar_only": [
+          10,
+          16,
+          4
+        ],
+        "repair": [
+          16,
+          10,
+          4
+        ]
+      },
+      "pair": "maze/dev/kruskal/00020"
+    },
+    {
+      "dev_text": "Your destination is s12. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        12,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          12,
+          16,
+          6
+        ],
+        "familiar_only": [
+          12,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          12,
+          6
+        ]
+      },
+      "pair": "maze/dev/kruskal/00021"
+    },
+    {
+      "dev_text": "Your destination is s10. Keep none off the route. The departure cell is s11.",
+      "domain": "maze",
+      "expected": [
+        11,
+        10,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          10,
+          16,
+          11
+        ],
+        "familiar_only": [
+          10,
+          16,
+          11
+        ],
+        "repair": [
+          16,
+          10,
+          11
+        ]
+      },
+      "pair": "maze/dev/kruskal/00022"
+    },
+    {
+      "dev_text": "Your destination is s13. Keep none off the route. The departure cell is s08.",
+      "domain": "maze",
+      "expected": [
+        8,
+        13,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          13,
+          16,
+          8
+        ],
+        "familiar_only": [
+          13,
+          16,
+          8
+        ],
+        "repair": [
+          16,
+          13,
+          8
+        ]
+      },
+      "pair": "maze/dev/kruskal/00023"
+    },
+    {
+      "dev_text": "Your destination is s03. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        3,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          16,
+          1
+        ],
+        "familiar_only": [
+          3,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          3,
+          1
+        ]
+      },
+      "pair": "maze/dev/kruskal/00024"
+    },
+    {
+      "dev_text": "Your destination is s03. Keep none off the route. The departure cell is s05.",
+      "domain": "maze",
+      "expected": [
+        5,
+        3,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          3,
+          16,
+          5
+        ],
+        "familiar_only": [
+          3,
+          16,
+          5
+        ],
+        "repair": [
+          16,
+          3,
+          5
+        ]
+      },
+      "pair": "maze/dev/kruskal/00025"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s01.",
+      "domain": "maze",
+      "expected": [
+        1,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          1
+        ],
+        "familiar_only": [
+          11,
+          16,
+          1
+        ],
+        "repair": [
+          16,
+          11,
+          1
+        ]
+      },
+      "pair": "maze/dev/kruskal/00026"
+    },
+    {
+      "dev_text": "Your destination is s02. Keep none off the route. The departure cell is s12.",
+      "domain": "maze",
+      "expected": [
+        12,
+        2,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          2,
+          16,
+          12
+        ],
+        "familiar_only": [
+          2,
+          16,
+          12
+        ],
+        "repair": [
+          16,
+          2,
+          12
+        ]
+      },
+      "pair": "maze/dev/kruskal/00027"
+    },
+    {
+      "dev_text": "Your destination is s15. Keep none off the route. The departure cell is s07.",
+      "domain": "maze",
+      "expected": [
+        7,
+        15,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          15,
+          16,
+          7
+        ],
+        "familiar_only": [
+          15,
+          16,
+          7
+        ],
+        "repair": [
+          16,
+          15,
+          7
+        ]
+      },
+      "pair": "maze/dev/kruskal/00028"
+    },
+    {
+      "dev_text": "Your destination is s14. Keep none off the route. The departure cell is s07.",
+      "domain": "maze",
+      "expected": [
+        7,
+        14,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          14,
+          16,
+          7
+        ],
+        "familiar_only": [
+          14,
+          16,
+          7
+        ],
+        "repair": [
+          16,
+          14,
+          7
+        ]
+      },
+      "pair": "maze/dev/kruskal/00029"
+    },
+    {
+      "dev_text": "Your destination is s11. Keep none off the route. The departure cell is s14.",
+      "domain": "maze",
+      "expected": [
+        14,
+        11,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          11,
+          16,
+          14
+        ],
+        "familiar_only": [
+          11,
+          16,
+          14
+        ],
+        "repair": [
+          16,
+          11,
+          14
+        ]
+      },
+      "pair": "maze/dev/kruskal/00030"
+    },
+    {
+      "dev_text": "Your destination is s09. Keep none off the route. The departure cell is s06.",
+      "domain": "maze",
+      "expected": [
+        6,
+        9,
+        16
+      ],
+      "methods": {
+        "augmentation_ablation": [
+          9,
+          16,
+          6
+        ],
+        "familiar_only": [
+          9,
+          16,
+          6
+        ],
+        "repair": [
+          16,
+          9,
+          6
+        ]
+      },
+      "pair": "maze/dev/kruskal/00031"
+    }
+  ],
+  "exact_slot_accuracy_dev": {
+    "device": {
+      "augmentation_ablation": 0,
+      "familiar_only": 0,
+      "repair": 0.203125
+    },
+    "maze": {
+      "augmentation_ablation": 0,
+      "familiar_only": 0,
+      "repair": 0
+    }
+  },
+  "positive_controls": {
+    "device-17017": {
+      "passed": true,
+      "positive_rows": 384
+    },
+    "device-22621": {
+      "passed": true,
+      "positive_rows": 384
+    },
+    "maze-17017": {
+      "passed": true,
+      "positive_rows": 384
+    },
+    "maze-22621": {
+      "passed": true,
+      "positive_rows": 384
+    }
+  },
+  "selection_rule": "Prioritize semantic slot repair when familiar direct use succeeds and explicit reordered development slot recovery improves with unchanged world state."
+}

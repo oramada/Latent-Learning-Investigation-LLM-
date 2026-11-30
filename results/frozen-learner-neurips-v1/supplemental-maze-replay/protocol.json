@@ -1,0 +1,14 @@
+{
+  "confirmation_lock_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+  "keys": [
+    "maze-24697",
+    "maze-31033",
+    "maze-37307",
+    "maze-42463",
+    "maze-55733",
+    "maze-65071"
+  ],
+  "method": "48 action records in pair-seeded order",
+  "source_sha256": "9da750ed912a2f531cfdadc5ab627fc23ca0cc862b7b46ea41de6dffa83b6d88",
+  "status": "post-confirmation supplemental"
+}

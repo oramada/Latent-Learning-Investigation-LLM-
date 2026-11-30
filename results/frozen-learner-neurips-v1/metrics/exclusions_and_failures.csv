@@ -1,0 +1,7 @@
+phase,unit,status,reason,action
+pilot,device-17017,failed_qualification,17.19% informative forward accuracy,Retained receipt and qualified the public-rule-conditioned learner on development
+pilot,device-22621,failed_qualification,19.92% informative forward accuracy,Retained receipt and qualified the public-rule-conditioned learner on development
+simulator_development,maze_edit,eligibility_revised,Requiring the edited goal to change both twins exhausted eligible cases,Required at least one changed action on the secondary goal edit before generating the final panels
+interface_development,first_canonicalizer,not_selected,Initial clause model underperformed on reordered development wording,Compared and locked a revised clause-context recipe before confirmation
+confirmation_assay,maze-42463,transport_retry,Modal volume download connection lost,Verified remote hash and downloaded the already-scored file on retry
+confirmation,all_seeds_and_cases,included,All locked simulator and checkpoint checks passed,No final exclusions

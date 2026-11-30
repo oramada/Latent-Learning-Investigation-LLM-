@@ -1,0 +1,19 @@
+{
+  "items": 999552,
+  "jobs": 12,
+  "pairs": {
+    "device-fit": 72,
+    "device-repair-test": 160,
+    "device-test": 320,
+    "maze-fit": 80,
+    "maze-repair-test": 64,
+    "maze-test": 128
+  },
+  "verified": [
+    "checkpoint and prediction hashes",
+    "oracle correctness",
+    "same late-query hash across twins and arms",
+    "same frozen-state hash for ambiguous twins",
+    "50% member and 0% strict ceiling for ambiguous evidence readers"
+  ]
+}

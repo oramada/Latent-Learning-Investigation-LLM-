@@ -1,0 +1,20 @@
+{
+  "device-17017": {
+    "call_id": "fc-01M8QA6GRAAHT9XXWGC0YRNB86",
+    "checkpoint_sha256": "98027f0129298ee19f508fa2c73295fd3aded4b7c5ce4715e0c242308d11cb30",
+    "domain": "device",
+    "protocol_sha256": "fb5c8ee7f50b2da4049c3709d3263c0c0e0c0c8dc95eeeca812bc055b27479c5",
+    "seed": 17017,
+    "state": "trained",
+    "training_sha256": "28702786c0c838135b0397762eff5a2ac067eba4c90e983f0cabe5e7d31379a5"
+  },
+  "device-22621": {
+    "call_id": "fc-01M8QA6GYW1QQ1BPC0NPSQAHY6",
+    "checkpoint_sha256": "e31928cbe5eb1663bf6dc567711e2201898333ea65940dc6dfbabb4d2016b640",
+    "domain": "device",
+    "protocol_sha256": "fb5c8ee7f50b2da4049c3709d3263c0c0e0c0c8dc95eeeca812bc055b27479c5",
+    "seed": 22621,
+    "state": "trained",
+    "training_sha256": "bfe6c8ee7af546b97d1d4d4c3fa07f32c71a3c806d094672bc70d81a6261cf0c"
+  }
+}

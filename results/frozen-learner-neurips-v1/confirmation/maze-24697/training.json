@@ -1,0 +1,1880 @@
+{
+  "curve": [
+    {
+      "accuracy": 0.9834797978401184,
+      "negative_log_likelihood": 0.04835416004061699,
+      "step": 200,
+      "training_loss": 0.07321137934923172
+    },
+    {
+      "accuracy": 0.9878743290901184,
+      "negative_log_likelihood": 0.0293863657861948,
+      "step": 400,
+      "training_loss": 0.049652233719825745
+    },
+    {
+      "accuracy": 0.989013671875,
+      "negative_log_likelihood": 0.02482776902616024,
+      "step": 600,
+      "training_loss": 0.03707863390445709
+    },
+    {
+      "accuracy": 0.9891764521598816,
+      "negative_log_likelihood": 0.02372101880609989,
+      "step": 800,
+      "training_loss": 0.028132500126957893
+    },
+    {
+      "accuracy": 0.9895833134651184,
+      "negative_log_likelihood": 0.022188574075698853,
+      "step": 1000,
+      "training_loss": 0.02591012977063656
+    },
+    {
+      "accuracy": 0.9895833134651184,
+      "negative_log_likelihood": 0.02025049738585949,
+      "step": 1200,
+      "training_loss": 0.02454826980829239
+    },
+    {
+      "accuracy": 0.9895833134651184,
+      "negative_log_likelihood": 0.021144628524780273,
+      "step": 1400,
+      "training_loss": 0.028319165110588074
+    },
+    {
+      "accuracy": 0.9895833134651184,
+      "negative_log_likelihood": 0.019648650661110878,
+      "step": 1600,
+      "training_loss": 0.02603565901517868
+    },
+    {
+      "accuracy": 0.9895833134651184,
+      "negative_log_likelihood": 0.019546205177903175,
+      "step": 1800,
+      "training_loss": 0.028715703636407852
+    }
+  ],
+  "development_items": [
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00031",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/depth_first/00031",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 46,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 47,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00031",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 48,
+      "forward_trials": 48,
+      "pair": "maze/dev/kruskal/00031",
+      "twin": 1
+    }
+  ],
+  "domain": "maze",
+  "forward_dev": {
+    "ambiguous": {
+      "accuracy": 0.9791666865348816,
+      "nll": 0.03746822848916054,
+      "observation_targets": 6144,
+      "records": 128
+    },
+    "informative": {
+      "accuracy": 1.0,
+      "nll": 0.0016241796547546983,
+      "observation_targets": 6144,
+      "records": 128
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_seconds": 16.203165141,
+  "parameter_count": 229456,
+  "seed": 24697,
+  "settings": {
+    "batch": 72,
+    "layers": 2,
+    "rule_conditioned": false,
+    "steps": 1800,
+    "width": 96
+  },
+  "total_exposure_records": 6220800,
+  "train_examples": 6144
+}

@@ -1,0 +1,54 @@
+{
+  "device-17017": {
+    "call_id": "fc-01M8QA96E45CD0GBAR3R5J62B1",
+    "checkpoint_sha256": "98027f0129298ee19f508fa2c73295fd3aded4b7c5ce4715e0c242308d11cb30",
+    "evaluation_wall_seconds_by_panel": {
+      "dev": 1.2922727360000001
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-17017",
+    "predictions_sha256": "0bdf65fe46e33ccc3bd4420e32138da80411dc59808f296130c99e26edea7515",
+    "protocol_sha256": "c110668ed98730d91019ef69771b950a8142a66434db66c17bf209438f7a009e",
+    "rows": 8396,
+    "state": "scored"
+  },
+  "device-22621": {
+    "call_id": "fc-01M8QA96M2QM2TRSARB5RYHKNE",
+    "checkpoint_sha256": "e31928cbe5eb1663bf6dc567711e2201898333ea65940dc6dfbabb4d2016b640",
+    "evaluation_wall_seconds_by_panel": {
+      "dev": 1.2155362299999997
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-22621",
+    "predictions_sha256": "18dd2ff4d42168856d0aa37587a091054112e0d342758249f701a983efab577a",
+    "protocol_sha256": "c110668ed98730d91019ef69771b950a8142a66434db66c17bf209438f7a009e",
+    "rows": 8396,
+    "state": "scored"
+  },
+  "maze-17017": {
+    "call_id": "fc-01M8QA96RX8CFG5HAGJ74ENPJ6",
+    "checkpoint_sha256": "77b901cc4658bc13d0c2f2fc56179f06ef25f8151e8bfc066c345d419cdcd50a",
+    "evaluation_wall_seconds_by_panel": {
+      "dev": 2.2021667569999996
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-17017",
+    "predictions_sha256": "c434db3d5b12a3232188b002651860c2648ab649fe09890e499b77ed15f48e61",
+    "protocol_sha256": "c110668ed98730d91019ef69771b950a8142a66434db66c17bf209438f7a009e",
+    "rows": 13822,
+    "state": "scored"
+  },
+  "maze-22621": {
+    "call_id": "fc-01M8QA96X3GRMY9C4CAPEGENWG",
+    "checkpoint_sha256": "a31f08a41e8f5ea6481f460e64134a42c3cfd5cf67fc92eb7c32846860e2925d",
+    "evaluation_wall_seconds_by_panel": {
+      "dev": 2.245906431
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-22621",
+    "predictions_sha256": "fc745a8e0166267a06a4c4db819b02abd8667b133e844b82f258be9f64ead245",
+    "protocol_sha256": "c110668ed98730d91019ef69771b950a8142a66434db66c17bf209438f7a009e",
+    "rows": 13822,
+    "state": "scored"
+  }
+}

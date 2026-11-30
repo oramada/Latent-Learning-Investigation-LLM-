@@ -1,0 +1,9 @@
+evidence,method,n,action_correct,exact_map,action_accuracy,exact_map_accuracy
+ambiguous,model_serialized,1536,768,768,0.5,0.5
+ambiguous,oracle_serialized,1536,1536,1536,1.0,1.0
+ambiguous,trained_decoder,1536,768,768,0.5,0.5
+ambiguous,untrained_decoder,1536,193,0,0.12565104166666666,0.0
+informative,model_serialized,1536,1536,1536,1.0,1.0
+informative,oracle_serialized,1536,1536,1536,1.0,1.0
+informative,trained_decoder,1536,1536,1536,1.0,1.0
+informative,untrained_decoder,1536,188,0,0.12239583333333333,0.0

@@ -1,0 +1,154 @@
+{
+  "budgets": [
+    8,
+    32,
+    128,
+    256
+  ],
+  "checkpoints": {
+    "remapped-338151": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/1d9821baaa55d415/runs/remapped-338151/model.pt",
+      "seed": 338151,
+      "sha256": "cb2fea32ecf04f7f2378193aeab18a8be4edf1291031fe365cc5116551b74f0e"
+    },
+    "remapped-891319": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/1d9821baaa55d415/runs/remapped-891319/model.pt",
+      "seed": 891319,
+      "sha256": "01ffb3097c84f202f2667139d52fb3da6cfb3ae4a5214d330c689370cae4e638"
+    },
+    "remapped-943994": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/1d9821baaa55d415/runs/remapped-943994/model.pt",
+      "seed": 943994,
+      "sha256": "e432ebdd4f0b9b6ce2d72e9e8ed18c4fdf4e7d663a225f3fb687c16e4112fce5"
+    },
+    "remapped-945334": {
+      "arm": "remapped",
+      "model": {
+        "context": 384,
+        "heads": 8,
+        "layers": 8,
+        "vocabulary": 113,
+        "width": 512
+      },
+      "path": "latent-learning-program-v1/exposure-v2/1d9821baaa55d415/runs/remapped-945334/model.pt",
+      "seed": 945334,
+      "sha256": "5c7d7a7aff9982150b326f4d6ce4fc2b1d4d86ddc9c1b0fe442e811650dbc3c7"
+    }
+  },
+  "convention": "For a native observed value y, use learned-class probability p[(y+1) mod 5]. Keep native goal and starting value features.",
+  "convention_offset": 1,
+  "locked_at": "2026-11-30T07:54:02.241995+00:00",
+  "original_predictions_ledger_sha256": "bbada2e0930b31c188c69467d7dc8a9d932de8fc9ec79b436056d4e7382b291b",
+  "original_protocol_sha256": "8283a03ae675cbec2b2d27d216a9261058dfaea451f2512d9c4c8e8c1646e939",
+  "panels": {
+    "diagnosis-fit": {
+      "file": "diagnosis-fit.jsonl",
+      "groups": 320,
+      "motifs": "development",
+      "rows": 320,
+      "sha256": "ee164d390ac24251b76418c17a74154d7a4fc446af81a73cce377ef28a95b8c2"
+    },
+    "diagnosis-primary": {
+      "file": "diagnosis-primary.jsonl",
+      "groups": 320,
+      "motifs": "confirmation",
+      "rows": 320,
+      "sha256": "e82574092072e31da54cf02e1e97804a17bcb82b0e7a4b1223be0e80117e1a02"
+    },
+    "diagnosis-replication": {
+      "file": "diagnosis-replication.jsonl",
+      "groups": 320,
+      "motifs": "confirmation",
+      "rows": 320,
+      "sha256": "427c599762b6c0aac806123ce48f8c876c7ee4384f399138bb4a07de9097a29a"
+    },
+    "diagnosis-validation": {
+      "file": "diagnosis-validation.jsonl",
+      "groups": 80,
+      "motifs": "development",
+      "rows": 80,
+      "sha256": "79655b1ca95ed9f48da62c922be1dbf4a8b3d57d0a8278b01267413863dced71"
+    },
+    "intervention-fit": {
+      "file": "intervention-fit.jsonl",
+      "groups": 320,
+      "motifs": "development",
+      "rows": 320,
+      "sha256": "20bf957cf8265b8134e9c8f9845ec0338f96cda4c97a0db24fd4ff6aea1a182b"
+    },
+    "intervention-test": {
+      "file": "intervention-test.jsonl",
+      "groups": 320,
+      "motifs": "confirmation",
+      "rows": 320,
+      "sha256": "6c90d34e4bfaa1d6f8f63e3b300ad2c94235a13fc4c03bc69a2970f594695f11"
+    },
+    "intervention-validation": {
+      "file": "intervention-validation.jsonl",
+      "groups": 80,
+      "motifs": "development",
+      "rows": 80,
+      "sha256": "ef9de4a3e3c33096a0e40239ec415ff19635e0f23d03d18e70b02108610a1bce"
+    }
+  },
+  "phase": "confirmation",
+  "primary": {
+    "comparison": [
+      "coherent",
+      "disrupted"
+    ],
+    "decision": "Primary interval above zero and point estimate at least five percentage points. Independent device panel must agree in direction.",
+    "endpoint": "strict group accuracy",
+    "objective": "diagnosis",
+    "panel": "primary",
+    "uncertainty": "Paired Student t interval across independent training seeds, conditional on the fixed cases and template families.",
+    "wording": "familiar"
+  },
+  "sources": {
+    "diagnosis.py": "a73e171319f1a0744376ddb37012a15ea85a050916ea7cb3e215053b2a3b3346",
+    "latent_diagnosis_modal.py": "85a4d33e135919e1c9c0854790cca51e26d780bf6e241772117b5242c0826ed5",
+    "latent_exposure_readout.py": "a414d50893b4edc5c8355046da730ad7543cc38f407e20f68f1530a41c815301",
+    "model.py": "5bc4e1b0dee7007994714da5c0b3d28f357608abe1c364eda32b703c42e6e122",
+    "second_round_eval.py": "711fd897ef7339c8bcc54deec69a1efa952d19495881b9efaab52964e7a985c3",
+    "second_round_precision_probe.py": "f53140088a871f50af2a2c93bc37784e180482e035ad4711b4cf7378f85d498a",
+    "second_round_train.py": "806117d57aecdd1c38fdd85241f86bfec30a50ebb5f91def5f394f79ee4be2a5"
+  },
+  "tasks": {
+    "diagnosis": {
+      "fit": "diagnosis-fit",
+      "primary": "diagnosis-primary",
+      "replication": "diagnosis-replication",
+      "validation": "diagnosis-validation"
+    },
+    "intervention": {
+      "fit": "intervention-fit",
+      "new_task": "intervention-test",
+      "validation": "intervention-validation"
+    }
+  },
+  "training_protocol_sha256": "1d9821baaa55d41537139c810d41683b994902a6dfe3e11d44ae55add2d7d2ea"
+}

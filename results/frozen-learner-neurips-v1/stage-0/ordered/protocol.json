@@ -1,0 +1,211 @@
+{
+  "analysis_sources": {
+    "final_crossed_modal.py": "99614b1de084dbd21731588b6c1efc8121c5b7d7d7098726d8d7dfe4d186313c",
+    "final_crossed_report.py": "65938a1537ac1a19a410a8768605452c173454c80a1380180214e6aa8d4d99e0",
+    "final_crossed_test.py": "d2a502559770ba98a0cf624d1aad16c49f59a0f6cfb1141efb71ce93d6a0b618"
+  },
+  "checkpoints": {
+    "authored-text/100m/C/338151": "481db8db48e3ba512b825033e632dd843b3d0bf03476be7121f4f310f17d439e",
+    "authored-text/100m/C/439727": "cd18ce19732f20119c5153720fb118b574938aa3b9b735cac2a28642407af280",
+    "authored-text/100m/C/806951": "b0deda9475c86c152f091e986ac312da65def15f8544ea36fbc8d7b803860cf9",
+    "authored-text/100m/C/891319": "31d43bf83b45354b411478b6f954d169a5153da2e63601ddff14ee647314c99a",
+    "authored-text/100m/C/943994": "c629c02e3a8620e079aaea0bd195844fcea47fb0510b43b40f77f7b524cecb12",
+    "authored-text/100m/C/945334": "133d5b8f5ea5f1b9dea052a9cd899b87586876c1fee8d1e65ce6db3a5ce9a48a",
+    "authored-text/25m/C/338151": "31b86134af6d4c0d834850148aacbeb1003c71ed823fb849fcb6ff0aea118226",
+    "authored-text/25m/C/439727": "f085ae354cbe3679a9db438a1e0d1e2502978b9daf3efc54eeff001d7cb7eb64",
+    "authored-text/25m/C/806951": "4143e0c1cacf330168ab0a7b524791280630e50406ea29627ec3ada61ab50a23",
+    "authored-text/25m/C/891319": "0f2fbd13af2b751f7a7564b8f39652d3125a0e10ba42fab7c960886726acfc94",
+    "authored-text/25m/C/943994": "0f5c6fb1b4a6d94d31ad9089479b0997076ae9fcc2c1f292f9f2e1849d298ad2",
+    "authored-text/25m/C/945334": "6f249ce277d63f5952d335ec6b44a72aa715b1821bc39d271a4ea5bf237dd97b",
+    "synthetic/100m/C/338151": "f315e4345cc1422053c2b2e7d1b12f4ee08495ea432c60d58fe50550562751f7",
+    "synthetic/100m/C/439727": "4f072cf6bca47ca9cf795771d714623b067d1744a1210dfd8b80270ddebb1f8f",
+    "synthetic/100m/C/806951": "d077c8b0d422b1a264fb23f72b5444f21044a76cf00f4f0537493bb30bdf5ecb",
+    "synthetic/100m/C/891319": "2263dea2ad6d1d862ac95d3f411e54d9e67c179354d53e6833c0fbb1c991d59a",
+    "synthetic/100m/C/943994": "da91b42646ee4765fcf4130fa7a4434668e9b1b85a1c6f8d99763e0988b50387",
+    "synthetic/100m/C/945334": "a545cc9c79083f9f0dba0dce0c8efef2133ff3ffaaa7f915040f363ef77c8725",
+    "synthetic/25m/C/338151": "3920fcc828da55d0fde9ed4957c2ec47b1504b3792c75deff8db07edf719a9a2",
+    "synthetic/25m/C/439727": "3c1de8b34f9a987596cbe0361786ae900c59ff0f200f920fe9497c640e5e52bb",
+    "synthetic/25m/C/806951": "7a2c162783078e8a534ec52f1b12c166faf1f0d58f0e920098a28e054e4e5938",
+    "synthetic/25m/C/891319": "14ea7b1c4b5ca8e7e2626af5c3c419fc5c210de3903f918a270848994ed472d4",
+    "synthetic/25m/C/943994": "102e0622e5eded09a0098bd79f6ce34642bb86e458be59d4eb74a465e713ca92",
+    "synthetic/25m/C/945334": "3515574039a59cc6f836e43bc2c980c5c1e6d39470031b262be7b0f266d71288"
+  },
+  "contrast_1": "E minus A under familiar wording, averaging the two wiring strata equally",
+  "contrast_2": "(E minus A under unfamiliar wording) minus (E minus A under familiar wording), equally averaged over wiring",
+  "data_seed": 317209,
+  "endpoint": "strict rewiring pair accuracy, both five-way FP32 predictions correct, ties incorrect",
+  "interpretation": "uses previously analyzed checkpoints and existing template families; fresh devices, no new training or recipe selection",
+  "locked_at": "2026-11-30T01:53:05.827948+00:00",
+  "panels": {
+    "authored-text": {
+      "audited_renders": 2560,
+      "crossed_template_counts": {
+        "familiar/bench/inspection": 80,
+        "familiar/bench/service": 80,
+        "familiar/worksheet/inspection": 80,
+        "familiar/worksheet/service": 80,
+        "unfamiliar/bench/inspection": 80,
+        "unfamiliar/bench/service": 80,
+        "unfamiliar/worksheet/inspection": 80,
+        "unfamiliar/worksheet/service": 80
+      },
+      "effective_training_devices": 38922,
+      "excluded_prior_device_ids": 72294,
+      "file": "authored-text.jsonl",
+      "motif_counts": {
+        "ports:0,0,1,2": 10,
+        "ports:0,0,1,3": 10,
+        "ports:0,0,2,1": 10,
+        "ports:0,0,3,1": 10,
+        "ports:0,0,3,2": 40,
+        "ports:0,1,0,2": 10,
+        "ports:0,1,0,3": 40,
+        "ports:0,1,2,0": 10,
+        "ports:0,1,2,3": 10,
+        "ports:0,1,3,0": 10,
+        "ports:0,2,0,1": 40,
+        "ports:0,2,0,3": 40,
+        "ports:0,2,1,0": 10,
+        "ports:0,2,1,3": 10,
+        "ports:0,2,3,0": 10,
+        "ports:0,2,3,1": 40,
+        "ports:0,3,0,1": 10,
+        "ports:0,3,0,2": 10,
+        "ports:0,3,1,0": 10,
+        "ports:0,3,2,0": 10,
+        "ports:0,3,2,1": 10,
+        "ports:1,0,1,2": 10,
+        "ports:1,0,1,3": 10,
+        "ports:1,0,2,1": 40,
+        "ports:1,0,2,3": 10,
+        "ports:1,1,0,2": 10,
+        "ports:1,1,0,3": 10,
+        "ports:1,1,2,0": 10,
+        "ports:1,1,2,3": 10,
+        "ports:1,1,3,0": 10,
+        "ports:1,1,3,2": 10,
+        "ports:1,2,0,1": 40,
+        "ports:1,2,0,3": 10,
+        "ports:1,2,1,0": 10,
+        "ports:1,2,1,3": 10,
+        "ports:1,2,3,0": 10,
+        "ports:1,2,3,1": 10,
+        "ports:1,3,0,1": 40,
+        "ports:1,3,1,2": 10,
+        "ports:1,3,2,1": 10
+      },
+      "pairs_per_wiring_stratum": 320,
+      "rows": 640,
+      "sha256": "545705845996afc43803ebe900bbd31e7bb1a21f4efd0a57930f316fb6a8ab17"
+    },
+    "synthetic": {
+      "audited_renders": 2560,
+      "crossed_template_counts": {
+        "familiar/bench/inspection": 80,
+        "familiar/bench/service": 80,
+        "familiar/worksheet/inspection": 80,
+        "familiar/worksheet/service": 80,
+        "unfamiliar/bench/inspection": 80,
+        "unfamiliar/bench/service": 80,
+        "unfamiliar/worksheet/inspection": 80,
+        "unfamiliar/worksheet/service": 80
+      },
+      "effective_training_devices": 292112,
+      "excluded_prior_device_ids": 338202,
+      "file": "synthetic.jsonl",
+      "motif_counts": {
+        "ports:0,0,1": 20,
+        "ports:0,0,3": 20,
+        "ports:0,1,0": 20,
+        "ports:0,1,2": 20,
+        "ports:0,1,3": 20,
+        "ports:0,2,0": 80,
+        "ports:0,3,0": 20,
+        "ports:0,3,2": 20,
+        "ports:1,0,1": 20,
+        "ports:1,0,2": 20,
+        "ports:1,0,3": 20,
+        "ports:1,1,0": 80,
+        "ports:1,1,2": 80,
+        "ports:1,1,3": 20,
+        "ports:1,2,0": 20,
+        "ports:1,2,1": 80,
+        "ports:1,2,3": 20,
+        "ports:1,3,0": 20,
+        "ports:1,3,1": 20,
+        "ports:1,3,2": 20
+      },
+      "pairs_per_wiring_stratum": 320,
+      "rows": 640,
+      "sha256": "335eee29fa70bda27236ca5fb7f8bfd9611e31b26e9d6e628583a8fb9cdaee17"
+    }
+  },
+  "parent_protocol_sha256": "3ae93178a717d2b4eca3bc2fa65306d5f2ef94937cba733f40eb5733d6e51c44",
+  "primary": "synthetic/25m",
+  "seeds": [
+    439727,
+    806951,
+    891319,
+    338151,
+    945334,
+    943994
+  ],
+  "sources": {
+    "authored-text": {
+      "development_archive_sha256": "c5898cd7cf0ccf6b9df5cb731be654a80497fd0fdb5d57f70d4fa1aa5f72251a",
+      "registered_archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "0c1d964ca3a9204a00ce30a48e7effcb15eaacafa627cad685f2cdf780ed36a7",
+          "sha256": "8eba029cfc5ee4c7598c5639d639a164df88610945cc15c428c9ea1e7346b159"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "5c03563ab5fa8020cd5e439834bbd2ea22fea907cad197c4922b65e143accb86",
+          "sha256": "62fa1fb07ab5c3832e2d0cdf7e4b77c4ae2e2ee7b20e4bdd5054c6ea8e03e0e3"
+        }
+      }
+    },
+    "synthetic": {
+      "development_archive_sha256": "cc4cee05506255f6073fd574cda152f2ff6a26230e715068a1abced88c33c5a6",
+      "registered_archives": {
+        "evaluation": {
+          "file": "evaluation.tar.gz",
+          "included_records": [
+            "primitives",
+            "fit_diagnosis",
+            "validation_diagnosis",
+            "confirmation_rewiring",
+            "confirmation_diagnosis",
+            "deeper"
+          ],
+          "manifest_sha256": "1f3003be38a92bfe5471063d9af87f31db46990a195249d62cd61dd974245769",
+          "sha256": "3020df1f6ef5205dcbc734e5c939dc278a4b033246541fc1f00c6d8309304e5c"
+        },
+        "training": {
+          "file": "training.tar.gz",
+          "included_records": [
+            "train",
+            "primitives"
+          ],
+          "manifest_sha256": "412a7004c602073b9f58482312509fb94a2bc90f0f5cc5592f5ebde22aa3213f",
+          "sha256": "d8bd897a764fc5642f166aae627fdab8b3eacbeb75223b753c6590b3d0509f70"
+        }
+      }
+    }
+  },
+  "uncertainty": "two-sided 95% paired training-seed t intervals, conditional on the locked devices; secondary strata and environment/scale descriptive",
+  "wiring_population": "equally weighted familiar and unfamiliar wiring strata, with fresh exact configurations in both"
+}

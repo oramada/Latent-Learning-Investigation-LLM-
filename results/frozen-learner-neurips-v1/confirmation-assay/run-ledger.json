@@ -1,0 +1,175 @@
+{
+  "device-24697": {
+    "call_id": "fc-01M8QAKZD6P82H9RPFSV7H2KBH",
+    "checkpoint_sha256": "6eaf5616fd8b96f4d4d6d9eaa4a46f467546b35bf6c30a6d98a54ccbaf79da1f",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.8358602750000017,
+      "test": 16.089365635999997
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-24697",
+    "predictions_sha256": "fae0101727eeb4601d8b5b456a0722af589528e16ff9d96e6a785de1323e9a44",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "device-31033": {
+    "call_id": "fc-01M8QAKZJ60J08XZ99FXM1RKND",
+    "checkpoint_sha256": "6a0acaea43ebde85a543196e05e64fb560c24bf124a5cf6fa3069f035ae7bd6b",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 3.0862897850000053,
+      "test": 15.548006230999999
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-31033",
+    "predictions_sha256": "9f7e59914509e043f8fb8e2204f094fb9dcc0d71df71d5c3be430a17a700275e",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "device-37307": {
+    "call_id": "fc-01M8QAKZQ5H4ET3B9NH9RJ0E8Z",
+    "checkpoint_sha256": "79b7d6d1072fc050e05819043665b19cca7c3b48ce09ecec43d39019bec1f724",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.9520504589999916,
+      "test": 15.621575607000004
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-37307",
+    "predictions_sha256": "04ac108c41a516a330b73c9460eb40bfd12a35cecc6204107ef9ddb68b28f9a9",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "device-42463": {
+    "call_id": "fc-01M8QAKZVCP7W9HC35Z1HA05RP",
+    "checkpoint_sha256": "6f00f9ae7922cf3e90511f1f1e2ebec00f015db137f72bd0cb28079ba719de24",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.007392708000001,
+      "test": 12.02048539
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-42463",
+    "predictions_sha256": "da2169ee9362910716d3884079588eb9733ce1e6de90207281d64279eadc54c7",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "device-55733": {
+    "call_id": "fc-01M8QAM00FXMXJ3GVS3RERT51C",
+    "checkpoint_sha256": "91322b38a1bd839416ec5c3260fd458a4e65a8a5dd49c389302a3009cc79e96e",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.133991781999999,
+      "test": 12.228719066
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-55733",
+    "predictions_sha256": "bee93f316c2b21fee689d63df491e940ef82e987e20903949505a04675730efe",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "device-65071": {
+    "call_id": "fc-01M8QAM04VDSN9WYHQWKT65KNE",
+    "checkpoint_sha256": "d363e79ad42b60e00920c9d41e18b053cf984a63d17ba2f87fb10cff56bceb2b",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.8399533849999976,
+      "test": 17.179512785
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "device-65071",
+    "predictions_sha256": "55b2237fccdad35bc207840dc7d76698b68c03d2fb16ba9f15dfa29c6f8170b5",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 104640,
+    "state": "scored"
+  },
+  "maze-24697": {
+    "call_id": "fc-01M8QAM09H8FSTAA3ZH511FWFP",
+    "checkpoint_sha256": "01b34fbe5606b368e77abc420203f7c2d8d21024bc9f00abf28d5849a3d802e4",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.5413040869999985,
+      "test": 8.444292376
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-24697",
+    "predictions_sha256": "5ced88d1404143d5b03345bd33c6ad8f84e4965053b6cbafb0d46ef5ef9f545d",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  },
+  "maze-31033": {
+    "call_id": "fc-01M8QAM0E9W7VZQX7W009CKHNX",
+    "checkpoint_sha256": "4159e46f9f378c460f7c1c516f97853c8f6baa31c05a7a58140c926001cbf42c",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.657072007,
+      "test": 8.645287335999999
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-31033",
+    "predictions_sha256": "94e071552731cff495e1dc298f02dc8e6e079c861f00ab998bc497cf10808243",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  },
+  "maze-37307": {
+    "call_id": "fc-01M8QAM0JCWC8DW4YMSEKCRJPG",
+    "checkpoint_sha256": "9ee243ce130a4b320d421331d7a8d939684003398957e064aa840eff4f3fb525",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.6537440560000025,
+      "test": 8.573517801000001
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-37307",
+    "predictions_sha256": "750c01ea11d8cc6c359c28c7099730f078d768f421f311a1cfbad30af4288b33",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  },
+  "maze-42463": {
+    "call_id": "fc-01M8QB1AVH3Z3BXB6VQDMQM99A",
+    "checkpoint_sha256": "ce7a9e30e797bd6933b138cfd05b8c236b9e5512dd636b4a6bb2bf232462f4d7",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.5312165869999994,
+      "test": 9.146231158
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-42463",
+    "predictions_sha256": "df7eec801b0708cf44e231a5c690bc6b1b91792eb81827910b9e346599bd4be5",
+    "previous_attempt": {
+      "call_id": "fc-01M8QAM0PEWW2JMPSJ6N2EPG37",
+      "error": "CalledProcessError(1, ['/home/omarramadan/Desktop/stanford/rse-lean/artifacts/stage-ii-b-modal-venv/bin/modal', 'volume', 'get', '--force', 'rse-stage-ii-b-bert-t-hybrid-v1', '/frozen-learner-neurips-v1/assays/5b551466d93c90cc/maze-42463/predictions.parquet', 'results/frozen-learner-neurips-v1/confirmation-assay/predictions/maze-42463.parquet'])",
+      "state": "failed"
+    },
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  },
+  "maze-55733": {
+    "call_id": "fc-01M8QAM0V1N5YMVRF4H6BKFXYE",
+    "checkpoint_sha256": "e32cef1dff1d80ddddc2381689bc46c2f221882839dd8500af23493965f14715",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.5881083830000016,
+      "test": 8.202995957000002
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-55733",
+    "predictions_sha256": "8375f7ec72c35218f0466adc5f110e766e829cddcedf7c8875ececc3373b20c0",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  },
+  "maze-65071": {
+    "call_id": "fc-01M8QAM10JTQ65EHQ2F1K7Z1RH",
+    "checkpoint_sha256": "fe0a0d7faf974bfbd85b34edf1dcaa4fbdb2a9747c7f1e730a1a59ebfb2532cc",
+    "evaluation_wall_seconds_by_panel": {
+      "repair-test": 2.582044411000002,
+      "test": 8.209799643
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "key": "maze-65071",
+    "predictions_sha256": "f23fb02968d40ab9cac2533429721c3839b2e5d31a38a278179a9bd8e4d5aee3",
+    "protocol_sha256": "5b551466d93c90cc07c3a42f7a0d8efbc46eba2dea8ecc829e80bff40d19be81",
+    "rows": 61952,
+    "state": "scored"
+  }
+}

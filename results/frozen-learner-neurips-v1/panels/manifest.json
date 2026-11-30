@@ -1,0 +1,390 @@
+{
+  "ambiguity": "Equal weighted twins with identical input and conflicting targets.",
+  "data": {
+    "device-dev": {
+      "file": "device-dev.jsonl",
+      "pairs": 64,
+      "rows": 64,
+      "sha256": "f42464e04043e68a252e919edeb8ab5b939376eb3d81a17dcf2d8075d342a283",
+      "strata": {
+        "development": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 128,
+          "family_counts": {
+            "ports:0,0,2": 22,
+            "ports:0,2,1": 13,
+            "ports:0,2,3": 13,
+            "ports:0,3,1": 16
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 35,
+            "1": 32,
+            "2": 28,
+            "3": 33
+          }
+        }
+      }
+    },
+    "device-fit": {
+      "file": "device-fit.jsonl",
+      "pairs": 72,
+      "rows": 72,
+      "sha256": "33d64820820f083471756eca5daf8a10ea7fc28c14d2a2356bc435c4a75484ac",
+      "strata": {
+        "development": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 144,
+          "family_counts": {
+            "ports:0,0,2": 13,
+            "ports:0,2,1": 17,
+            "ports:0,2,3": 22,
+            "ports:0,3,1": 20
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 34,
+            "1": 38,
+            "2": 38,
+            "3": 34
+          }
+        }
+      }
+    },
+    "device-repair-test": {
+      "file": "device-repair-test.jsonl",
+      "pairs": 160,
+      "rows": 160,
+      "sha256": "6b4d3c6b5da224271a833d6e704fe0892f997364827b70180ec0e09b0efef497",
+      "strata": {
+        "confirmation": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 160,
+          "family_counts": {
+            "ports:0,2,0": 19,
+            "ports:1,1,0": 17,
+            "ports:1,1,2": 23,
+            "ports:1,2,1": 21
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 40,
+            "1": 40,
+            "2": 40,
+            "3": 40
+          }
+        },
+        "train": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 160,
+          "family_counts": {
+            "ports:0,0,1": 4,
+            "ports:0,0,3": 6,
+            "ports:0,1,0": 9,
+            "ports:0,1,2": 4,
+            "ports:0,1,3": 4,
+            "ports:0,3,0": 3,
+            "ports:0,3,2": 3,
+            "ports:1,0,1": 5,
+            "ports:1,0,2": 3,
+            "ports:1,0,3": 5,
+            "ports:1,1,3": 4,
+            "ports:1,2,0": 7,
+            "ports:1,2,3": 3,
+            "ports:1,3,0": 7,
+            "ports:1,3,1": 5,
+            "ports:1,3,2": 8
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 40,
+            "1": 40,
+            "2": 40,
+            "3": 40
+          }
+        }
+      }
+    },
+    "device-test": {
+      "file": "device-test.jsonl",
+      "pairs": 320,
+      "rows": 320,
+      "sha256": "97253a0ea260ea79e76f2b0566025b0ad6f05267efed1f5e54283f0ba75a4026",
+      "strata": {
+        "confirmation": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 320,
+          "family_counts": {
+            "ports:0,2,0": 41,
+            "ports:1,1,0": 37,
+            "ports:1,1,2": 38,
+            "ports:1,2,1": 44
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 80,
+            "1": 80,
+            "2": 80,
+            "3": 80
+          }
+        },
+        "train": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 320,
+          "family_counts": {
+            "ports:0,0,1": 10,
+            "ports:0,0,3": 7,
+            "ports:0,1,0": 10,
+            "ports:0,1,2": 9,
+            "ports:0,1,3": 9,
+            "ports:0,3,0": 11,
+            "ports:0,3,2": 8,
+            "ports:1,0,1": 15,
+            "ports:1,0,2": 10,
+            "ports:1,0,3": 7,
+            "ports:1,1,3": 7,
+            "ports:1,2,0": 18,
+            "ports:1,2,3": 9,
+            "ports:1,3,0": 13,
+            "ports:1,3,1": 13,
+            "ports:1,3,2": 4
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 80,
+            "1": 80,
+            "2": 80,
+            "3": 80
+          }
+        }
+      }
+    },
+    "device-train": {
+      "file": "device-train.jsonl",
+      "pairs": 1800,
+      "rows": 1800,
+      "sha256": "91935e4ea9b8350163234af241cdb934db1d05466031b7a4142fd1f164dd6e90",
+      "strata": {
+        "train": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 2070,
+          "family_counts": {
+            "ports:0,0,1": 108,
+            "ports:0,0,3": 117,
+            "ports:0,1,0": 115,
+            "ports:0,1,2": 115,
+            "ports:0,1,3": 110,
+            "ports:0,3,0": 114,
+            "ports:0,3,2": 118,
+            "ports:1,0,1": 97,
+            "ports:1,0,2": 105,
+            "ports:1,0,3": 121,
+            "ports:1,1,3": 115,
+            "ports:1,2,0": 89,
+            "ports:1,2,3": 142,
+            "ports:1,3,0": 96,
+            "ports:1,3,1": 123,
+            "ports:1,3,2": 115
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 896,
+            "1": 890,
+            "2": 891,
+            "3": 923
+          }
+        }
+      }
+    },
+    "maze-dev": {
+      "file": "maze-dev.jsonl",
+      "pairs": 64,
+      "rows": 64,
+      "sha256": "3561b6dad485a0d4adb5fc9dcd1f83bf298600539e346b196e1c120da558fc61",
+      "strata": {
+        "depth_first": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 64,
+          "family_counts": {
+            "depth_first": 32
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 15,
+            "1": 13,
+            "2": 21,
+            "3": 15
+          }
+        },
+        "kruskal": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 64,
+          "family_counts": {
+            "kruskal": 32
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 20,
+            "1": 19,
+            "2": 12,
+            "3": 13
+          }
+        }
+      }
+    },
+    "maze-fit": {
+      "file": "maze-fit.jsonl",
+      "pairs": 80,
+      "rows": 80,
+      "sha256": "be8740096cc9594a47c789a4ccd0d4e6f5e878f9b12d5e9f772f2ec757b0fb7a",
+      "strata": {
+        "depth_first": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 80,
+          "family_counts": {
+            "depth_first": 40
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 21,
+            "1": 23,
+            "2": 23,
+            "3": 13
+          }
+        },
+        "kruskal": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 80,
+          "family_counts": {
+            "kruskal": 40
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 20,
+            "1": 13,
+            "2": 24,
+            "3": 23
+          }
+        }
+      }
+    },
+    "maze-repair-test": {
+      "file": "maze-repair-test.jsonl",
+      "pairs": 64,
+      "rows": 64,
+      "sha256": "e8b72c0154f8e1ddcb5e330a1e27431e1b89f4da583794942aa2d2de96ccf7a1",
+      "strata": {
+        "depth_first": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 64,
+          "family_counts": {
+            "depth_first": 32
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 16,
+            "1": 16,
+            "2": 16,
+            "3": 16
+          }
+        },
+        "kruskal": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 64,
+          "family_counts": {
+            "kruskal": 32
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 16,
+            "1": 16,
+            "2": 16,
+            "3": 16
+          }
+        }
+      }
+    },
+    "maze-test": {
+      "file": "maze-test.jsonl",
+      "pairs": 128,
+      "rows": 128,
+      "sha256": "bcd35f282fa7b5aab881c6b2abcb330fdddec7198fc127eb0b7470da81c757af",
+      "strata": {
+        "depth_first": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 128,
+          "family_counts": {
+            "depth_first": 64
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 32,
+            "1": 32,
+            "2": 32,
+            "3": 32
+          }
+        },
+        "kruskal": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 128,
+          "family_counts": {
+            "kruskal": 64
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 32,
+            "1": 32,
+            "2": 32,
+            "3": 32
+          }
+        }
+      }
+    },
+    "maze-train": {
+      "file": "maze-train.jsonl",
+      "pairs": 1536,
+      "rows": 1536,
+      "sha256": "4e693f713b790af6bf100fb8366a18f1c723c8a3886b7be7b27f194577fb3ce8",
+      "strata": {
+        "depth_first": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 1405,
+          "family_counts": {
+            "depth_first": 768
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 350,
+            "1": 406,
+            "2": 374,
+            "3": 406
+          }
+        },
+        "kruskal": {
+          "ambiguous_ceiling": 0.5,
+          "distinct_worlds": 1527,
+          "family_counts": {
+            "kruskal": 768
+          },
+          "informative_ceiling": 1.0,
+          "target_counts": {
+            "0": 392,
+            "1": 364,
+            "2": 414,
+            "3": 366
+          }
+        }
+      }
+    }
+  },
+  "novelty": "No generated physical world hash crosses phases. Repeats within the training phase alone are permitted.",
+  "query_timing": "Commit the shared ambiguous transcript, then draw from simulator-eligible queries with an independent seeded stream.",
+  "sources": {
+    "frozen_renderer.py": "8a508761059069c3f78a3acf4d806d83dfbd6abd9935772613fe31c5c27cffe4",
+    "frozen_twin_data.py": "6db0f4cbe6d8cd4ddc6f63094257344e0858f2107628cb7359b0787e0062d9f9",
+    "frozen_twins.py": "9b52e31ec23f83a19690b75883f82db2d7601cbcaa805a1ed78c30abac254648",
+    "second_round_data.py": "32cc863f7ece4576c2d2c7b2e58142e2c2b2b5c87a0ebf7b65e60b948bdc6227",
+    "second_round_wiring.py": "f15de3e1be45d83bbbe683897b459174768aa6a45bb93ae042ac0c831ae2570b",
+    "synthetic.py": "fedc9cc57842bbf0104bd9f6091cf5ae75af967874add0c93197d2350977bbfb"
+  }
+}

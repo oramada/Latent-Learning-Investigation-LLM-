@@ -1,0 +1,1892 @@
+{
+  "curve": [
+    {
+      "accuracy": 0.76953125,
+      "negative_log_likelihood": 0.4319663643836975,
+      "step": 200,
+      "training_loss": 0.4843514859676361
+    },
+    {
+      "accuracy": 0.810546875,
+      "negative_log_likelihood": 0.32046443223953247,
+      "step": 400,
+      "training_loss": 0.33967986702919006
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.3231230676174164,
+      "step": 600,
+      "training_loss": 0.42981457710266113
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.3562549948692322,
+      "step": 800,
+      "training_loss": 0.37846410274505615
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.2916566729545593,
+      "step": 1000,
+      "training_loss": 0.43417423963546753
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.2826320230960846,
+      "step": 1200,
+      "training_loss": 0.38582655787467957
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.30937302112579346,
+      "step": 1400,
+      "training_loss": 0.28713706135749817
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.2913549840450287,
+      "step": 1600,
+      "training_loss": 0.29376083612442017
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.28074389696121216,
+      "step": 1800,
+      "training_loss": 0.29394832253456116
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.2853825092315674,
+      "step": 2000,
+      "training_loss": 0.30431270599365234
+    },
+    {
+      "accuracy": 0.814453125,
+      "negative_log_likelihood": 0.27946004271507263,
+      "step": 2200,
+      "training_loss": 0.2921384572982788
+    }
+  ],
+  "development_items": [
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00000",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00000",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00001",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00001",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00002",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00002",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00003",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00003",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00004",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00004",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00005",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00005",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00006",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00006",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00007",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00007",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00008",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00008",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00009",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00009",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00010",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00010",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00011",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00011",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00012",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00012",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00013",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00013",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00014",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00014",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00015",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00015",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00016",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00016",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00017",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00017",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00018",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00018",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00019",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00019",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00020",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00020",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00021",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00021",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00022",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00022",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00023",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00023",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00024",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00024",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00025",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00025",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00026",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00026",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00027",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00027",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00028",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00028",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00029",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00029",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00030",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00030",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00031",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00031",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00031",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00032",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00032",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00032",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00032",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00033",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00033",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00033",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00033",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00034",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00034",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00034",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00034",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00035",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00035",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00035",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00035",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00036",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00036",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00036",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00036",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00037",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00037",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00037",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00037",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00038",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00038",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00038",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00038",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00039",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00039",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00039",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00039",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00040",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00040",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00040",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00040",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00041",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00041",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00041",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00041",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00042",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00042",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00042",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00042",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00043",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00043",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00043",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00043",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00044",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00044",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00044",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00044",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00045",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00045",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00045",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00045",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00046",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00046",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00046",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00046",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00047",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00047",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00047",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00047",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00048",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00048",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00048",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00048",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00049",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00049",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00049",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00049",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00050",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00050",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00050",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00050",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00051",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00051",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00051",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00051",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00052",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00052",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00052",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00052",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00053",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00053",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00053",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00053",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00054",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00054",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00054",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00054",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00055",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00055",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00055",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00055",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00056",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00056",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00056",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00056",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00057",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00057",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00057",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00057",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00058",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00058",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00058",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00058",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00059",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00059",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00059",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00059",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00060",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00060",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00060",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00060",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00061",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00061",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00061",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00061",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00062",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 0,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00062",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00062",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00062",
+      "twin": 1
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 1,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00063",
+      "twin": 0
+    },
+    {
+      "evidence": "ambiguous",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00063",
+      "twin": 1
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00063",
+      "twin": 0
+    },
+    {
+      "evidence": "informative",
+      "forward_correct": 2,
+      "forward_trials": 2,
+      "pair": "device/dev/development/00063",
+      "twin": 1
+    }
+  ],
+  "domain": "device",
+  "forward_dev": {
+    "ambiguous": {
+      "accuracy": 0.62890625,
+      "nll": 0.5475499033927917,
+      "observation_targets": 256,
+      "records": 128
+    },
+    "informative": {
+      "accuracy": 1.0,
+      "nll": 0.011370187625288963,
+      "observation_targets": 256,
+      "records": 128
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_seconds": 12.605523671,
+  "parameter_count": 228489,
+  "seed": 22621,
+  "settings": {
+    "batch": 72,
+    "layers": 2,
+    "rule_conditioned": true,
+    "steps": 2200,
+    "width": 96
+  },
+  "total_exposure_records": 1267200,
+  "train_examples": 7200
+}
