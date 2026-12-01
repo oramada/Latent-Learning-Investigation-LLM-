@@ -4,7 +4,7 @@
 
 Welcome! This is the research repository for *Latent Transfer in Synthetic Devices Under Rewording*. You can read the paper, explore the experiments behind its figures, or download the trained models and reproduce the reported results.
 
-[Read the paper (PDF)](paper/latent-transfer-under-rewording.pdf) · [Browse the experiments](docs/study-index.md) · [Download the results](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/research-results-v2) · [Get the model weights](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation)
+[Read the paper (PDF)](paper/latent-transfer-under-rewording.pdf) · [Browse the experiments](docs/study-index.md) · [Download the results](https://github.com/oramada/latent-transfer-under-rewording/releases/tag/research-results-v2) · [Get the model weights](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation)
 
 ## What the paper asks
 
@@ -26,7 +26,7 @@ In the original study, six frozen faded-trace models solved both members of ever
 
 - [Study index](docs/study-index.md) links to the study protocols, saved predictions, manifests, release ZIPs, and storage locations.
 - [Experiment and replay guide](docs/reproduction.md) explains the repository’s code and how to run it. Each study’s summary links to its own replay instructions.
-- [Hugging Face checkpoint revision](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation/tree/a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f) contains the 24 original device checkpoints and their fixed vocabulary. The [twin-world results ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/frozen-learner-neurips-results.zip) includes the 12 twin-world confirmation checkpoints.
+- [Hugging Face checkpoint revision](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation/tree/a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f) contains the 24 original device checkpoints and their fixed vocabulary. The [twin-world results ZIP](https://github.com/oramada/latent-transfer-under-rewording/releases/download/research-results-v2/frozen-learner-neurips-results.zip) includes the 12 twin-world confirmation checkpoints.
 
 ## License
 

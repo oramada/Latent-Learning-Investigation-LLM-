@@ -22,7 +22,7 @@ uv run --no-project --with scipy python -m research.final_crossed_report results
 
 ## Releases
 
-The [research results release](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/research-results-v2) contains the three packaged studies above. Its release notes list their SHA-256 checksums. The [original orders and results release](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/orders-and-results-v1) contains the earlier consolidated bundle.
+The [research results release](https://github.com/oramada/latent-transfer-under-rewording/releases/tag/research-results-v2) contains the three packaged studies above. Its release notes list their SHA-256 checksums. The [original orders and results release](https://github.com/oramada/latent-transfer-under-rewording/releases/tag/orders-and-results-v1) contains the earlier consolidated bundle.
 
 ## Data and checkpoint locations
 
