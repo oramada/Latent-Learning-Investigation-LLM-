@@ -1,8 +1,16 @@
 # Latent Understanding Investigation
 
-Research on what models learn during exposure, what they can reuse after a goal is revealed, and how wording affects that reuse. This repository preserves the study orders, reports, data manifests, saved predictions, and replay code. It also contains the earlier From Words to Worlds experiments and the Recursive Semantic Expansion manuscript and Lean proofs.
+![A stack of paper cards, a small wired model, and a tabletop maze](docs/images/latent-understanding-banner.png)
 
-On the original frozen device models, the same held-out pairs scored 100% in familiar wording and 1.68% across four isolated AI authors. The linked report gives the failed causal control and the held-out repair result.
+Welcome! This repository brings together the paper *From Words to Worlds* and the experiments it motivated. If you’re new to the project, start with the research question below and pick the study that interests you.
+
+## The paper’s objective
+
+**Can changing how a model encounters information during pretraining help it use that information for a task revealed later?**
+
+The paper tests whether making relationships implicit in text easier to encounter helps a frozen model with an unfamiliar diagnosis task. Its method, Recursive Semantic Expansion, appends related definitions in a controlled order. The follow-up studies use synthetic devices and mazes to ask how much the learner can infer from its observations and whether a change in wording affects what it can use.
+
+[Read the manuscript source](main.tex) · [Explore the study index](ORDERS-AND-RESULTS.md) · [Download the results](https://github.com/oramada/latent-understanding-investigation/releases/tag/research-results-v2)
 
 ## Start here
 
@@ -14,6 +22,8 @@ On the original frozen device models, the same held-out pairs scored 100% in fam
 
 The [complete study index and storage guide](ORDERS-AND-RESULTS.md) covers earlier experiments, formal proofs, release checksums, and where to find data and checkpoints. The [research results index](results/README.md) links directly to the underlying study records.
 
+In the original frozen device study, strict execution accuracy fell from **100% to 1.68%** on the same held-out device pairs when they were reworded by four isolated AI authors. The report includes the failed causal control and the limits of the learned repair.
+
 ## Data, weights, and replay
 
 Start with the README inside the relevant release ZIP. Each study supplies its own replay commands and records the inputs needed to recompute its tables. The earlier consolidated release contains the [From Words to Worlds experiments and RSE materials](https://github.com/oramada/latent-understanding-investigation/releases/tag/orders-and-results-v1).
@@ -23,3 +33,7 @@ Start with the README inside the relevant release ZIP. Each study supplies its o
 - **Other artifacts.** The [storage guide](ORDERS-AND-RESULTS.md#data-and-checkpoint-locations) identifies earlier weights and working outputs retained in Modal, local storage, or source corpora.
 
 The [research results release](https://github.com/oramada/latent-understanding-investigation/releases/tag/research-results-v2) lists the SHA-256 checksums for all three recent ZIPs.
+
+## License
+
+The project’s software and associated documentation are available under the [MIT License](LICENSE). Third-party material is subject to its applicable terms and notices.
