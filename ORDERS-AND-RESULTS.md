@@ -4,6 +4,9 @@ This bundle contains the project source, manuscript, proof orders, saved result 
 
 | Order or study | Start here | Supporting records |
 | --- | --- | --- |
+| Original frozen device models | [Report and three results tables](results/original-frozen-device-v1/run_summary.md) | [Verbatim order](results/original-frozen-device-v1/COMPUTE-ORDER.md), [Manifest](results/original-frozen-device-v1/manifest.json), [Replay](results/original-frozen-device-v1/reproduction/reproduction.md) |
+| Frozen learner twin-world study | [Report and four exhibits](results/frozen-learner-neurips-v1/run_summary.md) | [Verbatim order](results/frozen-learner-neurips-v1/COMPUTE-ORDER.md), [Manifest](results/frozen-learner-neurips-v1/manifest.json), [Replay](results/frozen-learner-neurips-v1/reproduction/reproduction.md) |
+| Latent learning program | [Program summary](results/latent-learning-program-v1/run_summary.md) | [Verbatim order](results/latent-learning-program-v1/COMPUTE-ORDER.md), [Release manifest](results/latent-learning-program-v1/release_manifest.json), [Replay](results/latent-learning-program-v1/stage-7/reproduction.md) |
 | RSE formal proof orders | [Proof summary](RSE_Lean_Proof_Summary.md) | [Order I](RSE_Lean_Proof_Order.md), [Order II](RSE_Lean_Proof_Order_II_General_Theory.md), [Order III](RSE_Lean_Proof_Order_III_Predictive_Organization.md), [Lean source](lean/) |
 | RSE empirical work | [Research record](RESEARCH.md) | [Results index](results/README.md), [Manuscript](main.tex) |
 | Stage II-A | [Development](results/stage-ii-a-development-v1/README.md), [Held-out results](results/stage-ii-a-heldout-v1/README.md) | [Stage II-A held-out ledger](results/stage-ii-a-heldout-v1/run-ledger.json) |
@@ -18,4 +21,18 @@ For the final crossed test, use the archived [development inputs](artifacts/seco
 uv run --no-project --with scipy python -m research.final_crossed_report results/final-crossed-test-v1
 ```
 
-Model weights are stored separately from the results. The included ledgers preserve checkpoint identities and hashes.
+## Releases
+
+The [research results release](https://github.com/oramada/latent-understanding-investigation/releases/tag/research-results-v2) contains the three packaged studies above. Its release notes list their SHA-256 checksums. The [original orders and results release](https://github.com/oramada/latent-understanding-investigation/releases/tag/orders-and-results-v1) contains the earlier consolidated bundle.
+
+## Data and checkpoint locations
+
+| Location | Contents |
+| --- | --- |
+| GitHub `results/` | Study reports, orders, protocols, manifests, saved cases and predictions, and run receipts where published. The two latest study directories include per-item outputs and replay entry points. |
+| GitHub release ZIPs | Study handoffs with their replay inputs and code. The original frozen device ZIP includes per-item logits. The twin-world ZIP includes 12 frozen confirmation checkpoint files. |
+| GitHub `artifacts/` | Tracked second-round [training and evaluation archives](artifacts/second-round-v1/candidate-confirmation/) and [development inputs](artifacts/second-round-v1/wiring-revision-inputs/). |
+| Modal | Original backbone weights and other remotely stored training outputs. Use the checkpoint identities, hashes, and access instructions in the study [replay guide](results/original-frozen-device-v1/reproduction/reproduction.md) and [checkpoint inventory](results/latent-learning-program-v1/checkpoint_access.json). |
+| Local working storage and external source corpus | Additional generated corpora, intermediate outputs, and logs under the ignored local `artifacts/` directory. The rulemaking study records provenance IDs and source hashes for the original public corpus. See its [replay guide](results/latent-learning-program-v1/stage-7/reproduction.md). |
+
+The releases support independent replay of the reported tables from saved outputs. Keep access to the associated Modal volume and retain any local-only files you need for a future rerun or full training-data backup.
