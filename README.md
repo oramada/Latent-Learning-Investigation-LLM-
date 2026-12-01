@@ -2,37 +2,31 @@
 
 ![A stack of paper cards, a small wired model, and a tabletop maze](docs/images/latent-understanding-banner.png)
 
-Welcome! This repository brings together the paper *From Words to Worlds* and the experiments it motivated. If you’re new to the project, start with the research question below and pick the study that interests you.
+Welcome! This is the research repository for *Latent Transfer in Synthetic Devices Under Rewording*. You can read the paper, explore the experiments behind its figures, or download the trained models and reproduce the reported results.
 
-## The paper’s objective
+[Read the paper (PDF)](paper/latent-transfer-under-rewording.pdf) · [Browse the experiments](docs/study-index.md) · [Download the results](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/research-results-v2) · [Get the model weights](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation)
 
-**Can changing how a model encounters information during pretraining help it use that information for a task revealed later?**
+## What the paper asks
 
-The paper tests whether making relationships implicit in text easier to encounter helps a frozen model with an unfamiliar diagnosis task. Its method, Recursive Semantic Expansion, appends related definitions in a controlled order. The follow-up studies use synthetic devices and mazes to ask how much the learner can infer from its observations and whether a change in wording affects what it can use.
+**Can a model reuse what it learned before a task was specified when the same device or goal is described in new words?**
 
-[Read the manuscript source](main.tex) · [Explore the study index](ORDERS-AND-RESULTS.md) · [Download the results](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/research-results-v2)
+We change a connection to alter a device’s true output, then reword the description while preserving that output. This lets us test whether the model still responds to the change in wiring. Separate device and maze experiments vary the observations available before a goal is revealed, then test the same frozen state with different ways of asking the query.
 
-## Start here
+## Explore the results
 
-| Study | Report and replay | Download |
-| --- | --- | --- |
-| Original frozen device models | [Summary and three results tables](results/original-frozen-device-v1/run_summary.md) · [Reproduce](results/original-frozen-device-v1/reproduction/reproduction.md) | [Results ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/original-frozen-device-results.zip) |
-| Frozen learner twin-world study | [Summary and four exhibits](results/frozen-learner-neurips-v1/run_summary.md) · [Reproduce](results/frozen-learner-neurips-v1/reproduction/reproduction.md) | [Results ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/frozen-learner-neurips-results.zip) |
-| Latent learning program | [Program summary](results/latent-learning-program-v1/run_summary.md) · [Reproduce](results/latent-learning-program-v1/stage-7/reproduction.md) | [Results ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/latent-learning-program-results-final.zip) |
+| If you’re interested in… | Start here |
+| --- | --- |
+| How rewording changes device execution | [Original frozen device study](results/original-frozen-device-v1/run_summary.md) |
+| What prior observations make possible in devices and mazes | [Twin-world study](results/frozen-learner-neurips-v1/run_summary.md) |
+| How the experiments developed | [Latent learning program](results/latent-learning-program-v1/run_summary.md) |
 
-The [complete study index and storage guide](ORDERS-AND-RESULTS.md) covers earlier experiments, formal proofs, release checksums, and where to find data and checkpoints. The [research results index](results/README.md) links directly to the underlying study records.
+In the original study, six frozen faded-trace models solved both members of every one of 160 held-out pairs with familiar wording. Strict pair accuracy averaged **1.68%** across eight rewordings authored by four separate AI runs. Re-rendering verified graphs in familiar wording restored 100% accuracy. The hidden-state intervention failed its development check, leaving the cause of the wording failure unresolved.
 
-In the original frozen device study, strict execution accuracy fell from **100% to 1.68%** on the same held-out device pairs when they were reworded by four isolated AI authors. The report includes the failed causal control and the limits of the learned repair.
+## Reproduce the work
 
-## Data, weights, and replay
-
-Start with the README inside the relevant release ZIP. Each study supplies its own replay commands and records the inputs needed to recompute its tables. The earlier consolidated release contains the [From Words to Worlds experiments and RSE materials](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/orders-and-results-v1).
-
-- **Original device weights.** The 24 registered checkpoints, architecture settings, and fixed vocabulary are available on [Hugging Face](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation/tree/a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f).
-- **Twin-world weights.** The [twin-world ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/frozen-learner-neurips-results.zip) includes its 12 frozen confirmation checkpoints.
-- **Other artifacts.** The [storage guide](ORDERS-AND-RESULTS.md#data-and-checkpoint-locations) identifies earlier weights and working outputs retained in Modal, local storage, or source corpora.
-
-The [research results release](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/tag/research-results-v2) lists the SHA-256 checksums for all three recent ZIPs.
+- [Study index](docs/study-index.md) links to the study protocols, saved predictions, manifests, release ZIPs, and storage locations.
+- [Experiment and replay guide](docs/reproduction.md) explains the repository’s code and how to run it. Each study’s summary links to its own replay instructions.
+- [Hugging Face checkpoint revision](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation/tree/a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f) contains the 24 original device checkpoints and their fixed vocabulary. The [twin-world results ZIP](https://github.com/oramada/Latent-Learning-Investigation-LLM-/releases/download/research-results-v2/frozen-learner-neurips-results.zip) includes the 12 twin-world confirmation checkpoints.
 
 ## License
 

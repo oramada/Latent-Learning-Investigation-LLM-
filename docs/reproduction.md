@@ -1,16 +1,17 @@
-# RSE research implementation
+# Experiment reproduction
 
-`main.tex` defines the scientific protocol. The Lean development and the frozen v1 Python examples define the mathematical and executable references. The local research implementation uses Python 3.11+ for corpus construction and PyTorch for training. The DGX measurements use Python 3.12, PyTorch 2.11 with CUDA 13 and BF16. SciPy supplies Student t quantiles and Matplotlib renders the development figures.
+The [study index](study-index.md) links the completed reports, archives, and saved-output replay commands. The [earlier RSE manuscript](legacy/from-words-to-worlds.tex) records the historical protocol. The local research implementation uses Python 3.11+ for corpus construction and PyTorch for training. The DGX measurements use Python 3.12, PyTorch 2.11 with CUDA 13 and BF16. SciPy supplies Student t quantiles and Matplotlib renders the development figures.
 
 ## Reproduction
+
+Run the commands below from the repository root.
 
 ```bash
 python3 fixtures/rse_fixture_v1/reference.py
 python3 -m unittest discover -s tests -v
-(cd lean && lake exe cache get && lake build RSE.Fixtures RSE.Predictive.Examples && lake env lean RSE/Fixtures.lean)
 ```
 
-`research.rse` independently tokenizes and caches each record. Breadth-first selection gives a placement forest. Tree, level, canonical and predictive layouts serialize the same immutable blocks in different orders. Direct retrieval ranks the same bank using source-only BM25. `research.organization` uses exact rational accessibility, full endpoint blocks, deterministic tied-score resolution, degree-ordered BFS, seeded random baselines and adjacent swaps. Exhaustive search supplies a score-level certificate on small graphs. The tests reproduce concrete Lean window calculations and the original v1 fixture token IDs. A general equivalence proof between Lean and Python is open.
+`research.rse` independently tokenizes and caches each record. Breadth-first selection gives a placement forest. Tree, level, canonical and predictive layouts serialize the same immutable blocks in different orders. Direct retrieval ranks the same bank using source-only BM25. `research.organization` uses exact rational accessibility, full endpoint blocks, deterministic tied-score resolution, degree-ordered BFS, seeded random baselines and adjacent swaps. Exhaustive search supplies a score-level certificate on small graphs. The tests verify the finite-window examples and the original v1 fixture token IDs.
 
 ```bash
 python3 -m research.corpus --config configs/synthetic-development-v1.json --output artifacts/synthetic-development-v1
@@ -112,7 +113,7 @@ All 78 paired training runs and the held-out confirmatory and secondary evaluati
 
 The synthetic mechanism-enriched control achieved 20.75% held-out factual composition accuracy. The preregistered 40% development gate was unmet for all runs, so the secondary evaluation produced zero eligible activation-swap milestones. Ordinary-language arm means ranged from 83.6% to 93.6% when recalling both numeric outputs on sampled training sources. All 36 runs obtained zero joint accuracy on their 144 reserved factual cases. The simple-feature ordinary-language baseline scored 60.91% on the held-out diagnosis at 32 labels. These sensitivity limits matter when interpreting the confirmatory nulls.
 
-[Results and interval table](results/confirmatory-v1/report/results.md) · [Primary figure](results/confirmatory-v1/report/primary-contrasts.pdf) · [Label curves](results/confirmatory-v1/report/label-budget-curves.pdf)
+[Results and interval table](../results/confirmatory-v1/report/results.md) · [Primary figure](../results/confirmatory-v1/report/primary-contrasts.pdf) · [Label curves](../results/confirmatory-v1/report/label-budget-curves.pdf)
 
 ## Completed winner challenge and scope of the answer
 
@@ -122,8 +123,8 @@ The winner challenge used 0.313 measured GPU-hours for training. The main study 
 
 The density audit replays each frozen training document and verifies the serialized blocks in every arm. It counts scenario-scoped settings, wiring, outcomes and local dependency tuples separately from reusable conceptual definitions. The measure is an operational proxy at the stated granularity. It records corpus-level deduplication, mean per-document density, reachable records by depth, branch overlap and lexical distance distributions. Counts for subtree and level order agree by construction because the accepted records and source tokens match.
 
-[Winner challenge figure](results/ordering-challenge-evaluation-v2/winner-challenge.pdf) · [Winner statistics](results/ordering-challenge-evaluation-v2/challenge-summary.json) · [Resource report](results/ordering-challenge-evaluation-v2/challenge-report.json) · [Synthetic density audit](results/synthetic-density-audit.json) · [Ordinary-language density audit](results/ordinary-density-audit.json)
+[Winner challenge figure](../results/ordering-challenge-evaluation-v2/winner-challenge.pdf) · [Winner statistics](../results/ordering-challenge-evaluation-v2/challenge-summary.json) · [Resource report](../results/ordering-challenge-evaluation-v2/challenge-report.json) · [Synthetic density audit](../results/synthetic-density-audit.json) · [Ordinary-language density audit](../results/ordinary-density-audit.json)
 
-The post-confirmatory ordinary-language control uses 64 exactly outcome-matched counterfactual pairs on the existing frozen backbones. The released case labels are separate, and this audit does not alter the registered contrasts. [Matched audit summary](results/ordinary-matched-audit-results-v1/matched-audit-summary.json)
+The post-confirmatory ordinary-language control uses 64 exactly outcome-matched counterfactual pairs on the existing frozen backbones. The released case labels are separate, and this audit does not alter the registered contrasts. [Matched audit summary](../results/ordinary-matched-audit-results-v1/matched-audit-summary.json)
 
-[Complete answer and evidence map](results/paper-answer.md)
+[Complete answer and evidence map](../results/paper-answer.md)

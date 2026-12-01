@@ -3,3 +3,6 @@
 __pycache__/
 *.py[cod]
 /artifacts/
+
+# Local build files from the archived Lean project.
+/lean/.lake/

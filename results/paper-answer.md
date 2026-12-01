@@ -30,4 +30,4 @@ The registered experiments did not establish a measurable neural-learning advant
 
 The null estimates apply to these authored source corpora, model families, training budgets and frozen readout. They exclude five-point primary advantages within the paired interval assumptions. The missing factual competence and limited replication in the winner challenge prevent a broader conclusion about all RSE regimes.
 
-[Main-study results](confirmatory-v1/report/results.md) · [Primary contrasts](confirmatory-v1/report/primary-contrasts.pdf) · [Winner challenge](ordering-challenge-evaluation-v2/winner-challenge.pdf) · [Reproduction and decisions](../RESEARCH.md)
+[Main-study results](confirmatory-v1/report/results.md) · [Primary contrasts](confirmatory-v1/report/primary-contrasts.pdf) · [Winner challenge](ordering-challenge-evaluation-v2/winner-challenge.pdf) · [Reproduction and decisions](../docs/reproduction.md)
