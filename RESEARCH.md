@@ -22,7 +22,7 @@ python3 -m research.holdout --plan configs/held-out-data-v1.json \
 
 Corpus commands publish the config, bank, tokenizer, per-arm token totals, document length distributions, a golden production example and a manifest of content hashes. The held-out release is a separate artifact. Its labels are in separate files. The corpus and treatment selection code do not consume those files. Changes to the locked data artifacts require a new version and its own audit. The fixtures and manuscript remain in their upstream locations.
 
-Use the same Python interpreter for every neural command. The workspace DGX jobs used `/home/omarramadan/saam-nanogld/.venv/bin/python`, which provided a CUDA-enabled PyTorch build. The development pilot ran all commands below for each arm and seed specified in `configs/synthetic-pilot-v1.json`. In the ordinary study use `configs/ordinary-study-development-v2.json` and its corpus path, 500 updates and checkpoints every 250 updates.
+Use the same Python interpreter for every neural command. The DGX jobs used a virtual environment with a CUDA-enabled PyTorch build. The development pilot ran all commands below for each arm and seed specified in `configs/synthetic-pilot-v1.json`. In the ordinary study use `configs/ordinary-study-development-v2.json` and its corpus path, 500 updates and checkpoints every 250 updates.
 
 ```bash
 python -m research.diagnosis --corpus artifacts/synthetic-development-v1 \

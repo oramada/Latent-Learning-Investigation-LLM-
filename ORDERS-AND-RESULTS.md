@@ -32,7 +32,22 @@ The [research results release](https://github.com/oramada/latent-understanding-i
 | GitHub `results/` | Study reports, orders, protocols, manifests, saved cases and predictions, and run receipts where published. The two latest study directories include per-item outputs and replay entry points. |
 | GitHub release ZIPs | Study handoffs with their replay inputs and code. The original frozen device ZIP includes per-item logits. The twin-world ZIP includes 12 frozen confirmation checkpoint files. |
 | GitHub `artifacts/` | Tracked second-round [training and evaluation archives](artifacts/second-round-v1/candidate-confirmation/) and [development inputs](artifacts/second-round-v1/wiring-revision-inputs/). |
-| Modal | Original backbone weights and other remotely stored training outputs. Use the checkpoint identities, hashes, and access instructions in the study [replay guide](results/original-frozen-device-v1/reproduction/reproduction.md) and [checkpoint inventory](results/latent-learning-program-v1/checkpoint_access.json). |
+| Hugging Face | All 24 original frozen synthetic-device checkpoints used in the final original-model study, including architecture settings, exact SHA-256 receipts, and the original token vocabulary. Use the [pinned model revision](https://huggingface.co/SunsetOnCordoba/latent-understanding-investigation/tree/a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f). |
+| Modal | Other historical weights and training outputs, plus the original copies of the published device checkpoints. See the [checkpoint inventory](results/latent-learning-program-v1/checkpoint_access.json). |
 | Local working storage and external source corpus | Additional generated corpora, intermediate outputs, and logs under the ignored local `artifacts/` directory. The rulemaking study records provenance IDs and source hashes for the original public corpus. See its [replay guide](results/latent-learning-program-v1/stage-7/reproduction.md). |
 
-The releases support independent replay of the reported tables from saved outputs. Keep access to the associated Modal volume and retain any local-only files you need for a future rerun or full training-data backup.
+## Original device checkpoint downloads
+
+The verified Hugging Face revision contains `25m/A`, `25m/C`, `25m/E`, and `100m/C`, each with six registered seeds. For example, download the original faded-trace checkpoint at seed 338151 with:
+
+```sh
+hf download SunsetOnCordoba/latent-understanding-investigation \
+  checkpoints/25m/E/338151/model.pt \
+  checkpoints/25m/E/338151/model-config.json \
+  vocabulary.json checkpoint-manifest.json \
+  --revision a3fbf6dd36dedf1a178b28101fc4b5e7d4a60e4f
+```
+
+The weights are PyTorch state dictionaries for the study's [custom decoder](research/model.py). The [original tokenizer](research/second_round_train.py) and the supplied vocabulary define the same token IDs. Saved-output replay uses the original [study instructions](results/original-frozen-device-v1/reproduction/reproduction.md). The registered Modal jobs documented there use the original volume layout.
+
+The releases support replay of the reported tables from saved outputs. A full training rerun can also require the local working files, source corpora, or registered Modal assets identified by its study manifest.
